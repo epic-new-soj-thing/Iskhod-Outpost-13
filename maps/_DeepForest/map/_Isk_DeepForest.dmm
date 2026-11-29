@@ -226,9 +226,7 @@
 /area/iskhod/dungeon/outside/caverns)
 "aT" = (
 /turf/simulated/wall/wood,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "aV" = (
 /obj/effect/floor_decal/industrial_plant,
 /obj/effect/floor_decal/industrial/warningdust{
@@ -288,14 +286,10 @@
 	pixel_x = -4
 	},
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "bf" = (
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "bi" = (
 /obj/structure/railing{
 	dir = 1
@@ -341,9 +335,7 @@
 /obj/structure/table/marble,
 /obj/item/reagent_containers/cooking/container/bowl,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "bx" = (
 /obj/structure/flora/big/bush2,
 /obj/structure/flora/ausbushes/fernybush,
@@ -385,13 +377,11 @@
 	},
 /obj/effect/decal/cleanable/filth,
 /turf/simulated/floor/tiled/white/gray_platform,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "bB" = (
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "bC" = (
 /obj/structure/bed/chair/custom/onestar/red,
 /turf/simulated/floor/tiled/derelict/white_small_edges,
@@ -476,7 +466,7 @@
 /obj/item/soap/commie,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white/gray_platform,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "bR" = (
 /obj/item/mine/excelsior{
 	armed = 1;
@@ -528,9 +518,7 @@
 "ca" = (
 /obj/item/remains/robot,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "cb" = (
 /turf/simulated/floor/rock/grey,
 /area/iskhod/dungeon/outside/caverns)
@@ -569,9 +557,7 @@
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/snacks/bearchili,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "cm" = (
 /obj/structure/flora/grass/brown,
 /obj/machinery/light{
@@ -586,15 +572,13 @@
 "co" = (
 /obj/machinery/reagentgrinder/industrial,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "cp" = (
 /obj/structure/table/rack/shelf,
 /obj/item/reagent_containers/glass/bucket,
 /obj/item/reagent_containers/glass/bucket,
 /turf/simulated/floor/asteroid/dirt/flood,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "cr" = (
 /obj/structure/window/reinforced{
 	dir = 8
@@ -661,7 +645,7 @@
 	},
 /obj/effect/decal/cleanable/generic,
 /turf/simulated/floor/tiled/white/gray_platform,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "cF" = (
 /turf/simulated/wall/r_wall,
 /area/iskhod/dungeon/outside/caverns)
@@ -1025,9 +1009,7 @@
 /obj/effect/decal/cleanable/filth,
 /obj/random/structures,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "eo" = (
 /obj/item/remains,
 /obj/machinery/light{
@@ -1080,9 +1062,7 @@
 "eB" = (
 /obj/structure/sign/misc/clock,
 /turf/simulated/wall/wood,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "eC" = (
 /obj/structure/railing{
 	dir = 1
@@ -1122,9 +1102,7 @@
 /obj/item/reagent_containers/drinks/milk,
 /obj/item/reagent_containers/drinks/soymilk,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "eI" = (
 /obj/random/lowkeyrandom,
 /turf/simulated/floor/industrial/white_large_slates,
@@ -1226,9 +1204,7 @@
 "fh" = (
 /obj/structure/table/woodentable,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "fi" = (
 /mob/living/simple/snail,
 /obj/structure/flora/ausbushes/ppflowers,
@@ -1306,7 +1282,7 @@
 "fy" = (
 /obj/item/remains/lizard,
 /turf/simulated/floor/asteroid/dirt/flood,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "fB" = (
 /obj/structure/multiz/stairs/enter,
 /turf/simulated/open,
@@ -1398,9 +1374,7 @@
 /obj/random/tool_upgrade/low_chance,
 /obj/random/tool_upgrade/low_chance,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "fT" = (
 /obj/item/paper/crumpled{
 	pixel_x = -10;
@@ -1515,7 +1489,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/white/gray_platform,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "gm" = (
 /obj/item/trash/pistachios,
 /obj/structure/flora/bush,
@@ -1877,9 +1851,7 @@
 /obj/random/junk,
 /obj/random/junk,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "hE" = (
 /obj/structure/table/standard,
 /turf/simulated/floor/industrial/navy_slates_fixed,
@@ -1915,9 +1887,7 @@
 /obj/item/reagent_containers/drinks/milk,
 /obj/item/reagent_containers/drinks/soymilk,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "hM" = (
 /obj/item/remains/ribcage,
 /obj/effect/decal/cleanable/rubble,
@@ -1945,7 +1915,7 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white/gray_platform,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "hY" = (
 /obj/structure/bed/chair/custom/onestar/red,
 /obj/random/mob/roomba/range,
@@ -2102,9 +2072,7 @@
 "iC" = (
 /obj/structure/closet/random_miscellaneous,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "iD" = (
 /obj/random/scrap,
 /turf/simulated/floor/snow/smooth{
@@ -2160,9 +2128,7 @@
 "iM" = (
 /obj/machinery/vending/hydronutrients,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "iN" = (
 /obj/random/junk/low_chance,
 /obj/random/junk/low_chance,
@@ -2224,9 +2190,7 @@
 "jg" = (
 /mob/living/simple/hostile/nightmare,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "jh" = (
 /obj/structure/bed{
 	dir = 4
@@ -2290,6 +2254,15 @@
 	},
 /turf/simulated/floor/industrial/blue_slates,
 /area/iskhod/dungeon/outside/zoo)
+"jy" = (
+/obj/structure/flora/bush,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/farm)
 "jz" = (
 /obj/structure/lattice,
 /obj/effect/floor_decal/border/techfloor/orange{
@@ -2362,9 +2335,7 @@
 /obj/random/tool/low_chance,
 /obj/random/tool/low_chance,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "jL" = (
 /turf/simulated/floor/asteroid/shale{
 	nitrogen = 82.1472;
@@ -2400,16 +2371,12 @@
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/drinks/cans/baton_apple,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "jU" = (
 /obj/machinery/cooking/oven,
 /obj/item/reagent_containers/cooking/container/oven,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "jV" = (
 /obj/structure/table/steel_reinforced,
 /obj/random/firstaid,
@@ -2537,9 +2504,7 @@
 "ks" = (
 /obj/machinery/honey_extractor,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "kt" = (
 /turf/simulated/floor/asteroid/grass/colonialbeach/corner{
 	dir = 8
@@ -2587,7 +2552,7 @@
 "kD" = (
 /obj/structure/table/rack/shelf,
 /turf/simulated/floor/asteroid/dirt/flood,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "kE" = (
 /obj/structure/table/rack/shelf,
 /obj/item/clothing/suit/storage/snowsuit,
@@ -2629,9 +2594,7 @@
 /obj/structure/table/woodentable,
 /obj/item/pizzabox,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "kO" = (
 /obj/effect/gibspawner/human,
 /turf/simulated/floor/icewater,
@@ -2681,9 +2644,7 @@
 /obj/item/remains/human,
 /obj/random/junk,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "kX" = (
 /obj/structure/reagent_dispensers/watertank/huge/derelict,
 /turf/simulated/floor/tiled/derelict/white_big_edges,
@@ -2724,9 +2685,7 @@
 "lj" = (
 /obj/machinery/biogenerator,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "ll" = (
 /obj/structure/bed/chair/custom/onestar/red{
 	dir = 1
@@ -2736,9 +2695,7 @@
 "lo" = (
 /obj/effect/decal/cleanable/filth,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "lq" = (
 /obj/effect/decal/mecha_wreckage/ripley,
 /turf/simulated/floor/asteroid/shale{
@@ -2756,9 +2713,7 @@
 /obj/random/pouch,
 /obj/random/junk,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "lt" = (
 /obj/structure/low_wall/iskhod,
 /obj/item/pizzabox,
@@ -2860,9 +2815,7 @@
 	icon_state = "0-8"
 	},
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "lM" = (
 /obj/structure/table/bench/steel,
 /obj/random/mob/excelsior,
@@ -3198,9 +3151,7 @@
 "nj" = (
 /obj/machinery/seed_extractor,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "nk" = (
 /obj/structure/flora/ausbushes/leafybush,
 /turf/simulated/floor/asteroid/grass,
@@ -3318,9 +3269,7 @@
 	icon_state = "1-4"
 	},
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "nJ" = (
 /obj/structure/flora/small/bushb3,
 /turf/simulated/floor/asteroid/grass,
@@ -3420,9 +3369,7 @@
 "oc" = (
 /obj/structure/closet/toolcloset,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "od" = (
 /obj/structure/bed/chair{
 	dir = 1
@@ -3700,9 +3647,7 @@
 /obj/structure/table/marble,
 /obj/item/reagent_containers/cooking/container/pot,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "pm" = (
 /obj/structure/girder,
 /turf/simulated/floor/plating/under,
@@ -3856,7 +3801,7 @@
 "pW" = (
 /obj/structure/sink/basin,
 /turf/simulated/floor/asteroid/dirt/flood,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "pZ" = (
 /obj/structure/mopbucket,
 /mob/living/carbon/superior/robot/gp/custodian,
@@ -3886,9 +3831,7 @@
 "qf" = (
 /obj/structure/closet/cabinet,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "qh" = (
 /obj/structure/flora/ausbushes/lavendergrass,
 /obj/machinery/light{
@@ -3968,9 +3911,7 @@
 /obj/effect/decal/cleanable/generic,
 /obj/random/scrap,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "qB" = (
 /turf/simulated/wall/iskhod_blue,
 /area/iskhod/outside/forest)
@@ -4039,9 +3980,7 @@
 "qW" = (
 /obj/random/tool,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "qX" = (
 /obj/structure/table/onestar,
 /obj/item/pc_part/drive/disk/design/surgery,
@@ -4066,9 +4005,7 @@
 "ri" = (
 /obj/structure/closet/random_hostilemobs,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "rj" = (
 /obj/effect/floor_decal/industrial_plant,
 /obj/effect/floor_decal/border/techfloor/orange{
@@ -4197,9 +4134,7 @@
 "rS" = (
 /obj/structure/closet/random_milsupply,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "rT" = (
 /obj/structure/railing{
 	dir = 4
@@ -4638,15 +4573,11 @@
 /obj/structure/bed/padded,
 /obj/random/furniture/bedsheet,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "tB" = (
 /obj/machinery/door/unpowered/simple/wood,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "tC" = (
 /turf/simulated/floor/tiled/derelict/white_small_edges,
 /area/iskhod/dungeon/outside/caverns)
@@ -4953,9 +4884,7 @@
 /obj/item/reagent_containers/drinks/milk,
 /obj/item/reagent_containers/drinks/soymilk,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "uS" = (
 /obj/item/towel/random,
 /obj/item/towel/random,
@@ -5307,7 +5236,7 @@
 	nitrogen = 82.1472;
 	temperature = 240
 	},
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "wC" = (
 /obj/structure/flora/small/trailrockb3,
 /turf/simulated/floor/asteroid/grass/jungle,
@@ -5398,9 +5327,7 @@
 	icon_state = "0-8"
 	},
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "wW" = (
 /obj/effect/decal/cleanable/rubble,
 /turf/simulated/floor/rock/grey,
@@ -5562,9 +5489,7 @@
 /obj/item/bee_pack,
 /obj/structure/closet/crate/hydroponics,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "xK" = (
 /obj/structure/table/steel,
 /obj/random/junkfood/onlyburger,
@@ -5691,9 +5616,7 @@
 "yl" = (
 /obj/random/oddity_guns/propis_box,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "ym" = (
 /obj/structure/multiz/stairs/active/bottom{
 	dir = 1
@@ -5774,16 +5697,12 @@
 "yG" = (
 /obj/random/scrap,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "yH" = (
 /obj/structure/table/woodentable,
 /obj/item/pizzabox/meat,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "yK" = (
 /obj/effect/floor_decal/industrial_plant,
 /obj/structure/largecrate/animal/piano,
@@ -5892,9 +5811,7 @@
 "zm" = (
 /obj/structure/table/standard,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "zo" = (
 /obj/structure/flora/ausbushes/sunnybush,
 /turf/simulated/floor/asteroid/grass,
@@ -5974,9 +5891,7 @@
 /obj/structure/table/rack/shelf,
 /obj/item/psi_injector,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "zH" = (
 /obj/random/junk,
 /obj/random/cluster/spiders,
@@ -6082,9 +5997,7 @@
 	nitrogen = 82.1472;
 	temperature = 240
 	},
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Ac" = (
 /turf/simulated/wall/iskhod,
 /area/iskhod/outside/forest)
@@ -6182,7 +6095,7 @@
 "AC" = (
 /obj/structure/flora/bush,
 /turf/simulated/floor/asteroid/dirt/flood,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "AD" = (
 /mob/living/simple/frog,
 /turf/simulated/floor/asteroid/grass/colonial2,
@@ -6437,9 +6350,7 @@
 /obj/structure/table/rack/shelf,
 /obj/item/oddity/common/broken_key,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "BV" = (
 /turf/simulated/open,
 /area/iskhod/dungeon/outside/caverns)
@@ -6585,9 +6496,7 @@
 "CF" = (
 /mob/living/simple/hostile/nightmare/dream_daemon,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "CG" = (
 /obj/structure/flora/rock,
 /turf/simulated/floor/snow/smooth{
@@ -6608,9 +6517,7 @@
 /obj/structure/table/standard,
 /obj/random/powercell,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "CJ" = (
 /obj/item/storage/deferred/crate/ak,
 /turf/simulated/floor/reinforced,
@@ -6683,13 +6590,11 @@
 /obj/random/tool/low_chance,
 /obj/random/tool/advanced,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Da" = (
 /obj/random/structures,
 /turf/simulated/floor/asteroid/dirt/flood,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "Dc" = (
 /obj/random/closet_maintloot,
 /turf/simulated/floor/wood/wild4,
@@ -6757,9 +6662,7 @@
 /obj/structure/table/marble,
 /obj/item/reagent_containers/condiment/sugar,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Ds" = (
 /obj/structure/flora/tree/snow/three,
 /obj/structure/flora/grass/brown,
@@ -6773,9 +6676,7 @@
 "Dt" = (
 /obj/machinery/door/unpowered/simple/wood,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Dv" = (
 /obj/effect/floor_decal/industrial_plant/steel_grate_warning{
 	dir = 1
@@ -6854,9 +6755,7 @@
 "DX" = (
 /obj/structure/closet/chefcloset,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "DY" = (
 /obj/effect/floor_decal/industrial_plant/steel_grate_alt,
 /obj/structure/salvageable/data_os{
@@ -6929,15 +6828,11 @@
 	pixel_x = 4
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Eo" = (
 /obj/effect/decal/cleanable/generic,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Ep" = (
 /obj/structure/closet/secure_closet/freezer,
 /obj/random/medical_lowcost/low_chance,
@@ -6987,9 +6882,7 @@
 /obj/structure/table/standard,
 /obj/random/handmade_tool,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "ED" = (
 /obj/structure/lattice,
 /obj/structure/girder,
@@ -7008,7 +6901,7 @@
 /obj/effect/decal/cleanable/filth,
 /obj/structure/undies_wardrobe,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "EK" = (
 /obj/item/stack/ore,
 /turf/simulated/floor/rock/dark,
@@ -7237,9 +7130,7 @@
 /obj/structure/table/marble,
 /obj/item/reagent_containers/spray,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "FI" = (
 /obj/structure/multiz/stairs/enter{
 	dir = 4
@@ -7415,7 +7306,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/white/gray_platform,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "Gu" = (
 /obj/structure/salvageable/data_os{
 	icon_state = "machine0"
@@ -7488,9 +7379,7 @@
 	icon_state = "0-4"
 	},
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "GS" = (
 /obj/structure/multiz/stairs{
 	dir = 4
@@ -7638,7 +7527,7 @@
 "HE" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "HF" = (
 /obj/item/stack/ore,
 /obj/structure/flora/small/snow/rock5,
@@ -7706,9 +7595,7 @@
 /obj/random/handmade_tool,
 /obj/random/handmade_tool,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Ia" = (
 /obj/structure/flora/ausbushes/ppflowers,
 /obj/machinery/light{
@@ -7757,6 +7644,14 @@
 "Ik" = (
 /turf/simulated/floor/asteroid/grass/sifdark,
 /area/iskhod/dungeon/outside/zoo)
+"In" = (
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/farm)
 "Ip" = (
 /obj/effect/floor_decal/industrial_plant,
 /obj/effect/floor_decal/border/techfloor/orange{
@@ -7792,9 +7687,7 @@
 /obj/effect/decal/cleanable/generic,
 /obj/random/junk,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Ix" = (
 /obj/machinery/excelsior_boombox,
 /turf/simulated/floor/wood/wild2,
@@ -7933,9 +7826,7 @@
 "Jc" = (
 /obj/random/lathe_disk,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Jd" = (
 /obj/machinery/light,
 /turf/simulated/floor/beach/water/shallow,
@@ -7953,7 +7844,7 @@
 /obj/structure/windoor_assembly,
 /obj/random/junk,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "Jk" = (
 /obj/structure/table/steel_reinforced,
 /obj/machinery/centrifuge,
@@ -8012,9 +7903,7 @@
 /obj/item/storage/makeshift_grinder,
 /obj/item/clothing/gloves/botanic_leather,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Jz" = (
 /obj/structure/bed/chair/custom/onestar/red,
 /obj/machinery/light/floor,
@@ -8117,9 +8006,7 @@
 /obj/random/tool_upgrade/low_chance,
 /obj/random/tool_upgrade/rare/low_chance,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Ka" = (
 /obj/effect/floor_decal/industrial_plant,
 /obj/machinery/door/airlock/hatch,
@@ -8208,9 +8095,7 @@
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/drinks/carafe,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Kp" = (
 /obj/structure/table/standard,
 /obj/item/storage/firstaid/o2,
@@ -8246,9 +8131,7 @@
 /obj/structure/table/rack/shelf,
 /obj/random/powercell,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "KA" = (
 /obj/random/mob/roaches,
 /turf/simulated/floor/asteroid/shale{
@@ -8328,9 +8211,7 @@
 "KT" = (
 /obj/random/structures,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "KU" = (
 /obj/structure/railing/grey,
 /obj/structure/railing/grey{
@@ -8349,7 +8230,7 @@
 	icon_state = "shower"
 	},
 /turf/simulated/floor/tiled/white/gray_platform,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "KW" = (
 /obj/structure/table/onestar,
 /obj/item/storage/firstaid/surgery/traitor,
@@ -8369,7 +8250,7 @@
 "KZ" = (
 /obj/machinery/portable_atmospherics/hydroponics/soil,
 /turf/simulated/floor/asteroid/dirt/flood,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "La" = (
 /obj/item/clothing/mask/costume/halloween/goblin,
 /turf/simulated/floor/snow/smooth{
@@ -8441,9 +8322,7 @@
 /obj/random/handmade_tool,
 /obj/random/handmade_tool,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Lp" = (
 /obj/machinery/door/airlock/hatch,
 /obj/random/traps,
@@ -8750,9 +8629,7 @@
 /obj/random/toolbox,
 /obj/structure/table/standard,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Mx" = (
 /obj/machinery/dnaforensics,
 /turf/simulated/floor/industrial/white_large_slates,
@@ -8787,7 +8664,7 @@
 /obj/effect/floor_decal/floordetail/edgedrain,
 /obj/item/soap/commie,
 /turf/simulated/floor/tiled/white/gray_platform,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "MI" = (
 /obj/effect/overlay/water{
 	color = "#880808"
@@ -8864,9 +8741,7 @@
 /obj/structure/table/marble,
 /obj/item/reagent_containers/cooking/container/board,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "MS" = (
 /mob/living/carbon/superior/robot/gp/synth/epistol/rifle,
 /turf/simulated/floor/tiled/derelict/white_small_edges,
@@ -8880,9 +8755,7 @@
 "MV" = (
 /obj/random/junk,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "MX" = (
 /obj/structure/table/rack/shelf,
 /obj/random/junkfood,
@@ -8973,9 +8846,7 @@
 /obj/random/furniture/bedsheet,
 /obj/random/junk,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Nu" = (
 /obj/item/trash/pistachios,
 /turf/simulated/floor/snow/smooth{
@@ -9104,9 +8975,7 @@
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/drinks/h_chocolate,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "NR" = (
 /obj/item/stack/ore,
 /turf/simulated/floor/rock/grey,
@@ -9154,9 +9023,7 @@
 	icon_state = "4-8"
 	},
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "NY" = (
 /obj/effect/window_lwall_spawn/plasma/reinforced,
 /turf/simulated/floor/wood,
@@ -9217,7 +9084,7 @@
 "Ol" = (
 /obj/item/remains/human,
 /turf/simulated/floor/asteroid/dirt/flood,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "On" = (
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/snow/smooth{
@@ -9253,16 +9120,12 @@
 "Oq" = (
 /obj/item/stack/cable_coil/cyan,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Or" = (
-/obj/effect/window_lwall_spawn,
 /obj/structure/invislight,
+/obj/effect/window_lwall_spawn/reinforced,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Os" = (
 /obj/structure/closet/secure_closet/freezer,
 /obj/random/medical_lowcost/low_chance,
@@ -9312,9 +9175,7 @@
 /obj/structure/table/marble,
 /obj/item/reagent_containers/cooking/container/pan,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Oz" = (
 /obj/machinery/light{
 	dir = 8
@@ -9465,18 +9326,14 @@
 	icon_state = "4-8"
 	},
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Pl" = (
 /obj/structure/sink/kitchen{
 	dir = 4;
 	pixel_x = -20
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Pm" = (
 /obj/machinery/door/window/brigdoor/northleft,
 /turf/simulated/floor/industrial/blue_slates,
@@ -9484,9 +9341,7 @@
 "Pn" = (
 /obj/structure/closet/radiation,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Po" = (
 /obj/machinery/chem_master,
 /turf/simulated/floor/industrial/white_large_slates,
@@ -9524,9 +9379,7 @@
 /obj/structure/table/marble,
 /obj/item/reagent_containers/condiment/enzyme,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Pw" = (
 /obj/item/mine/excelsior{
 	armed = 1;
@@ -9589,7 +9442,7 @@
 /obj/effect/floor_decal/floordetail/edgedrain,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white/gray_platform,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "PG" = (
 /obj/structure/bed/chair/office/light{
 	dir = 1
@@ -9634,9 +9487,7 @@
 	icon_state = "2-8"
 	},
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "PU" = (
 /obj/structure/railing,
 /obj/effect/floor_decal/border/techfloor/orange{
@@ -9722,14 +9573,10 @@
 /obj/item/reagent_containers/cooking/container/grill_grate,
 /obj/item/reagent_containers/cooking/container/grill_grate,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Qp" = (
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Qq" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 8
@@ -9932,9 +9779,7 @@
 	color = "#9a977b"
 	},
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Rv" = (
 /obj/item/remains,
 /turf/simulated/floor/asteroid/dirt/flood,
@@ -9991,9 +9836,7 @@
 	nitrogen = 82.1472;
 	temperature = 240
 	},
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "RL" = (
 /obj/effect/floor_decal/industrial_plant/steel_grate_border,
 /obj/effect/floor_decal/industrial/warningdust{
@@ -10217,7 +10060,7 @@
 /area/iskhod/dungeon/outside/caverns)
 "SP" = (
 /turf/simulated/floor/asteroid/dirt/flood,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "SQ" = (
 /mob/living/simple/hostile/hell_pig,
 /turf/simulated/floor/asteroid/grass,
@@ -10323,9 +10166,7 @@
 /obj/item/cell/large/high,
 /obj/item/circuitboard/apc,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Tx" = (
 /obj/structure/flora/big/bush3,
 /turf/simulated/floor/asteroid/grass/jungle,
@@ -10335,7 +10176,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "TA" = (
 /obj/item/trash/candy/proteinbar,
 /obj/random/junk/cigbutt,
@@ -10350,9 +10191,7 @@
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/snacks/benedict,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "TD" = (
 /obj/machinery/door/unpowered/simple/wood{
 	color = "#9a977b"
@@ -10431,7 +10270,7 @@
 	})
 "TS" = (
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "TT" = (
 /obj/item/oddity/common/book_log,
 /obj/effect/decal/cleanable/rubble,
@@ -10493,9 +10332,7 @@
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/drinks/coffee,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Uf" = (
 /obj/structure/bed/chair/sofa/beige/right,
 /turf/simulated/floor/wood/wild2,
@@ -10507,9 +10344,7 @@
 /obj/structure/table/standard,
 /obj/random/junk,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Ui" = (
 /turf/simulated/shuttle/floor/mining{
 	icon_state = "9,23"
@@ -10555,7 +10390,7 @@
 "Uo" = (
 /obj/machinery/washing_machine,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "Up" = (
 /obj/item/stack/rods/random,
 /obj/item/organ/internal/bone/l_leg,
@@ -10623,16 +10458,12 @@
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/drinks/cans/cola,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "UB" = (
 /obj/structure/bed/double/padded,
 /obj/random/furniture/bedsheetdouble,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "UD" = (
 /obj/structure/flora/rock,
 /turf/simulated/floor/rock/grey,
@@ -10766,9 +10597,7 @@
 /obj/item/reagent_containers/drinks/milk,
 /obj/item/reagent_containers/drinks/soymilk,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Vr" = (
 /obj/structure/multiz/stairs/active/bottom,
 /turf/simulated/floor/snow/smooth{
@@ -10870,9 +10699,7 @@
 "VH" = (
 /obj/structure/closet/random_tech,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "VI" = (
 /obj/structure/low_wall/iskhod,
 /obj/machinery/door/blast/shutters/glass{
@@ -11097,9 +10924,7 @@
 "WN" = (
 /obj/machinery/seed_storage/random,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "WO" = (
 /obj/random/cluster/xenomorphs/low_chance,
 /turf/simulated/floor/asteroid/dirt/dust,
@@ -11118,9 +10943,7 @@
 /obj/structure/table/woodentable,
 /obj/item/device/lighting/toggleable/lamp/green,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "WS" = (
 /obj/random/scrap/dense_weighted,
 /turf/simulated/floor/asteroid/dirt/flood,
@@ -11209,9 +11032,7 @@
 "Xp" = (
 /obj/machinery/smartfridge/drying_rack,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Xr" = (
 /obj/structure/railing/grey{
 	dir = 1
@@ -11234,9 +11055,7 @@
 "Xx" = (
 /obj/random/furniture/painting,
 /turf/simulated/wall/wood,
-/area/iskhod/outside/forest{
-	dynamic_lighting = 1
-	})
+/area/iskhod/dungeon/outside/farm)
 "Xy" = (
 /obj/structure/table/onestar,
 /obj/random/dungeon_gun_mods,
@@ -11257,7 +11076,7 @@
 "XB" = (
 /obj/effect/floor_decal/floordetail/edgedrain,
 /turf/simulated/floor/tiled/white/gray_platform,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "XC" = (
 /obj/structure/table/marble,
 /obj/machinery/cooking/stove,
@@ -11271,7 +11090,7 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/generic,
 /turf/simulated/floor/tiled/white/gray_platform,
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/farm)
 "XE" = (
 /obj/structure/railing/grey,
 /mob/living/simple/hostile/carp/shark{
@@ -11293,9 +11112,6 @@
 	},
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/dungeon/outside/caverns)
-"XK" = (
-/turf/simulated/wall/wood,
-/area/iskhod/outside/forest)
 "XO" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /turf/simulated/floor/asteroid/grass/colonial1,
@@ -11656,12 +11472,30 @@
 /obj/effect/floor_decal/industrial/road/straight1,
 /turf/simulated/floor/rock/manmade/asphalt,
 /area/iskhod/outside/forest)
+"Zu" = (
+/obj/structure/flora/grass/brown,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/farm)
 "Zx" = (
 /obj/structure/boulder,
 /obj/effect/decal/cleanable/rubble,
 /obj/effect/decal/cleanable/rubble,
 /turf/simulated/floor/rock/grey,
 /area/iskhod/dungeon/outside/caverns)
+"Zy" = (
+/obj/structure/grille,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/farm)
 "Zz" = (
 /obj/effect/floor_decal/border/techfloor/orange/corner{
 	dir = 8
@@ -298122,9 +297956,9 @@ Qp
 Qp
 Qp
 aT
-yy
-yy
-yy
+Zy
+Zy
+Zy
 Ps
 Ps
 Ps
@@ -298426,7 +298260,7 @@ Qp
 aT
 SP
 SP
-yy
+Zy
 Ps
 an
 Ps
@@ -298728,7 +298562,7 @@ RK
 aT
 AC
 SP
-yy
+Zy
 Ps
 Ps
 Ps
@@ -299030,7 +298864,7 @@ SP
 SP
 SP
 Ol
-yy
+Zy
 Ps
 Ps
 Ps
@@ -299332,7 +299166,7 @@ SP
 SP
 SP
 SP
-yy
+Zy
 Ps
 Ps
 Ps
@@ -299634,7 +299468,7 @@ KZ
 KZ
 KZ
 SP
-yy
+Zy
 Ps
 Ps
 Sj
@@ -299936,7 +299770,7 @@ KZ
 KZ
 KZ
 SP
-yy
+Zy
 Ps
 Ps
 Ps
@@ -300238,7 +300072,7 @@ SP
 SP
 SP
 SP
-yy
+Zy
 Ps
 Ps
 Ps
@@ -300540,7 +300374,7 @@ SP
 AC
 SP
 SP
-yy
+Zy
 Ps
 Ps
 Ps
@@ -300842,7 +300676,7 @@ KZ
 KZ
 KZ
 SP
-yy
+Zy
 Ps
 Ps
 Ps
@@ -301144,7 +300978,7 @@ KZ
 KZ
 KZ
 SP
-yy
+Zy
 Ps
 Ps
 Ps
@@ -301425,11 +301259,11 @@ AN
 Ps
 KO
 Ps
-XK
-XK
-XK
-XK
-XK
+aT
+aT
+aT
+aT
+aT
 aT
 DX
 Qp
@@ -301446,7 +301280,7 @@ SP
 SP
 SP
 SP
-yy
+Zy
 Ps
 Ps
 Ps
@@ -301727,7 +301561,7 @@ AN
 Ps
 Ps
 Ps
-XK
+aT
 bQ
 KV
 Ty
@@ -301748,7 +301582,7 @@ SP
 SP
 SP
 SP
-yy
+Zy
 Ps
 Ps
 Ps
@@ -302029,7 +301863,7 @@ AN
 Ps
 nU
 Ps
-XK
+aT
 hX
 XB
 Ty
@@ -302050,7 +301884,7 @@ aT
 aT
 SP
 AC
-yy
+Zy
 Ps
 Ps
 Ps
@@ -302331,7 +302165,7 @@ AN
 Ps
 Ps
 Ps
-XK
+aT
 hX
 PF
 Jj
@@ -302352,7 +302186,7 @@ KT
 aT
 Da
 SP
-yy
+Zy
 Ps
 Ps
 Ps
@@ -302633,7 +302467,7 @@ AN
 Ps
 an
 Ps
-XK
+aT
 bA
 XD
 TS
@@ -302652,9 +302486,9 @@ Qp
 Qp
 tz
 aT
-yy
-yy
-yy
+Zy
+Zy
+Zy
 Ps
 Ps
 Ps
@@ -302935,7 +302769,7 @@ AN
 Ps
 Ps
 Ps
-XK
+aT
 Gt
 MG
 Ty
@@ -303237,7 +303071,7 @@ Ps
 Ps
 Ps
 Ps
-XK
+aT
 cE
 gk
 Ty
@@ -303539,11 +303373,11 @@ Ps
 Ps
 Ps
 kz
-XK
-XK
-XK
-XK
-XK
+aT
+aT
+aT
+aT
+aT
 aT
 Tw
 Qp
@@ -306262,13 +306096,13 @@ Ps
 Ps
 Ps
 Ps
-yy
-Ps
-Ps
-Ps
-Ps
+Zy
+In
+In
+In
+In
 wB
-yy
+Zy
 Ps
 Ps
 Ps
@@ -306564,13 +306398,13 @@ Ps
 Ps
 nq
 Ps
-yy
-Ps
-kz
-Ps
-nq
-Ps
-yy
+Zy
+In
+jy
+In
+Zu
+In
+Zy
 Ps
 KO
 Ps
@@ -306866,13 +306700,13 @@ Ps
 Ps
 Ps
 Ps
-yy
-nq
-Ps
-Ps
-kz
-Ps
-yy
+Zy
+Zu
+In
+In
+jy
+In
+Zy
 Ps
 Ps
 aL
@@ -307168,13 +307002,13 @@ Ps
 zP
 Ps
 nq
-yy
-yy
-yy
-yy
-yy
-yy
-yy
+Zy
+Zy
+Zy
+Zy
+Zy
+Zy
+Zy
 Ps
 Ps
 Ps
