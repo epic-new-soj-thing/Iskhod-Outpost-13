@@ -37,7 +37,7 @@
 	name = "Excelsior \"Artileria Flare\""
 	desc = "ARTILERIA! This is a standard artillery signaling flare used by Excelsior forces. Better stay well away from it!"
 	icon = 'icons/obj/lighting.dmi'
-	icon_state = "aflare-on"
-	item_state = "aflare-on"
+	icon_state = "aflare"
+	item_state = "aflare"
 	heavy_range = 1.5
 	weak_range = 6
