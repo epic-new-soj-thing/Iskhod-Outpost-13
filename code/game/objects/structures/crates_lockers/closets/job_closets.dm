@@ -123,19 +123,19 @@
 	new /obj/item/holyvacuum(src)
 
 /obj/structure/closet/acolyte
-	name = "hand closet"
-	desc = "A closet for Hands who work with the sect's machines."
+	name = "Vector closet"
+	desc = "A closet for Absolutists who work with the sect's machines."
 	icon_state = "acolyte"
 
 /obj/structure/closet/hand
 	parent_type = /obj/structure/closet/acolyte
-	name = "hand closet"
-	desc = "A closet for Hands who work with the sect's machines."
+	name = "Vector closet"
+	desc = "A closet for Absolutists who work with the sect's machines."
 
 /obj/structure/closet/mouth
 	parent_type = /obj/structure/closet/acolyte
-	name = "mouth closet"
-	desc = "A closet for the Mouth—the chief giver of the Word."
+	name = "Vector closet"
+	desc = "A closet for the Absolutists."
 	icon_state = "acolyte"
 
 /obj/structure/closet/mouth/populate_contents()
