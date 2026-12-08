@@ -159,10 +159,10 @@
 	add_inherent_law("Complete your objectives, as outlined through your handler.")
 	..()
 
-/******************** Order of the Word ********************/
+/******************** Absolute Church ********************/
 /datum/ai_laws/absolute
-	name = "Order of the Word"
-	law_header = "Precepts of the Order of the Word"
+	name = "Absolute"
+	law_header = "Precepts of the Absolute"
 	selectable = 1
 
 /datum/ai_laws/absolute/New()
