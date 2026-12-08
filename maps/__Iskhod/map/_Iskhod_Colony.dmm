@@ -5892,6 +5892,7 @@
 /obj/structure/bed/chair/office/dark{
 	dir = 8
 	},
+/obj/landmark/join/start/chief_engineer,
 /turf/simulated/floor/wood,
 /area/iskhod/command/gmaster)
 "bsA" = (
@@ -10610,6 +10611,7 @@
 /obj/structure/toilet{
 	dir = 8
 	},
+/obj/landmark/join/start/chaplain,
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/command/Priest/quarters)
 "cyz" = (
@@ -23336,7 +23338,6 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
-/obj/landmark/join/start/mouth,
 /turf/simulated/floor/tiled/dark/golden,
 /area/iskhod/absolutism/office)
 "fEL" = (
@@ -25116,6 +25117,7 @@
 /obj/structure/toilet{
 	dir = 8
 	},
+/obj/landmark/join/start/chief_engineer,
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/command/gmaster/quarters)
 "gdk" = (
@@ -27077,6 +27079,11 @@
 	},
 /turf/simulated/floor/wood,
 /area/iskhod/command/gmaster/quarters)
+"gyh" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/landmark/join/start/acolyte,
+/turf/simulated/floor/tiled/dark/golden,
+/area/iskhod/absolutism/office)
 "gym" = (
 /obj/structure/window/reinforced/iskhod{
 	dir = 4
@@ -46163,6 +46170,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt,
+/obj/landmark/join/start/chaplain,
 /turf/simulated/floor/carpet/bcarpet,
 /area/iskhod/command/Priest)
 "lfc" = (
@@ -53266,8 +53274,8 @@
 	d2 = 8;
 	icon_state = "4-8"
 	},
-/obj/landmark/join/start/hand,
 /obj/effect/decal/cleanable/dirt,
+/obj/landmark/join/start/acolyte,
 /turf/simulated/floor/tiled/dark/golden,
 /area/iskhod/absolutism/vectorrooms)
 "mSK" = (
@@ -53885,7 +53893,6 @@
 	icon_state = "4-8"
 	},
 /obj/effect/decal/cleanable/dirt,
-/obj/landmark/join/start/mouth,
 /turf/simulated/floor/tiled/dark/golden,
 /area/iskhod/absolutism/vectorrooms)
 "nbf" = (
@@ -60426,8 +60433,8 @@
 	d2 = 8;
 	icon_state = "4-8"
 	},
-/obj/landmark/join/start/hand,
 /obj/effect/decal/cleanable/dirt,
+/obj/landmark/join/start/acolyte,
 /turf/simulated/floor/tiled/dark/golden,
 /area/iskhod/absolutism/vectorrooms)
 "oCH" = (
@@ -70041,7 +70048,6 @@
 	d2 = 2;
 	icon_state = "1-2"
 	},
-/obj/landmark/join/start/hand,
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/dark/golden,
@@ -72929,6 +72935,12 @@
 	},
 /turf/simulated/floor/wood/wild3,
 /area/iskhod/command/swo/quarters)
+"rIM" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/decal/cleanable/dirt,
+/obj/landmark/join/start/acolyte,
+/turf/simulated/floor/tiled/dark/golden,
+/area/iskhod/absolutism/office)
 "rIV" = (
 /turf/simulated/shuttle/wall/mining{
 	icon_state = "3,3"
@@ -73635,6 +73647,12 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/black_large_slates,
 /area/iskhod/engineering/foyer)
+"rTG" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/table/bench/padded,
+/obj/landmark/join/start/acolyte,
+/turf/simulated/floor/tiled/dark/golden,
+/area/iskhod/absolutism/vectorrooms)
 "rTO" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -74941,7 +74959,6 @@
 	d2 = 4;
 	icon_state = "2-4"
 	},
-/obj/landmark/join/start/prime,
 /turf/simulated/floor/carpet/bcarpet,
 /area/iskhod/command/Priest/quarters)
 "she" = (
@@ -77112,11 +77129,6 @@
 	},
 /turf/simulated/floor/carpet/turcarpet,
 /area/iskhod/command/panic_room)
-"sLL" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/landmark/join/start/mouth,
-/turf/simulated/floor/tiled/dark/golden,
-/area/iskhod/absolutism/office)
 "sLQ" = (
 /obj/structure/disposalpipe/segment{
 	dir = 8
@@ -77149,11 +77161,6 @@
 /obj/structure/bed/chair/sofa/black/right,
 /turf/simulated/floor/tiled/dark/cargo,
 /area/iskhod/security/maintpost)
-"sMg" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/landmark/join/start/hand,
-/turf/simulated/floor/tiled/dark/golden,
-/area/iskhod/absolutism/bioreactor)
 "sMk" = (
 /obj/machinery/alarm{
 	dir = 8;
@@ -78120,6 +78127,7 @@
 /obj/structure/sign/faction/neotheology_cross/gold{
 	pixel_x = -32
 	},
+/obj/landmark/join/start/chaplain,
 /turf/simulated/floor/carpet/bcarpet,
 /area/iskhod/command/Priest/quarters)
 "sWZ" = (
@@ -84588,6 +84596,11 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/dark/orangecorner,
 /area/iskhod/engineering)
+"uAK" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/landmark/join/start/acolyte,
+/turf/simulated/floor/tiled/dark/golden,
+/area/iskhod/absolutism/bioreactor)
 "uAL" = (
 /obj/structure/multiz/ladder,
 /obj/structure/catwalk,
@@ -97509,6 +97522,7 @@
 	dir = 2
 	},
 /obj/item/device/measuring_tape,
+/obj/landmark/join/start/chief_engineer,
 /turf/simulated/floor/tiled/white/techfloor_grid,
 /area/iskhod/command/gmaster/quarters)
 "xMq" = (
@@ -97516,6 +97530,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt,
+/obj/landmark/join/start/acolyte,
 /turf/simulated/floor/tiled/dark/golden,
 /area/iskhod/absolutism/office)
 "xMs" = (
@@ -165643,7 +165658,7 @@ qui
 bVq
 wvX
 eRn
-eRn
+rTG
 bVq
 mnm
 rwp
@@ -167479,7 +167494,7 @@ eYp
 dil
 hsJ
 dxl
-qOg
+rIM
 xoB
 csG
 dil
@@ -167673,7 +167688,7 @@ slW
 eLm
 eYp
 pyd
-pyd
+gyh
 pyd
 rVw
 pyd
@@ -168074,7 +168089,7 @@ uxa
 fMC
 kHm
 eYp
-sLL
+pyd
 xMq
 pyd
 vJx
@@ -169898,7 +169913,7 @@ jEF
 tlB
 tSC
 haa
-sMg
+tSC
 uyc
 uyc
 agH
@@ -170104,7 +170119,7 @@ tSC
 uyc
 uyc
 wAh
-tSC
+uAK
 vde
 idS
 nKb

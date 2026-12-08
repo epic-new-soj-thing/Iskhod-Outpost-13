@@ -38,7 +38,7 @@
 		/datum/job/medstudent,
 		/datum/job/facility_director,
 		/datum/job/pg,
-		/datum/job/prime,
+		/datum/job/chaplain,
 		/datum/job/chief_engineer,
 		/datum/job/merchant,
 		/datum/job/swo,
@@ -74,7 +74,7 @@
 		/datum/job/outsider, // Nanogates are only available to colonist or allies.
 		/datum/job/facility_director,
 		/datum/job/pg,
-		/datum/job/prime,
+		/datum/job/chaplain,
 		/datum/job/cmo,
 		/datum/job/merchant,
 		/datum/job/rd,

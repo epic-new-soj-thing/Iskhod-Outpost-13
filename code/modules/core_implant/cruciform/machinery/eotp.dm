@@ -158,7 +158,7 @@ var/global/obj/machinery/power/eotp/eotp
 
 		else
 			for(var/mob/living/carbon/human/H in disciples)
-				if(H.mind && istype(H.mind.assigned_job, /datum/job/prime))
+				if(H.mind && istype(H.mind.assigned_job, /datum/job/chaplain))
 					preacher = H
 
 			if(!preacher && length(disciples))
