@@ -148,7 +148,7 @@ var/last_staff_request_time = 0
         var/list/dept_options = list(
             "Iskhod Council",
             "Artificer Guild",
-            "Order of the Word",
+            "Absolute",
             "Prospectors",
             "Iskhod Rangers",
             "Vesalius-Andra Medical",
@@ -183,7 +183,7 @@ var/last_staff_request_time = 0
             ping_id = "cargo"
         if("Independent Contractors")
             ping_id = "service"
-        if("Order of the Word")
+        if("Absolute")
             ping_id = "church"
         if("Prospectors")
             ping_id = "prospectors"

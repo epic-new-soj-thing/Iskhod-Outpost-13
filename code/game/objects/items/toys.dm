@@ -734,7 +734,7 @@
 
 /obj/item/toy/figure/character/bobblehead/acolyte
 	name = "acolyte figurine"
-	desc = "A pre-Exodus \"New Faith Life\" figurine of a disciple, hooded both physically and spiritually from that which would lead them astray. Members of the Order of the Word keep such relics as reminders of the path they walked away from."
+	desc = "A pre-Exodus \"New Faith Life\" figurine of a disciple, hooded both physically and spiritually from that which would lead them astray. Members of the Absolute keep such relics as reminders of the path they walked away from."
 	icon_state = "acolyte"
 	toysay = "\"Brotherhood.\""
 

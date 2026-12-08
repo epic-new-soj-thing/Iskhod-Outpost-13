@@ -5,7 +5,7 @@ var/global/obj/machinery/power/eotp/eotp
 	name = "Will of the Protector"
 	desc = "A specialized obelisk designed to supply the surface church with absolutist design disks and blessings from the lower temples. By making offerings of supplies or materials readily produced \
 	by the church, disciples can obtain disks and other goods. The obelisk also provides various blessings and monitors areas protected by obelisks for potential threats to the colony, marked by its \
-	observation level, letting it warn Penitents and Hands ahead of time. Additionally, it passively gains power before unleashing various blessings to followers."
+	observation level, letting it warn the Prime and Hands ahead of time. Additionally, it passively gains power before unleashing various blessings to followers."
 	icon = 'icons/obj/eotp.dmi'
 	icon_state = "wotp"
 
@@ -158,7 +158,7 @@ var/global/obj/machinery/power/eotp/eotp
 
 		else
 			for(var/mob/living/carbon/human/H in disciples)
-				if(H.mind && istype(H.mind.assigned_job, /datum/job/penitent))
+				if(H.mind && istype(H.mind.assigned_job, /datum/job/prime))
 					preacher = H
 
 			if(!preacher && length(disciples))

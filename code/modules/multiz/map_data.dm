@@ -114,7 +114,7 @@ ADMIN_VERB_ADD(/client/proc/test_MD, R_DEBUG, null)
 						/datum/job/cargo_tech, /datum/job/mining, /datum/job/merchant,
 						/datum/job/salvager, /datum/job/pro, /datum/job/pro_rookie,
 						/datum/job/clubworker, /datum/job/clubmanager, /datum/job/librarian,
-						/datum/job/penitent, /datum/job/mouth, /datum/job/hand, /datum/job/janitor, /datum/job/hydro,
+						/datum/job/prime, /datum/job/vector, /datum/job/janitor, /datum/job/hydro,
 						/datum/job/scientist, /datum/job/roboticist, /datum/job/scistudent, /datum/job/robostudent,
 						/datum/job/ai, /datum/job/cyborg,
 						/datum/job/assistant, /datum/job/foreigner,

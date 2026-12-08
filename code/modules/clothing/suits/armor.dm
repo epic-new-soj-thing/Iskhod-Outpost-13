@@ -617,8 +617,8 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 		return 1
 
 /obj/item/clothing/suit/armor/vest/prime
-	name = "Penitent armor"
-	desc = "The armor of a Penitent, adorned with different markings and decorations only fit for the most devout."
+	name = "Prime armor"
+	desc = "The armor of a Prime, adorned with different markings and decorations only fit for the most devout."
 	icon_state = "prime"
 	item_flags = THICKMATERIAL | COVER_PREVENT_MANIPULATION
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS|ARMS
@@ -636,11 +636,11 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 
 	var/mob/M = usr
 	var/list/options = list()
-	options["Penitent dark"] = "prime"
-	options["Penitent royal"] = "prime_alt"
-	options["Penitent saint"] = "prime_saint"
-	options["Penitent paladin"] = "prime_paladin"
-	options["Penitent paladin alt"] = "prime_paladin_alt"
+	options["Prime dark"] = "prime"
+	options["Prime royal"] = "prime_alt"
+	options["Prime saint"] = "prime_saint"
+	options["Prime paladin"] = "prime_paladin"
+	options["Prime paladin alt"] = "prime_paladin_alt"
 
 	var/choice = input(M,"What kind of style do you want?","Adjust Style") as null|anything in options
 

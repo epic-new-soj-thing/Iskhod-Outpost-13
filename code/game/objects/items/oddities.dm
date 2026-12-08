@@ -639,7 +639,7 @@
 
 /obj/item/oddity/nt/seal
 	name = "Cartographer's Seal"
-	desc = "A pre-Exodus badge carrying the seal of the cartographer of the Church of the Absolute, said to be marked with a tithe of blood as proof of its sacred nature. An extremely rare sight after the fall of Nadezhda; many such seals were lost in the schism. The Order of the Word would treat it as a precious relic of the old faith."
+	desc = "A pre-Exodus badge carrying the seal of the cartographer of the Church of the Absolute, said to be marked with a tithe of blood as proof of its sacred nature. An extremely rare sight after the fall of Nadezhda; many such seals were lost in the schism. The Absolute would treat it as a precious relic of the old faith."
 	icon_state = "nt_seal"
 	oddity_stats = list(
 		STAT_TGH = 12,
@@ -651,7 +651,7 @@
 
 /obj/item/oddity/nt/pyramid
 	name = "Pyramid"
-	desc = "A small sandstone pyramid, covered in bizarre engravings. Before the Exodus, the Cartographer of the Church of the Absolute declared relics like this holy beyond any doubt. The Order of the Word still treats such finds with reverence, though none know exactly why they were deemed sacred."
+	desc = "A small sandstone pyramid, covered in bizarre engravings. Before the Exodus, the Cartographer of the Church of the Absolute declared relics like this holy beyond any doubt. The Absolute still treats such finds with reverence, though none know exactly why they were deemed sacred."
 	icon_state = "pyramid"
 	oddity_stats = list(
 		STAT_TGH = 16

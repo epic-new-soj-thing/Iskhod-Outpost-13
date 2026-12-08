@@ -65,7 +65,7 @@
 	..()
 */
 /datum/individual_objective/spread
-	name = "Spread the Word"
+	name = "Spread the Absolute"
 	req_cruciform = TRUE
 	req_department = list(DEPARTMENT_CHURCH)
 	var/datum/ritual/ritual

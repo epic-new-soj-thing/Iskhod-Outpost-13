@@ -1,5 +1,5 @@
 /obj/structure/closet/secure_closet/reinforced/preacher
-	name = "Penitent's locker"
+	name = "Prime's locker"
 	req_access = list(access_chapel_office)
 	icon_state = "head_preacher"
 

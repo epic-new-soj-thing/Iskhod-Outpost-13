@@ -74941,7 +74941,7 @@
 	d2 = 4;
 	icon_state = "2-4"
 	},
-/obj/landmark/join/start/penitent,
+/obj/landmark/join/start/prime,
 /turf/simulated/floor/carpet/bcarpet,
 /area/iskhod/command/Priest/quarters)
 "she" = (

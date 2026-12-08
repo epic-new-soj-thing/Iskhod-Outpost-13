@@ -929,8 +929,8 @@
 		return 1
 
 /obj/item/clothing/head/helmet/prime
-	name = "Penitent hood"
-	desc = "A visored helmet with a cloth hood covering it. The craftsmanship and decorations are only fit for a Penitent of the Order of the Word."
+	name = "Prime hood"
+	desc = "A visored helmet with a cloth hood covering it. The craftsmanship and decorations are only fit for a Prime of the Absolute."
 	icon_state = "prime"
 	action_button_name = "Toggle Helmet Light"
 	light_overlay = "helmet_light"
@@ -950,17 +950,17 @@
 
 	var/mob/M = usr
 	var/list/options = list()
-	options["Penitent dark"] = "prime"
-	options["Penitent royal"] = "prime_alt"
-	options["Penitent saint"] = "prime_saint"
-	options["Penitent paladin"] = "prime_paladin"
-	options["Penitent laurel"] = "laurel_g"
+	options["Prime dark"] = "prime"
+	options["Prime royal"] = "prime_alt"
+	options["Prime saint"] = "prime_saint"
+	options["Prime paladin"] = "prime_paladin"
+	options["Prime laurel"] = "laurel_g"
 
 	var/choice = input(M,"What kind of style do you want?","Adjust Style") as null|anything in options
 
 	if(src && choice && !M.incapacitated() && Adjacent(M))
 		icon_state = options[choice]
-		if(choice == "Penitent saint" || choice ==  "Penitent laurel")
+		if(choice == "Prime saint" || choice ==  "Prime laurel")
 			flags_inv = HIDEEARS
 		else
 			flags_inv = HIDEMASK|HIDEEARS|HIDEEYES
