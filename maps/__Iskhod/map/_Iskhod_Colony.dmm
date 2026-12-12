@@ -1146,6 +1146,10 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/wood/wild2,
 /area/iskhod/crew_quarters/bar)
+"anp" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/simulated/floor/industrial/checker_large_fixed,
+/area/iskhod/crew_quarters/kitchen)
 "anq" = (
 /obj/machinery/complant_teleporter,
 /turf/simulated/floor/tiled/white/brown_platform,
@@ -2290,10 +2294,7 @@
 "aBl" = (
 /obj/structure/table/marble,
 /obj/machinery/camera/network/colony_underground,
-/obj/item/reagent_containers/cooking/container/oven,
-/obj/item/reagent_containers/cooking/container/oven,
-/obj/item/reagent_containers/cooking/container/oven,
-/obj/item/reagent_containers/cooking/container/air_basket,
+/obj/machinery/cooking/grill,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "aBn" = (
@@ -3739,7 +3740,7 @@
 "aSw" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/biogenerator,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "aSL" = (
 /obj/machinery/power/apc{
@@ -3820,7 +3821,7 @@
 	d2 = 8;
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "aTA" = (
 /obj/structure/dogbed,
@@ -5041,7 +5042,17 @@
 /obj/structure/table/standard,
 /obj/item/tool/crowbar/improvised,
 /obj/item/bee_smoker,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/obj/item/bee_pack,
+/obj/item/bee_pack,
+/obj/item/beehive_assembly,
+/obj/item/beehive_assembly,
+/obj/item/honey_frame,
+/obj/item/honey_frame,
+/obj/item/honey_frame,
+/obj/item/honey_frame,
+/obj/item/honey_frame,
+/obj/item/honey_frame,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "bin" = (
 /obj/structure/disposalpipe/segment,
@@ -5444,7 +5455,7 @@
 /area/iskhod/security/interview)
 "bmN" = (
 /obj/machinery/atmospherics/unary/vent_pump,
-/turf/simulated/floor/asteroid/grass/jungle,
+/turf/simulated/floor/asteroid/grass,
 /area/iskhod/crew_quarters/hydroponics)
 "bmO" = (
 /turf/simulated/wall/rock/snow,
@@ -5550,7 +5561,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/cafe,
+/turf/simulated/floor/industrial/checker_large_fixed,
 /area/iskhod/crew_quarters/kitchen)
 "boJ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -6427,7 +6438,7 @@
 /obj/machinery/hologram/holopad,
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "bzA" = (
 /turf/simulated/floor/wood/wild3,
@@ -6881,6 +6892,7 @@
 /area/iskhod/security/warden)
 "bFK" = (
 /obj/machinery/hologram/holopad,
+/obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "bFN" = (
@@ -7199,7 +7211,7 @@
 "bJM" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "bJU" = (
 /obj/structure/table/reinforced,
@@ -9733,6 +9745,14 @@
 /obj/structure/disposalpipe/trunk,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/security/range)
+"coU" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/tiled/cafe,
+/area/iskhod/crew_quarters/kitchen)
 "coY" = (
 /obj/structure/table/reinforced,
 /obj/random/techpart/low_chance,
@@ -9985,7 +10005,6 @@
 	dir = 2
 	},
 /obj/machinery/disposal,
-/obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white/violetcorener,
 /area/iskhod/rnd/robotics)
 "crV" = (
@@ -11880,6 +11899,11 @@
 /obj/random/mob/nightmare,
 /turf/simulated/floor/wood/wild1,
 /area/iskhod/maintenance/undergroundfloor2west)
+"cQe" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/table/marble,
+/turf/simulated/floor/tiled/cafe,
+/area/iskhod/crew_quarters/kitchen)
 "cQz" = (
 /obj/structure/disposalpipe/segment{
 	dir = 8
@@ -12225,6 +12249,9 @@
 /obj/structure/barricade,
 /turf/simulated/floor/rock/dark,
 /area/iskhod/maintenance/undergroundfloor1south)
+"cVc" = (
+/turf/simulated/floor/industrial/checker_large_fixed,
+/area/iskhod/crew_quarters/kitchen)
 "cVf" = (
 /obj/structure/catwalk,
 /turf/simulated/floor/plating/under,
@@ -13560,7 +13587,7 @@
 	icon_state = "1-8"
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "dnj" = (
 /obj/structure/toilet{
@@ -13741,11 +13768,7 @@
 /turf/simulated/floor/industrial/black_large_slates,
 /area/iskhod/maintenance/undergroundfloor2west)
 "dpn" = (
-/obj/item/storage/box/gloves,
-/obj/item/storage/box/gloves,
-/obj/structure/table/standard{
-	name = "plastic table frame"
-	},
+/obj/structure/closet/radiation,
 /turf/simulated/floor/tiled/dark/violetcorener,
 /area/iskhod/rnd/rbreakroom)
 "dpv" = (
@@ -14270,7 +14293,7 @@
 "duJ" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/honey_extractor,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "duO" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -14464,7 +14487,7 @@
 	dir = 1
 	},
 /obj/machinery/portable_atmospherics/hydroponics,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "dwF" = (
 /obj/structure/disposalpipe/segment,
@@ -15701,7 +15724,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 10
 	},
-/turf/simulated/floor/tiled/cafe,
+/turf/simulated/floor/industrial/checker_large_fixed,
 /area/iskhod/crew_quarters/kitchen)
 "dLX" = (
 /obj/structure/cable/green{
@@ -16077,7 +16100,7 @@
 /area/iskhod/rnd/robotics)
 "dRw" = (
 /obj/structure/reagent_dispensers/watertank/huge,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "dRB" = (
 /obj/effect/floor_decal/industrial_plant/steel_grate_border,
@@ -16514,6 +16537,7 @@
 	d2 = 2;
 	icon_state = "1-2"
 	},
+/obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "dXB" = (
@@ -17062,7 +17086,7 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "eem" = (
@@ -17276,7 +17300,7 @@
 /area/iskhod/medical/chemstor)
 "egF" = (
 /obj/structure/disposalpipe/segment,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "egM" = (
 /obj/structure/table/rack/shelf,
@@ -18292,7 +18316,7 @@
 "esb" = (
 /obj/machinery/door/firedoor,
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/cafe,
+/turf/simulated/floor/industrial/checker_large_fixed,
 /area/iskhod/crew_quarters/kitchen)
 "esi" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -18963,7 +18987,7 @@
 	pixel_x = 30;
 	req_access = list(25)
 	},
-/turf/simulated/floor/tiled/cafe,
+/turf/simulated/floor/industrial/checker_large_fixed,
 /area/iskhod/crew_quarters/kitchen)
 "eBL" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -19088,7 +19112,7 @@
 "eCV" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/portable_atmospherics/hydroponics,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "eDe" = (
 /obj/machinery/atmospherics/unary/vent_scrubber{
@@ -19848,7 +19872,7 @@
 /obj/item/tool_upgrade/productivity/whetstone,
 /obj/item/soap/hunters,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "eMr" = (
@@ -22182,7 +22206,6 @@
 /obj/effect/floor_decal/industrial_plant/steel_grate_border{
 	dir = 1
 	},
-/obj/machinery/door/firedoor,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
@@ -22197,6 +22220,7 @@
 /obj/machinery/door/airlock/freezer{
 	req_access = list(25)
 	},
+/obj/structure/air_blocker,
 /turf/simulated/floor/industrial/black_large_slates,
 /area/iskhod/service/freezer)
 "frw" = (
@@ -23314,8 +23338,6 @@
 	d2 = 8;
 	icon_state = "4-8"
 	},
-/obj/item/reagent_containers/cooking/container/pot,
-/obj/item/reagent_containers/cooking/container/pot,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "fEG" = (
@@ -24179,6 +24201,12 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/black_large_slates,
 /area/iskhod/hallway/main/f1section2)
+"fPf" = (
+/obj/structure/disposalpipe/segment,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/cyberplant,
+/turf/simulated/floor/wood/wild2,
+/area/iskhod/crew_quarters/bar)
 "fPg" = (
 /obj/structure/railing{
 	dir = 4
@@ -24649,8 +24677,8 @@
 /turf/simulated/floor/tiled/steel/cargo,
 /area/outpost/abandoned)
 "fUX" = (
-/mob/living/simple/chicken,
-/turf/simulated/floor/asteroid/grass/jungle,
+/mob/living/carbon/superior/lodge/clucker,
+/turf/simulated/floor/asteroid/grass,
 /area/iskhod/crew_quarters/hydroponics)
 "fVe" = (
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging{
@@ -26270,7 +26298,7 @@
 	},
 /obj/effect/floor_decal/industrial/hatch/red,
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/cafe,
+/turf/simulated/floor/industrial/checker_large_fixed,
 /area/iskhod/crew_quarters/kitchen)
 "gqJ" = (
 /obj/structure/table/standard{
@@ -26352,7 +26380,7 @@
 /obj/item/grenade/chem_grenade/antiweed,
 /obj/item/reagent_containers/glass/bucket,
 /obj/item/reagent_containers/glass/bucket,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "grC" = (
 /obj/machinery/light{
@@ -26397,7 +26425,7 @@
 /area/iskhod/hallway/main/f1section1)
 "gsf" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "gsh" = (
 /obj/machinery/washing_machine,
@@ -26815,7 +26843,7 @@
 	d2 = 8;
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "gvL" = (
 /obj/structure/table/reinforced,
@@ -27297,6 +27325,11 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/black_large_slates,
 /area/iskhod/hallway/main/f1section3)
+"gBu" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/cyberplant,
+/turf/simulated/floor/wood/wild2,
+/area/iskhod/crew_quarters/bar)
 "gBy" = (
 /obj/structure/closet/wall_mounted/emcloset{
 	pixel_y = 32
@@ -28239,6 +28272,7 @@
 	d2 = 4;
 	icon_state = "1-4"
 	},
+/obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "gOA" = (
@@ -28913,6 +28947,7 @@
 	icon_state = "tube1";
 	pixel_y = 0
 	},
+/obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "gWW" = (
@@ -29327,7 +29362,7 @@
 /area/iskhod/hallway/side/f2section2)
 "hdF" = (
 /obj/machinery/atmospherics/unary/vent_scrubber,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "hdH" = (
 /obj/structure/table/marble,
@@ -29836,7 +29871,7 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "hkf" = (
 /obj/structure/cable/yellow{
@@ -29846,11 +29881,6 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/red,
 /turf/simulated/floor/reinforced/airless,
 /area/iskhod/engineering/engine_room)
-"hkn" = (
-/obj/structure/table/marble,
-/obj/machinery/cooking/stove,
-/turf/simulated/floor/tiled/cafe,
-/area/iskhod/crew_quarters/kitchen)
 "hkE" = (
 /obj/machinery/vending/wallmed/lobby{
 	pixel_x = 30
@@ -30126,6 +30156,10 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/security/secrecroom)
+"hoU" = (
+/mob/living/carbon/superior/lodge/tatonka,
+/turf/simulated/floor/asteroid/grass,
+/area/iskhod/crew_quarters/hydroponics)
 "hoV" = (
 /obj/structure/scrap/poor,
 /turf/simulated/floor/rock/dark,
@@ -31169,7 +31203,6 @@
 /area/iskhod/security/showers)
 "hAV" = (
 /obj/structure/table/marble,
-/obj/item/reagent_containers/condiment/enzyme,
 /obj/machinery/reagentgrinder/portable,
 /obj/structure/disposalpipe/segment,
 /obj/structure/cable/green{
@@ -31315,7 +31348,7 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/cafe,
+/turf/simulated/floor/industrial/checker_large_fixed,
 /area/iskhod/crew_quarters/kitchen)
 "hCK" = (
 /obj/structure/cable/green{
@@ -32661,7 +32694,6 @@
 /obj/item/reagent_containers/cooking/container/bowl,
 /obj/item/reagent_containers/dropper,
 /obj/item/reagent_containers/condiment/cookingoil,
-/obj/structure/disposalpipe/segment,
 /obj/structure/cable/green{
 	d1 = 1;
 	d2 = 2;
@@ -32671,6 +32703,11 @@
 	dir = 4;
 	pixel_x = -25
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
+/obj/item/reagent_containers/condiment/enzyme,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "hSR" = (
@@ -34774,6 +34811,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt,
+/obj/structure/cyberplant,
 /turf/simulated/floor/wood/wild3,
 /area/iskhod/crew_quarters/cafeteria)
 "itJ" = (
@@ -35908,7 +35946,6 @@
 "iGs" = (
 /obj/machinery/bioprinter/prosthetics,
 /obj/machinery/camera/network/research,
-/obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white/violetcorener,
 /area/iskhod/rnd/robotics)
 "iGu" = (
@@ -37286,18 +37323,6 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/carpet/oracarpet,
 /area/iskhod/engineering/engine_monitoring)
-"iXh" = (
-/obj/structure/closet/crate/hydroponics,
-/obj/item/tool/shovel/spade,
-/obj/item/reagent_containers/spray/plantbgone,
-/obj/item/tool/wirecutters,
-/obj/item/plantspray/pests,
-/obj/item/reagent_containers/glass/bucket,
-/obj/item/device/scanner/plant,
-/obj/item/storage/makeshift_grinder,
-/obj/item/clothing/gloves/botanic_leather,
-/turf/simulated/floor/tiled/steel/bluecorner,
-/area/iskhod/crew_quarters/hydroponics)
 "iXk" = (
 /obj/machinery/light,
 /obj/machinery/atmospherics/pipe/manifold/visible/cyan{
@@ -37513,7 +37538,7 @@
 "jad" = (
 /obj/machinery/light,
 /obj/structure/closet/secure_closet/personal/hydroponics,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "jae" = (
 /obj/structure/window/basic/iskhod{
@@ -37631,7 +37656,7 @@
 /obj/effect/decal/cleanable/blood/gibs,
 /obj/machinery/light,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "jbl" = (
@@ -37788,7 +37813,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/cafe,
+/turf/simulated/floor/industrial/checker_large_fixed,
 /area/iskhod/crew_quarters/kitchen)
 "jdS" = (
 /obj/structure/bed/chair/office/light{
@@ -38988,7 +39013,7 @@
 /area/iskhod/hallway/main/f1section3)
 "jrI" = (
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/asteroid/grass/jungle,
+/turf/simulated/floor/asteroid/grass,
 /area/iskhod/crew_quarters/hydroponics)
 "jrO" = (
 /obj/structure/cable/cyan{
@@ -39220,6 +39245,7 @@
 /obj/machinery/camera/network/colony_underground{
 	dir = 8
 	},
+/obj/structure/cyberplant,
 /turf/simulated/floor/wood/wild3,
 /area/iskhod/crew_quarters/cafeteria)
 "juZ" = (
@@ -39663,7 +39689,7 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "jBn" = (
 /obj/structure/table/rack,
@@ -40333,8 +40359,8 @@
 /turf/simulated/floor/wood/wild3,
 /area/iskhod/command/swo)
 "jIH" = (
-/mob/living/simple/pig,
-/turf/simulated/floor/asteroid/grass/jungle,
+/mob/living/simple/pig/hog,
+/turf/simulated/floor/asteroid/grass,
 /area/iskhod/crew_quarters/hydroponics)
 "jIK" = (
 /obj/structure/disposalpipe/segment{
@@ -40368,7 +40394,8 @@
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/service/sauna)
 "jJh" = (
-/turf/simulated/floor/tiled/steel/bluecorner,
+/obj/structure/closet/secure_closet/personal/hydroponics,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "jJi" = (
 /obj/structure/catwalk,
@@ -40459,16 +40486,6 @@
 	name = "murky water"
 	},
 /area/iskhod/maintenance/undergroundfloor1south)
-"jKh" = (
-/obj/structure/table/marble,
-/obj/item/reagent_containers/cooking/container/pan{
-	pixel_y = 4
-	},
-/obj/item/reagent_containers/cooking/container/pan{
-	pixel_y = 4
-	},
-/turf/simulated/floor/tiled/cafe,
-/area/iskhod/crew_quarters/kitchen)
 "jKi" = (
 /obj/machinery/complant_maker,
 /turf/simulated/floor/industrial/navy_large_slates,
@@ -44859,7 +44876,7 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/turf/simulated/floor/asteroid/grass/jungle,
+/turf/simulated/floor/asteroid/grass,
 /area/iskhod/crew_quarters/hydroponics)
 "kNC" = (
 /obj/structure/boulder,
@@ -45217,7 +45234,7 @@
 	d2 = 2;
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "kRb" = (
 /obj/item/gun/projectile/automatic/ostwind{
@@ -45819,6 +45836,7 @@
 /obj/machinery/camera/network/colony_underground{
 	dir = 8
 	},
+/obj/structure/cyberplant,
 /turf/simulated/floor/wood/wild3,
 /area/iskhod/crew_quarters/cafeteria)
 "kXE" = (
@@ -46022,7 +46040,7 @@
 /area/iskhod/outside/scave)
 "lbK" = (
 /obj/machinery/vending/hydronutrients,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "lbM" = (
 /obj/structure/cable/green{
@@ -47142,7 +47160,7 @@
 "lqb" = (
 /obj/machinery/portable_atmospherics/hydroponics,
 /obj/machinery/camera/network/colony_underground,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "lqc" = (
 /obj/structure/closet/crate/trashcart,
@@ -47207,11 +47225,6 @@
 "lqu" = (
 /turf/simulated/floor/tiled/dark/cargo,
 /area/iskhod/security/maingate)
-"lqx" = (
-/obj/structure/table/marble,
-/obj/machinery/cooking/grill,
-/turf/simulated/floor/tiled/cafe,
-/area/iskhod/crew_quarters/kitchen)
 "lqG" = (
 /obj/structure/mopbucket,
 /turf/simulated/floor/tiled/techmaint,
@@ -48282,7 +48295,7 @@
 /area/iskhod/hallway/side/f2section2)
 "lFf" = (
 /obj/machinery/reagentgrinder/industrial,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "lFg" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -49266,10 +49279,6 @@
 /turf/simulated/floor/plating/under,
 /area/iskhod/maintenance/substation/servist)
 "lSY" = (
-/obj/structure/disposalpipe/segment{
-	dir = 2;
-	icon_state = "pipe-c"
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 5
 	},
@@ -50189,7 +50198,7 @@
 /obj/item/reagent_containers/snacks/meat,
 /obj/item/reagent_containers/snacks/meat,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "mdV" = (
@@ -50411,7 +50420,7 @@
 	dir = 4
 	},
 /obj/machinery/portable_atmospherics/hydroponics,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "mfB" = (
 /turf/simulated/shuttle/wall/mining{
@@ -50733,6 +50742,7 @@
 /obj/structure/window/basic/iskhod{
 	dir = 4
 	},
+/obj/structure/cyberplant,
 /turf/simulated/floor/industrial/concrete_bricks,
 /area/iskhod/crew_quarters/cafeteria)
 "mkn" = (
@@ -50957,15 +50967,16 @@
 /turf/simulated/floor/industrial/ornate,
 /area/iskhod/absolutism/vectorrooms)
 "mno" = (
-/obj/structure/disposalpipe/segment{
-	dir = 8
-	},
 /obj/structure/cable/green{
 	d1 = 4;
 	d2 = 8;
 	icon_state = "4-8"
 	},
 /obj/effect/decal/cleanable/dirt,
+/obj/structure/disposalpipe/segment{
+	dir = 8;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "mnw" = (
@@ -51634,7 +51645,7 @@
 /area/iskhod/medical/psych)
 "mwq" = (
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "mxd" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -51848,13 +51859,11 @@
 /turf/simulated/wall/r_wall/iskhod_blue,
 /area/iskhod/crew_quarters/librarybackroom)
 "mzJ" = (
-/obj/machinery/vending/hydroseeds{
-	slogan_delay = 700
-	},
 /obj/item/contraband/poster/placed/generic/fancierborg{
 	pixel_x = -32
 	},
-/turf/simulated/floor/tiled/steel/bluecorner,
+/obj/machinery/vending/hydroseeds/lodge,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "mzP" = (
 /obj/effect/floor_decal/industrial_plant/steel_grate_border{
@@ -52265,7 +52274,7 @@
 	icon_state = "4-8"
 	},
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "mEB" = (
@@ -53097,7 +53106,7 @@
 "mQz" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/smartfridge/drying_rack,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "mQG" = (
 /obj/machinery/telecomms/relay,
@@ -53904,7 +53913,7 @@
 /obj/item/reagent_containers/snacks/meat,
 /obj/item/reagent_containers/snacks/meat,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "nbk" = (
@@ -54760,10 +54769,10 @@
 /turf/simulated/wall/r_wall/iskhod_blue,
 /area/iskhod/engineering/engine_room)
 "nlF" = (
-/obj/random/furniture/pottedplant,
 /obj/machinery/light{
 	dir = 4
 	},
+/obj/item/reagent_containers/bonsai,
 /turf/simulated/floor/wood/wild3,
 /area/iskhod/crew_quarters/cafeteria)
 "nlI" = (
@@ -55136,7 +55145,7 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "npV" = (
@@ -55743,7 +55752,7 @@
 /area/iskhod/engineering/engine_room)
 "nuP" = (
 /obj/machinery/portable_atmospherics/hydroponics,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "nuX" = (
 /obj/effect/floor_decal/industrial_plant/border{
@@ -55888,7 +55897,6 @@
 /area/iskhod/hallway/main/f1section3)
 "nwt" = (
 /obj/effect/floor_decal/industrial_plant/steel_grate_border,
-/obj/machinery/door/firedoor,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/cable/green{
@@ -56052,7 +56060,7 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "nyv" = (
@@ -59553,7 +59561,7 @@
 /obj/structure/kitchenspike,
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "oqW" = (
@@ -59583,6 +59591,7 @@
 /obj/structure/sign/painting/paintingsunset{
 	pixel_x = 32
 	},
+/obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "ort" = (
@@ -60744,7 +60753,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/item/book/manual/catalog_book/cooking,
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/cafe,
+/turf/simulated/floor/industrial/checker_large_fixed,
 /area/iskhod/crew_quarters/kitchen)
 "oHi" = (
 /obj/structure/lattice,
@@ -60895,7 +60904,7 @@
 	icon_state = "1-2"
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "oJD" = (
 /turf/simulated/shuttle/wall/mining{
@@ -62803,6 +62812,11 @@
 	},
 /turf/simulated/floor/tiled/dark/danger,
 /area/iskhod/engineering/telecommonitor)
+"pgP" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/tiled/cafe,
+/area/iskhod/crew_quarters/kitchen)
 "phb" = (
 /obj/effect/floor_decal/industrial/hatch,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -62991,7 +63005,7 @@
 /area/iskhod/medical/reception)
 "pjz" = (
 /obj/structure/sink/basin,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "pjB" = (
 /obj/structure/sign/department/commander{
@@ -63029,6 +63043,18 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/dark/techfloor,
 /area/iskhod/engineering/atmos)
+"pkf" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/closet/secure_closet/medicine{
+	locked = 0
+	},
+/obj/item/tank/anesthetic,
+/obj/item/tank/anesthetic,
+/obj/item/tank/anesthetic,
+/obj/item/tank/anesthetic,
+/obj/item/storage/firstaid/surgery,
+/turf/simulated/floor/tiled/dark/violetcorener,
+/area/iskhod/rnd/robotics)
 "pkk" = (
 /turf/simulated/wall/r_wall/iskhod_blue,
 /area/iskhod/command/armory)
@@ -63200,7 +63226,7 @@
 /obj/item/reagent_containers/drinks/soymilk,
 /obj/item/reagent_containers/drinks/soymilk,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "pmf" = (
@@ -64004,7 +64030,7 @@
 /area/iskhod/hallway/main/f1section3)
 "pvH" = (
 /obj/machinery/seed_extractor,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "pvL" = (
 /turf/simulated/shuttle/wall/escpod{
@@ -64509,7 +64535,7 @@
 	icon_state = "2-8"
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "pCh" = (
 /obj/random/contraband,
@@ -64539,7 +64565,8 @@
 	d2 = 2;
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/tiled/steel/bluecorner,
+/obj/effect/decal/cleanable/dirt,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "pCJ" = (
 /turf/simulated/wall/r_wall/iskhod_blue,
@@ -65963,7 +65990,7 @@
 	pixel_y = 27
 	},
 /obj/machinery/portable_atmospherics/hydroponics,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "pVZ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -67042,7 +67069,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/cafe,
+/turf/simulated/floor/industrial/checker_large_fixed,
 /area/iskhod/crew_quarters/kitchen)
 "qkz" = (
 /obj/structure/grille,
@@ -67349,6 +67376,7 @@
 /obj/machinery/camera/network/colony_underground{
 	dir = 4
 	},
+/obj/structure/cyberplant,
 /turf/simulated/floor/wood/wild3,
 /area/iskhod/crew_quarters/cafeteria)
 "qoK" = (
@@ -68061,17 +68089,13 @@
 /turf/simulated/floor/tiled/steel/techfloor,
 /area/iskhod/maintenance/undergroundfloor2south)
 "qxs" = (
-/obj/structure/sink{
-	dir = 8;
-	pixel_x = -12;
-	pixel_y = 2
-	},
-/obj/structure/disposalpipe/segment,
 /obj/structure/cable/green{
 	d1 = 1;
 	d2 = 2;
 	icon_state = "1-2"
 	},
+/obj/machinery/disposal,
+/obj/structure/disposalpipe/trunk,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "qxA" = (
@@ -68263,7 +68287,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/engineering/atmos)
 "qBG" = (
-/turf/simulated/floor/asteroid/grass/jungle,
+/turf/simulated/floor/asteroid/grass,
 /area/iskhod/crew_quarters/hydroponics)
 "qBN" = (
 /obj/structure/disposalpipe/segment,
@@ -69300,7 +69324,7 @@
 	icon_state = "4-8"
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "qOU" = (
 /obj/machinery/computer/cryopod{
@@ -69908,7 +69932,7 @@
 /obj/item/reagent_containers/snacks/meat,
 /obj/item/reagent_containers/snacks/meat,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "qWk" = (
@@ -69962,7 +69986,7 @@
 	icon_state = "4-8"
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "qWC" = (
 /obj/machinery/camera/network/security,
@@ -69999,6 +70023,7 @@
 	tag = "icon-cobweb1";
 	dir = 1
 	},
+/obj/structure/cyberplant,
 /turf/simulated/floor/industrial/concrete_bricks,
 /area/iskhod/crew_quarters/cafeteria)
 "qXM" = (
@@ -70557,9 +70582,9 @@
 /turf/simulated/floor/tiled/dark/brown_perforated,
 /area/iskhod/security/maingate)
 "rev" = (
-/mob/living/simple/pig,
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/asteroid/grass/jungle,
+/mob/living/simple/pig/hog,
+/turf/simulated/floor/asteroid/grass,
 /area/iskhod/crew_quarters/hydroponics)
 "rew" = (
 /obj/effect/floor_decal/industrial_plant/steel_grate_alt,
@@ -72924,6 +72949,12 @@
 /obj/item/reagent_containers/snacks/spagetti,
 /obj/item/reagent_containers/snacks/spagetti,
 /obj/item/reagent_containers/drinks/soymilk,
+/obj/item/reagent_containers/condiment/saltshaker{
+	pixel_x = 4
+	},
+/obj/item/reagent_containers/condiment/peppermill{
+	pixel_x = -4
+	},
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "rIF" = (
@@ -73659,7 +73690,7 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "rTW" = (
 /obj/structure/boulder{
@@ -74730,7 +74761,7 @@
 	dir = 9
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "sfp" = (
 /obj/structure/cable/green{
@@ -75075,6 +75106,14 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white/cyancorner,
 /area/iskhod/medical/medbay)
+"siX" = (
+/obj/structure/table/standard{
+	name = "plastic table frame"
+	},
+/obj/item/storage/box/gloves,
+/obj/item/storage/box/gloves,
+/turf/simulated/floor/tiled/dark/violetcorener,
+/area/iskhod/rnd/rbreakroom)
 "sjc" = (
 /obj/machinery/door/firedoor,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -75515,10 +75554,6 @@
 /area/iskhod/hallway/main/f1section1)
 "sok" = (
 /obj/structure/disposalpipe/segment,
-/obj/item/storage/firstaid/surgery,
-/obj/item/tank/anesthetic,
-/obj/item/tank/anesthetic,
-/obj/structure/closet/secure_closet/medicine,
 /obj/machinery/light{
 	dir = 8
 	},
@@ -76322,7 +76357,7 @@
 /obj/machinery/camera/network/colony_underground{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "sAt" = (
 /obj/effect/window_lwall_spawn/plasma/reinforced,
@@ -77222,7 +77257,7 @@
 	icon_state = "2-8"
 	},
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "sNS" = (
@@ -78270,7 +78305,7 @@
 "sYI" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "sYJ" = (
 /obj/machinery/door/firedoor,
@@ -80488,15 +80523,6 @@
 /obj/effect/floor_decal/industrial/hatch/blue,
 /turf/simulated/floor/tiled/dark/techfloor,
 /area/iskhod/engineering/engine_room)
-"tzc" = (
-/obj/structure/cable/green{
-	d1 = 1;
-	d2 = 2;
-	icon_state = "1-2"
-	},
-/obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
-/area/iskhod/crew_quarters/hydroponics)
 "tzm" = (
 /obj/structure/toilet{
 	dir = 4
@@ -81558,7 +81584,7 @@
 	pixel_x = -30;
 	pixel_y = 0
 	},
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "tMU" = (
 /obj/effect/decal/cleanable/dirt,
@@ -81653,7 +81679,7 @@
 	dir = 4;
 	pixel_x = -25
 	},
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "tOF" = (
 /obj/machinery/flasher{
@@ -82526,7 +82552,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "uba" = (
 /obj/structure/table/rack,
@@ -83189,6 +83215,11 @@
 	},
 /turf/simulated/floor/industrial/navy_large_slates_fixed,
 /area/iskhod/crew_quarters/sleep/cryo)
+"uhF" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/simulated/floor/industrial/checker_large_fixed,
+/area/iskhod/crew_quarters/kitchen)
 "uhM" = (
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/security/warden)
@@ -83265,7 +83296,7 @@
 "uis" = (
 /obj/structure/table/standard,
 /obj/machinery/recharger,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "uit" = (
 /obj/random/oddity_guns,
@@ -84112,8 +84143,7 @@
 /turf/simulated/floor/rock/dark,
 /area/iskhod/maintenance/undergroundfloor1east)
 "uvz" = (
-/obj/structure/closet/secure_closet/personal/hydroponics,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "uvC" = (
 /turf/simulated/floor/industrial/black_large_slates,
@@ -86506,10 +86536,6 @@
 /turf/simulated/floor/reinforced/nitrogen,
 /area/iskhod/engineering/atmos)
 "uZC" = (
-/obj/machinery/disposal,
-/obj/structure/disposalpipe/trunk{
-	dir = 1
-	},
 /obj/machinery/power/apc{
 	name = "South APC";
 	pixel_y = -28
@@ -86809,6 +86835,14 @@
 "vdr" = (
 /turf/simulated/wall/r_wall/iskhod,
 /area/iskhod/maintenance/undergroundfloor2north)
+"vdA" = (
+/obj/structure/cable/green{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/steel,
+/area/iskhod/crew_quarters/hydroponics)
 "vdB" = (
 /turf/simulated/wall/r_wall/iskhod_green,
 /area/iskhod/security/evidencestorage)
@@ -87236,8 +87270,9 @@
 "vjy" = (
 /obj/structure/sink{
 	dir = 1;
-	pixel_y = 16
+	pixel_y = 28
 	},
+/obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "vjA" = (
@@ -87284,7 +87319,7 @@
 	},
 /obj/machinery/hologram/holopad,
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/cafe,
+/turf/simulated/floor/industrial/checker_large_fixed,
 /area/iskhod/crew_quarters/kitchen)
 "vjS" = (
 /obj/machinery/door/firedoor,
@@ -89505,8 +89540,6 @@
 /area/iskhod/rnd/server)
 "vMq" = (
 /obj/structure/table/marble,
-/obj/item/reagent_containers/cooking/container/grill_grate,
-/obj/item/reagent_containers/cooking/container/grill_grate,
 /obj/structure/disposalpipe/segment{
 	dir = 8
 	},
@@ -92759,7 +92792,7 @@
 	dir = 5
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/tiled/cafe,
+/turf/simulated/floor/industrial/checker_large_fixed,
 /area/iskhod/crew_quarters/kitchen)
 "wBZ" = (
 /turf/simulated/floor/reinforced/nitrogen,
@@ -94124,9 +94157,8 @@
 /obj/machinery/light{
 	dir = 1
 	},
-/obj/machinery/cooking/deepfrier,
-/obj/item/reagent_containers/cooking/container/deep_basket,
-/obj/item/reagent_containers/cooking/container/deep_basket,
+/obj/structure/table/marble,
+/obj/machinery/cooking/stove,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "wSN" = (
@@ -95279,7 +95311,7 @@
 /mob/living/simple/cow{
 	name = "Betsy"
 	},
-/turf/simulated/floor/asteroid/grass/jungle,
+/turf/simulated/floor/asteroid/grass,
 /area/iskhod/crew_quarters/hydroponics)
 "xhJ" = (
 /obj/machinery/vending/assist,
@@ -95303,7 +95335,7 @@
 /obj/effect/floor_decal/fact_plaque,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/tiled/cafe,
+/turf/simulated/floor/industrial/checker_large_fixed,
 /area/iskhod/crew_quarters/kitchen)
 "xih" = (
 /obj/structure/bed/chair/office/dark{
@@ -95779,13 +95811,16 @@
 /turf/simulated/floor/tiled/white/cyancorner,
 /area/iskhod/medical/chemistry)
 "xoz" = (
-/obj/structure/table/standard,
-/obj/item/beehive_assembly,
-/obj/item/bee_pack,
-/obj/item/honey_frame,
-/obj/item/honey_frame,
-/obj/item/honey_frame,
-/turf/simulated/floor/tiled/steel/bluecorner,
+/obj/structure/closet/crate/hydroponics,
+/obj/item/tool/shovel/spade,
+/obj/item/reagent_containers/spray/plantbgone,
+/obj/item/tool/wirecutters,
+/obj/item/plantspray/pests,
+/obj/item/reagent_containers/glass/bucket,
+/obj/item/device/scanner/plant,
+/obj/item/storage/makeshift_grinder,
+/obj/item/clothing/gloves/botanic_leather,
+/turf/simulated/floor/tiled/steel,
 /area/iskhod/crew_quarters/hydroponics)
 "xoB" = (
 /obj/machinery/atmospherics/unary/vent_scrubber{
@@ -95813,10 +95848,6 @@
 	name = "fridge"
 	},
 /obj/machinery/atmospherics/unary/vent_scrubber,
-/obj/machinery/alarm{
-	pixel_y = 27;
-	target_temperature = 273.15
-	},
 /obj/item/reagent_containers/drinks/milk,
 /obj/item/reagent_containers/drinks/milk,
 /obj/item/storage/fancy/egg_box,
@@ -95824,8 +95855,12 @@
 /obj/item/reagent_containers/condiment/cookingoil,
 /obj/item/reagent_containers/drinks/soymilk,
 /obj/item/reagent_containers/drinks/soymilk,
+/obj/machinery/alarm{
+	pixel_y = 27;
+	target_temperature = 273.15
+	},
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "xoZ" = (
@@ -96617,6 +96652,7 @@
 	pixel_y = 30
 	},
 /obj/effect/floor_decal/industrial/box/red,
+/obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "xzJ" = (
@@ -96947,7 +96983,7 @@
 /area/iskhod/maintenance/northcave)
 "xEH" = (
 /obj/machinery/atmospherics/unary/vent_scrubber,
-/turf/simulated/floor/asteroid/grass/jungle,
+/turf/simulated/floor/asteroid/grass,
 /area/iskhod/crew_quarters/hydroponics)
 "xEJ" = (
 /obj/random/furniture/pottedplant,
@@ -99084,6 +99120,8 @@
 /area/iskhod/hallway/main/f1section2)
 "yfb" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/table/marble,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "yff" = (
@@ -118161,8 +118199,8 @@ cqO
 fuE
 vwx
 cqO
-cqO
-cqO
+coU
+pgP
 mno
 ghO
 eSn
@@ -118560,21 +118598,21 @@ xwy
 rJm
 eSn
 aBl
-epH
-epH
+cqO
+cqO
 fEs
-jKh
 ksW
+cqO
 rJR
-epH
+cQe
 vwx
 cqO
 bfI
 gqI
-cqO
-cqO
-epH
-epH
+anp
+anp
+cVc
+cVc
 fxR
 lWu
 kPU
@@ -118762,21 +118800,21 @@ xwy
 rJm
 eSn
 wSI
-epH
+cqO
 bFK
 vMq
-lqx
-hkn
+ksW
+cqO
 cYO
 yfb
 arN
 cqO
 esb
-cqO
-qCK
-qCK
+anp
+uhF
+uhF
 qkt
-epH
+cVc
 xOg
 lWu
 kPU
@@ -118978,7 +119016,7 @@ wBX
 oHg
 xhO
 vjO
-epH
+cVc
 xOg
 lWu
 kPU
@@ -119178,9 +119216,9 @@ cqO
 hCF
 dLR
 jdH
-cqO
-cqO
-epH
+anp
+anp
+cVc
 xOg
 bnK
 kPU
@@ -119379,10 +119417,10 @@ cqO
 ham
 eSn
 eBA
-epH
-epH
-epH
-epH
+cVc
+cVc
+cVc
+cVc
 xOg
 lWu
 kPU
@@ -120174,10 +120212,10 @@ xkL
 pqv
 phB
 lbK
-jJh
+uvz
 mwq
 nuP
-jJh
+mwq
 aTx
 xoz
 lyx
@@ -120376,10 +120414,10 @@ cwg
 ihf
 phB
 pvH
-jJh
+uvz
 mwq
 nuP
-jJh
+mwq
 pCe
 oJz
 kRa
@@ -120578,13 +120616,13 @@ vVL
 wMy
 phB
 lqb
-jJh
+uvz
 mwq
-jJh
-jJh
+uvz
+mwq
 qOS
 mwq
-jJh
+uvz
 lFf
 lyx
 jUq
@@ -120780,9 +120818,9 @@ ths
 eKn
 phB
 dwy
-tzc
-bzz
 pCx
+bzz
+vdA
 pCx
 dmZ
 aSw
@@ -120985,7 +121023,7 @@ nuP
 mwq
 bJM
 nuP
-jJh
+mwq
 uaY
 mQz
 mwq
@@ -121190,7 +121228,7 @@ eCV
 mwq
 rTO
 duJ
-jJh
+uvz
 jad
 phB
 phB
@@ -121387,12 +121425,12 @@ xIl
 phB
 nuP
 mwq
-iXh
+uvz
 mwq
 mwq
 uaY
-jJh
-jJh
+uvz
+uvz
 uvz
 mCH
 qBG
@@ -121595,7 +121633,7 @@ sYI
 sfk
 mwq
 sAq
-jJh
+uvz
 mCH
 qBG
 kNA
@@ -121800,7 +121838,7 @@ phB
 mqi
 mCH
 qBG
-xhE
+qBG
 xEH
 wFW
 vDN
@@ -122002,7 +122040,7 @@ mCH
 gWz
 qBG
 jIH
-qBG
+hoU
 qBG
 jjb
 xkL
@@ -128260,7 +128298,7 @@ qZZ
 oHv
 akB
 nBT
-rNO
+pkf
 bVw
 wNE
 hDY
@@ -129464,7 +129502,7 @@ fYu
 oEJ
 eIR
 iQn
-gjf
+gnZ
 sCP
 gVH
 gVH
@@ -130074,7 +130112,7 @@ ovy
 ovy
 bQd
 ovy
-gqJ
+siX
 gqJ
 udL
 udL
@@ -158572,7 +158610,7 @@ ufQ
 mxX
 hpr
 vla
-ufQ
+fPf
 qvE
 pwy
 kur
@@ -160188,7 +160226,7 @@ gwc
 gCQ
 gCQ
 xhs
-aTh
+gBu
 pnc
 dAv
 lpT
