@@ -243,7 +243,8 @@
 /obj/effect/decal/cleanable/blood/gibs,
 /obj/machinery/light,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15;
+	target_temperature = 273.15
 	},
 /area/space)
 "ajX" = (
@@ -6156,7 +6157,8 @@
 /obj/item/reagent_containers/snacks/meat,
 /obj/item/reagent_containers/snacks/meat,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15;
+	target_temperature = 273.15
 	},
 /area/space)
 "cne" = (
@@ -11991,7 +11993,8 @@
 /obj/item/reagent_containers/drinks/soymilk,
 /obj/item/reagent_containers/drinks/soymilk,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15;
+	target_temperature = 273.15
 	},
 /area/space)
 "epP" = (
@@ -14152,6 +14155,10 @@
 /obj/item/reagent_containers/snacks/spagetti,
 /obj/item/reagent_containers/drinks/soymilk,
 /obj/item/reagent_containers/snacks/chocolatebar,
+/obj/item/reagent_containers/condiment/flour,
+/obj/item/reagent_containers/condiment/flour,
+/obj/item/reagent_containers/condiment/flour,
+/obj/item/reagent_containers/condiment/flour,
 /turf/simulated/floor/industrial/checker_large_fixed,
 /area/space)
 "fge" = (
@@ -22107,7 +22114,8 @@
 /obj/item/tool/knife/butch,
 /obj/item/tool_upgrade/productivity/whetstone,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15;
+	target_temperature = 273.15
 	},
 /area/space)
 "igN" = (
@@ -25076,7 +25084,8 @@
 /obj/structure/kitchenspike,
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15;
+	target_temperature = 273.15
 	},
 /area/space)
 "jng" = (
@@ -28865,7 +28874,8 @@
 /obj/item/reagent_containers/snacks/meat,
 /obj/item/reagent_containers/snacks/meat,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15;
+	target_temperature = 273.15
 	},
 /area/space)
 "kxB" = (
@@ -41469,7 +41479,8 @@
 /obj/item/reagent_containers/spray/cleaner,
 /obj/item/soap/hunters,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15;
+	target_temperature = 273.15
 	},
 /area/space)
 "paF" = (
@@ -54353,6 +54364,10 @@
 /obj/machinery/alarm{
 	pixel_y = 28
 	},
+/obj/item/reagent_containers/condiment/flour,
+/obj/item/reagent_containers/condiment/flour,
+/obj/item/reagent_containers/condiment/flour,
+/obj/item/reagent_containers/condiment/flour,
 /turf/simulated/floor/industrial/checker_large_fixed,
 /area/space)
 "tLj" = (
@@ -55166,7 +55181,8 @@
 /obj/item/reagent_containers/drinks/soymilk,
 /obj/item/reagent_containers/drinks/soymilk,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15;
+	target_temperature = 273.15
 	},
 /area/space)
 "tZq" = (
@@ -57267,7 +57283,8 @@
 /obj/item/reagent_containers/snacks/meat,
 /obj/item/reagent_containers/snacks/meat,
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15;
+	target_temperature = 273.15
 	},
 /area/space)
 "uML" = (
@@ -60646,7 +60663,8 @@
 /area/space)
 "vZv" = (
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15;
+	target_temperature = 273.15
 	},
 /area/space)
 "vZA" = (
@@ -60710,7 +60728,8 @@
 	pixel_x = -20
 	},
 /turf/simulated/floor/tiled/white{
-	temperature = 278.15
+	temperature = 273.15;
+	target_temperature = 273.15
 	},
 /area/space)
 "waG" = (
