@@ -7244,10 +7244,7 @@
 /obj/structure/railing/grey{
 	dir = 8
 	},
-/turf/open/pool{
-	target_temperature = 308.15;
-	temperature = 308.15
-	},
+/turf/open/pool,
 /area/iskhod/service/sauna)
 "bKL" = (
 /obj/structure/railing,
@@ -17086,8 +17083,7 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white{
-	temperature = 273.15;
-	target_temperature = 273.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "eem" = (
@@ -19873,8 +19869,7 @@
 /obj/item/tool_upgrade/productivity/whetstone,
 /obj/item/soap/hunters,
 /turf/simulated/floor/tiled/white{
-	temperature = 273.15;
-	target_temperature = 273.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "eMr" = (
@@ -37658,8 +37653,7 @@
 /obj/effect/decal/cleanable/blood/gibs,
 /obj/machinery/light,
 /turf/simulated/floor/tiled/white{
-	temperature = 273.15;
-	target_temperature = 273.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "jbl" = (
@@ -40204,10 +40198,7 @@
 	},
 /obj/effect/overlay/water/top,
 /obj/effect/mist,
-/turf/open/pool{
-	target_temperature = 308.15;
-	temperature = 308.15
-	},
+/turf/open/pool,
 /area/iskhod/service/sauna)
 "jHf" = (
 /obj/structure/table/rack/shelf,
@@ -41018,10 +41009,7 @@
 /area/iskhod/security/prison)
 "jQX" = (
 /obj/effect/mist,
-/turf/open/pool{
-	target_temperature = 308.15;
-	temperature = 308.15
-	},
+/turf/open/pool,
 /area/iskhod/service/sauna)
 "jRa" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -50208,8 +50196,7 @@
 /obj/item/reagent_containers/snacks/meat,
 /obj/item/reagent_containers/snacks/meat,
 /turf/simulated/floor/tiled/white{
-	temperature = 273.15;
-	target_temperature = 273.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "mdV" = (
@@ -52285,8 +52272,7 @@
 	icon_state = "4-8"
 	},
 /turf/simulated/floor/tiled/white{
-	temperature = 273.15;
-	target_temperature = 273.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "mEB" = (
@@ -53926,8 +53912,7 @@
 /obj/item/reagent_containers/snacks/meat,
 /obj/item/reagent_containers/snacks/meat,
 /turf/simulated/floor/tiled/white{
-	temperature = 273.15;
-	target_temperature = 273.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "nbk" = (
@@ -55159,8 +55144,7 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white{
-	temperature = 273.15;
-	target_temperature = 273.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "npV" = (
@@ -56075,8 +56059,7 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white{
-	temperature = 273.15;
-	target_temperature = 273.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "nyv" = (
@@ -59577,8 +59560,7 @@
 /obj/structure/kitchenspike,
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/tiled/white{
-	temperature = 273.15;
-	target_temperature = 273.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "oqW" = (
@@ -63244,8 +63226,7 @@
 /obj/item/reagent_containers/drinks/soymilk,
 /obj/item/reagent_containers/drinks/soymilk,
 /turf/simulated/floor/tiled/white{
-	temperature = 273.15;
-	target_temperature = 273.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "pmf" = (
@@ -69951,8 +69932,7 @@
 /obj/item/reagent_containers/snacks/meat,
 /obj/item/reagent_containers/snacks/meat,
 /turf/simulated/floor/tiled/white{
-	temperature = 273.15;
-	target_temperature = 273.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "qWk" = (
@@ -77282,8 +77262,7 @@
 	icon_state = "2-8"
 	},
 /turf/simulated/floor/tiled/white{
-	temperature = 273.15;
-	target_temperature = 273.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "sNS" = (
@@ -95887,8 +95866,7 @@
 	target_temperature = 273.15
 	},
 /turf/simulated/floor/tiled/white{
-	temperature = 273.15;
-	target_temperature = 273.15
+	temperature = 273.15
 	},
 /area/iskhod/service/freezer)
 "xoZ" = (
