@@ -13728,6 +13728,11 @@
 	},
 /turf/simulated/wall/r_wall,
 /area/iskhod/security/maingate)
+"doT" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/farmbot_arm_assembly,
+/turf/simulated/floor/tiled/steel,
+/area/iskhod/crew_quarters/hydroponics)
 "doU" = (
 /obj/structure/table/rack,
 /obj/item/circuitboard/tele_inhibitor,
@@ -16072,7 +16077,7 @@
 /turf/simulated/floor/tiled/dark/techfloor,
 /area/iskhod/engineering/atmos)
 "dQY" = (
-/obj/machinery/space_heater,
+/obj/machinery/vending/engivend,
 /turf/simulated/floor/industrial/concrete_bricks,
 /area/iskhod/storage/tech)
 "dRf" = (
@@ -81742,8 +81747,9 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = 32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/industrial/black_large_slates,
 /area/iskhod/crew_quarters/sleep/cryo2)
@@ -83217,8 +83223,8 @@
 	tag = "icon-cryo_rear (EAST)"
 	},
 /obj/effect/floor_decal/industrial_plant,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /turf/simulated/floor/industrial/navy_large_slates_fixed,
 /area/iskhod/crew_quarters/sleep/cryo)
@@ -121432,7 +121438,7 @@ phB
 nuP
 mwq
 uvz
-mwq
+doT
 mwq
 uaY
 uvz
