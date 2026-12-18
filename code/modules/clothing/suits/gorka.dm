@@ -6,6 +6,9 @@
 /obj/item/clothing/suit/gorka
 	var/obj/item/clothing/head/hood/hood
 	var/hoodtype = null //So other clothing can override this.
+	min_cold_protection_temperature = T0C - 40 //This is the base /obj/ so all the gorkas get the basic warmth bonus
+	body_parts_covered = UPPER_TORSO|ARMS //and we don't need to add it to every single one of them
+	cold_protection = UPPER_TORSO|ARMS //because I'm doing it here instead
 
 /obj/item/clothing/suit/gorka/New()
 	MakeHood()
@@ -234,9 +237,6 @@
 	icon_closed = "gorka_jacket_tan"
 	blood_overlay_type = "coat"
 	armor_list = list(melee = 5, bullet = 0, energy = 5, bomb = 0, bio = 0, rad = 0)
-	body_parts_covered = UPPER_TORSO|ARMS
-	cold_protection = UPPER_TORSO|ARMS
-	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
 	hoodtype = /obj/item/clothing/head/hood/gorkahood
 
@@ -297,7 +297,9 @@
 	desc = "A hood from a gorka jacket, oddly cozy."
 	icon_state = "gorka_jacket_tan_hood"
 	flags_inv = HIDEEARS|BLOCKHEADHAIR
-	body_parts_covered = HEAD|EARS
+	body_parts_covered = HEAD|EARS //you know, because it's a hood
+	cold_protection = HEAD|EARS
+	min_cold_protection_temperature = T0C - 40
 
 /*Gorka Ranks*/
 
@@ -310,20 +312,15 @@
 	blood_overlay_type = "coat"
 	permeability_coefficient = 0.50
 	armor_list = list(melee = 5, bullet = 0, energy = 5, bomb = 0, bio = 0, rad = 0)
-	body_parts_covered = UPPER_TORSO|ARMS
-	cold_protection = UPPER_TORSO|ARMS
-	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
-	hoodtype = /obj/item/clothing/head/hood/gorkahood_crew_sci
+	hoodtype = /obj/item/clothing/head/hood/gorkahood/gorkahood_crew_sci
 
-/obj/item/clothing/head/hood/gorkahood_crew_sci
+/obj/item/clothing/head/hood/gorkahood/gorkahood_crew_sci
 	name = "science crew gorka hood"
 	desc = "A hood from a gorka jacket, oddly cozy."
 	icon_state = "gorka_jacket_crew_sci_hood"
 	permeability_coefficient = 0.50
 	armor_list = list(melee = 5, bullet = 0, energy = 5, bomb = 0, bio = 5, rad = 5)
-	flags_inv = HIDEEARS|BLOCKHEADHAIR
-	body_parts_covered = HEAD|EARS
 
 /obj/item/clothing/suit/gorka/toggle/crew_med
 	name = "medical crew gorka jacket"
@@ -334,20 +331,15 @@
 	blood_overlay_type = "coat"
 	permeability_coefficient = 0.50
 	armor_list = list(melee = 5, bullet = 0, energy = 5, bomb = 0, bio = 5, rad = 0)
-	body_parts_covered = UPPER_TORSO|ARMS
-	cold_protection = UPPER_TORSO|ARMS
-	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
-	hoodtype = /obj/item/clothing/head/hood/gorkahood_crew_med
+	hoodtype = /obj/item/clothing/head/hood/gorkahood/gorkahood_crew_med
 
-/obj/item/clothing/head/hood/gorkahood_crew_med
+/obj/item/clothing/head/hood/gorkahood/gorkahood_crew_med
 	name = "medical crew gorka jacket hood"
 	desc = "A hood from a gorka jacket, oddly cozy."
 	icon_state = "gorka_jacket_crew_med_hood"
 	permeability_coefficient = 0.50
 	armor_list = list(melee = 5, bullet = 0, energy = 5, bomb = 0, bio = 5, rad = 5)
-	flags_inv = HIDEEARS|BLOCKHEADHAIR
-	body_parts_covered = HEAD|EARS
 
 /obj/item/clothing/suit/gorka/toggle/gorka_ih
 	name = "security gorka jacket"
@@ -357,19 +349,14 @@
 	icon_closed = "gorka_jacket_ih"
 	blood_overlay_type = "coat"
 	armor_list = list(melee = 6, bullet = 6, energy = 3, bomb = 15, bio = 0, rad = 0)
-	body_parts_covered = UPPER_TORSO|ARMS
-	cold_protection = UPPER_TORSO|ARMS
-	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
-	hoodtype = /obj/item/clothing/head/hood/gorkahood_ih
+	hoodtype = /obj/item/clothing/head/hood/gorkahood/gorkahood_ih
 
-/obj/item/clothing/head/hood/gorkahood_ih
+/obj/item/clothing/head/hood/gorkahood/gorkahood_ih
 	name = "security gorka hood"
 	desc = "A hood from a gorka jacket, oddly robust."
 	icon_state = "gorka_jacket_ih_hood"
 	armor_list = list(melee = 5, bullet = 3, energy = 2, bomb = 10, bio = 0, rad = 0)
-	flags_inv = HIDEEARS|BLOCKHEADHAIR
-	body_parts_covered = HEAD|EARS
 
 /obj/item/clothing/suit/gorka/toggle/gorka_ih/ih_med_b
 	name = "blue corpsman gorka jacket"
@@ -377,9 +364,9 @@
 	icon_state = "gorka_jacket_ih_med_b"
 	icon_open = "gorka_jacket_ih_med_b_open"
 	icon_closed = "gorka_jacket_ih_med_b"
-	hoodtype = /obj/item/clothing/head/hood/gorkahood_ih/ih_med_b
+	hoodtype = /obj/item/clothing/head/hood/gorkahood/gorkahood_ih/ih_med_b
 
-/obj/item/clothing/head/hood/gorkahood_ih/ih_med_b
+/obj/item/clothing/head/hood/gorkahood/gorkahood_ih/ih_med_b
 	name = "blue corpsman hood"
 	desc = "A hood from a gorka jacket, oddly robust."
 	icon_state = "gorka_jacket_ih_med_b_hood"
@@ -390,9 +377,9 @@
 	icon_state = "gorka_jacket_ih_med_g"
 	icon_open = "gorka_jacket_ih_med_g_open"
 	icon_closed = "gorka_jacket_ih_med_g"
-	hoodtype = /obj/item/clothing/head/hood/gorkahood_ih/ih_med_g
+	hoodtype = /obj/item/clothing/head/hood/gorkahood/gorkahood_ih/ih_med_g
 
-/obj/item/clothing/head/hood/gorkahood_ih/ih_med_g
+/obj/item/clothing/head/hood/gorkahood/gorkahood_ih/ih_med_g
 	name = "green corpsman hood"
 	desc = "A hood from a gorka jacket, oddly robust."
 	icon_state = "gorka_jacket_ih_med_g_hood"

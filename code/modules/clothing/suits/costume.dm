@@ -51,6 +51,7 @@
 	icon_state = "plaguedoctor"
 	item_state = "plaguedoctor"
 	flags_inv = HIDEGLOVES|HIDEJUMPSUIT|HIDETAIL
+	cold_protection = UPPER_TORSO|LOWER_TORSO|LEGS|ARMS
 
 /obj/item/clothing/suit/costume/history/pirate
 	name = "pirate coat"
@@ -58,6 +59,7 @@
 	icon_state = "pirate"
 	item_state = "pirate"
 	body_parts_covered = UPPER_TORSO|ARMS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|LEGS|ARMS
 
 /*Job*/
 
@@ -84,6 +86,7 @@
 	icon_state = "judge"
 	item_state = "judge"
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS|ARMS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|LEGS|ARMS
 	allowed = list(/obj/item/storage/fancy/cigarettes,/obj/item/spacecash)
 	flags_inv = HIDEJUMPSUIT
 

@@ -59,6 +59,8 @@
 	desc = "A hood with radiation protective properties."
 	flags_inv = BLOCKHAIR
 	body_parts_covered = HEAD|FACE|EYES
+	cold_protection = HEAD|FACE|EYES
+	min_cold_protection_temperature = T0C - 35
 	armor_list = list(
 		melee = 0,
 		bullet = 0,
@@ -79,6 +81,8 @@
 	gas_transfer_coefficient = 0.9
 	permeability_coefficient = 0.5
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS|ARMS
+	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
+	min_cold_protection_temperature = T0C - 35 //barely enough for the outside
 	extra_allowed = list(/obj/item/clothing/head/radiation)
 	//slowdown = 0.4
 	armor_list = list(
