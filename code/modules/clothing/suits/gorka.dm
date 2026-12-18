@@ -6,7 +6,7 @@
 /obj/item/clothing/suit/gorka
 	var/obj/item/clothing/head/hood/hood
 	var/hoodtype = null //So other clothing can override this.
-	min_cold_protection_temperature = T0C - 40 //This is the base /obj/ so all the gorkas get the basic warmth bonus
+	min_cold_protection_temperature = T0C - 35 //This is the base /obj/ so all the gorkas get the basic warmth bonus
 	body_parts_covered = UPPER_TORSO|ARMS //and we don't need to add it to every single one of them
 	cold_protection = UPPER_TORSO|ARMS //because I'm doing it here instead
 
@@ -299,7 +299,7 @@
 	flags_inv = HIDEEARS|BLOCKHEADHAIR
 	body_parts_covered = HEAD|EARS //you know, because it's a hood
 	cold_protection = HEAD|EARS
-	min_cold_protection_temperature = T0C - 40
+	min_cold_protection_temperature = T0C - 35
 
 /*Gorka Ranks*/
 

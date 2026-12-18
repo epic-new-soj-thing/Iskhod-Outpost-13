@@ -3,6 +3,8 @@
 	desc = "A stylish and warm white beanie."
 	icon_state = "beanie" //Default white
 	item_state = "beanie"
+	cold_protection = HEAD|EARS
+	min_cold_protection_temperature = T0C - 35
 
 /obj/item/clothing/head/beanie/black
 	name = "black beanie"

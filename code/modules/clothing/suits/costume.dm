@@ -242,6 +242,8 @@ obj/item/clothing/suit/costume/halloween/web_bindings
 	icon_state = "santa"
 	item_state = "santa"
 	allowed = list(/obj/item) //for stuffing exta special presents
+	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO
+	min_cold_protection_temperature = T0C - 35
 
 /obj/item/clothing/suit/costume/misc/hastur
 	name = "hastur robes"
@@ -258,6 +260,8 @@ obj/item/clothing/suit/costume/halloween/web_bindings
 	item_state = "snowman"
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO
 	flags_inv = HIDEJUMPSUIT
+	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO
+	min_cold_protection_temperature = T0C - 35
 
 /obj/item/clothing/suit/costume/misc/hacker
 	name = "classic hacker costume"

@@ -412,6 +412,8 @@ obj/item/clothing/head/ribbon/red
 	icon_state = "bearpelt"
 	flags_inv = BLOCKHEADHAIR
 	siemens_coefficient = 0.7
+	cold_protection = HEAD|EARS
+	min_cold_protection_temperature = T0C - 35
 
 /obj/item/clothing/head/turban
 	name = "turban"
@@ -585,6 +587,8 @@ obj/item/clothing/head/sunhat/verb/toggle_style()
 	icon_state = "flushankadown"
 	item_state = "flushankadown"
 	flags_inv = HIDEEARS
+	cold_protection = HEAD|EARS
+	min_cold_protection_temperature = T0C - 35
 
 /obj/item/clothing/head/ushanka/security
 	name = "ushanka"

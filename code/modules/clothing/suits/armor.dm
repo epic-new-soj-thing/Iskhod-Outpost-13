@@ -661,6 +661,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 	item_flags = THICKMATERIAL | COVER_PREVENT_MANIPULATION
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS|ARMS
 	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	heat_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 	armor_list = list(melee = 10, bullet = 10, energy = 10, bomb = 50, bio = 100, rad = 100)
 	max_upgrades = 2
 	extra_allowed = list(/obj/item/extinguisher,
@@ -671,7 +672,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 						 /obj/item/device/scanner/gas,
 						 /obj/item/taperoll/engineering,
 						 /obj/item/storage/toolbox)
-	flags_inv = HIDEJUMPSUIT
+	//flags_inv = HIDEJUMPSUIT
 
 //Vesalius-Andra
 /obj/item/clothing/suit/armor/vest/soteriasuit
@@ -682,6 +683,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 	item_flags = THICKMATERIAL | COVER_PREVENT_MANIPULATION
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS|ARMS
 	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	heat_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 	max_upgrades = 2
 	armor_list = list(melee =8, bullet = 6, energy = 6, bomb = 30, bio = 50, rad = 50)
 	extra_allowed = list(/obj/item/extinguisher,
@@ -692,7 +694,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 						 /obj/item/device/scanner/gas,
 						 /obj/item/taperoll/engineering,
 						 /obj/item/storage/toolbox)
-	flags_inv = HIDEJUMPSUIT
+	//flags_inv = HIDEJUMPSUIT //come on it has open flesh
 	matter = list(MATERIAL_STEEL = 40)
 
 /*
@@ -744,6 +746,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 			Ranger colors and given their I.F.F markings."
 	icon_state = "bulletproof_bs"
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|LEGS
 
 //Ablatives / Laserproof
 
@@ -1667,6 +1670,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 	name = "ranger armored overcoat"
 	desc = "Ranger greatcoat with kevlar weave and rank epaulettes. Worn in cold environments, guard duty or formal events."
 	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	min_cold_protection_temperature = ARMOR_MIN_COLD_PROTECTION_TEMPERATURE
 	armor_list = list(melee =7, bullet = 8, energy = 5, bomb = 10, bio = 0, rad = 0)
 	icon_state = "overcoat_bm"
 	item_state = "overcoat_bm"
@@ -1675,6 +1679,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 	name = "marshal officers greatcoat"
 	desc = "Ranger Officer greatcoat with armor weave. Part of the formal uniform of the security marshals."
 	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	min_cold_protection_temperature = ARMOR_MIN_COLD_PROTECTION_TEMPERATURE
 	armor_list = list(melee = 8, bullet = 7, energy = 5, bomb = 10, bio = 0, rad = 0)
 	icon_state = "marshal_coat"
 	item_state = "marshal_coat"
@@ -1708,6 +1713,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 	name = "supply specialist's jacket"
 	desc = "Supply Specialist's jacket with an armored weave. For formality, protection and style."
 	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	min_cold_protection_temperature = ARMOR_MIN_COLD_PROTECTION_TEMPERATURE
 	armor_list = list(melee = 10, bullet = 10, energy = 5, bomb = 10, bio = 0, rad = 0)
 	icon_state = "marshal_coat_ss"
 	item_state = "marshal_coat_ss"

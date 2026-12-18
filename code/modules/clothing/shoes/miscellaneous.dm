@@ -14,6 +14,7 @@
 	item_flags = NOSLIP | SILENT
 	origin_tech = list(TECH_ILLEGAL = 3)
 	siemens_coefficient = 0 // DAMN BOI
+	min_cold_protection_temperature = T0C - 20
 
 /obj/item/clothing/shoes/ablative
 	name = "ablative jackboots"
@@ -37,6 +38,8 @@
 	armor_list = list(melee = 5, bullet = 2, energy = 6, bomb = 10, bio = 10, rad = 0)
 	item_flags = NOSLIP
 	siemens_coefficient = 0.6
+	cold_protection = LEGS
+	min_cold_protection_temperature = T0C - 30
 
 /obj/item/clothing/shoes/combat //Basically SWAT shoes combined with galoshes.
 	name = "combat boots"
@@ -47,6 +50,8 @@
 	item_flags = NOSLIP
 	siemens_coefficient = 0.4
 	can_hold_knife = 1
+	cold_protection = LEGS
+	min_cold_protection_temperature = T0C - 30
 
 /obj/item/clothing/shoes/sandal
 	desc = "A pair of rather plain, wooden sandals."
