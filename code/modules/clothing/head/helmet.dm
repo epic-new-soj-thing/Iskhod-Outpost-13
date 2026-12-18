@@ -570,6 +570,7 @@
 	desc = "A full helmet with a built in glow visor. While a weak light its better than nothing and the full cover design makes it ideal for general protection."
 	icon_state = "ironhammer_full"
 	item_state = "ironhammer_full"
+	var/base_state = "ironhammer_full" // ADDED TO AVOID BREAKING FLUFF ITEMS
 	armor_list = list(melee =7, bullet = 7,energy = 6, bomb = 25, bio = 70, rad = 0)
 	flags_inv = HIDEMASK|HIDEEARS|HIDEEYES|BLOCKHAIR
 	body_parts_covered = HEAD|FACE|EARS
@@ -591,7 +592,7 @@
 	options["Standard fullhelm"] = ""
 	options["xeno fullhelm"] = "_a"
 	options["xeno fullhelm extended"] = "_k"
-	var/choice = input(M,"What kind of style do you want?","Adjust Style") as null|anything in options
+	var/choice = input(M,"What kind of style do you want? (will erase fluff)","Adjust Style") as null|anything in options
 
 	if(src && choice && !M.incapacitated() && Adjacent(M))
 		var/base = initial(icon_state)
@@ -607,14 +608,32 @@
 
 
 /obj/item/clothing/head/helmet/marshal_full/update_icon()
+	if((findtext("[icon_state]","pink"))!=0)
+		base_state = "pinkironhammer_full" // ADDED TO AVOID BREAKING FLUFF ITEMS
+	else if(!base_state)
+		base_state = initial(icon_state)
+
 	if(on)
-		icon_state = "ironhammer_full_on"
+		icon_state = "[base_state]_on"
 		set_light(brightness_on, 1, COLOR_LIGHTING_ORANGE_MACHINERY)
 	else
-		icon_state = "ironhammer_full"
+		icon_state = base_state
 		set_light(0, 0)
 	update_wear_icon()
 	..()
+
+/obj/item/clothing/head/helmet/marshal_pink
+	name = "pink armoured helmet"
+	desc = "A full helmet with a built in glow visor. While a weak light its better than nothing and the full cover design makes it ideal for general protection. This one has been painted pink and had cat ears glued on despite department dress code and property violations."
+	icon_state = "pinkironhammer_full"
+	item_state = "pinkironhammer_full"
+	armor_list = list(melee =7, bullet = 7,energy = 6, bomb = 25, bio = 70, rad = 0)
+	flags_inv = HIDEMASK|HIDEEARS|HIDEEYES|BLOCKHAIR
+	body_parts_covered = HEAD|FACE|EARS
+	cold_protection = HEAD|FACE|EARS
+	action_button_name = "Toggle Headlamp"
+	brightness_on = 5
+	light_overlay = "m_fullhelm"
 
 /obj/item/clothing/head/helmet/warrant_officer
 	name = "warrant officer full helmet"
@@ -910,8 +929,8 @@
 		return 1
 
 /obj/item/clothing/head/helmet/prime
-	name = "Penitent hood"
-	desc = "A visored helmet with a cloth hood covering it. The craftsmanship and decorations are only fit for a Penitent of the Order of the Word."
+	name = "Prime hood"
+	desc = "A visored helmet with a cloth hood covering it. The craftsmanship and decorations are only fit for a Prime of the Absolute."
 	icon_state = "prime"
 	action_button_name = "Toggle Helmet Light"
 	light_overlay = "helmet_light"
@@ -931,17 +950,17 @@
 
 	var/mob/M = usr
 	var/list/options = list()
-	options["Penitent dark"] = "prime"
-	options["Penitent royal"] = "prime_alt"
-	options["Penitent saint"] = "prime_saint"
-	options["Penitent paladin"] = "prime_paladin"
-	options["Penitent laurel"] = "laurel_g"
+	options["Prime dark"] = "prime"
+	options["Prime royal"] = "prime_alt"
+	options["Prime saint"] = "prime_saint"
+	options["Prime paladin"] = "prime_paladin"
+	options["Prime laurel"] = "laurel_g"
 
 	var/choice = input(M,"What kind of style do you want?","Adjust Style") as null|anything in options
 
 	if(src && choice && !M.incapacitated() && Adjacent(M))
 		icon_state = options[choice]
-		if(choice == "Penitent saint" || choice ==  "Penitent laurel")
+		if(choice == "Prime saint" || choice ==  "Prime laurel")
 			flags_inv = HIDEEARS
 		else
 			flags_inv = HIDEMASK|HIDEEARS|HIDEEYES

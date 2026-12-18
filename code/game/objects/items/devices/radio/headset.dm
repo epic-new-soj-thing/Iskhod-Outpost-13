@@ -308,7 +308,7 @@
 	ks2type = /obj/item/device/encryptionkey/heads/merchant
 
 /obj/item/device/radio/headset/heads/preacher
-	name = "Penitent's headset"
+	name = "Prime's headset"
 	desc = "The headset of the man who leads you to god and into the arms of a cult."
 	icon_state = "nt_com_headset"
 	item_state = "headset"

@@ -412,6 +412,8 @@ obj/item/clothing/head/ribbon/red
 	icon_state = "bearpelt"
 	flags_inv = BLOCKHEADHAIR
 	siemens_coefficient = 0.7
+	cold_protection = HEAD|EARS
+	min_cold_protection_temperature = T0C - 35
 
 /obj/item/clothing/head/turban
 	name = "turban"
@@ -585,10 +587,19 @@ obj/item/clothing/head/sunhat/verb/toggle_style()
 	icon_state = "flushankadown"
 	item_state = "flushankadown"
 	flags_inv = HIDEEARS
+	cold_protection = HEAD|EARS
+	min_cold_protection_temperature = T0C - 35
 
 /obj/item/clothing/head/ushanka/security
 	name = "ushanka"
 	desc = "A warm, fur cap. The flaps are currently secured downwards for maximum warmth."
+	armor_list = list(melee = 6, bullet = 5, energy = 3, bomb = 20, bio = 0, rad = 0) // Matching base wintercoat security armor
+
+/obj/item/clothing/head/ushanka/security/pink
+	name = "pink ushanka"
+	desc = "A warm, fur cap. The flaps are currently secured downwards for maximum warmth. This one has been dyed pink against department dress code."
+	icon_state = "pinkflushankadown"
+	item_state = "pinkflushankadown"
 	armor_list = list(melee = 6, bullet = 5, energy = 3, bomb = 20, bio = 0, rad = 0) // Matching base wintercoat security armor
 
 // No more bulky ushanka, no need for this.

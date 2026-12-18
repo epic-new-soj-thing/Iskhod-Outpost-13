@@ -100,8 +100,8 @@
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS
 
 /obj/item/clothing/under/rank/preacher
-	desc = "A red ceremonial shirt tailored for Penitents."
-	name = "Penitent's uniform"
+	desc = "A red ceremonial shirt tailored for Primes."
+	name = "Prime's uniform"
 	icon_state = "preacher"
 	item_state = "w_suit"
 
@@ -132,7 +132,7 @@
 		return 1
 
 /obj/item/clothing/under/rank/acolyte
-	desc = "Ceremonial garb of the Order of the Word's Hands."
+	desc = "Ceremonial garb of the Absolute."
 	name = "Hand's vestments"
 	icon_state = "acolyte"
 	item_state = "acolyte"

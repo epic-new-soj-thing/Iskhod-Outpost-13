@@ -325,6 +325,7 @@
 	desc = "A pen-sized light, used by medical staff."
 	icon_state = "penlight"
 	item_state = ""
+	var/base_state = "penlight" // ADDED TO AVOID BREAKING FLUFF ITEMS and because DM IS SHIT
 	slot_flags = SLOT_EARS
 	radiance_power = 0.4
 	light_spot_radius = 2
@@ -337,6 +338,7 @@
 	desc = "A hand-held heavy-duty light."
 	icon_state = "heavyduty"
 	item_state = "heavyduty"
+	var/base_state = "heavyduty" // ADDED TO AVOID BREAKING FLUFF ITEMS and because DM IS SHIT
 	radiance_power = 1
 	light_spot_radius = 4
 	light_spot_power = 3
@@ -349,16 +351,21 @@
 	desc = "A hand-held security flashlight."
 	icon_state = "seclite"
 	item_state = "seclite"
+	var/base_state = "seclite" // ADDED TO AVOID BREAKING FLUFF ITEMS
 	light_spot_power = 2.5
 	price_tag = 8
 	tick_cost = 0.2
 
 /obj/item/device/lighting/toggleable/flashlight/seclite/update_icon()
 	. = ..()
+	if((findtext("[icon_state]","pink"))!=0)
+		base_state = "pinkseclite" // ADDED TO AVOID BREAKING FLUFF ITEMS
+	else if(!base_state)
+		base_state = initial(icon_state)
 
 	if(on)
-		item_state = "[initial(icon_state)]-on"
+		item_state = "[base_state]-on"
 		update_wear_icon()
 	else
-		item_state = "[initial(icon_state)]"
+		item_state = "[base_state]"
 		update_wear_icon()

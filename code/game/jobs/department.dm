@@ -67,13 +67,14 @@
 	name = "Iskhod Rangers"
 	id = DEPARTMENT_SECURITY
 	//With nepotism a full team 21 125 in 5 hours
-	account_initial_balance = 25000 //Required to run a full roster with nepotism and almost 4k for expenses.
-	jobs_in_department = list("/datum/job/swo","/datum/job/supsec","/datum/job/inspector","/datum/job/officer","/datum/job/officerjr")
+	account_initial_balance = 30000 //Required to run a full roster with nepotism and almost 4k for expenses.
+	jobs_in_department = list("/datum/job/swo","/datum/job/supsec","/datum/job/inspector","/datum/job/officer","/datum/job/officerjr","/datum/job/medspec")
 	insurance_limit = 1500
 	insurance_premium = 40
 	elective_reduction = 0.6
 	work_coverage = 1.0
 
+/* BLACKSHIELD IS MERGED WITH SECURITY, THIS DATUM IS NOT REFERENCED ANY WHERE IN THE CODEBASE
 /datum/department/blackshield
 	name = "Blackshield Division"
 	id = DEPARTMENT_SECURITY
@@ -84,6 +85,7 @@
 	insurance_premium = 40
 	elective_reduction = 0.6
 	work_coverage = 1.0
+*/
 
 /datum/department/technomancers
 	name = "Artificer's Guild"
@@ -135,11 +137,11 @@
 	work_coverage = 0.8
 
 /datum/department/church
-	name = "Order of the Word"
+	name = "Absolute"
 	id = DEPARTMENT_CHURCH
 	account_initial_balance = 17000 //17000 to cover some expenses but not that much
 	//Full team with nepotism in 5 hours is 15600
-	jobs_in_department = list("/datum/job/penitent","/datum/job/mouth","/datum/job/hand")
+	jobs_in_department = list("/datum/job/chaplain","/datum/job/acolyte")
 	insurance_limit = 750
 	insurance_premium = 40
 	elective_reduction = 0.4
@@ -190,8 +192,8 @@
 /datum/department/lodge
 	name = "Lodge"
 	id = DEPARTMENT_LODGE
-	jobs_in_department = list()
-//	jobs_in_department = list("/datum/job/off_colony_hunt_master","/datum/job/off_colony_hunter","/datum/job/off_colony_herbalist")
+//	jobs_in_department = list()
+	jobs_in_department = list("/datum/job/off_colony_hunt_master","/datum/job/off_colony_hunter","/datum/job/off_colony_herbalist")
 
 /datum/department/greyson_positronic
 	name = "Greyson Positronic"
@@ -273,7 +275,7 @@
 	desc = "Another boring description"
 
 /datum/perk/experienced/Cult
-	name = "Experienced: Church of the Gamer Word"
+	name = "Experienced: Church of the Gamer Absolute"
 	dept = DEPARTMENT_CHURCH
 
 /datum/perk/experienced/Service

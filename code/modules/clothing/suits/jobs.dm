@@ -104,6 +104,8 @@
 	item_state = "qm_coat"
 	blood_overlay_type = "coat"
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS
+	min_cold_protection_temperature = T0C - 30
 	armor_list = list(
 		melee = 5,
 		bullet = 2,
@@ -138,7 +140,7 @@
 	icon_closed = "cm_coat"
 	body_parts_covered = UPPER_TORSO|ARMS
 	cold_protection = UPPER_TORSO|ARMS
-	min_cold_protection_temperature = T0C - 20
+	min_cold_protection_temperature = T0C - 30
 	siemens_coefficient = 0.7
 
 //Artist
@@ -200,8 +202,8 @@
 	item_state_slots = list(slot_r_hand_str = "labcoat", slot_l_hand_str = "labcoat")
 
 /obj/item/clothing/suit/storage/chaplain/coat
-	name = "Penitent's coat"
-	desc = "The Penitent's vestments come in many different forms, all of them regal and richly adorned."
+	name = "Prime's coat"
+	desc = "The Prime's vestments come in many different forms, all of them regal and richly adorned."
 	icon_state = "church_coat"
 	item_state = "church_coat"
 
@@ -215,12 +217,12 @@
 
 	var/mob/M = usr
 	var/list/options = list()
-	options["Penitent's coat"] = "church_coat"
-	options["Penitent's vestments"] = "nt_minister"//credit to Près de l'oiseau on Eris for all of these!
-	options["Penitent's dark vestments"] = "nt_minister_dark"
-	options["Penitent's robes"] = "nt_robe_down"
-	options["Penitent's mantled robes"] = "nt_robe"
-	options["Penitent's habit"] = "nt_habit"
+	options["Prime's coat"] = "church_coat"
+	options["Prime's vestments"] = "nt_minister"//credit to Près de l'oiseau on Eris for all of these!
+	options["Prime's dark vestments"] = "nt_minister_dark"
+	options["Prime's robes"] = "nt_robe_down"
+	options["Prime's mantled robes"] = "nt_robe"
+	options["Prime's habit"] = "nt_habit"
 	var/choice = input(M,"What kind of style do you want?","Adjust Style") as null|anything in options
 
 	if(src && choice && !M.incapacitated() && Adjacent(M))
@@ -286,7 +288,9 @@
 	icon_state = "rangercoat"
 	item_state = "rangercoat"
 	blood_overlay_type = "coat"
-	body_parts_covered = UPPER_TORSO|ARMS
+	body_parts_covered = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
+	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
+	min_cold_protection_temperature = T0C - 40
 	armor_list = list(melee =7, bullet = 6, energy = 6, bomb = 0, bio = 0, rad = 0)
 	price_tag = 250
 

@@ -711,7 +711,7 @@ var/list/name_to_material
 	name = MATERIAL_COMPRESSED_MATTER
 	stack_type = /obj/item/stack/material/compressed_matter
 	icon_colour = "#00E1FF"
-	sheet_singular_name = "cartrigde"
+	sheet_singular_name = "cartridge"
 	sheet_plural_name = "cartridges"
 
 //TODO PLACEHOLDERS:
@@ -783,11 +783,11 @@ var/list/name_to_material
 	ignition_point = T0C+232
 	melting_point = T0C+300
 
-/material/cloth_puple
+/material/cloth_purple
 	name = "purple"
 	display_name = "purple"
 	use_name = "purple cloth"
-	icon_colour = "#9C56C4"
+	icon_colour = "#5600ac"
 	flags = MATERIAL_PADDING
 	ignition_point = T0C+232
 	melting_point = T0C+300
@@ -828,6 +828,24 @@ var/list/name_to_material
 	ignition_point = T0C+232
 	melting_point = T0C+300
 
+/material/cloth_orange
+	name = "orange"
+	display_name = "orange"
+	use_name = "orange cloth"
+	icon_colour = "#d07708"
+	flags = MATERIAL_PADDING
+	ignition_point = T0C+232
+	melting_point = T0C+300
+
+/material/cloth_pink
+	name = "pink"
+	display_name = "pink"
+	use_name = "pink cloth"
+	icon_colour = "#f687f6"
+	flags = MATERIAL_PADDING
+	ignition_point = T0C+232
+	melting_point = T0C+300
+
 /material/ameridian
 	name = MATERIAL_AMERIDIAN
 	stack_type = /obj/item/stack/material/ameridian
@@ -843,5 +861,5 @@ var/list/name_to_material
 	stack_origin_tech = list(TECH_MATERIAL = 2)
 	weight = 30
 	icon_colour = "B7410E"
-	sheet_singular_name = "pieces"
+	sheet_singular_name = "piece"
 	sheet_plural_name = "pieces"

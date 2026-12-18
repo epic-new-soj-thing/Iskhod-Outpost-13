@@ -357,7 +357,7 @@
 	name = "Resolution"
 	phrase = "Dominus virtutem populo suo dabit; Dominus benedicet populo suo in pace." //"The Lord gives strength to his people; the Lord blesses his people with peace."
 	desc = "A short litany that removes all pain and minorly heals the speaker. It is much stronger than the relief litany, but requires more power and has a five minute recharge time between uses."
-	power = 90 //Powerful combat litany, should use everything a non-Penitent monomial has
+	power = 90 //Powerful combat litany, should use everything a non-Prime monomial has
 	cooldown = TRUE
 	cooldown_time = 15 MINUTES
 	cooldown_category = "monopain"

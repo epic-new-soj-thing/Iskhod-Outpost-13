@@ -45,6 +45,7 @@
 /area/holodeck/source_picnicarea)
 "aj" = (
 /obj/item/clothing/head/hairflower,
+/obj/structure/table/holo_woodentable,
 /turf/simulated/floor/holofloor/tiled/dark,
 /area/holodeck/source_theatre)
 "ak" = (
@@ -53,16 +54,6 @@
 /turf/simulated/floor/holofloor/tiled/dark,
 /area/holodeck/source_theatre)
 "al" = (
-/turf/simulated/floor/holofloor/tiled,
-/area/holodeck/source_courtroom)
-"am" = (
-/obj/structure/window/reinforced/holowindow{
-	dir = 4
-	},
-/obj/structure/flora/pottedplant{
-	icon_state = "plant-10";
-	tag = "icon-plant-10"
-	},
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_courtroom)
 "an" = (
@@ -80,13 +71,6 @@
 /area/holodeck/source_emptycourt)
 "ar" = (
 /obj/structure/holostool,
-/turf/simulated/floor/holofloor/tiled,
-/area/holodeck/source_emptycourt)
-"as" = (
-/obj/structure/holostool,
-/obj/structure/window/reinforced/holowindow{
-	dir = 4
-	},
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_emptycourt)
 "at" = (
@@ -127,10 +111,6 @@
 "az" = (
 /turf/simulated/floor/holofloor/tiled/dark,
 /area/holodeck/source_theatre)
-"aA" = (
-/obj/machinery/door/window/holowindoor,
-/turf/simulated/floor/holofloor/tiled,
-/area/holodeck/source_courtroom)
 "aB" = (
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_courtroom)
@@ -179,8 +159,10 @@
 /turf/simulated/floor/tiled/steel/gray_perforated,
 /area/space)
 "aK" = (
-/obj/structure/window/reinforced/holowindow{
-	dir = 4
+/obj/machinery/door/window/holowindoor{
+	base_state = "right";
+	icon_state = "right";
+	dir = 1
 	},
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_courtroom)
@@ -198,12 +180,6 @@
 /obj/structure/table/holo_woodentable,
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_courtroom)
-"aN" = (
-/obj/machinery/door/window/holowindoor{
-	name = "Red Team"
-	},
-/turf/simulated/floor/holofloor/tiled/dark,
-/area/holodeck/source_emptycourt)
 "aO" = (
 /turf/unsimulated/floor{
 	icon_state = "plating";
@@ -226,14 +202,10 @@
 "aR" = (
 /turf/simulated/floor/holofloor/desert,
 /area/holodeck/source_picnicarea)
-"aS" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/structure/holostool,
-/turf/simulated/floor/holofloor/desert,
-/area/holodeck/source_picnicarea)
 "aT" = (
-/obj/effect/decal/cleanable/dirt,
-/turf/simulated/floor/holofloor/desert,
+/obj/structure/flora/ausbushes/ywflowers,
+/obj/structure/flora/ausbushes/ppflowers,
+/turf/simulated/floor/holofloor/grass,
 /area/holodeck/source_picnicarea)
 "aU" = (
 /obj/machinery/conveyor/east{
@@ -251,20 +223,13 @@
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_theatre)
 "aW" = (
-/obj/structure/window/reinforced/holowindow,
-/obj/machinery/door/window/holowindoor{
-	dir = 1;
-	name = "Court Reporter's Box"
-	},
-/obj/structure/bed/chair/holochair,
-/turf/simulated/floor/holofloor/wood,
-/area/holodeck/source_courtroom)
-"aX" = (
 /obj/structure/table/holo_woodentable,
 /obj/structure/window/reinforced/holowindow,
 /obj/structure/window/reinforced/holowindow{
 	dir = 8
 	},
+/obj/item/gavelblock,
+/obj/item/gavelhammer,
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_courtroom)
 "aY" = (
@@ -288,7 +253,6 @@
 	icon_state = "right";
 	name = "Witness Box"
 	},
-/obj/structure/bed/chair/holochair,
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_courtroom)
 "bb" = (
@@ -600,17 +564,13 @@
 /obj/structure/flora/ausbushes/ywflowers,
 /turf/simulated/floor/holofloor/grass,
 /area/holodeck/source_picnicarea)
-"bZ" = (
-/obj/machinery/door/window/holowindoor{
-	base_state = "right";
-	icon_state = "right"
-	},
-/turf/simulated/floor/holofloor/tiled,
-/area/holodeck/source_courtroom)
 "ca" = (
 /obj/structure/bed,
 /obj/item/bedsheet/orange,
 /obj/random/toy/plushie_onlyfox,
+/obj/structure/mirror/antag{
+	pixel_x = -28
+	},
 /turf/simulated/floor/carpet/gaycarpet,
 /area/centcom/raider_base)
 "cb" = (
@@ -618,9 +578,8 @@
 /area/holodeck/source_courtroom)
 "cc" = (
 /obj/machinery/door/window/holowindoor{
-	base_state = "right";
-	icon_state = "right";
-	name = "Green Team"
+	name = "Red Team";
+	dir = 1
 	},
 /turf/simulated/floor/holofloor/tiled/dark,
 /area/holodeck/source_emptycourt)
@@ -814,13 +773,6 @@
 /obj/structure/holostool,
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_basketball)
-"cJ" = (
-/obj/structure/holostool,
-/obj/structure/window/reinforced/holowindow{
-	dir = 4
-	},
-/turf/simulated/floor/holofloor/tiled,
-/area/holodeck/source_basketball)
 "cK" = (
 /turf/simulated/floor/tiled/dark/techfloor_grid,
 /area/centcom/evac)
@@ -828,10 +780,6 @@
 /obj/structure/table/woodentable,
 /turf/simulated/floor/tiled/dark/golden,
 /area/centcom/agentoffice)
-"cM" = (
-/obj/structure/holohoop,
-/turf/simulated/floor/holofloor/tiled,
-/area/holodeck/source_basketball)
 "cN" = (
 /turf/simulated/floor/tiled/dark/golden,
 /area/centcom/evac)
@@ -843,13 +791,6 @@
 /area/holodeck/source_thunderdomecourt)
 "cQ" = (
 /obj/structure/holostool,
-/turf/simulated/floor/holofloor/tiled,
-/area/holodeck/source_thunderdomecourt)
-"cR" = (
-/obj/structure/holostool,
-/obj/structure/window/reinforced/holowindow{
-	dir = 4
-	},
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_thunderdomecourt)
 "cS" = (
@@ -1052,12 +993,6 @@
 /obj/structure/table/holo_woodentable,
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_meetinghall)
-"dA" = (
-/obj/machinery/door/window/holowindoor{
-	name = "Red Team"
-	},
-/turf/simulated/floor/holofloor/tiled/dark,
-/area/holodeck/source_basketball)
 "dB" = (
 /obj/item/clothing/glasses/sunglasses,
 /turf/simulated/floor/holofloor/beach/sand,
@@ -1067,12 +1002,6 @@
 /obj/effect/overlay/coconut,
 /turf/simulated/floor/holofloor/beach/sand,
 /area/holodeck/source_beach)
-"dD" = (
-/obj/machinery/door/window/holowindoor{
-	name = "Red Team"
-	},
-/turf/simulated/floor/holofloor/tiled/dark,
-/area/holodeck/source_thunderdomecourt)
 "dE" = (
 /obj/machinery/door/window/holowindoor{
 	base_state = "right";
@@ -1189,10 +1118,6 @@
 /obj/machinery/light,
 /turf/simulated/floor/tiled/dark/golden,
 /area/centcom/evac)
-"dY" = (
-/obj/structure/window/reinforced/holowindow/disappearing,
-/turf/simulated/floor/holofloor/tiled,
-/area/holodeck/source_thunderdomecourt)
 "dZ" = (
 /obj/machinery/door/airlock/glass_command,
 /turf/simulated/floor/tiled/steel/techfloor_grid,
@@ -1256,12 +1181,6 @@
 	icon_state = "wall3"
 	},
 /area/space)
-"ej" = (
-/obj/structure/window/reinforced/holowindow/disappearing{
-	dir = 1
-	},
-/turf/simulated/floor/holofloor/tiled,
-/area/holodeck/source_thunderdomecourt)
 "ek" = (
 /obj/effect/floor_decal/industrial/loading{
 	dir = 4
@@ -1304,9 +1223,8 @@
 /area/holodeck/source_meetinghall)
 "es" = (
 /obj/machinery/door/window/holowindoor{
-	base_state = "right";
-	icon_state = "right";
-	name = "Green Team"
+	name = "Red Team";
+	dir = 1
 	},
 /turf/simulated/floor/holofloor/tiled/dark,
 /area/holodeck/source_basketball)
@@ -1320,16 +1238,13 @@
 /turf/simulated/floor/tiled/dark/cargo,
 /area/shuttle/skipjack_area)
 "eu" = (
-/turf/unsimulated/beach/sand{
-	icon_state = "beach";
-	tag = "icon-beach"
-	},
+/obj/effect/overlay/coconut,
+/turf/simulated/floor/holofloor/beach/sand,
 /area/holodeck/source_beach)
 "ev" = (
 /obj/machinery/door/window/holowindoor{
-	base_state = "right";
-	icon_state = "right";
-	name = "Green Team"
+	name = "Red Team";
+	dir = 1
 	},
 /turf/simulated/floor/holofloor/tiled/dark,
 /area/holodeck/source_thunderdomecourt)
@@ -1382,12 +1297,6 @@
 	tag = "icon-cult"
 	},
 /area/wizard_station)
-"eE" = (
-/obj/structure/holohoop{
-	dir = 1
-	},
-/turf/simulated/floor/holofloor/tiled,
-/area/holodeck/source_basketball)
 "eF" = (
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_basketball)
@@ -4834,6 +4743,9 @@
 /obj/item/modular_computer/telescreen{
 	pixel_y = 32
 	},
+/obj/structure/mirror/antag{
+	pixel_x = -28
+	},
 /turf/simulated/floor/carpet/purcarpet,
 /area/centcom/raider_base)
 "nd" = (
@@ -5162,12 +5074,10 @@
 	pixel_x = -12;
 	pixel_y = 2
 	},
-/obj/structure/mirror{
-	dir = 4;
-	pixel_x = -28;
-	pixel_y = 0
-	},
 /obj/effect/floor_decal/industrial/box/white,
+/obj/structure/mirror/antag{
+	pixel_x = -28
+	},
 /turf/simulated/floor/tiled/white/techfloor_grid,
 /area/centcom/raider_base)
 "nX" = (
@@ -5378,6 +5288,22 @@
 "oE" = (
 /turf/simulated/floor/carpet/purcarpet,
 /area/centcom/raider_base)
+"oF" = (
+/obj/structure/table/rack,
+/obj/item/gun/projectile/automatic/ak47/saiga,
+/obj/item/gun/projectile/automatic/ak47/saiga,
+/obj/item/gun/projectile/automatic/ak47/saiga,
+/obj/item/gun/projectile/automatic/ak47,
+/obj/item/gun/projectile/automatic/ak47,
+/obj/item/gun/projectile/automatic/ak47,
+/obj/item/gun/projectile/makarov,
+/obj/item/gun/projectile/makarov,
+/obj/item/gun/projectile/makarov,
+/obj/item/gun/projectile/automatic/drozd,
+/obj/item/gun/projectile/automatic/drozd,
+/obj/item/gun/projectile/automatic/drozd,
+/turf/simulated/floor/industrial/fixed,
+/area/centcom/evac)
 "oJ" = (
 /obj/effect/window_lwall_spawn/smartspawnplasma,
 /obj/structure/disposalpipe/segment{
@@ -5569,6 +5495,40 @@
 /obj/machinery/vending/cola,
 /turf/simulated/floor/tiled/dark/golden,
 /area/centcom/evac)
+"pw" = (
+/obj/structure/table/rack,
+/obj/item/clothing/suit/space/void/excelsior,
+/obj/item/clothing/suit/space/void/excelsior,
+/obj/item/clothing/suit/space/void/excelsior,
+/obj/item/clothing/suit/space/void/excelsior,
+/obj/item/clothing/suit/space/void/excelsior,
+/obj/item/clothing/under/excelsior/bdu,
+/obj/item/clothing/under/excelsior/bdu,
+/obj/item/clothing/under/excelsior/bdu,
+/obj/item/clothing/under/excelsior/bdu,
+/obj/item/clothing/under/excelsior/bdu,
+/obj/item/clothing/under/excelsior/mixed,
+/obj/item/clothing/under/excelsior/mixed,
+/obj/item/clothing/under/excelsior/mixed,
+/obj/item/clothing/under/excelsior/mixed,
+/obj/item/clothing/under/excelsior/mixed,
+/obj/item/clothing/under/excelsior/officer,
+/obj/item/clothing/under/excelsior/officer,
+/obj/item/clothing/under/excelsior/officer,
+/obj/item/clothing/under/excelsior/officer,
+/obj/item/clothing/under/excelsior/officer,
+/obj/item/clothing/under/excelsior/orange,
+/obj/item/clothing/under/excelsior/orange,
+/obj/item/clothing/under/excelsior/orange,
+/obj/item/clothing/under/excelsior/orange,
+/obj/item/clothing/under/excelsior/orange,
+/obj/item/clothing/suit/armor/flakvest/excelsior,
+/obj/item/clothing/suit/armor/flakvest/excelsior,
+/obj/item/clothing/suit/armor/flakvest/excelsior,
+/obj/item/clothing/suit/armor/flakvest/excelsior,
+/obj/item/clothing/suit/armor/flakvest/excelsior,
+/turf/simulated/floor/industrial/fixed,
+/area/centcom/evac)
 "pA" = (
 /obj/structure/bookcase,
 /obj/item/book/ritual/cruciform,
@@ -5678,6 +5638,12 @@
 /obj/effect/floor_decal/industrial/stand_clear,
 /turf/simulated/floor/tiled/dark/golden,
 /area/centcom/merc_base)
+"qB" = (
+/obj/structure/holohoop{
+	dir = 8
+	},
+/turf/simulated/floor/holofloor/tiled,
+/area/holodeck/source_basketball)
 "qE" = (
 /obj/machinery/vending/coffee,
 /turf/simulated/floor/tiled/dark/golden,
@@ -5703,6 +5669,10 @@
 /obj/structure/table/standard,
 /turf/simulated/floor/tiled/dark/golden,
 /area/centcom/evac)
+"qP" = (
+/obj/structure/holostool,
+/turf/simulated/floor/holofloor/desert,
+/area/holodeck/source_picnicarea)
 "qR" = (
 /obj/machinery/door/airlock/engineering{
 	name = "guild Storage"
@@ -5721,6 +5691,12 @@
 /obj/item/gunbox/forehead,
 /turf/simulated/floor/tiled/steel/brown_platform,
 /area/centcom/evac)
+"qX" = (
+/obj/structure/holohoop{
+	dir = 4
+	},
+/turf/simulated/floor/holofloor/tiled,
+/area/holodeck/source_basketball)
 "qY" = (
 /obj/machinery/light{
 	dir = 8
@@ -5810,6 +5786,36 @@
 /obj/structure/table/standard,
 /turf/simulated/floor/tiled/dark,
 /area/centcom/raider_base)
+"sc" = (
+/obj/structure/table/reinforced,
+/obj/item/storage/rped/compact,
+/obj/item/stock_parts/micro_laser/excelsior,
+/obj/item/stock_parts/micro_laser/excelsior,
+/obj/item/stock_parts/micro_laser/excelsior,
+/obj/item/stock_parts/micro_laser/excelsior,
+/obj/item/stock_parts/micro_laser/excelsior,
+/obj/item/stock_parts/scanning_module/excelsior,
+/obj/item/stock_parts/scanning_module/excelsior,
+/obj/item/stock_parts/scanning_module/excelsior,
+/obj/item/stock_parts/scanning_module/excelsior,
+/obj/item/stock_parts/scanning_module/excelsior,
+/obj/item/stock_parts/matter_bin/excelsior,
+/obj/item/stock_parts/matter_bin/excelsior,
+/obj/item/stock_parts/matter_bin/excelsior,
+/obj/item/stock_parts/matter_bin/excelsior,
+/obj/item/stock_parts/matter_bin/excelsior,
+/obj/item/stock_parts/manipulator/excelsior,
+/obj/item/stock_parts/manipulator/excelsior,
+/obj/item/stock_parts/manipulator/excelsior,
+/obj/item/stock_parts/manipulator/excelsior,
+/obj/item/stock_parts/manipulator/excelsior,
+/obj/item/stock_parts/capacitor/excelsior,
+/obj/item/stock_parts/capacitor/excelsior,
+/obj/item/stock_parts/capacitor/excelsior,
+/obj/item/stock_parts/capacitor/excelsior,
+/obj/item/stock_parts/capacitor/excelsior,
+/turf/simulated/floor/industrial/fixed,
+/area/centcom/evac)
 "sd" = (
 /obj/machinery/smartfridge,
 /obj/machinery/light{
@@ -5962,6 +5968,11 @@
 /obj/machinery/autolathe/mechfab/loaded,
 /turf/simulated/floor/tiled/dark/gray_perforated,
 /area/centcom/evac)
+"th" = (
+/obj/structure/flora/ausbushes/ywflowers,
+/obj/structure/flora/ausbushes/sunnybush,
+/turf/simulated/floor/holofloor/grass,
+/area/holodeck/source_picnicarea)
 "ti" = (
 /obj/machinery/light{
 	dir = 1
@@ -6225,6 +6236,11 @@
 /obj/effect/floor_decal/industrial/outline,
 /turf/simulated/floor/tiled/white/cargo,
 /area/centcom/raider_base)
+"vh" = (
+/obj/structure/flora/ausbushes/ywflowers,
+/obj/structure/flora/big/bush3,
+/turf/simulated/floor/holofloor/grass,
+/area/holodeck/source_picnicarea)
 "vi" = (
 /obj/structure/sign/security/teleporter/right{
 	pixel_y = 32
@@ -6349,6 +6365,19 @@
 /obj/machinery/light/floor,
 /turf/simulated/floor/tiled/white/gray_platform,
 /area/centcom/merc_base)
+"wb" = (
+/obj/machinery/door/window/holowindoor{
+	dir = 1;
+	name = "Green Corner"
+	},
+/turf/simulated/floor/holofloor/tiled/dark,
+/area/holodeck/source_basketball)
+"wc" = (
+/obj/structure/window/reinforced/holowindow/disappearing{
+	dir = 4
+	},
+/turf/simulated/floor/holofloor/tiled,
+/area/holodeck/source_thunderdomecourt)
 "wd" = (
 /obj/structure/railing,
 /obj/structure/railing{
@@ -6373,6 +6402,14 @@
 /obj/structure/table/rack,
 /turf/simulated/floor/wood/wild3,
 /area/centcom/evac)
+"wD" = (
+/obj/structure/table/reinforced,
+/obj/machinery/light/small{
+	dir = 4
+	},
+/obj/item/rcd/excelsior,
+/turf/simulated/floor/industrial/fixed,
+/area/centcom/evac)
 "wJ" = (
 /obj/effect/floor_decal/industrial/caution/red,
 /turf/simulated/floor/tiled/dark/gray_perforated,
@@ -6388,6 +6425,10 @@
 /obj/item/stamp/cc/chunch,
 /turf/simulated/floor/carpet/bcarpet,
 /area/centcom/evac)
+"wT" = (
+/obj/landmark/mob/holocarpspawn,
+/turf/simulated/floor/holofloor/space,
+/area/holodeck/source_space)
 "wX" = (
 /obj/structure/disposalpipe/segment,
 /turf/simulated/wall/r_wall,
@@ -6412,6 +6453,11 @@
 /obj/machinery/door/airlock/hatch,
 /turf/simulated/floor/tiled/steel/brown_platform,
 /area/centcom/raider_base)
+"xp" = (
+/obj/structure/flora/ausbushes/brflowers,
+/obj/structure/flora/ausbushes/ppflowers,
+/turf/simulated/floor/holofloor/grass,
+/area/holodeck/source_picnicarea)
 "xx" = (
 /obj/structure/reagent_dispensers/fueltank/huge/derelict,
 /turf/simulated/floor/tiled/dark/golden,
@@ -6559,6 +6605,17 @@
 /obj/structure/sign/warning/armory/small,
 /turf/simulated/wall/r_wall,
 /area/centcom/evac)
+"yW" = (
+/obj/structure/table/rack,
+/obj/item/stack/material/steel/full,
+/obj/item/stack/material/plastic/full,
+/obj/item/stack/material/plasteel/full,
+/obj/item/stack/material/glass/full,
+/obj/item/stack/material/gold/full,
+/obj/item/stack/material/silver/full,
+/obj/item/stack/material/cardboard/full,
+/turf/simulated/floor/industrial/fixed,
+/area/centcom/evac)
 "zc" = (
 /obj/structure/table/reinforced,
 /obj/item/tray{
@@ -6593,6 +6650,19 @@
 "zI" = (
 /obj/structure/reagent_dispensers/cahorsbarrel,
 /turf/simulated/floor/tiled/cafe,
+/area/centcom/evac)
+"zK" = (
+/obj/structure/table/rack,
+/obj/item/storage/belt/webbing,
+/obj/item/storage/belt/webbing,
+/obj/item/storage/belt/webbing,
+/obj/item/storage/pouch/ammo,
+/obj/item/storage/pouch/ammo,
+/obj/item/storage/pouch/ammo,
+/obj/item/storage/pouch/baton_holster,
+/obj/item/storage/pouch/baton_holster,
+/obj/item/storage/pouch/baton_holster,
+/turf/simulated/floor/industrial/fixed,
 /area/centcom/evac)
 "zN" = (
 /obj/machinery/door/airlock/centcom,
@@ -6667,6 +6737,10 @@
 /obj/random/booze,
 /turf/simulated/floor/tiled/steel/brown_perforated,
 /area/centcom/raider_base)
+"AG" = (
+/obj/structure/flora/rock,
+/turf/simulated/floor/holofloor/desert,
+/area/holodeck/source_desert)
 "AJ" = (
 /obj/structure/sink{
 	dir = 4;
@@ -6702,6 +6776,10 @@
 /obj/effect/floor_decal/industrial/outline/yellow,
 /turf/simulated/floor/tiled/dark/gray_platform,
 /area/centcom/evac)
+"Ba" = (
+/obj/machinery/complant_maker,
+/turf/simulated/floor/industrial/fixed,
+/area/centcom/evac)
 "Bh" = (
 /obj/machinery/vending/cola{
 	name = "hacked Robust Softdrinks";
@@ -6713,6 +6791,13 @@
 /obj/machinery/door/airlock/hatch,
 /turf/simulated/floor/tiled/techmaint_panels,
 /area/centcom/raider_base)
+"Bj" = (
+/obj/structure/holostool,
+/obj/structure/window/reinforced/holowindow{
+	dir = 1
+	},
+/turf/simulated/floor/holofloor/tiled,
+/area/holodeck/source_emptycourt)
 "Bl" = (
 /obj/item/pc_part/drive/disk/design/omg/basic_organ_mods,
 /obj/structure/table/glass,
@@ -6778,6 +6863,10 @@
 "Bx" = (
 /obj/structure/closet/secure_closet/personal/engineering_personal,
 /turf/simulated/floor/tiled/dark/gray_platform,
+/area/centcom/evac)
+"BC" = (
+/obj/machinery/complant_teleporter,
+/turf/simulated/floor/industrial/fixed,
 /area/centcom/evac)
 "BD" = (
 /obj/structure/bed/chair/sofa/black/right{
@@ -7059,6 +7148,15 @@
 /obj/machinery/door/airlock/centcom,
 /turf/simulated/floor/tiled/dark/gray_platform,
 /area/centcom/evac)
+"Du" = (
+/obj/structure/flora/ausbushes/ywflowers,
+/obj/structure/flora/ausbushes/ppflowers,
+/obj/structure/flora/ausbushes/sparsegrass,
+/turf/simulated/floor/holofloor/grass,
+/area/holodeck/source_picnicarea)
+"DC" = (
+/turf/simulated/floor/industrial/fixed,
+/area/centcom/evac)
 "DG" = (
 /obj/item/book/ritual/cruciform,
 /obj/item/book/ritual/cruciform,
@@ -7075,6 +7173,14 @@
 	},
 /turf/simulated/floor/tiled/dark/gray_platform,
 /area/centcom/evac)
+"DL" = (
+/obj/structure/window/reinforced/holowindow,
+/obj/machinery/door/window/holowindoor{
+	dir = 1;
+	name = "Court Reporter's Box"
+	},
+/turf/simulated/floor/holofloor/wood,
+/area/holodeck/source_courtroom)
 "DM" = (
 /obj/machinery/chem_master,
 /obj/effect/floor_decal/industrial/outline,
@@ -7101,6 +7207,12 @@
 	},
 /turf/simulated/floor/tiled/white/monofloor,
 /area/centcom/evac)
+"Ep" = (
+/obj/structure/window/reinforced/holowindow/disappearing{
+	dir = 8
+	},
+/turf/simulated/floor/holofloor/tiled,
+/area/holodeck/source_thunderdomecourt)
 "Es" = (
 /obj/machinery/vending/style,
 /turf/simulated/floor/tiled/techmaint_perforated,
@@ -7283,6 +7395,10 @@
 /obj/structure/flora/small/grassb4,
 /turf/simulated/floor/fixed/fgrass,
 /area/centcom/evac)
+"Gh" = (
+/obj/structure/flora/bush,
+/turf/simulated/floor/holofloor/snow,
+/area/holodeck/source_snowfield)
 "Gj" = (
 /obj/machinery/mech_recharger,
 /obj/mecha/working/ripley/firefighter,
@@ -7292,10 +7408,27 @@
 /obj/structure/closet/secure_closet/freezer/kitchen,
 /turf/simulated/floor/tiled/cafe,
 /area/centcom/raider_base)
+"Gv" = (
+/obj/structure/table/reinforced,
+/obj/item/implanter/excelsior,
+/obj/item/implanter/excelsior,
+/obj/item/implanter/excelsior,
+/obj/item/implanter/excelsior,
+/obj/item/implanter/excelsior,
+/turf/simulated/floor/industrial/fixed,
+/area/centcom/evac)
 "Gy" = (
 /obj/machinery/light,
 /turf/simulated/floor/tiled/dark,
 /area/centcom/raider_base)
+"GB" = (
+/obj/structure/mirror/antag{
+	pixel_x = -28
+	},
+/turf/unsimulated/floor{
+	icon_state = "lino"
+	},
+/area/wizard_station)
 "GE" = (
 /obj/machinery/light,
 /turf/simulated/floor/tiled/cafe,
@@ -7304,6 +7437,15 @@
 /obj/machinery/light,
 /turf/simulated/floor/tiled/dark/panels,
 /area/centcom/raider_base)
+"GQ" = (
+/obj/structure/table/reinforced,
+/obj/item/pc_part/drive/disk/design/excelsior_weapons,
+/obj/item/pc_part/drive/disk/design/excelsior,
+/obj/machinery/light/small{
+	dir = 1
+	},
+/turf/simulated/floor/industrial/fixed,
+/area/centcom/evac)
 "GR" = (
 /obj/structure/table/reinforced,
 /obj/item/cell/medium/super{
@@ -7416,6 +7558,12 @@
 	},
 /turf/simulated/floor/tiled/cafe,
 /area/centcom/evac)
+"Hc" = (
+/obj/structure/window/reinforced/holowindow{
+	dir = 1
+	},
+/turf/simulated/floor/holofloor/tiled,
+/area/holodeck/source_courtroom)
 "He" = (
 /obj/structure/flora/rock,
 /turf/simulated/floor/fixed/fgrass,
@@ -7486,6 +7634,10 @@
 /obj/machinery/mech_recharger,
 /obj/mecha/medical/odysseus/loaded,
 /turf/simulated/floor/tiled/dark/gray_platform,
+/area/centcom/evac)
+"HK" = (
+/obj/machinery/excelsior_autodoc,
+/turf/simulated/floor/industrial/fixed,
 /area/centcom/evac)
 "HL" = (
 /obj/effect/shuttle_landmark/transit/vasiliy_transit,
@@ -7881,6 +8033,13 @@
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/dark/techfloor_grid,
 /area/centcom/evac)
+"KV" = (
+/obj/structure/window/reinforced/holowindow{
+	dir = 1
+	},
+/obj/structure/holostool,
+/turf/simulated/floor/holofloor/tiled,
+/area/holodeck/source_emptycourt)
 "La" = (
 /obj/structure/table/marble,
 /obj/item/tool/saw,
@@ -7931,6 +8090,11 @@
 	pixel_y = 3
 	},
 /turf/simulated/floor/tiled/dark/gray_platform,
+/area/centcom/evac)
+"Lx" = (
+/obj/structure/table/reinforced,
+/obj/item/clothing/head/exceslior/excelsior_officer,
+/turf/simulated/floor/industrial/fixed,
 /area/centcom/evac)
 "LD" = (
 /obj/structure/closet/secure_closet/freezer/fridge,
@@ -8013,6 +8177,11 @@
 	},
 /turf/simulated/floor/carpet/turcarpet,
 /area/centcom/agentoffice)
+"MA" = (
+/obj/structure/flora/ausbushes/ywflowers,
+/obj/structure/flora/rock,
+/turf/simulated/floor/holofloor/grass,
+/area/holodeck/source_picnicarea)
 "MC" = (
 /obj/effect/step_trigger/thrower{
 	affect_ghosts = 1;
@@ -8060,6 +8229,13 @@
 /obj/machinery/chemical_dispenser/soda,
 /turf/simulated/floor/tiled/cafe,
 /area/centcom/raider_base)
+"MT" = (
+/obj/structure/holostool,
+/obj/structure/window/reinforced/holowindow{
+	dir = 1
+	},
+/turf/simulated/floor/holofloor/tiled,
+/area/holodeck/source_basketball)
 "MW" = (
 /obj/machinery/chem_heater,
 /obj/structure/table/glass,
@@ -8068,6 +8244,13 @@
 	},
 /turf/simulated/floor/wood/wild3,
 /area/centcom/merc_base)
+"MX" = (
+/obj/structure/holostool,
+/obj/structure/window/reinforced/holowindow{
+	dir = 1
+	},
+/turf/simulated/floor/holofloor/tiled,
+/area/holodeck/source_thunderdomecourt)
 "Ne" = (
 /obj/structure/table/woodentable,
 /obj/item/pack_card_carp,
@@ -8081,6 +8264,13 @@
 /obj/structure/sink/basin/blood,
 /turf/simulated/floor/wood/wild1,
 /area/centcom/evac)
+"Ng" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "plant-10";
+	tag = "icon-plant-10"
+	},
+/turf/simulated/floor/holofloor/tiled,
+/area/holodeck/source_courtroom)
 "Nn" = (
 /obj/structure/table/rack,
 /obj/item/pc_part/drive/disk/design/nt/cells/plus,
@@ -8122,6 +8312,13 @@
 /obj/item/coreimplant_upgrade/cruciform/obey,
 /turf/simulated/floor/tiled/dark/golden,
 /area/centcom/evac)
+"NI" = (
+/obj/machinery/door/window/holowindoor{
+	dir = 1;
+	name = "Green Corner"
+	},
+/turf/simulated/floor/holofloor/tiled/dark,
+/area/holodeck/source_thunderdomecourt)
 "NK" = (
 /obj/structure/filingcabinet/medical,
 /obj/machinery/light{
@@ -8233,6 +8430,11 @@
 	},
 /turf/space/transit/north/shuttlespace_ns1,
 /area/space)
+"Oy" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/obj/structure/flora/tree/jungle/variant1,
+/turf/simulated/floor/holofloor/grass,
+/area/holodeck/source_picnicarea)
 "OA" = (
 /obj/structure/table/rack,
 /obj/item/hatton,
@@ -8347,6 +8549,11 @@
 /obj/machinery/floodlight,
 /turf/simulated/floor/tiled/steel/gray_perforated,
 /area/centcom/evac)
+"Pj" = (
+/obj/structure/flora/ausbushes/ywflowers,
+/obj/structure/flora/ausbushes/fernybush,
+/turf/simulated/floor/holofloor/grass,
+/area/holodeck/source_picnicarea)
 "Pk" = (
 /obj/structure/table/rack/shelf,
 /obj/item/clothing/accessory/halfcape/corpsman{
@@ -8379,6 +8586,13 @@
 /obj/item/device/scanner/health,
 /turf/simulated/floor/tiled/white/monofloor,
 /area/centcom/evac)
+"Ps" = (
+/obj/structure/window/reinforced/holowindow{
+	dir = 1
+	},
+/obj/structure/holostool,
+/turf/simulated/floor/holofloor/tiled,
+/area/holodeck/source_basketball)
 "Pt" = (
 /turf/simulated/mineral,
 /area/centcom/merc_base)
@@ -8420,6 +8634,11 @@
 "Py" = (
 /turf/simulated/floor/tiled/dark/cyancorner,
 /area/centcom/evac)
+"PB" = (
+/obj/structure/flora/ausbushes/sparsegrass,
+/obj/structure/flora/tree/jungle_small/variant4,
+/turf/simulated/floor/holofloor/grass,
+/area/holodeck/source_picnicarea)
 "PH" = (
 /obj/effect/step_trigger/thrower{
 	affect_ghosts = 1;
@@ -8553,6 +8772,11 @@
 /obj/machinery/teleport/hub,
 /turf/simulated/floor/plating/under,
 /area/centcom/merc_base)
+"QH" = (
+/obj/structure/flora/ausbushes/sparsegrass,
+/obj/structure/flora/tree/jungle_small,
+/turf/simulated/floor/holofloor/grass,
+/area/holodeck/source_picnicarea)
 "QI" = (
 /obj/item/storage/box/explosive{
 	pixel_x = -6;
@@ -8635,6 +8859,12 @@
 /obj/item/storage/fancy/candle_box,
 /turf/simulated/floor/wood/wild1,
 /area/centcom/evac)
+"QV" = (
+/obj/structure/sign/faction/excelsior_old{
+	pixel_x = -32
+	},
+/turf/simulated/floor/tiled/dark/golden,
+/area/centcom/evac)
 "QX" = (
 /obj/structure/reagent_dispensers/fueltank/huge,
 /turf/simulated/floor/tiled/dark/golden,
@@ -8645,6 +8875,14 @@
 	},
 /turf/simulated/floor/tiled/dark/golden,
 /area/centcom/evac)
+"Rl" = (
+/obj/structure/table/holo_woodentable,
+/obj/item/clothing/head/costume/halloween/mad{
+	name = "Judge's wig";
+	desc = "A powdered wig for those seeking to court justice."
+	},
+/turf/simulated/floor/holofloor/wood,
+/area/holodeck/source_courtroom)
 "Rp" = (
 /obj/machinery/light,
 /turf/simulated/floor/tiled/cafe,
@@ -8770,6 +9008,9 @@
 	},
 /turf/simulated/floor/tiled/dark/gray_platform,
 /area/centcom/evac)
+"SI" = (
+/turf/simulated/wall/r_wall/iskhod_red,
+/area/centcom/evac)
 "SJ" = (
 /obj/machinery/light{
 	dir = 4
@@ -8824,6 +9065,13 @@
 /obj/structure/table/glass,
 /turf/simulated/floor/wood/wild3,
 /area/centcom/merc_base)
+"Tm" = (
+/obj/machinery/door/window/holowindoor{
+	dir = 1;
+	name = "Green Corner"
+	},
+/turf/simulated/floor/holofloor/tiled/dark,
+/area/holodeck/source_emptycourt)
 "Tn" = (
 /obj/structure/sign/security/preproom,
 /turf/simulated/wall/r_wall,
@@ -8915,6 +9163,9 @@
 /obj/item/modular_computer/telescreen{
 	pixel_y = 32
 	},
+/obj/structure/mirror/antag{
+	pixel_x = -28
+	},
 /turf/simulated/floor/carpet/blucarpet,
 /area/centcom/raider_base)
 "TZ" = (
@@ -8958,6 +9209,11 @@
 /obj/machinery/optable,
 /turf/simulated/floor/tiled/white/monofloor,
 /area/centcom/evac)
+"Ue" = (
+/obj/structure/flora/ausbushes/ywflowers,
+/obj/structure/flora/rock/variant1,
+/turf/simulated/floor/holofloor/grass,
+/area/holodeck/source_picnicarea)
 "Uf" = (
 /obj/machinery/light/small{
 	dir = 1
@@ -9000,15 +9256,42 @@
 /obj/structure/railing,
 /turf/simulated/floor/beach/sand,
 /area/centcom/evac)
+"UI" = (
+/obj/structure/flora/rock/variant1,
+/turf/simulated/floor/holofloor/desert,
+/area/holodeck/source_desert)
+"UL" = (
+/obj/structure/table/holo_woodentable,
+/obj/item/clothing/suit/costume/job/judge,
+/turf/simulated/floor/holofloor/wood,
+/area/holodeck/source_courtroom)
+"UN" = (
+/obj/structure/window/reinforced/holowindow{
+	dir = 1
+	},
+/obj/structure/holostool,
+/turf/simulated/floor/holofloor/tiled,
+/area/holodeck/source_thunderdomecourt)
 "UP" = (
 /obj/machinery/door/firedoor,
 /turf/simulated/floor/tiled/dark/techfloor_grid,
+/area/centcom/evac)
+"UU" = (
+/obj/item/storage/deferred/crate/exc_gear,
+/obj/item/storage/deferred/crate/exc_gear,
+/obj/item/storage/deferred/crate/exc_gear,
+/turf/simulated/floor/industrial/fixed,
 /area/centcom/evac)
 "Vf" = (
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/vault/bolted,
 /turf/simulated/floor/tiled/dark/techfloor_grid,
 /area/centcom/evac)
+"Vj" = (
+/obj/structure/flora/ausbushes/brflowers,
+/obj/structure/flora/ausbushes/grassybush,
+/turf/simulated/floor/holofloor/grass,
+/area/holodeck/source_picnicarea)
 "Vp" = (
 /obj/structure/table/woodentable,
 /obj/item/paper_bin,
@@ -9016,6 +9299,12 @@
 /obj/item/stamp/pr,
 /turf/simulated/floor/wood/wild3,
 /area/centcom/evac)
+"Vt" = (
+/obj/structure/mirror/antag{
+	pixel_x = -28
+	},
+/turf/simulated/floor/carpet/turcarpet,
+/area/centcom/raider_base)
 "VC" = (
 /obj/structure/table/marble,
 /obj/item/reagent_containers/condiment/saltshaker,
@@ -9078,6 +9367,12 @@
 /obj/machinery/door/airlock/centcom,
 /turf/simulated/floor/tiled/dark/techfloor_grid,
 /area/centcom/evac)
+"VR" = (
+/obj/structure/flora/ausbushes/brflowers,
+/obj/structure/flora/ausbushes/ywflowers,
+/obj/structure/flora/ausbushes/fernybush,
+/turf/simulated/floor/holofloor/grass,
+/area/holodeck/source_picnicarea)
 "VT" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Security Prep room"
@@ -9089,6 +9384,14 @@
 /obj/effect/floor_decal/industrial/warning/fulltile,
 /turf/simulated/floor/tiled/dark/techfloor_grid,
 /area/centcom/evac)
+"Wa" = (
+/obj/structure/window/reinforced/holowindow,
+/obj/structure/bed/chair/holochair,
+/obj/structure/window/reinforced/holowindow{
+	dir = 1
+	},
+/turf/simulated/floor/holofloor/wood,
+/area/holodeck/source_courtroom)
 "Wg" = (
 /obj/structure/table/reinforced,
 /obj/item/storage/pouch/ammo,
@@ -9129,6 +9432,10 @@
 /obj/item/storage/pouch/medium_generic,
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/dark/techfloor_grid,
+/area/centcom/evac)
+"Ww" = (
+/obj/machinery/autolathe/excelsior,
+/turf/simulated/floor/industrial/fixed,
 /area/centcom/evac)
 "Wy" = (
 /obj/machinery/vending/snack,
@@ -9197,6 +9504,10 @@
 /obj/structure/table/woodentable,
 /turf/simulated/floor/tiled/steel/brown_platform,
 /area/centcom/evac)
+"Xn" = (
+/obj/structure/flora/rock/variant2,
+/turf/simulated/floor/holofloor/desert,
+/area/holodeck/source_desert)
 "Xq" = (
 /obj/effect/shuttle_landmark/transit/rocinante_transit,
 /turf/space/transit/north/shuttlespace_ns2,
@@ -9332,6 +9643,10 @@
 "YD" = (
 /turf/simulated/floor/tiled/steel/gray_platform,
 /area/centcom/evac)
+"YG" = (
+/obj/machinery/door/airlock/centcom,
+/turf/simulated/wall/r_wall,
+/area/centcom/evac)
 "YH" = (
 /obj/structure/closet/crate,
 /obj/random/knife,
@@ -9452,6 +9767,11 @@
 	},
 /turf/simulated/floor/carpet,
 /area/centcom/evac)
+"ZR" = (
+/obj/structure/flora/ausbushes/ywflowers,
+/obj/structure/flora/ausbushes/sparsegrass,
+/turf/simulated/floor/holofloor/grass,
+/area/holodeck/source_picnicarea)
 "ZT" = (
 /obj/structure/table/steel,
 /obj/machinery/chemical_dispenser/beer,
@@ -14216,15 +14536,15 @@ qH
 qH
 qH
 qH
-qH
-qH
-qH
-qH
-qH
-qH
-qH
-qH
-qH
+KR
+KR
+KR
+KR
+KR
+KR
+KR
+KR
+KR
 qH
 qH
 qH
@@ -14418,15 +14738,15 @@ qH
 qH
 qH
 qH
-qH
-qH
-qH
-qH
-qH
-qH
-qH
-qH
-qH
+KR
+SI
+SI
+SI
+SI
+SI
+SI
+SI
+KR
 qH
 qH
 qH
@@ -14620,14 +14940,14 @@ qH
 qH
 qH
 qH
-qH
-qH
-qH
-qH
-qH
-qH
 KR
-KR
+SI
+Ww
+DC
+DC
+DC
+pw
+SI
 KR
 KR
 KR
@@ -14822,14 +15142,14 @@ qH
 qH
 qH
 qH
-qH
-qH
-qH
-qH
-qH
-qH
 KR
-ho
+SI
+GQ
+DC
+oF
+DC
+yW
+SI
 ho
 ho
 ho
@@ -15024,14 +15344,14 @@ qH
 qH
 qH
 qH
-qH
-qH
-qH
-qH
-qH
-qH
 KR
-ho
+SI
+BC
+DC
+zK
+DC
+sc
+SI
 xx
 Bp
 zn
@@ -15226,14 +15546,14 @@ KR
 KR
 KR
 KR
-qH
-qH
-qH
-qH
-qH
-qH
 KR
-ho
+SI
+Ba
+DC
+DC
+DC
+Gv
+SI
 rT
 cN
 BK
@@ -15429,13 +15749,13 @@ ho
 ho
 KR
 KR
-KR
-KR
-KR
-KR
-KR
-KR
-ho
+SI
+HK
+DC
+UU
+wD
+Lx
+SI
 QX
 cN
 EB
@@ -15631,13 +15951,13 @@ Xd
 Sb
 ho
 ho
-ho
-ho
-ho
-ho
-ho
-ho
-ho
+SI
+SI
+YG
+SI
+SI
+SI
+SI
 ho
 Fk
 ho
@@ -15837,7 +16157,7 @@ cN
 cN
 cN
 cN
-cN
+QV
 cN
 cN
 cN
@@ -17900,7 +18220,7 @@ bW
 rR
 rR
 XO
-ug
+Vt
 ne
 bW
 rR
@@ -24965,7 +25285,7 @@ mm
 mu
 mB
 mB
-mM
+GB
 mM
 mY
 mm
@@ -33940,7 +34260,7 @@ aw
 ae
 ae
 ae
-ae
+UI
 ae
 ae
 ae
@@ -33950,7 +34270,7 @@ cE
 cE
 de
 cE
-cE
+wT
 cE
 cE
 de
@@ -34343,7 +34663,7 @@ ae
 ae
 ae
 ae
-ae
+AG
 ae
 ae
 ae
@@ -34354,7 +34674,7 @@ de
 cE
 cE
 cE
-cE
+wT
 de
 cE
 cE
@@ -34743,7 +35063,7 @@ qH
 qH
 ac
 ae
-ae
+UI
 ae
 af
 ae
@@ -34755,7 +35075,7 @@ ae
 cy
 cE
 cE
-cE
+wT
 cE
 cE
 cE
@@ -34961,7 +35281,7 @@ cE
 de
 cE
 cE
-cE
+wT
 cE
 de
 cE
@@ -35355,7 +35675,7 @@ ae
 ae
 ae
 ae
-ae
+Xn
 ae
 ae
 cy
@@ -35753,13 +36073,13 @@ qH
 qH
 ac
 ah
+Pj
+bX
 bY
 bX
 bY
-aT
-aT
-bY
-bX
+th
+xp
 bY
 ah
 cy
@@ -35954,14 +36274,14 @@ qH
 qH
 qH
 ac
-ai
+QH
 bX
 bY
 bX
-aT
-aT
+vh
 bX
-bY
+bX
+Ue
 bX
 ai
 cy
@@ -35970,7 +36290,7 @@ df
 cF
 cF
 cF
-cF
+Gh
 cF
 cF
 dO
@@ -36158,13 +36478,13 @@ qH
 ac
 ah
 bY
-bX
-bY
-aT
-aT
+Vj
 bY
 bX
+aT
+ZR
 bY
+bX
 ah
 cy
 cF
@@ -36362,14 +36682,14 @@ ai
 bX
 bY
 aR
-aT
-aT
+qP
+qP
 aR
-bY
-bX
-ai
+aR
+aR
+aR
 cy
-cF
+Gh
 cF
 cF
 cF
@@ -36563,13 +36883,13 @@ ac
 ah
 bY
 bX
-aS
+qP
 bl
 bl
-aS
-bX
-bY
-ah
+aR
+aR
+aR
+aR
 cy
 cF
 cF
@@ -36762,14 +37082,14 @@ qH
 qH
 qH
 ac
-ah
-bX
+Oy
+xp
 bY
-aS
+qP
 bl
 bl
-aS
-bY
+aR
+VR
 bX
 ah
 cy
@@ -36964,13 +37284,13 @@ qH
 qH
 qH
 ac
-ai
+PB
 bY
 bX
-aT
-aT
-aT
-aT
+aR
+qP
+qP
+aR
 bX
 bY
 ai
@@ -36979,7 +37299,7 @@ cF
 df
 cF
 cF
-cF
+Gh
 cF
 dG
 cF
@@ -37168,13 +37488,13 @@ qH
 ac
 ah
 bX
+ZR
+bX
+MA
 bY
 bX
 bY
-bY
-bX
-bY
-bX
+Vj
 ah
 cy
 cF
@@ -37374,7 +37694,7 @@ bX
 bY
 bX
 bX
-bY
+Du
 bX
 bX
 ai
@@ -39792,26 +40112,26 @@ qH
 qH
 qH
 ac
-al
-al
-al
-al
-al
-al
-al
-al
-al
-al
+aB
+aB
+aB
+DL
+bH
+cp
+cb
+cp
+Hc
+Ng
 cz
-cH
-cH
-cH
-cH
-cH
-cH
-cH
-cH
-cH
+eF
+eF
+eF
+qX
+eF
+eF
+eF
+MT
+cI
 cH
 eZ
 qH
@@ -39994,27 +40314,27 @@ qH
 qH
 qH
 ac
-am
-aA
+an
+aB
+aB
+Wa
+bH
+cp
+cb
+cb
 aK
-aK
-aK
-aK
-aK
-bZ
-aK
-am
+al
 cz
-cI
+eF
+eF
+eF
+eF
+eF
+eF
+eF
+MT
 cI
 cH
-cI
-cI
-cI
-cI
-cH
-cI
-cI
 eZ
 qH
 qH
@@ -40198,25 +40518,25 @@ qH
 ac
 an
 aB
-aB
+an
 aW
-cb
 bH
 cp
 cb
 cp
-cp
+Hc
+al
 cz
-cJ
-cJ
-dA
-cJ
-cJ
-cJ
-cJ
+eF
+eF
+eF
+eF
+eF
+eF
+eF
 es
-cJ
-cJ
+cH
+cH
 eZ
 qH
 qH
@@ -40398,16 +40718,16 @@ qH
 qH
 qH
 ac
-an
+UL
 aB
-an
-aX
-cb
+aL
+aY
 bH
 cp
 cb
 cp
-cp
+Hc
+al
 cz
 eF
 eF
@@ -40416,9 +40736,9 @@ eF
 eF
 eF
 eF
-eF
-eF
-eF
+MT
+cI
+cH
 eZ
 qH
 qH
@@ -40600,27 +40920,27 @@ qH
 qH
 qH
 ac
-an
+Rl
 aB
-aL
-aY
-cb
-cb
-cb
+an
+aZ
+bH
+cp
 cb
 cp
-cp
+Hc
+al
 cz
 eF
 eF
 eF
+dV
 eF
 eF
 eF
-eF
-eF
-eF
-eF
+MT
+cI
+cH
 eZ
 qH
 qH
@@ -40804,14 +41124,14 @@ qH
 ac
 an
 aB
-an
-aZ
-cb
+aB
+Wa
 bH
 cp
 cb
 cp
-cp
+Hc
+al
 cz
 eF
 eF
@@ -40820,9 +41140,9 @@ eF
 eF
 eF
 eF
-eF
-eF
-eF
+Ps
+cI
+cH
 eZ
 qH
 qH
@@ -41004,27 +41324,27 @@ qH
 qH
 qH
 ac
-an
+aB
 aB
 aB
 ba
-cb
 bH
 cp
 cb
 cp
-cp
+Hc
+al
 cz
-cM
-eF
-eF
-eF
-dV
 eF
 eF
 eF
 eF
-eE
+eF
+eF
+eF
+wb
+cH
+cH
 eZ
 qH
 qH
@@ -41214,8 +41534,8 @@ bb
 bb
 bb
 bb
-bb
-bb
+Hc
+al
 cz
 eF
 eF
@@ -41224,9 +41544,9 @@ eF
 eF
 eF
 eF
-eF
-eF
-eF
+MT
+cI
+cH
 eZ
 qH
 qH
@@ -41416,19 +41736,19 @@ cj
 cj
 cj
 cj
-cj
-an
+aK
+Ng
 cz
 eF
 eF
 eF
+qB
 eF
 eF
 eF
-eF
-eF
-eF
-eF
+MT
+cI
+cH
 eZ
 qH
 qH
@@ -41823,16 +42143,16 @@ ao
 ao
 ao
 cz
-cO
-cO
-cO
-cO
-cO
-cO
-cO
-eu
 eC
 eC
+eC
+cO
+cO
+cO
+cO
+cO
+cO
+cO
 eZ
 qH
 qH
@@ -42025,16 +42345,16 @@ ao
 aC
 ao
 cz
-cO
-cO
-cO
-cO
-cO
-cO
-cO
-eu
 eC
 eC
+eC
+cO
+cO
+dW
+cO
+cO
+dm
+cO
 eZ
 qH
 qH
@@ -42221,22 +42541,22 @@ ao
 ao
 ao
 ao
-ao
+aC
 ao
 ao
 ao
 ao
 cz
-cO
-dm
-cO
+eC
+eC
+eC
 cO
 cO
 cO
 cO
 eu
-eC
-eC
+cO
+cO
 eZ
 qH
 qH
@@ -42429,16 +42749,16 @@ ao
 ao
 ao
 cz
-cO
-cO
-cO
-cO
-cO
-cO
-cO
-eu
 eC
 eC
+eC
+cO
+cO
+cO
+cO
+cO
+cO
+cO
 eZ
 qH
 qH
@@ -42622,7 +42942,7 @@ qH
 ac
 ao
 ao
-ao
+aC
 ao
 ao
 ao
@@ -42631,16 +42951,16 @@ ao
 ao
 ao
 cz
-cO
-cO
-cO
-dI
-cO
-cO
-cO
-eu
 eC
 eC
+eC
+cO
+cO
+cO
+cO
+cO
+cO
+cO
 eZ
 qH
 qH
@@ -42829,20 +43149,20 @@ ao
 ao
 ao
 ao
-ao
+aC
 ao
 ao
 cz
-cO
-cO
-cO
-cO
-cO
-cO
-cO
-eu
 eC
 eC
+eC
+dI
+cO
+cO
+cO
+cO
+cO
+cO
 eZ
 qH
 qH
@@ -43028,13 +43348,16 @@ ao
 ao
 ao
 aC
-ao
+aC
 ao
 aC
 ao
 ao
 ao
 cz
+eC
+eC
+eC
 cO
 cO
 dB
@@ -43042,9 +43365,6 @@ cO
 cO
 cO
 cO
-eu
-eC
-eC
 eZ
 qH
 qH
@@ -43237,16 +43557,16 @@ ao
 ao
 ao
 cz
+eC
+eC
+eC
+cO
+cO
 cO
 cO
 dC
 cO
-dW
 cO
-cO
-eu
-eC
-eC
 eZ
 qH
 qH
@@ -43439,16 +43759,16 @@ ao
 aC
 ao
 cz
-cO
-cO
-cO
-cO
-cO
-cO
-cO
-eu
 eC
 eC
+eC
+cO
+cO
+cO
+cO
+cO
+cO
+cO
 eZ
 qH
 qH
@@ -43843,15 +44163,15 @@ ap
 ap
 ap
 cz
-cP
-cP
-cP
-cP
-cP
-cP
-cP
-cP
-cP
+eG
+cT
+cT
+cT
+cT
+cT
+cS
+MX
+cQ
 cP
 eZ
 qH
@@ -44045,16 +44365,16 @@ ap
 ap
 ap
 cz
-cQ
+en
+en
+en
+en
+en
+en
+en
+MX
 cQ
 cP
-cQ
-cQ
-cQ
-cQ
-cP
-cQ
-cQ
 eZ
 qH
 qH
@@ -44247,16 +44567,16 @@ ap
 ap
 ap
 cz
-cR
-cR
-dD
-cR
-cR
-cR
-cR
+en
+en
+en
+en
+en
+en
+en
 ev
-cR
-cR
+cP
+cP
 eZ
 qH
 qH
@@ -44449,16 +44769,16 @@ ap
 ap
 ap
 cz
-cS
-en
-en
-en
-dY
-ej
-en
-en
-en
-eG
+wc
+wc
+wc
+wc
+wc
+wc
+wc
+MX
+cQ
+cP
 eZ
 qH
 qH
@@ -44651,16 +44971,16 @@ ap
 ap
 ap
 cz
-cT
-en
-en
-en
-dY
-ej
-en
-en
-en
-eH
+cP
+cP
+cP
+cP
+cP
+cP
+cP
+MX
+cQ
+cP
 eZ
 qH
 qH
@@ -44853,16 +45173,16 @@ ap
 ap
 ap
 cz
-cT
-en
-en
-en
-dY
-ej
-en
-en
-en
-eH
+Ep
+Ep
+Ep
+Ep
+Ep
+Ep
+Ep
+UN
+cQ
+cP
 eZ
 qH
 qH
@@ -45055,16 +45375,16 @@ ap
 ap
 ap
 cz
-cT
 en
 en
 en
-dY
-ej
 en
 en
 en
-eH
+en
+NI
+cP
+cP
 eZ
 qH
 qH
@@ -45257,16 +45577,16 @@ ap
 ap
 ap
 cz
-cT
 en
 en
 en
-dY
-ej
 en
 en
 en
-eH
+en
+MX
+cQ
+cP
 eZ
 qH
 qH
@@ -45459,16 +45779,16 @@ ap
 ap
 ap
 cz
-cT
-en
-en
-en
-dY
-ej
-en
-en
-en
+eG
 eH
+eH
+eH
+eH
+eH
+cS
+MX
+cQ
+cP
 eZ
 qH
 qH
@@ -45852,15 +46172,15 @@ qH
 qH
 qH
 ac
-aq
-aq
-aq
-aq
-aq
-aq
-aq
-aq
-aq
+cr
+cr
+cr
+cr
+cr
+cr
+cr
+Bj
+ar
 aq
 cz
 cU
@@ -46054,16 +46374,16 @@ qH
 qH
 qH
 ac
-ar
+cr
+cr
+cr
+cr
+cr
+cr
+cr
+Bj
 ar
 aq
-ar
-ar
-ar
-ar
-aq
-ar
-ar
 cz
 cU
 cV
@@ -46256,16 +46576,16 @@ qH
 qH
 qH
 ac
-as
-as
-aN
-as
-as
-as
-as
+cr
+cr
+cr
+cr
+cr
+cr
+cr
 cc
-as
-as
+aq
+aq
 cz
 cV
 cV
@@ -46465,9 +46785,9 @@ cr
 cr
 cr
 cr
-cr
-cr
-cr
+Bj
+ar
+aq
 cz
 cV
 cV
@@ -46667,9 +46987,9 @@ cr
 cr
 cr
 cr
-cr
-cr
-cr
+Bj
+ar
+aq
 cz
 cV
 dp
@@ -46869,9 +47189,9 @@ cr
 cr
 cr
 cr
-cr
-cr
-cr
+KV
+ar
+aq
 cz
 cV
 dp
@@ -47071,9 +47391,9 @@ cr
 cr
 cr
 cr
-cr
-cr
-cr
+Tm
+aq
+aq
 cz
 cV
 dp
@@ -47273,9 +47593,9 @@ cr
 cr
 cr
 cr
-cr
-cr
-cr
+Bj
+ar
+aq
 cz
 cV
 cV
@@ -47475,9 +47795,9 @@ cr
 cr
 cr
 cr
-cr
-cr
-cr
+Bj
+ar
+aq
 cz
 cV
 cV

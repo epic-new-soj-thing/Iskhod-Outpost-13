@@ -174,7 +174,7 @@ var/global/maint_all_access = 0
 		if(ACCESS_REGION_SUPPLY) //supply
 			return "Supply"
 		if(ACCESS_REGION_CHURCH) //Neotheo
-			return "Order of the Word"
+			return "Absolute"
 		if(ACCESS_REGION_PROSPECTOR) //Prospectors
 			return "Prospector"
 
