@@ -239,20 +239,32 @@
 	set hidden = TRUE
 
 	var/obj/item/storage/S
+	var/obj/item/AC = get_active_hand()
+	var/obj/item/INAC = get_inactive_hand()
 
-	for(var/i in list(get_inactive_hand(), back, get_active_hand()))
-		if(istype(i, /obj/item/storage))
-			S = i
-			break
+	if(back) //something on the back
+		S = find_storage_in_slot(back)
+		if(!S) //there is no storage, we try to:
+			if(!AC) //if the hand is empty - we take the item from the back slot
+				equip_to_from_back_storage(src.back)
+			else //if the hand is full - we try to find an offhand backpack/RIG
+				S = find_storage_in_slot(INAC)
+				if(S)
+					equip_to_from_bag(AC, S)
+				else
+					to_chat(src, SPAN_NOTICE("There's no place to put [AC] in."))
+		else //if there is a backpack/RIG, we just equip into it
+			equip_to_from_bag(AC, S)
 
-		else if(istype(i, /obj/item/rig))
-			var/obj/item/rig/R = i
-			if(R.storage)
-				S = R.storage.container
-				break
-
-	if(S && (!istype(S, /obj/item/storage/backpack) || S:worn_check()))
-		equip_to_from_bag(get_active_hand(), S)
+	else //nothing on the back
+		if(AC && can_equip(AC, slot_back, TRUE)) //if we can, we put an item from the hand onto the back
+			equip_to_from_back_storage(AC)
+		else //if not, we search for an off-hand backpack
+			S = find_storage_in_slot(INAC)
+			if(S)
+				equip_to_from_bag(AC, S) //and equip into there
+			else
+				to_chat(src, SPAN_NOTICE("You are not holding anything to equip or draw."))
 
 /mob/living/carbon/human/proc/equip_to_from_bag(var/obj/item/Item, obj/item/storage/store)
 	if(Item)
@@ -263,3 +275,94 @@
 		equip_to_slot_if_possible(store.contents[store.contents.len], return_hand)
 		return TRUE
 	return FALSE
+
+/*Verb to eq/unequip from the belt slot
+I AM stupid sorry this is pretty much an altered copypasta
+of the code I did for bags but it's also almost the same thing so forgive forget*/
+/mob/living/carbon/human/verb/belt_equip()
+	set name = "belt-equip"
+	set hidden = 1
+
+	var/obj/item/storage/S
+	var/obj/item/AC = get_active_hand()
+
+	if(belt) //something on the belt
+		if(istype(belt, /obj/item/storage/belt)) //is it a storage belt?
+			S = belt
+		if(!S) //there is no storage belt, we try to:
+			if(!AC) //if the hand is empty - we take the item from the belt slot
+				equip_to_from_belt_storage(src.belt)
+			else //if the hand is full - we try to find an offhand backpack/RIG
+				to_chat(src, SPAN_NOTICE("There's already something on the belt."))
+		else //if there is a backpack/RIG, we just equip into it
+			equip_to_from_bag(AC, S)
+
+	else //nothing on the belt
+		if(AC && can_equip(AC, slot_belt, TRUE)) //if we can, we put an item from the hand onto the belt
+			equip_to_from_belt_storage(AC)
+		else if(AC)//if not, we search for an off-hand backpack
+			to_chat(src, SPAN_NOTICE("[AC] won't fit on belt."))
+		else
+			to_chat(src, SPAN_NOTICE("You are not holding anything to equip or draw."))
+
+//Verb to use the suit eq/unequip proc
+//stolen from cev eris
+/mob/living/carbon/human/verb/suit_storage_equip()
+	set name = "suit-storage-equip"
+	set hidden = 1
+
+	var/obj/item/I = get_active_hand()
+	if(I)
+		if(src.s_store)
+			to_chat(src, SPAN_NOTICE("You have no room to equip or draw."))
+			return
+		else
+			equip_to_from_suit_storage(I)
+	else if ( src.s_store )
+		equip_to_from_suit_storage(src.s_store)
+	else
+		to_chat(src, SPAN_NOTICE("You are not holding anything to equip or draw."))
+	return
+
+//equips/unequips stuff into suit storage slot
+//stolen from cev eris
+/mob/living/carbon/human/proc/equip_to_from_suit_storage(obj/item/Item)
+	if(Item == src.s_store)
+		if(put_in_active_hand(Item))
+			return TRUE
+	else
+		if(equip_to_slot_if_possible(Item, slot_s_store))
+			return TRUE
+
+/*Really sorry about those two but I didn't quite figure the [] out yet so
+he he
+equips/unequips stuff into back slot
+remade from stolen cev eris code*/
+/mob/living/carbon/human/proc/equip_to_from_back_storage(obj/item/Item)
+	if(Item == src.back)
+		if(put_in_active_hand(Item))
+			return TRUE
+	else
+		if(equip_to_slot_if_possible(Item, slot_back))
+			return TRUE
+
+/*equips/unequips stuff into back slot
+remade from stolen cev eris code*/
+/mob/living/carbon/human/proc/equip_to_from_belt_storage(obj/item/Item)
+	if(Item == src.belt)
+		if(put_in_active_hand(Item))
+			return TRUE
+	else
+		if(equip_to_slot_if_possible(Item, slot_belt))
+			return TRUE
+
+//searches for backpack or rig storage in the chosen slot and returns it
+/mob/living/carbon/human/proc/find_storage_in_slot(slot)
+	var/obj/item/storage/Stor
+	if(istype(slot, /obj/item/storage/backpack))
+		Stor = slot
+	else if(istype(slot, /obj/item/rig))
+		var/obj/item/rig/Rig = slot
+		if(Rig.storage)
+			Stor = Rig.storage.container
+	return Stor
