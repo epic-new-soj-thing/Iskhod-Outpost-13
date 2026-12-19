@@ -88,7 +88,7 @@
 
 /datum/gear/factionsecurity/winterbootssecurity
 	display_name = "jackboots"
-	path = /obj/item/clothing/shoes/jackboots
+	path = /obj/item/clothing/shoes/winter/security
 	slot = slot_shoes
 
 /datum/gear/factionsecurity/secpatch

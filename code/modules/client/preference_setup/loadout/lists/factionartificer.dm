@@ -59,7 +59,7 @@
 
 /datum/gear/factionartificer/winterboots
 	display_name = "jackboots"
-	path = /obj/item/clothing/shoes/jackboots
+	path = /obj/item/clothing/shoes/winter/engineering
 	allowed_roles = list("Chief Engineer","Engineer", "Apprentice")
 	slot = slot_shoes
 	sort_category = "Faction: Artificer"
