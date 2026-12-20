@@ -7,7 +7,7 @@
 	cost = 0
 
 /datum/gear/factioncommand/winterbootscommand
-	display_name = "jackboots"
+	display_name = "winter boots, command"
 	path = /obj/item/clothing/shoes/winter/command
 	allowed_roles = list("Facility Director","Steward")
 	slot = slot_shoes

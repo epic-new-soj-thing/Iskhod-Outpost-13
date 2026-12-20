@@ -7,7 +7,7 @@
 	cost = 0
 
 /datum/gear/factionservice/winterbootsbotany
-	display_name = "jackboots"
+	display_name = "winter boots, botany"
 	path = /obj/item/clothing/shoes/winter/botany
 	allowed_roles = list("Gardener")
 	slot = slot_shoes
