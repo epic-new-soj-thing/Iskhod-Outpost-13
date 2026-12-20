@@ -43296,7 +43296,7 @@
 	},
 /area/iskhod/command/tcommsat/chamber)
 "ksW" = (
-/obj/structure/table/marble,
+/obj/machinery/cooking/deepfrier,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/crew_quarters/kitchen)
 "ksY" = (
@@ -56431,6 +56431,13 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/dark/violetcorener,
 /area/iskhod/rnd/robotics)
+"nBW" = (
+/obj/structure/table/marble,
+/obj/machinery/cooking/bunson{
+	pixel_y = 3
+	},
+/turf/simulated/floor/tiled/cafe,
+/area/iskhod/crew_quarters/kitchen)
 "nBX" = (
 /obj/machinery/vending/fitness,
 /turf/simulated/floor/industrial/navy_large_slates,
@@ -118815,7 +118822,7 @@ wSI
 cqO
 bFK
 vMq
-ksW
+nBW
 cqO
 cYO
 yfb
