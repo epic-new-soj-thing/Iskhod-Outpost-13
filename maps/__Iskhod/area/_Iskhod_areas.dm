@@ -402,8 +402,20 @@
 	icon_state = "erisgreen"
 	dynamic_lighting = TRUE
 
+/area/iskhod/outside/snowvillage/underground
+	name = "Snow village underground"
+	icon_state = "erisgreen"
+	dynamic_lighting = TRUE
+
 /area/iskhod/outside/forest
 	name = "Forest"
+	icon_state = "forest"
+	is_maintenance = TRUE
+	sound_env = FOREST
+	forced_ambience = list('sound/ambience/forestamb1.ogg', 'sound/ambience/forestamb2.ogg', 'sound/ambience/forestamb3.ogg', 'sound/ambience/forestamb5.ogg', 'sound/ambience/forestamb6.ogg')
+
+/area/iskhod/outside/snowvillage/forest
+	name = "Snow Village forest"
 	icon_state = "forest"
 	is_maintenance = TRUE
 	sound_env = FOREST
@@ -661,6 +673,10 @@
 /area/iskhod/hallway/main/stairwell
 	name = "Stairwell"
 	icon_state = "hallway4"
+
+/area/iskhod/hallway/snowvillage/inside
+	name = "Snow village inside"
+	icon_state = "hallway1"
 
 //Command
 
