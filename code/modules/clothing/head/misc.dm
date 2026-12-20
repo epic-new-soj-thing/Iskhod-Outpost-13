@@ -622,6 +622,8 @@ obj/item/clothing/head/sunhat/verb/toggle_style()
 	item_state = "ragged_hood"
 	flags_inv = HIDEEARS|BLOCKHAIR
 	armor_list = list(melee = 1, bullet = 0, energy = 2, bomb = 0, bio = 5, rad = 5)
+	cold_protection = HEAD|EARS
+	min_cold_protection_temperature = T0C - 35
 
 // hoods for the tacticool ponchos.
 
@@ -631,6 +633,8 @@ obj/item/clothing/head/sunhat/verb/toggle_style()
 	icon_state = "tacponhood_brown"
 	item_state = "tacponhood_brown"
 	flags_inv = HIDEEARS|BLOCKHAIR
+	cold_protection = HEAD|EARS
+	min_cold_protection_temperature = T0C - 35
 
 /obj/item/clothing/head/tacticalhood/green
 	name = "green tactical hood"

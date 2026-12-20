@@ -457,7 +457,7 @@ obj/item/clothing/suit/gownrisque/alt
 		)
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO
 	cold_protection = UPPER_TORSO|LOWER_TORSO
-	min_cold_protection_temperature = T0C - 30
+	min_cold_protection_temperature = T0C - 35
 	price_tag = 50
 
 /obj/item/clothing/suit/storage/surtout
