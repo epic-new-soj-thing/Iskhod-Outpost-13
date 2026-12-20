@@ -63,6 +63,17 @@
 	generate_asteroid = TRUE
 	digsites = "WAR"
 
+/obj/map_data/snow_village
+	name = "Snow Village"
+	is_station_level = FALSE
+	is_player_level = TRUE
+	is_contact_level = FALSE
+	is_accessable_level = TRUE
+	is_sealed = TRUE
+	height = 2
+	generate_asteroid = TRUE
+	digsites = "WAR"
+
 /obj/map_data/beast_cave
 	name = "Beast Cave"
 	is_station_level = FALSE
