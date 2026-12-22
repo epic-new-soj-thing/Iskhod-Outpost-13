@@ -1,4 +1,3 @@
-#include "area/_Iskhod_areas.dm"
 #include "map/_Iskhod_Colony.dmm"
 #include "map/isk_solars.dmm"
 
