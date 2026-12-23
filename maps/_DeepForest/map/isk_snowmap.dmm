@@ -92,6 +92,14 @@
 /obj/structure/filingcabinet/chestdrawer,
 /turf/simulated/floor/industrial/sierra_fixed,
 /area/iskhod/hallway/snowvillage/inside)
+"ay" = (
+/obj/structure/flora/ausbushes/ppflowers,
+/obj/machinery/light/spot{
+	dir = 4;
+	name = "grow light"
+	},
+/turf/simulated/floor/asteroid/grass,
+/area/iskhod/hallway/snowvillage/inside)
 "az" = (
 /obj/random/mob/render/low_chance,
 /turf/simulated/floor/rock/alt{
@@ -3549,8 +3557,7 @@
 /obj/structure/flora/ausbushes/sparsegrass,
 /obj/machinery/light/spot{
 	dir = 4;
-	name = "grow light";
-	light_color = #FFFAA0
+	name = "grow light"
 	},
 /turf/simulated/floor/asteroid/grass,
 /area/iskhod/hallway/snowvillage/inside)
@@ -5481,15 +5488,6 @@
 /obj/structure/closet/coffin/spawnercorpse,
 /turf/simulated/floor/tiled/white,
 /area/iskhod/hallway/snowvillage/inside)
-"xf" = (
-/obj/structure/flora/ausbushes/fullgrass,
-/obj/machinery/light/spot{
-	dir = 4;
-	name = "grow light";
-	light_color = #FFFAA0
-	},
-/turf/simulated/floor/asteroid/grass,
-/area/iskhod/hallway/snowvillage/inside)
 "xg" = (
 /obj/structure/invislight,
 /turf/simulated/floor/wood,
@@ -5897,8 +5895,7 @@
 	},
 /obj/machinery/light/spot{
 	dir = 4;
-	name = "grow light";
-	light_color = #FFFAA0
+	name = "grow light"
 	},
 /turf/simulated/floor/asteroid/grass,
 /area/iskhod/hallway/snowvillage/inside)
@@ -94572,8 +94569,8 @@ MF
 MF
 Xm
 uQ
-xf
-iA
+Ct
+ay
 wv
 lG
 oN
