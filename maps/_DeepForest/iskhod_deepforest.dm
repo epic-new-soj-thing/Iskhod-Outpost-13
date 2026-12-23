@@ -8,6 +8,7 @@
 #include "map/_Isk_DeepForest.dmm"
 #include "map/_Isk_ExcelCompound.dmm"
 #include "map/_Isk_Spaceport.dmm"
+#include "map/isk_snowmap.dmm"
 
 /obj/map_data/iskhod_df
 	name = "Deep Forest"
@@ -71,8 +72,7 @@
 	is_accessable_level = TRUE
 	is_sealed = TRUE
 	height = 2
-	generate_asteroid = TRUE
-	digsites = "WAR"
+	generate_asteroid = FALSE
 
 /obj/map_data/beast_cave
 	name = "Beast Cave"

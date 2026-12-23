@@ -5267,8 +5267,9 @@
 /turf/simulated/floor/tiled/dark/orangecorner,
 /area/space)
 "bXu" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = -32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/industrial/white_large_slates_fixed,
 /area/space)
@@ -5595,8 +5596,8 @@
 /area/space)
 "cbE" = (
 /obj/machinery/power/nt_obelisk,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /turf/simulated/floor/tiled/dark/golden,
 /area/space)
@@ -7594,6 +7595,12 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"cOX" = (
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
+	},
+/turf/simulated/floor/industrial/cafe_large,
+/area/space)
 "cPg" = (
 /obj/structure/table/rack,
 /obj/item/clothing/suit/space/void/engineering,
@@ -8720,6 +8727,10 @@
 	},
 /turf/simulated/floor/tiled/white/cyancorner,
 /area/space)
+"djB" = (
+/obj/structure/sign/warning/hazard_hotloop,
+/turf/simulated/wall/r_wall/iskhod,
+/area/space)
 "djG" = (
 /turf/simulated/shuttle/wall/science{
 	icon_state = "9,0"
@@ -8928,8 +8939,8 @@
 /turf/simulated/open,
 /area/space)
 "dmY" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -9943,8 +9954,8 @@
 /turf/simulated/floor/tiled/dark/cargo,
 /area/space)
 "dEm" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /turf/simulated/floor/wood/wild3,
 /area/space)
@@ -10583,8 +10594,8 @@
 /turf/simulated/floor/tiled/dark/cargo,
 /area/space)
 "dPL" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /obj/structure/cable/green{
 	d1 = 4;
@@ -11276,8 +11287,9 @@
 /obj/effect/floor_decal/spline/wood{
 	dir = 4
 	},
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = -32;
+	pixel_y = -10
 	},
 /obj/structure/table/woodentable,
 /obj/structure/reagent_dispensers/cahorsbarrel,
@@ -11504,8 +11516,8 @@
 /obj/structure/window/reinforced/iskhod{
 	dir = 4
 	},
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = 22
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -12363,8 +12375,8 @@
 /turf/simulated/floor/beach/water/jungle,
 /area/space)
 "ezE" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /turf/simulated/floor/industrial/white_large_slates_fixed,
 /area/space)
@@ -13462,18 +13474,6 @@
 /obj/effect/decal/mecha_wreckage/ripley,
 /turf/simulated/floor/rock/dark,
 /area/space)
-"eUG" = (
-/obj/structure/table/marble,
-/obj/item/reagent_containers/cooking/container/bowl,
-/obj/item/material/kitchen/rollingpin,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
-	},
-/obj/machinery/atmospherics/unary/vent_scrubber{
-	dir = 1
-	},
-/turf/simulated/floor/industrial/cafe_large,
-/area/space)
 "eUH" = (
 /obj/effect/floor_decal/corner_kafel/white/full,
 /obj/effect/floor_decal/corner_kafel/white{
@@ -14082,12 +14082,6 @@
 /obj/machinery/atmospherics/pipe/simple/visible/red,
 /turf/simulated/floor/tiled/dark/techfloor,
 /area/space)
-"feP" = (
-/obj/machinery/atmospherics/pipe/simple/visible/cyan{
-	dir = 9
-	},
-/turf/simulated/wall/r_wall/iskhod,
-/area/space)
 "feV" = (
 /obj/machinery/door/airlock{
 	name = "Unisex Restrooms"
@@ -14463,8 +14457,9 @@
 /turf/simulated/floor/tiled/white/panels,
 /area/space)
 "fnD" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = -32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/asteroid/grass,
 /area/space)
@@ -14491,9 +14486,9 @@
 /turf/simulated/mineral,
 /area/space)
 "fog" = (
-/obj/structure/sign/warning/hazard_coldloop,
 /obj/machinery/atmospherics/pipe/simple/visible/blue,
-/turf/simulated/wall/r_wall/iskhod,
+/obj/effect/window_lwall_spawn/smartspawnplasma,
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "foo" = (
 /obj/effect/floor_decal/industrial/danger/corner,
@@ -15253,8 +15248,8 @@
 	dir = 1;
 	light_color = "#0892d0"
 	},
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = 22
 	},
 /turf/simulated/floor/tiled/dark/golden,
 /area/space)
@@ -15356,13 +15351,6 @@
 	},
 /turf/simulated/floor/tiled/white/danger,
 /area/space)
-"fEH" = (
-/obj/machinery/atmospherics/pipe/simple/visible/cyan{
-	dir = 8;
-	layer = 2.6
-	},
-/turf/simulated/wall/r_wall/iskhod,
-/area/space)
 "fFe" = (
 /obj/machinery/recharger,
 /obj/effect/floor_decal/industrial/outline/blue,
@@ -15456,9 +15444,12 @@
 /area/space)
 "fHN" = (
 /obj/structure/table/reinforced,
-/obj/structure/closet/secure_closet/freezer/mini,
 /obj/machinery/atmospherics/unary/vent_pump{
 	dir = 4
+	},
+/obj/structure/closet/secure_closet/freezer/icebox{
+	pixel_y = 5;
+	pixel_x = -1
 	},
 /turf/simulated/floor/carpet/oracarpet,
 /area/space)
@@ -16460,12 +16451,6 @@
 	},
 /turf/simulated/floor/tiled/white/cyancorner,
 /area/space)
-"gaK" = (
-/obj/machinery/atmospherics/pipe/simple/heat_exchanging{
-	dir = 4
-	},
-/turf/space,
-/area/space)
 "gaN" = (
 /obj/structure/table/reinforced,
 /obj/item/direct_line,
@@ -16942,12 +16927,6 @@
 	icon_state = "1,4"
 	},
 /turf/simulated/floor/reinforced,
-/area/space)
-"gkR" = (
-/obj/machinery/atmospherics/pipe/simple/visible/blue{
-	dir = 4
-	},
-/turf/unsimulated/mineral,
 /area/space)
 "gla" = (
 /obj/structure/window/reinforced/iskhod{
@@ -18005,8 +17984,8 @@
 /area/space)
 "gDW" = (
 /obj/structure/closet/wardrobe/color/black,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = 22
 	},
 /turf/simulated/floor/wood/wild3,
 /area/space)
@@ -18780,8 +18759,9 @@
 /obj/structure/table/woodentable,
 /obj/item/storage/firstaid/regular,
 /obj/item/storage/firstaid/regular,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = -32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/wood/wild3,
 /area/space)
@@ -18922,8 +18902,9 @@
 "gWf" = (
 /obj/structure/closet/coffin,
 /obj/effect/floor_decal/industrial/box/white,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = 32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/tiled/dark/gray_platform,
 /area/space)
@@ -20341,8 +20322,10 @@
 /turf/simulated/floor/wood,
 /area/space)
 "hwB" = (
-/obj/machinery/atmospherics/pipe/simple/visible/blue,
-/turf/simulated/wall/r_wall/iskhod,
+/obj/machinery/atmospherics/pipe/simple/sink_heat{
+	dir = 1
+	},
+/turf/simulated/floor/plating/under,
 /area/space)
 "hwE" = (
 /obj/random/structures,
@@ -20568,8 +20551,8 @@
 /turf/simulated/floor/industrial/black_large_slates_fixed,
 /area/space)
 "hBr" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /turf/simulated/floor/tiled/dark/golden,
 /area/space)
@@ -21447,8 +21430,8 @@
 /turf/simulated/floor/asteroid/grass,
 /area/space)
 "hQN" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = 22
 	},
 /turf/simulated/floor/tiled/dark/golden,
 /area/space)
@@ -26420,6 +26403,15 @@
 	},
 /turf/simulated/floor/tiled/white/brown_platform,
 /area/space)
+"jJr" = (
+/obj/structure/table/marble,
+/obj/item/reagent_containers/cooking/container/bowl,
+/obj/item/material/kitchen/rollingpin,
+/obj/machinery/atmospherics/unary/vent_scrubber{
+	dir = 1
+	},
+/turf/simulated/floor/industrial/cafe_large,
+/area/space)
 "jJx" = (
 /obj/structure/shuttle_part/science{
 	icon_state = "6,20"
@@ -28163,7 +28155,10 @@
 /turf/simulated/floor/industrial/black_large_slates,
 /area/space)
 "klz" = (
-/obj/structure/closet/secure_closet/freezer/icebox,
+/obj/structure/closet/secure_closet/freezer/icebox{
+	pixel_y = 5;
+	pixel_x = -1
+	},
 /obj/machinery/light{
 	dir = 1
 	},
@@ -28695,12 +28690,6 @@
 	dir = 4
 	},
 /turf/simulated/floor/pool,
-/area/space)
-"kum" = (
-/obj/machinery/atmospherics/pipe/simple/visible/blue{
-	dir = 9
-	},
-/turf/unsimulated/mineral,
 /area/space)
 "kuy" = (
 /obj/machinery/recharge_station/robotics,
@@ -29898,8 +29887,9 @@
 /turf/simulated/floor/tiled/white/cargo,
 /area/space)
 "kOX" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = 32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/asteroid/dirt/mud,
 /area/space)
@@ -30761,8 +30751,8 @@
 	dir = 1
 	},
 /obj/machinery/light/small,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /obj/machinery/button/remote/airlock{
 	dir = 8;
@@ -31671,8 +31661,9 @@
 /turf/simulated/floor/tiled/dark/gray_platform,
 /area/space)
 "lxr" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = 32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/tiled/dark/golden,
 /area/space)
@@ -31823,8 +31814,9 @@
 /obj/structure/closet/wall_mounted/firecloset{
 	pixel_y = -32
 	},
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = 32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/industrial,
 /area/space)
@@ -32962,8 +32954,8 @@
 	dir = 4;
 	tag = "icon-cryo_rear (EAST)"
 	},
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /turf/simulated/floor/industrial,
 /area/space)
@@ -33460,8 +33452,8 @@
 /obj/effect/floor_decal/spline/wood{
 	dir = 8
 	},
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /obj/structure/bookcase{
 	name = "bookcase (Religious)"
@@ -35169,8 +35161,8 @@
 /turf/simulated/floor/tiled/white/violetcorener,
 /area/space)
 "mHy" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /obj/machinery/light_switch{
 	dir = 8;
@@ -36013,8 +36005,9 @@
 	pixel_y = 3
 	},
 /obj/item/pen,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = -32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/wood/wild3,
 /area/space)
@@ -37736,10 +37729,6 @@
 	},
 /turf/simulated/floor/tiled/dark/orangecorner,
 /area/space)
-"nFK" = (
-/obj/machinery/atmospherics/pipe/simple/heat_exchanging/junction,
-/turf/unsimulated/mineral,
-/area/space)
 "nFU" = (
 /obj/structure/table/steel,
 /obj/random/handmade_tool,
@@ -37808,8 +37797,9 @@
 	operating = 1
 	},
 /obj/structure/disposaloutlet,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = -32;
+	pixel_y = -10
 	},
 /obj/machinery/light{
 	dir = 8;
@@ -37820,8 +37810,8 @@
 "nGW" = (
 /obj/structure/table/woodentable,
 /obj/item/flame/candle/eternal,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /turf/simulated/floor/tiled/dark/golden,
 /area/space)
@@ -38469,12 +38459,6 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/dark/cargo,
-/area/space)
-"nSE" = (
-/obj/machinery/atmospherics/pipe/simple/visible/blue{
-	dir = 6
-	},
-/turf/unsimulated/mineral,
 /area/space)
 "nSJ" = (
 /turf/simulated/shuttle/wall/escpod{
@@ -40761,8 +40745,8 @@
 /turf/simulated/floor/tiled/dark/orangecorner,
 /area/space)
 "oLc" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = 22
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -44679,8 +44663,8 @@
 /turf/simulated/floor/tiled/white,
 /area/space)
 "qhn" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /turf/simulated/floor/wood/wild1,
 /area/space)
@@ -44743,8 +44727,8 @@
 /turf/simulated/floor/plating/under,
 /area/space)
 "qif" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = 22
 	},
 /turf/simulated/floor/asteroid/dirt/mud,
 /area/space)
@@ -45039,8 +45023,8 @@
 	},
 /area/space)
 "qnS" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = 22
 	},
 /turf/simulated/floor/snow/smooth{
 	icon_state = "snow0";
@@ -46873,8 +46857,9 @@
 /area/space)
 "qUS" = (
 /obj/machinery/power/nt_obelisk,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = -32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/wood/wild3,
 /area/space)
@@ -49100,8 +49085,8 @@
 	dir = 1
 	},
 /obj/machinery/light/small,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /obj/machinery/button/remote/airlock{
 	dir = 8;
@@ -49313,8 +49298,8 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "rLW" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = 22
 	},
 /turf/simulated/floor/wood/wild3,
 /area/space)
@@ -49894,12 +49879,6 @@
 	},
 /turf/simulated/floor/tiled/dark/techfloor,
 /area/space)
-"rXO" = (
-/obj/machinery/atmospherics/pipe/simple/heat_exchanging{
-	dir = 10
-	},
-/turf/space,
-/area/space)
 "rXP" = (
 /obj/structure/table/reinforced,
 /obj/machinery/microwave,
@@ -49910,8 +49889,8 @@
 /area/space)
 "rXR" = (
 /obj/structure/closet/wardrobe/color/white,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = 22
 	},
 /obj/item/clothing/suit/tabard,
 /obj/item/clothing/suit/tabard,
@@ -50110,8 +50089,9 @@
 /area/space)
 "scL" = (
 /mob/living/simple/cow,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = 32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/asteroid/grass,
 /area/space)
@@ -50870,12 +50850,6 @@
 	},
 /turf/simulated/floor/reinforced,
 /area/space)
-"stW" = (
-/obj/machinery/atmospherics/pipe/simple/heat_exchanging{
-	dir = 9
-	},
-/turf/space,
-/area/space)
 "stY" = (
 /obj/machinery/atmospherics/pipe/simple/visible/blue{
 	dir = 4
@@ -51142,13 +51116,6 @@
 /obj/item/stool/padded,
 /obj/random/common_oddities/low_chance,
 /turf/simulated/floor/industrial/black_large_slates,
-/area/space)
-"szE" = (
-/obj/machinery/atmospherics/pipe/simple/visible/cyan{
-	dir = 6;
-	layer = 2.6
-	},
-/turf/simulated/wall/r_wall/iskhod,
 /area/space)
 "szU" = (
 /obj/effect/window_lwall_spawn/smartspawn/church,
@@ -51544,10 +51511,6 @@
 	icon_state = "1-8"
 	},
 /turf/simulated/floor/tiled/techmaint,
-/area/space)
-"sGY" = (
-/obj/machinery/atmospherics/pipe/simple/heat_exchanging,
-/turf/space,
 /area/space)
 "sHl" = (
 /turf/simulated/shuttle/wall/mining{
@@ -52372,8 +52335,9 @@
 /obj/item/reagent_containers/drinks/bottle/cream,
 /obj/item/reagent_containers/drinks/bottle/cream,
 /obj/machinery/camera/network/church,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = -32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/industrial/cafe_large,
 /area/space)
@@ -53904,8 +53868,8 @@
 /area/space)
 "tBR" = (
 /obj/structure/closet/acolyte,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /obj/item/clothing/suit/greatcoat/nt_wintercoat,
 /obj/item/clothing/shoes/winter,
@@ -54325,8 +54289,9 @@
 /turf/simulated/floor/rock/dark,
 /area/space)
 "tKF" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = -32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/tiled/dark/golden,
 /area/space)
@@ -57317,8 +57282,9 @@
 /turf/simulated/wall/r_wall/iskhod,
 /area/space)
 "uNn" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = 32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/industrial/black_large_slates,
 /area/space)
@@ -57445,8 +57411,8 @@
 /turf/simulated/floor/tiled/dark/violetcorener,
 /area/space)
 "uPw" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = -32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = -42
 	},
 /obj/item/modular_computer/console/preset/command{
 	dir = 8;
@@ -57499,6 +57465,12 @@
 	pixel_y = -34
 	},
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"uQV" = (
+/obj/machinery/atmospherics/pipe/manifold/visible/blue{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/dark/orangecorner,
 /area/space)
 "uRi" = (
 /obj/structure/flora/small/trailrockb3,
@@ -59909,8 +59881,8 @@
 /turf/simulated/floor/industrial/fixed,
 /area/space)
 "vKW" = (
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = 22
 	},
 /obj/machinery/power/nt_obelisk,
 /turf/simulated/floor/tiled/dark/golden,
@@ -62100,12 +62072,6 @@
 /obj/machinery/door/firedoor,
 /turf/simulated/floor/tiled/white/cargo,
 /area/space)
-"wAd" = (
-/obj/machinery/atmospherics/pipe/simple/heat_exchanging{
-	dir = 5
-	},
-/turf/space,
-/area/space)
 "wAv" = (
 /obj/structure/bed/psych{
 	desc = "It can be a bit noisy, but still serves well.";
@@ -62188,12 +62154,6 @@
 /obj/structure/boulder,
 /obj/structure/closet/random_milsupply,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/space)
-"wBw" = (
-/obj/machinery/atmospherics/pipe/simple/heat_exchanging{
-	dir = 6
-	},
-/turf/space,
 /area/space)
 "wBx" = (
 /obj/structure/table/woodentable,
@@ -64529,10 +64489,6 @@
 /obj/item/stool/padded,
 /turf/simulated/floor/industrial/black_large_slates,
 /area/space)
-"xqR" = (
-/obj/machinery/atmospherics/pipe/simple/heat_exchanging/junction,
-/turf/space,
-/area/space)
 "xrg" = (
 /obj/machinery/atmospherics/binary/circulator{
 	dir = 8
@@ -64863,8 +64819,8 @@
 /obj/machinery/camera/network/colony_surface,
 /obj/random/lowkeyrandom,
 /obj/random/lowkeyrandom/low_chance,
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_y = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_y = 22
 	},
 /turf/simulated/floor/tiled/dark/monofloor,
 /area/space)
@@ -66366,12 +66322,6 @@
 	},
 /turf/simulated/floor/tiled/white/cyancorner,
 /area/space)
-"yaf" = (
-/obj/machinery/atmospherics/pipe/simple/visible/cyan{
-	layer = 2.6
-	},
-/turf/simulated/wall/r_wall/iskhod,
-/area/space)
 "yat" = (
 /obj/structure/window/reinforced/iskhod{
 	dir = 4
@@ -66592,8 +66542,9 @@
 	dir = 8;
 	pixel_x = 28
 	},
-/obj/structure/sign/faction/neotheology_cross/gold{
-	pixel_x = 32
+/obj/machinery/power/wall_obelisk{
+	pixel_x = 32;
+	pixel_y = -10
 	},
 /turf/simulated/floor/tiled/dark/golden,
 /area/space)
@@ -68717,14 +68668,14 @@ dZY
 dZY
 gux
 vgN
-wBw
-wAd
-wBw
-wAd
-wBw
-wAd
-wBw
-wAd
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
 vgN
 vgN
 vgN
@@ -68919,14 +68870,14 @@ dZY
 dZY
 gux
 vgN
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
 vgN
 vgN
 vgN
@@ -69121,14 +69072,14 @@ dZY
 dZY
 gux
 vgN
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
 vgN
 vgN
 vgN
@@ -69323,14 +69274,14 @@ dZY
 dZY
 gux
 vgN
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
 vgN
 vgN
 vgN
@@ -69525,14 +69476,14 @@ dZY
 dZY
 gux
 vgN
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
 vgN
 vgN
 vgN
@@ -69727,14 +69678,14 @@ dZY
 dZY
 gux
 vgN
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
 vgN
 vgN
 vgN
@@ -69929,14 +69880,14 @@ gux
 mGu
 gux
 vgN
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
 vgN
 vgN
 vgN
@@ -70131,14 +70082,14 @@ gux
 gux
 gux
 vgN
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
-gaK
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
 vgN
 vgN
 vgN
@@ -70331,16 +70282,16 @@ qsj
 dmJ
 cam
 gux
-szE
-nFK
-stW
-rXO
-stW
-rXO
-stW
-rXO
-stW
-gaK
+gux
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
 vgN
 vgN
 vgN
@@ -70533,16 +70484,16 @@ eGY
 qWP
 fMG
 gux
-fEH
-nSE
-xqR
-sGY
-sGY
-sGY
-sGY
-sGY
-sGY
-stW
+gux
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
+vgN
 vgN
 vgN
 vgN
@@ -70735,8 +70686,8 @@ bxH
 fbY
 rqB
 gux
-fEH
-gkR
+gux
+vgN
 vgN
 vgN
 vgN
@@ -70937,8 +70888,8 @@ bxH
 taq
 gUp
 gux
-fEH
-gkR
+gux
+vgN
 gux
 gux
 gux
@@ -71139,8 +71090,8 @@ bxH
 taq
 dTU
 gux
-fEH
-gkR
+gux
+vgN
 gux
 eUC
 gCf
@@ -71339,10 +71290,10 @@ dru
 hzy
 urY
 bCx
-fbY
-yaf
-feP
-gkR
+qWP
+gux
+gux
+gux
 aQM
 qHO
 sBZ
@@ -71541,10 +71492,10 @@ tov
 nDG
 qwm
 hJp
-mom
+uQV
 fog
 hwB
-kum
+oIk
 gux
 xtx
 eUC
@@ -71746,7 +71697,7 @@ nCM
 gtt
 gux
 gux
-vgN
+gux
 gux
 sxm
 jYH
@@ -75371,7 +75322,7 @@ kbS
 kbS
 kbS
 gux
-gux
+djB
 gux
 kbS
 kbS
@@ -125129,7 +125080,7 @@ sZh
 grP
 oYs
 rGm
-bmh
+cOX
 vCZ
 vCZ
 jlw
@@ -125331,7 +125282,7 @@ rGm
 rGm
 rGm
 eix
-eUG
+bmh
 vCZ
 cTb
 cTb
@@ -125533,7 +125484,7 @@ qPw
 qPw
 hvB
 rGm
-fTq
+jJr
 iBn
 cTb
 cTb
@@ -125735,7 +125686,7 @@ nZS
 eKe
 det
 rGm
-wOK
+fTq
 iBn
 cTb
 cTb

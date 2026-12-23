@@ -418,6 +418,7 @@
 	name = "Snow Village forest"
 	icon_state = "forest"
 	is_maintenance = TRUE
+	dynamic_lighting = FALSE
 	sound_env = FOREST
 	forced_ambience = list('sound/ambience/forestamb1.ogg', 'sound/ambience/forestamb2.ogg', 'sound/ambience/forestamb3.ogg', 'sound/ambience/forestamb5.ogg', 'sound/ambience/forestamb6.ogg')
 
@@ -677,6 +678,7 @@
 /area/iskhod/hallway/snowvillage/inside
 	name = "Snow village inside"
 	icon_state = "hallway1"
+	dynamic_lighting = TRUE
 
 //Command
 
