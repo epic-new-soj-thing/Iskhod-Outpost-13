@@ -6,6 +6,13 @@
 	sort_category = "Faction: Command"
 	cost = 0
 
+/datum/gear/factioncommand/winterbootscommand
+	display_name = "winter boots, command"
+	path = /obj/item/clothing/shoes/winter/command
+	allowed_roles = list("Facility Director","Steward")
+	slot = slot_shoes
+	sort_category = "Faction: Command"
+
 /datum/gear/factioncommand/cloakcaptain
 	display_name = "cloak, facility director"
 	path = /obj/item/clothing/accessory/job/cape
@@ -25,13 +32,6 @@
 	path = /obj/item/clothing/suit/storage/snowsuit/command
 	allowed_roles = list("Facility Director","Steward")
 	slot = slot_wear_suit
-	sort_category = "Faction: Command"
-
-/datum/gear/factioncommand/winterbootscommand
-	display_name = "jackboots"
-	path = /obj/item/clothing/shoes/jackboots
-	allowed_roles = list("Facility Director","Steward")
-	slot = slot_shoes
 	sort_category = "Faction: Command"
 
 /datum/gear/factioncommand/captaingreatcoat

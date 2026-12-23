@@ -139,14 +139,14 @@
 
 /datum/gear/factionsoteria/winterbootsmedical
 	display_name = "winter boots, vesalius-andra medical"
-	path = /obj/item/clothing/shoes/jackboots
+	path = /obj/item/clothing/shoes/winter/medical
 	allowed_roles = list("Psychiatrist","Paramedic","Doctor","Medical Overseer", "Chemist")
 	slot = slot_shoes
 	sort_category = "Faction: Vesalius-Andra"
 
 /datum/gear/factionsoteria/winterbootsscience
 	display_name = "winter boots, vesalius-andra research"
-	path = /obj/item/clothing/shoes/jackboots
+	path = /obj/item/clothing/shoes/winter/science
 	allowed_roles = list(JOBS_SCIENCE)
 	slot = slot_shoes
 	sort_category = "Faction: Vesalius-Andra"
@@ -163,13 +163,6 @@
 	path = /obj/item/clothing/suit/storage/membrane
 	allowed_roles = list(JOBS_SCIENCE, "Chemist")
 	slot = slot_wear_suit
-	sort_category = "Faction: Vesalius-Andra"
-
-/datum/gear/factionsoteria/glovesscience
-	display_name = "gloves, scientific"
-	path = /obj/item/clothing/gloves/membrane
-	allowed_roles = list(JOBS_SCIENCE, "Chemist")
-	slot = slot_gloves
 	sort_category = "Faction: Vesalius-Andra"
 
 /datum/gear/factionsoteria/glovesscience

@@ -172,6 +172,8 @@ obj/item/clothing/suit/gownrisque/alt
 	desc = "A comfortable sleeveless poncho with a red design."
 	icon_state = "redponcho"
 	item_state = "redponcho"
+	cold_protection = UPPER_TORSO|LOWER_TORSO
+	min_cold_protection_temperature = T0C - 40
 
 /obj/item/clothing/suit/poncho/tactical
 	name = "blue poncho"
@@ -227,6 +229,8 @@ obj/item/clothing/suit/gownrisque/alt
 	desc = "A traditional heavy fur garment."
 	icon_state = "zhan_furs"
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS|ARMS
+	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
+	min_cold_protection_temperature = T0C - 30
 	flags_inv = HIDEGLOVES|HIDESHOES|HIDEJUMPSUIT|HIDETAIL
 
 /obj/item/clothing/suit/sling
@@ -336,6 +340,8 @@ obj/item/clothing/suit/gownrisque/alt
 	)
 	matter = list(MATERIAL_PLASTEEL = 5, MATERIAL_GLASS = 10, MATERIAL_STEEL = 10, MATERIAL_PLATINUM = 2)
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
+	min_cold_protection_temperature = T0C - 30
 	siemens_coefficient = 0.7
 
 /obj/item/clothing/suit/storage/scavengerarmor/verb/toggle_style()
@@ -374,6 +380,8 @@ obj/item/clothing/suit/gownrisque/alt
 		bio = 0,
 		rad = 0
 	)
+	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
+	min_cold_protection_temperature = T0C - 35
 	slowdown = 0.9
 
 /obj/item/clothing/suit/storage/scav_heavy/verb/toggle_style()
@@ -413,6 +421,8 @@ obj/item/clothing/suit/gownrisque/alt
 		rad = 0
 	)
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS
+	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
+	min_cold_protection_temperature = T0C - 30
 	price_tag = 105
 
 
@@ -447,7 +457,7 @@ obj/item/clothing/suit/gownrisque/alt
 		)
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO
 	cold_protection = UPPER_TORSO|LOWER_TORSO
-	min_cold_protection_temperature = T0C - 20
+	min_cold_protection_temperature = T0C - 35
 	price_tag = 50
 
 /obj/item/clothing/suit/storage/surtout

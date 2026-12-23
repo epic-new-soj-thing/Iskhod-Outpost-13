@@ -35,15 +35,15 @@
 	sort_category = "Faction: Frontier Logistics"
 
 /datum/gear/factionlonestar/winterbootsguild
-	display_name = "jackboots"
-	path = /obj/item/clothing/shoes/jackboots
+	display_name = "winter boots, supply"
+	path = /obj/item/clothing/shoes/winter/supply
 	allowed_roles = list("Operations Manager","Technician","Miner","Bartender","Chef","Gardener","Disposals Technician")
 	slot = slot_shoes
 	sort_category = "Faction: Frontier Logistics"
 
 /datum/gear/factionlonestar/winterbootsguildminer
-	display_name = "jackboots"
-	path = /obj/item/clothing/shoes/jackboots
+	display_name = "winter boots, mining"
+	path = /obj/item/clothing/shoes/winter/mining
 	allowed_roles = list("Miner")
 	slot = slot_shoes
 	sort_category = "Faction: Frontier Logistics"

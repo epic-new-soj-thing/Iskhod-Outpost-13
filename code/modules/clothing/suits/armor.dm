@@ -622,6 +622,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 	icon_state = "prime"
 	item_flags = THICKMATERIAL | COVER_PREVENT_MANIPULATION
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS|ARMS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 	armor_list = list(melee = 10, bullet = 10, energy = 10, bomb = 50, bio = 100, rad = 100)
 	flags_inv = HIDEJUMPSUIT
 	matter = list(MATERIAL_PLASTEEL = 40, MATERIAL_PLASTIC = 5, MATERIAL_SILVER = 5, MATERIAL_GOLD = 5)
@@ -659,6 +660,8 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 	icon_state = "technosuit"
 	item_flags = THICKMATERIAL | COVER_PREVENT_MANIPULATION
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS|ARMS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	heat_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 	armor_list = list(melee = 10, bullet = 10, energy = 10, bomb = 50, bio = 100, rad = 100)
 	max_upgrades = 2
 	extra_allowed = list(/obj/item/extinguisher,
@@ -669,7 +672,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 						 /obj/item/device/scanner/gas,
 						 /obj/item/taperoll/engineering,
 						 /obj/item/storage/toolbox)
-	flags_inv = HIDEJUMPSUIT
+	//flags_inv = HIDEJUMPSUIT
 
 //Vesalius-Andra
 /obj/item/clothing/suit/armor/vest/soteriasuit
@@ -679,6 +682,8 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 	icon_state = "armor_engineering"
 	item_flags = THICKMATERIAL | COVER_PREVENT_MANIPULATION
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS|ARMS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	heat_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 	max_upgrades = 2
 	armor_list = list(melee =8, bullet = 6, energy = 6, bomb = 30, bio = 50, rad = 50)
 	extra_allowed = list(/obj/item/extinguisher,
@@ -689,7 +694,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 						 /obj/item/device/scanner/gas,
 						 /obj/item/taperoll/engineering,
 						 /obj/item/storage/toolbox)
-	flags_inv = HIDEJUMPSUIT
+	//flags_inv = HIDEJUMPSUIT //come on it has open flesh
 	matter = list(MATERIAL_STEEL = 40)
 
 /*
@@ -741,6 +746,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 			Ranger colors and given their I.F.F markings."
 	icon_state = "bulletproof_bs"
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|LEGS
 
 //Ablatives / Laserproof
 
@@ -884,6 +890,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 	icon_state = "flakvest_fullbody"
 	item_state = "flakvest_fullbody"
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 	stiffness = LIGHT_STIFFNESS
 	slowdown = 0.3 // Bulkier due to protecting more
 	armor_list = list(melee = 10, bullet = 10, energy = 5, bomb = 50, bio = 0, rad = 0) // Again, in case it doesn't inherit
@@ -962,6 +969,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 	icon_state = "flakvest_mil_fullbody"
 	item_state = "flakvest_mil_fullbody"
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 	slowdown = 0.3 // Bulkier due to protecting more
 	stiffness = LIGHT_STIFFNESS
 
@@ -1034,6 +1042,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 	icon_state = "commander_mil_fullbody"
 	item_state = "commander_mil_fullbody"
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 	slowdown = 0.2 // Bulkier due to protecting more
 	stiffness = LIGHT_STIFFNESS
 	armor_list = list(
@@ -1344,6 +1353,7 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 	blood_overlay_type = "armor"
 	armor_list = list(melee = 10, bullet = 14, energy = 8, bomb = 15, bio = 0, rad = 0)
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS
 	stiffness = 0
 	slowdown = 0
 
@@ -1659,6 +1669,8 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 /obj/item/clothing/suit/storage/armor/militia_overcoat // Pockets for your hands on the cold.
 	name = "ranger armored overcoat"
 	desc = "Ranger greatcoat with kevlar weave and rank epaulettes. Worn in cold environments, guard duty or formal events."
+	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	min_cold_protection_temperature = ARMOR_MIN_COLD_PROTECTION_TEMPERATURE
 	armor_list = list(melee =7, bullet = 8, energy = 5, bomb = 10, bio = 0, rad = 0)
 	icon_state = "overcoat_bm"
 	item_state = "overcoat_bm"
@@ -1666,6 +1678,8 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 /obj/item/clothing/suit/storage/armor/marshal_coat
 	name = "marshal officers greatcoat"
 	desc = "Ranger Officer greatcoat with armor weave. Part of the formal uniform of the security marshals."
+	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	min_cold_protection_temperature = ARMOR_MIN_COLD_PROTECTION_TEMPERATURE
 	armor_list = list(melee = 8, bullet = 7, energy = 5, bomb = 10, bio = 0, rad = 0)
 	icon_state = "marshal_coat"
 	item_state = "marshal_coat"
@@ -1698,6 +1712,8 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 /obj/item/clothing/suit/storage/armor/marshal_coat_ss
 	name = "supply specialist's jacket"
 	desc = "Supply Specialist's jacket with an armored weave. For formality, protection and style."
+	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	min_cold_protection_temperature = ARMOR_MIN_COLD_PROTECTION_TEMPERATURE
 	armor_list = list(melee = 10, bullet = 10, energy = 5, bomb = 10, bio = 0, rad = 0)
 	icon_state = "marshal_coat_ss"
 	item_state = "marshal_coat_ss"
