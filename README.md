@@ -9,13 +9,13 @@ A downstream branch of the Sojourn-13 codebase.
 
 Please contact us on the server Discord. 
 
-Project owner / Host - MsRandylicious<br/>
+Project Owner / Host - MsRandylicious, MushyP<br/>
 
 ## CREDITS
 
-Mapping - Glitchy, smoggie, John-Guild<br/>
-Lore - Bamhalazam, Yo-Rimbo, Tzui5020, Floofster<br/>
-Code - Drfarson, Ryuu, CFW Magic, Tennessee, Bamhalazam, R4D6<br/>
+Mapping - MsRandylicious, Glitchy, Floofster, Bamhalazam, MicroMinty<br/>
+Lore - MsRandylicious, Bamhalazam, Shudderfly, Floofster, NED911, CFW Magic, Dr.Farson<br/>
+Code - MushyP, Ryuu, CFW Magic<br/>
 
-Contributors - Odisurin, Delams-The-SM, XSlayer300, HOUND, Dr.Farson, R4D6, Smokingsquirrel<br/>
+Contributors - Odisurin, Delams-The-SM, XSlayer300, HOUND, Dr.Farson, R4D6, Smokingsquirrel, Chef_Doggo, Trilby, Possum, Dromkii, Chevalt, Bamhalazam<br/>
 

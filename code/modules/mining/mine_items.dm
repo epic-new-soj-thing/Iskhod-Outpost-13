@@ -51,7 +51,7 @@
 	name = "censer"
 	icon_state = "censer"
 	item_state = "censer"
-	desc = "A silver-gold incense burner that releases a sweet, comforting perfume. Sometimes used in consecration ceremonies by the Order of the Word, where the incense is said to clean and purify the air so the Word may be given more clearly."
+	desc = "A silver-gold incense burner that releases a sweet, comforting perfume. Sometimes used in consecration ceremonies by the Absolute, where the incense is said to clean and purify the air so the Word may be given more clearly."
 	brightness_on = 3			// luminosity when on
 	turn_on_sound = 'sound/effects/Custom_flare.ogg'
 

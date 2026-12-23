@@ -335,7 +335,7 @@ With this in mind, consider that the Shield's equipment is furnished with 2 SMES
 it's still possible to fill them up with ease if you follow the detailed list of power sources accounted within the end of this text.<br><br>
 
 This is designed to easily withstand even the most brutal attacks from whatever is out there, including planetary bombardment.<br>
-The only condition is to really /really/ store a lot of power in advance, which means a cooperative effort from the various factions, in particular the Guild, the VA Biomechanics, Frontier Logistics, and the Order of the Word.<br><br>
+The only condition is to really /really/ store a lot of power in advance, which means a cooperative effort from the various factions, in particular the Guild, the VA Biomechanics, Frontier Logistics, and the Absolute.<br><br>
 
 Hypothetically, in case of an attack with nuclear warheads, the generator should instead be fitted with a capacitance coil, wich would then require a gargantuan amount of power in order to reach acceptable levels of integrity.<br>
 For obvious reasons, this has not been tested, neither really discussed given the already extremely high performance of the current design.<br><br>

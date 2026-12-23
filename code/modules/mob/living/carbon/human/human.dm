@@ -294,8 +294,8 @@ var/list/rank_prefix = list(\
 	"Chief Engineer" = "Chief Engineer",\
 	"Medical Overseer" = "Medical Overseer",\
 	"Research Overseer" = "Research Overseer",\
-	"Penitent" = "Penitent",\
-	"Mouth" = "Mouth",\
+	"Prime" = "Prime",\
+	"Vector" = "Vector",\
 	"Foreman" = "Foreman",\
 	"Lieutenant" = "Lieutenant",\
 	"Detective" = "Detective",\
@@ -306,16 +306,7 @@ var/list/rank_prefix = list(\
 /mob/living/carbon/human/proc/rank_prefix_name(name)
 	var/prefix = get_id_rank()
 	if(prefix)
-		if(!name || !length(name))
-			return prefix
-		var/list/name_parts = splittext(name, " ")
-		if(name_parts.len <= 1)
-			return prefix
-		name_parts.Cut(1, 2)
-		var/rest_of_name = trim(jointext(name_parts, " "))
-		if(!length(rest_of_name))
-			return prefix
-		return "[prefix] [rest_of_name]"
+		return "[prefix] [name]"
 	return name
 
 
@@ -503,10 +494,10 @@ var/list/rank_prefix = list(\
 									counter++
 								if(ishuman(usr))
 									var/mob/living/carbon/human/U = usr
-									R.fields[text("com_[counter]")] = text("Made by [U.get_authentification_name()] ([U.get_assignment()]) on [time2text(world.realtime, "DDD MMM DD hh:mm:ss")], [game_year]<BR>[t1]")
+									R.fields[text("com_[counter]")] = text("Made by [U.get_authentification_name()] ([U.get_assignment()]) on [addtext(time2text(world.realtime, "DDD MMM DD"), " ", time2text(world.timeofday, "hh:mm:ss"))], [game_year]<BR>[t1]")
 								if(isrobot(usr))
 									var/mob/living/silicon/robot/U = usr
-									R.fields[text("com_[counter]")] = text("Made by [U.name] ([U.modtype] [U.braintype]) on [time2text(world.realtime, "DDD MMM DD hh:mm:ss")], [game_year]<BR>[t1]")
+									R.fields[text("com_[counter]")] = text("Made by [U.name] ([U.modtype] [U.braintype]) on [addtext(time2text(world.realtime, "DDD MMM DD"), " ", time2text(world.timeofday, "hh:mm:ss"))], [game_year]<BR>[t1]")
 
 	if (href_list["medical"])
 		if(hasHUD(usr,"medical"))
@@ -635,10 +626,10 @@ var/list/rank_prefix = list(\
 									counter++
 								if(ishuman(usr))
 									var/mob/living/carbon/human/U = usr
-									R.fields[text("com_[counter]")] = text("Made by [U.get_authentification_name()] ([U.get_assignment()]) on [time2text(world.realtime, "DDD MMM DD hh:mm:ss")], [game_year]<BR>[t1]")
+									R.fields[text("com_[counter]")] = text("Made by [U.get_authentification_name()] ([U.get_assignment()]) on [addtext(time2text(world.realtime, "DDD MMM DD"), " ", time2text(world.timeofday, "hh:mm:ss"))], [game_year]<BR>[t1]")
 								if(isrobot(usr))
 									var/mob/living/silicon/robot/U = usr
-									R.fields[text("com_[counter]")] = text("Made by [U.name] ([U.modtype] [U.braintype]) on [time2text(world.realtime, "DDD MMM DD hh:mm:ss")], [game_year]<BR>[t1]")
+									R.fields[text("com_[counter]")] = text("Made by [U.name] ([U.modtype] [U.braintype]) on [addtext(time2text(world.realtime, "DDD MMM DD"), " ", time2text(world.timeofday, "hh:mm:ss"))], [game_year]<BR>[t1]")
 
 	if (href_list["lookitem"])
 		var/obj/item/I = locate(href_list["lookitem"])

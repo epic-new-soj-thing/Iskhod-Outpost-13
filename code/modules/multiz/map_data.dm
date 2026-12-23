@@ -108,19 +108,18 @@ ADMIN_VERB_ADD(/client/proc/test_MD, R_DEBUG, null)
 	var/default_spawn = "Cryogenic Storage"
 
 	var/allowed_jobs = list(/datum/job/facility_director, /datum/job/rd, /datum/job/pg, /datum/job/cmo, /datum/job/chief_engineer, /datum/job/swo, /datum/job/swo, /datum/job/foreman,
-						/datum/job/supsec, /datum/job/inspector, /datum/job/officer, /datum/job/officerjr,
-						/datum/job/doctor, /datum/job/chemist, /datum/job/paramedic, /datum/job/psychiatrist, /datum/job/medstudent,
+						/datum/job/supsec, /datum/job/inspector, /datum/job/medspec, /datum/job/officer, /datum/job/officerjr,
+						/datum/job/doctor, /datum/job/chemist, /datum/job/paramedic, /datum/job/psychiatrist, /datum/job/medstudent, /datum/job/nurse,
 						/datum/job/technomancer, /datum/job/apprentice,
 						/datum/job/cargo_tech, /datum/job/mining, /datum/job/merchant,
 						/datum/job/salvager, /datum/job/pro, /datum/job/pro_rookie,
 						/datum/job/clubworker, /datum/job/clubmanager, /datum/job/librarian,
-						/datum/job/penitent, /datum/job/mouth, /datum/job/hand, /datum/job/janitor, /datum/job/hydro,
+						/datum/job/chaplain, /datum/job/acolyte, /datum/job/janitor, /datum/job/hydro,
 						/datum/job/scientist, /datum/job/roboticist, /datum/job/scistudent, /datum/job/robostudent,
 						/datum/job/ai, /datum/job/cyborg,
 						/datum/job/assistant, /datum/job/foreigner,
-						/datum/job/outsider
-						)
-//						/datum/job/off_colony_hunt_master, /datum/job/off_colony_hunter, /datum/job/off_colony_herbalist // Disabled on request by MsRandylicious
+						/datum/job/outsider,
+						/datum/job/off_colony_hunt_master, /datum/job/off_colony_hunter, /datum/job/off_colony_herbalist)
 
 
 	var/overmap_z
@@ -137,7 +136,7 @@ ADMIN_VERB_ADD(/client/proc/test_MD, R_DEBUG, null)
 	var/shuttle_called_message = "The shift end will happen in %ETA%. Any unfinished work should be completed before final call."
 	var/shuttle_recall_message = "Shift end aborted, return to normal operating conditions."
 
-	var/list/usable_email_tlds = list("nad_col.org","nadezhda.scg","nadezhda.net")
+	var/list/usable_email_tlds = list("isk_outpost.org","iskhod.scg","iskhod.net")
 	var/path = "nadezhda"
 
 	var/list/access_modify_region = list(

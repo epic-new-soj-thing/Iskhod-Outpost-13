@@ -309,8 +309,8 @@ var/list/obj/machinery/requests_console/allConsoles = list()
 	departmentType = RC_ASSIST|RC_SUPPLY|RC_INFO //QM should be able to get supply requests
 
 /obj/machinery/requests_console/preset/command/cbo
-	name = "CBO Request Console"
-	department = "Chief Biological Overseer's Desk"
+	name = "CMO Request Console"
+	department = "Chief Medical Overseer's Desk"
 
 /obj/machinery/requests_console/preset/command/cro
 	name = "CRO Request Console"
@@ -325,12 +325,12 @@ var/list/obj/machinery/requests_console/allConsoles = list()
 	department = "Ranger Captain's Desk"
 
 /obj/machinery/requests_console/preset/command/prime
-	name = "Penitent Request Console"
-	department = "Penitent's Desk"
+	name = "Prime Request Console"
+	department = "Prime's Desk"
 
 /obj/machinery/requests_console/preset/command/gm
-	name = "GM Request Console"
-	department = "Guild Master's Desk"
+	name = "Chief Engineer Request Console"
+	department = "Chief Engineer's Desk"
 
 /obj/machinery/requests_console/preset/command/foreman
 	name = "Foreman Request Console"
@@ -370,8 +370,8 @@ var/list/obj/machinery/requests_console/allConsoles = list()
 	departmentType = RC_ASSIST|RC_SUPPLY|RC_INFO
 
 /obj/machinery/requests_console/preset/department/church
-	name = "Order of the Word Requests Console"
-	department = "Order of the Word"
+	name = "Absolute Requests Console"
+	department = "Absolute"
 	departmentType = RC_ASSIST|RC_INFO
 
 /obj/machinery/requests_console/preset/department/civilian

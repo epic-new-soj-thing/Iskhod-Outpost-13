@@ -297,14 +297,14 @@
 	icon_state = "player-blue-lower"
 	join_tag = /datum/job/officerjr
 
-/*/datum/job/medspec
+/datum/job/medspec
 	title = "Corpsman"
 	flag = MEDSPEC
 	department = DEPARTMENT_SECURITY
 	department_flag = SECURITY
 	faction = MAP_FACTION
-	total_positions = 0
-	spawn_positions = 0
+	total_positions = 2
+	spawn_positions = 2
 	supervisors = "the Captain"
 	difficulty = "Hard."
 	alt_titles = list("Combat Medic", "Field Medic")
@@ -350,4 +350,3 @@
 	name = "Corpsman"
 	icon_state = "player-blue"
 	join_tag = /datum/job/medspec
-	*/

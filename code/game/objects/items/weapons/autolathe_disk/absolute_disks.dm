@@ -11,8 +11,8 @@
 	license = -1
 
 /obj/item/pc_part/drive/disk/design/nt/basic_utility
-	disk_name = "Order of the Word Bioprinter Utilities Factory"
-	desc = "This disk is sole property of the Order of the Word; the files within are encrypted and should not be used, taken, or tested by anyone not affiliated with the sect."
+	disk_name = "Absolute Bioprinter Utilities Factory"
+	desc = "This disk is sole property of the Absolute; the files within are encrypted and should not be used, taken, or tested by anyone not affiliated with the sect."
 	icon_state = "neotheology_testament_u"
 	license = -1
 	designs = list(
@@ -60,8 +60,8 @@
 	)
 
 /obj/item/pc_part/drive/disk/design/nt/basic_utility/public
-	disk_name = "Order of the Word Bioprinter Products and Utilities"
-	desc = "This disk is made by the Order of the Word and distributed at a nominal cost to anyone who wishes to use a bioprinter for basic needs."
+	disk_name = "Absolute Bioprinter Products and Utilities"
+	desc = "This disk is made by the Absolute and distributed at a nominal cost to anyone who wishes to use a bioprinter for basic needs."
 	license = 20
 	designs = list(
 		// Products

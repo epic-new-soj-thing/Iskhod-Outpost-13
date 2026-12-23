@@ -392,8 +392,8 @@
 	icon_state = "half_wo"
 
 /obj/item/clothing/accessory/halfcape/prime
-	name = "Penitent's holo-mantle"
-	desc = "A fancy holo-mantle made from dark fabric and bearing the rank markings of the Penitent. Muted browns and golds, a perfectly subdued tone to compliment the \
+	name = "Prime's holo-mantle"
+	desc = "A fancy holo-mantle made from dark fabric and bearing the rank markings of the Prime. Muted browns and golds, a perfectly subdued tone to compliment the \
 	usual flare of the church."
 	icon_state = "half_nt"
 
@@ -1315,6 +1315,12 @@
 	item_state = "tronket"
 	slot_flags = SLOT_MASK | SLOT_ACCESSORY_BUFFER
 
+/obj/item/clothing/accessory/necklace/rubypendant
+	name = "gold and ruby pendant"
+	desc = "A Gold pendant with a large ruby-like gem in the center, hangs from a matching red string. The face opens to reveal a vintage wind up watch inside which surprisingly still functions."
+	icon_state = "goldpendant"
+	item_state = "goldpendant"
+
 /obj/item/clothing/accessory/necklace/dogtags
 	name = "dog tags"
 	desc = "A pair of engraved metal identification tags."
@@ -1323,7 +1329,7 @@
 
 /obj/item/clothing/accessory/necklace/fractalrosary
 	name = "Fractal Rosary"
-	desc = "This is a token given by the Order of the Word to Fractals—those who are not yet or cannot be baptized for any reason. \
+	desc = "This is a token given by the Absolute to Fractals—those who are not yet or cannot be baptized for any reason. \
 Anyone wearing it can open public church doors. You should do your best to keep it out of the hands of the non-faithful, lest it be abused."
 	icon_state = "fractal_rosary"
 	item_state = "fractal_rosary"

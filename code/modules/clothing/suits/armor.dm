@@ -296,12 +296,29 @@
 		usr.update_action_buttons()
 		return 1
 
+/obj/item/clothing/suit/armor/vest/ironhammer/pink
+	name = "pink tactical unit armor"
+	desc = "An armored vest painted in Pretty Pink. This one has shoulderpads and kneepads included to protect all parts of the body."
+	icon_state = "pinkarmor_ih_fullbody_alt"
+	item_state = "pinkarmor_ih_fullbody_alt"
+	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	stiffness = LIGHT_STIFFNESS
+
 /obj/item/clothing/suit/armor/vest/ironhammer_wintercoat //pieced together thanks to Rebel's Supply spec coat - Dongels
 	name = "security armored coat"
-	desc = "An armored winter coat with vest that protects against some damage. This one has been done in security colors. Not designed for serious operations. You're pretty sure the coat is just thick enough to keep warm, and that's all. Why you would want that on a planet like Amethyn is beyond thought."
+	desc = "An armored winter coat with vest that protects against some damage. This one has been done in security colors. Not designed for serious operations. You're pretty sure the coat is just thick enough to keep warm, and that's all. Handy on a planet like Iskandor."
 	icon_state = "coatsecurity_long"
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+
+obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
+	name = "pink armored winter coat"
+	desc = "An armored winter coat with vest that protects against some damage. This one has been dyed pink against department dress code. Not designed for serious operations. You're pretty sure the coat is just thick enough to keep warm, and that's all. Handy on a planet like Iskandor."
+	icon_state = "coatsecurity_long_pink"
+	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+	cold_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
+
 
 ////////////
 
@@ -600,8 +617,8 @@
 		return 1
 
 /obj/item/clothing/suit/armor/vest/prime
-	name = "Penitent armor"
-	desc = "The armor of a Penitent, adorned with different markings and decorations only fit for the most devout."
+	name = "Prime armor"
+	desc = "The armor of a Prime, adorned with different markings and decorations only fit for the most devout."
 	icon_state = "prime"
 	item_flags = THICKMATERIAL | COVER_PREVENT_MANIPULATION
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS|ARMS
@@ -619,11 +636,11 @@
 
 	var/mob/M = usr
 	var/list/options = list()
-	options["Penitent dark"] = "prime"
-	options["Penitent royal"] = "prime_alt"
-	options["Penitent saint"] = "prime_saint"
-	options["Penitent paladin"] = "prime_paladin"
-	options["Penitent paladin alt"] = "prime_paladin_alt"
+	options["Prime dark"] = "prime"
+	options["Prime royal"] = "prime_alt"
+	options["Prime saint"] = "prime_saint"
+	options["Prime paladin"] = "prime_paladin"
+	options["Prime paladin alt"] = "prime_paladin_alt"
 
 	var/choice = input(M,"What kind of style do you want?","Adjust Style") as null|anything in options
 
@@ -1800,6 +1817,9 @@
 		bomb = 10,
 		bio = 0,
 		rad = 0)
+
+
+/// End of lodge armor.
 
 /obj/item/clothing/suit/armor/vest/handmadewooden
 	name = "wooden armor"
