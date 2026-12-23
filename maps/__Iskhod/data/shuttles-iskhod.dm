@@ -6,13 +6,19 @@
 	shuttle_area = /area/shuttle/surface_transport_lz
 	current_location = "nav_pad_surface_transport"
 	landmark_transition = "nav_transit_surface_transport"
-	destination_tags = list("nav_pad_surface_transport", "nav_hunting_lodge", "nav_deep_forest", "nav_swamps", "nav_river_forest", "nav_space_0", "nav_greyson_field", "nav_surface_transport_excel_compound", "nav_surface_transport_spaceport")
+	destination_tags = list("nav_pad_surface_transport", "nav_hunting_lodge", "nav_deep_forest", "nav_swamps", "nav_river_forest", "nav_space_0", "nav_greyson_field", "nav_surface_transport_excel_compound", "nav_surface_transport_spaceport", "nav_pad_snow_village")
 
 /obj/effect/shuttle_landmark/surface_transport
 	name = "Surface Transport Shuttle Pad"
 	landmark_tag = "nav_pad_surface_transport"
 	base_turf = /turf/simulated/floor/tiled/dark/cargo
 	base_area = /area/iskhod/security/maingate
+
+/obj/effect/shuttle_landmark/shuttle_snowvillage
+	name = "Snow Village Shuttle Pad"
+	landmark_tag = "nav_pad_snow_village"
+	base_turf = /turf/simulated/floor/snow
+	base_area = /area/iskhod/hallway/snowvillage/inside
 
 /obj/effect/shuttle_landmark/transit/surface_transport
 	name = "In transit"
