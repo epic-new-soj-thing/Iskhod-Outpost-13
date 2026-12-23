@@ -111,6 +111,8 @@
 	permeability_coefficient = 0.50 //It's a plastic labcoat, it protects well against chemical spills
 	siemens_coefficient = 0.60 //Default for all armor
 	body_parts_covered = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
+	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
+	min_cold_protection_temperature = T0C - 40
 	tool_qualities = list(QUALITY_ARMOR = 100)
 	matter = list(MATERIAL_STEEL = 5, MATERIAL_GLASS = 5, MATERIAL_PLASTIC = 20)
 	max_upgrades = 1

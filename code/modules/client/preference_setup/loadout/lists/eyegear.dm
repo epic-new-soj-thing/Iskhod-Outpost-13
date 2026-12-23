@@ -17,11 +17,6 @@
 	path = /obj/item/clothing/glasses/monocle
 	cost = 0
 
-/datum/gear/eyes/binoclard_lenses
-	display_name = "binoclard lenses"
-	path = /obj/item/clothing/glasses/binoclard_lenses
-	cost = 0
-
 /datum/gear/eyes/regular
 	display_name = "glasses selection"
 	path = /obj/item/clothing/glasses/regular

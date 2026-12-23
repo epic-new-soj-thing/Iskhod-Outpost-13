@@ -15,6 +15,8 @@
 	item_state = "jackboots"
 	force = WEAPON_FORCE_HARMLESS
 	armor_list = list(melee = 3, bullet = 0, energy = 2, bomb = 0, bio = 25, rad = 0)
+	cold_protection = LEGS
+	min_cold_protection_temperature = T0C - 30
 	siemens_coefficient = 0.6
 	can_hold_knife = TRUE
 
@@ -86,6 +88,8 @@
 	armor_list = list(melee = 2, bullet = 0, energy = 2, bomb = 0, bio = 0, rad = 0) //Worse than jackboots and reinforced boots due to granting shock immunity to legs
 	siemens_coefficient = 0
 	can_hold_knife = 1
+	cold_protection = LEGS
+	min_cold_protection_temperature = T0C - 30
 
 /obj/item/clothing/shoes/jackboots/janitor
 	name = "custodian's jackboots"
@@ -102,12 +106,16 @@
 	desc = "A modified pair of jackboots, designed for species with clawed feet."
 	icon_state = "digiboots"
 	species_restricted = null
+	cold_protection = LEGS
+	min_cold_protection_temperature = T0C - 10
 
 /obj/item/clothing/shoes/workboots/toeless
 	name = "toeless workboots"
 	desc = "A modified pair of workboots, designed for species with clawed feet."
 	icon_state = "workbootstoeless"
 	species_restricted = null
+	cold_protection = LEGS
+	min_cold_protection_temperature = T0C - 10
 
 /obj/item/clothing/shoes/artist_shoes
 	name = "Pointy Shoes"
@@ -137,6 +145,8 @@
 	siemens_coefficient = 0.6
 	price_tag = 200
 	can_hold_knife = 1
+	cold_protection = LEGS
+	min_cold_protection_temperature = T0C - 40
 
 /obj/item/clothing/shoes/hunterboots/verb/toggle_style()
 	set name = "Adjust Style"
