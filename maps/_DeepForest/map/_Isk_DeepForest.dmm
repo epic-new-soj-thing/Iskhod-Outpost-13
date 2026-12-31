@@ -271,7 +271,7 @@
 /area/iskhod/dungeon/outside/caverns)
 "ba" = (
 /obj/machinery/power/solar_control,
-/obj/structure/cable{
+/obj/structure/cable/yellow{
 	d2 = 4;
 	icon_state = "0-4"
 	},
@@ -1016,10 +1016,11 @@
 /area/iskhod/dungeon/outside/caverns)
 "dL" = (
 /obj/effect/window_lwall_spawn/reinforced,
-/obj/structure/cable{
-	d1 = 1;
-	d2 = 2;
-	icon_state = "1-2"
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8";
+	dir = 4
 	},
 /turf/simulated/floor/plating/under,
 /area/iskhod/dungeon/outside/zoo)
@@ -1630,11 +1631,10 @@
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
 "gd" = (
-/obj/structure/cable{
-	d1 = 1;
-	d2 = 4;
-	icon_state = "1-4";
-	dir = 1
+/obj/structure/cable/yellow{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
 	},
 /turf/simulated/floor/plating/under,
 /area/iskhod/dungeon/outside/zoo)
@@ -2819,11 +2819,10 @@
 /area/iskhod/dungeon/outside/caverns)
 "kq" = (
 /obj/structure/catwalk,
-/obj/structure/cable{
-	d1 = 1;
+/obj/structure/cable/yellow{
+	d1 = 2;
 	d2 = 4;
-	icon_state = "1-4";
-	dir = 8
+	icon_state = "2-4"
 	},
 /turf/simulated/floor/plating/under,
 /area/iskhod/dungeon/outside/zoo)
@@ -3136,10 +3135,6 @@
 /obj/machinery/chem_mass_spec,
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/dungeon/outside/zoo)
-"lC" = (
-/obj/machinery/computer/cryopod/dormitory,
-/turf/simulated/wall/r_wall,
-/area/iskhod/dungeon/outside/caverns)
 "lD" = (
 /obj/machinery/light,
 /turf/simulated/floor/asteroid/grass/jungle,
@@ -4073,7 +4068,7 @@
 /area/iskhod/outside/forest)
 "oS" = (
 /obj/machinery/power/solar/enhanced,
-/obj/structure/cable{
+/obj/structure/cable/yellow{
 	d2 = 4;
 	icon_state = "0-4"
 	},
@@ -4811,6 +4806,10 @@
 /obj/machinery/power/terminal{
 	dir = 4
 	},
+/obj/structure/cable/yellow{
+	d2 = 8;
+	icon_state = "0-8"
+	},
 /turf/simulated/floor/plating/under,
 /area/iskhod/dungeon/outside/zoo)
 "sc" = (
@@ -5238,11 +5237,10 @@
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/farm)
 "tA" = (
-/obj/structure/cable{
-	d1 = 1;
+/obj/structure/cable/yellow{
+	d1 = 2;
 	d2 = 4;
-	icon_state = "1-4";
-	dir = 8
+	icon_state = "2-4"
 	},
 /turf/simulated/floor/plating/under,
 /area/iskhod/dungeon/outside/zoo)
@@ -5455,17 +5453,17 @@
 	},
 /area/iskhod/outside/forest)
 "uj" = (
-/obj/structure/cable{
-	d1 = 1;
+/obj/structure/cable/yellow{
+	d1 = 2;
 	d2 = 4;
-	icon_state = "1-4";
-	dir = 8
+	icon_state = "2-4"
 	},
 /obj/structure/catwalk,
-/obj/structure/cable{
-	d1 = 1;
-	d2 = 2;
-	icon_state = "1-2"
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8";
+	dir = 4
 	},
 /turf/simulated/floor/plating/under,
 /area/iskhod/dungeon/outside/zoo)
@@ -5708,20 +5706,21 @@
 /turf/simulated/floor/reinforced,
 /area/iskhod/outside/forest)
 "vg" = (
-/obj/structure/cable{
+/obj/structure/cable/yellow{
 	d1 = 1;
 	d2 = 8;
 	icon_state = "1-8"
 	},
-/obj/structure/cable{
+/obj/structure/cable/yellow{
 	d1 = 1;
 	d2 = 4;
 	icon_state = "1-4"
 	},
-/obj/structure/cable{
-	d1 = 1;
-	d2 = 2;
-	icon_state = "1-2"
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8";
+	dir = 4
 	},
 /turf/simulated/floor/plating/under,
 /area/iskhod/dungeon/outside/zoo)
@@ -5903,13 +5902,12 @@
 /turf/simulated/floor/tiled/steel/danger,
 /area/iskhod/dungeon/outside/zoo)
 "vS" = (
-/obj/structure/cable{
-	d1 = 1;
+/obj/structure/cable/yellow{
+	d1 = 2;
 	d2 = 4;
-	icon_state = "1-4";
-	dir = 8
+	icon_state = "2-4"
 	},
-/obj/structure/cable{
+/obj/structure/cable/yellow{
 	d1 = 4;
 	d2 = 8;
 	icon_state = "4-8"
@@ -7102,13 +7100,12 @@
 /turf/simulated/floor/asteroid/grass/colonial2,
 /area/iskhod/dungeon/outside/zoo)
 "AE" = (
-/obj/structure/cable{
-	d1 = 1;
-	d2 = 4;
-	icon_state = "1-4";
-	dir = 1
+/obj/structure/cable/yellow{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
 	},
-/obj/structure/cable{
+/obj/structure/cable/yellow{
 	d1 = 4;
 	d2 = 8;
 	icon_state = "4-8"
@@ -7433,7 +7430,7 @@
 /turf/simulated/wall/r_wall,
 /area/iskhod/outside/forest)
 "Cb" = (
-/obj/structure/cable{
+/obj/structure/cable/yellow{
 	d2 = 8;
 	icon_state = "0-8"
 	},
@@ -7631,7 +7628,7 @@
 /turf/simulated/floor/rock/grey,
 /area/iskhod/dungeon/outside/caverns)
 "CN" = (
-/obj/structure/cable{
+/obj/structure/cable/yellow{
 	d1 = 4;
 	d2 = 8;
 	icon_state = "4-8"
@@ -8482,12 +8479,12 @@
 	},
 /area/iskhod/dungeon/outside/caverns)
 "Gi" = (
-/obj/structure/cable{
+/obj/structure/cable/yellow{
 	d1 = 1;
 	d2 = 8;
 	icon_state = "1-8"
 	},
-/obj/structure/cable{
+/obj/structure/cable/yellow{
 	d1 = 1;
 	d2 = 4;
 	icon_state = "1-4"
@@ -9938,16 +9935,16 @@
 /turf/simulated/floor/tiled/derelict/white_small_edges,
 /area/iskhod/dungeon/outside/caverns)
 "LV" = (
-/obj/structure/cable{
-	d1 = 1;
-	d2 = 4;
-	icon_state = "1-4";
-	dir = 1
+/obj/structure/cable/yellow{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
 	},
-/obj/structure/cable{
-	d1 = 1;
-	d2 = 2;
-	icon_state = "1-2"
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8";
+	dir = 4
 	},
 /obj/structure/catwalk,
 /turf/simulated/floor/plating/under,
@@ -11196,12 +11193,12 @@
 /turf/simulated/floor/asteroid/grass,
 /area/iskhod/dungeon/outside/zoo)
 "QM" = (
-/obj/structure/cable{
+/obj/structure/cable/yellow{
 	d1 = 4;
 	d2 = 8;
 	icon_state = "4-8"
 	},
-/obj/structure/cable{
+/obj/structure/cable/yellow{
 	d1 = 1;
 	d2 = 4;
 	icon_state = "1-4"
@@ -11460,10 +11457,11 @@
 /turf/simulated/floor/tiled/dark/brown_perforated,
 /area/iskhod/dungeon/outside/caverns)
 "RN" = (
-/obj/structure/cable{
-	d1 = 1;
-	d2 = 2;
-	icon_state = "1-2"
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8";
+	dir = 4
 	},
 /obj/structure/catwalk,
 /turf/simulated/floor/plating/under,
@@ -11982,7 +11980,7 @@
 /area/iskhod/dungeon/outside/caverns)
 "TQ" = (
 /obj/machinery/power/solar/enhanced,
-/obj/structure/cable{
+/obj/structure/cable/yellow{
 	d2 = 8;
 	icon_state = "0-8"
 	},
@@ -12555,10 +12553,6 @@
 /obj/item/organ_module/active/multitool/medical,
 /turf/simulated/floor/tiled/white,
 /area/iskhod/outside/forest)
-"VV" = (
-/obj/machinery/computer/cryopod,
-/turf/simulated/wall/iskhod_blue,
-/area/iskhod/dungeon/outside/caverns)
 "VW" = (
 /obj/random/material_ore/low_chance,
 /obj/random/material_ore/low_chance,
@@ -232777,10 +232771,10 @@ iw
 iw
 MY
 MY
-VV
 MY
 MY
-VV
+MY
+MY
 MY
 MY
 iw
@@ -234287,10 +234281,10 @@ MY
 MY
 MY
 MY
-VV
+MY
 GM
 vm
-VV
+MY
 vm
 GM
 PP
@@ -347225,7 +347219,7 @@ cF
 cF
 Ej
 cF
-lC
+cF
 cF
 AN
 AN
@@ -349641,7 +349635,7 @@ cF
 cF
 cF
 Ej
-lC
+cF
 cF
 AN
 AN
@@ -357584,13 +357578,13 @@ dR
 dR
 dR
 dR
-Ps
-Ps
-WM
-WM
-Ps
-Ps
-Ps
+dR
+dR
+dR
+dR
+dR
+dR
+dR
 nq
 Ps
 Ps
@@ -366948,7 +366942,7 @@ ih
 ih
 ih
 ih
-ih
+jS
 jS
 jS
 jS
@@ -367250,7 +367244,7 @@ nH
 ih
 ih
 ih
-ih
+jS
 bZ
 Gx
 jS
@@ -367552,7 +367546,7 @@ ih
 ih
 ih
 ih
-ih
+jS
 bZ
 Gx
 jS
@@ -367854,7 +367848,7 @@ ih
 ih
 ih
 zn
-ih
+jS
 jS
 jS
 jS
@@ -369349,7 +369343,7 @@ dR
 dR
 jS
 Is
-ih
+jS
 ih
 ih
 ih

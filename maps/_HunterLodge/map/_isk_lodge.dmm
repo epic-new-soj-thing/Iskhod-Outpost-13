@@ -865,6 +865,14 @@
 	},
 /turf/simulated/floor/wood/wild1,
 /area/iskhod/outside/forest/hunting_lodge_dark)
+"hC" = (
+/obj/item/clothing/gloves/insulated,
+/obj/item/stack/cable_coil/green,
+/obj/structure/table/woodentable{
+	color = "#9a977b"
+	},
+/turf/simulated/floor/tiled/dark,
+/area/iskhod/outside/forest/hunting_lodge_dark)
 "hD" = (
 /obj/structure/table/rack/shelf,
 /obj/item/towel/random,
@@ -1858,11 +1866,11 @@
 /turf/simulated/floor/asteroid/grass,
 /area/iskhod/outside/forest/hunting_lodge_dark)
 "pS" = (
-/obj/machinery/computer/cryopod/dormitory{
-	pixel_y = 30
-	},
 /obj/machinery/cryopod/dormitory{
 	dir = 4
+	},
+/obj/machinery/computer/cryopod/dormitory{
+	pixel_y = 30
 	},
 /turf/simulated/floor/wood/wild2,
 /area/iskhod/outside/forest/hunting_lodge_dark)
@@ -4529,6 +4537,14 @@
 "Ql" = (
 /turf/unsimulated/wall/jungle,
 /area/iskhod/outside/forest/hunting_lodge_dark)
+"Qo" = (
+/obj/item/storage/toolbox/mechanical,
+/obj/item/stack/cable_coil/green,
+/obj/structure/table/woodentable{
+	color = "#9a977b"
+	},
+/turf/simulated/floor/tiled/dark,
+/area/iskhod/outside/forest/hunting_lodge_dark)
 "Qp" = (
 /obj/structure/table/bench/padded,
 /turf/simulated/floor/carpet/bcarpet,
@@ -6452,7 +6468,7 @@ FU
 it
 it
 it
-Uy
+hC
 Uy
 Uy
 jx
@@ -6534,7 +6550,7 @@ FU
 it
 fh
 it
-Uy
+Qo
 Uy
 rk
 zV
