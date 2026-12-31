@@ -1,18 +1,12 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
-"ab" = (
-/obj/machinery/atmospherics/pipe/simple/visible{
-	dir = 10
+"ac" = (
+/obj/item/remains/human,
+/obj/item/clothing/head/hardhat/blue,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
 	},
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
-"ae" = (
-/obj/machinery/shower{
-	dir = 4;
-	icon_state = "shower"
-	},
-/obj/structure/window/basic,
-/obj/structure/curtain/open/shower,
-/turf/simulated/floor/tiled/white/techfloor_grid,
 /area/iskhod/dungeon/outside/caverns)
 "af" = (
 /obj/random/cigarettes,
@@ -51,12 +45,6 @@
 /obj/machinery/optable,
 /obj/random/medical/low_chance,
 /turf/simulated/floor/industrial/navy_slates_fixed,
-/area/iskhod/dungeon/outside/caverns)
-"am" = (
-/obj/machinery/door/airlock/glass_medical{
-	name = "Triage"
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "an" = (
 /obj/structure/flora/tree/pine,
@@ -105,6 +93,14 @@
 /obj/random/ammo,
 /obj/random/ammo,
 /turf/simulated/floor/wood_old,
+/area/iskhod/dungeon/outside/caverns)
+"au" = (
+/obj/effect/decal/cleanable/blood/gibs,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
 /area/iskhod/dungeon/outside/caverns)
 "av" = (
 /obj/item/stack/material/steel,
@@ -177,13 +173,6 @@
 /area/derelict{
 	name = "Derelict submarine"
 	})
-"aE" = (
-/obj/structure/table/woodentable{
-	flipped = 1
-	},
-/obj/item/reagent_containers/syringe/drugs_recreational,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "aF" = (
 /obj/structure/window/reinforced{
 	dir = 4
@@ -246,7 +235,6 @@
 /area/iskhod/outside/forest)
 "aM" = (
 /obj/structure/table/standard,
-/obj/item/device/defib_kit/loaded,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "aN" = (
@@ -302,15 +290,15 @@
 /obj/random/medical_lowcost/low_chance,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/caverns)
+"aX" = (
+/obj/item/material/shard,
+/obj/item/device/lighting/glowstick/flare/torch,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "aY" = (
 /obj/item/stack/material/steel/random,
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
-"aZ" = (
-/obj/effect/window_lwall_spawn,
-/obj/structure/barricade,
-/turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest)
 "ba" = (
 /obj/machinery/power/solar_control,
 /obj/structure/cable/yellow{
@@ -370,21 +358,14 @@
 	},
 /area/iskhod/dungeon/outside/caverns)
 "bj" = (
-/mob/living/carbon/superior/wurm,
-/obj/effect/decal/cleanable/blood/gibs/body,
-/turf/simulated/floor/asteroid/shale{
+/obj/random/mob/tahca/low_chance,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
 	nitrogen = 82.1472;
-	oxygen = 24.8937;
 	temperature = 240
 	},
-/area/iskhod/dungeon/outside/caverns)
-"bk" = (
-/obj/machinery/door/window/brigdoor/northleft{
-	dir = 8;
-	req_access = list(3)
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
+/area/iskhod/outside/forest)
 "bl" = (
 /obj/structure/flora/ausbushes/ppflowers,
 /turf/simulated/floor/asteroid/grass,
@@ -405,6 +386,13 @@
 /area/derelict{
 	name = "Derelict submarine"
 	})
+"bp" = (
+/obj/structure/bonfire/permanent,
+/obj/structure/railing{
+	dir = 4
+	},
+/turf/simulated/floor/asteroid/dirt/flood,
+/area/iskhod/outside/forest)
 "bq" = (
 /obj/item/remains,
 /obj/effect/decal/cleanable/rubble,
@@ -421,6 +409,11 @@
 "bu" = (
 /obj/structure/low_wall,
 /turf/simulated/floor/tiled/dark,
+/area/iskhod/outside/forest)
+"bv" = (
+/obj/structure/coatrack,
+/obj/item/clothing/suit/storage/greatcoat/overcoatblack/brown,
+/turf/simulated/floor/wood_old,
 /area/iskhod/outside/forest)
 "bw" = (
 /obj/structure/table/marble,
@@ -586,12 +579,6 @@
 /obj/effect/window_lwall_spawn,
 /turf/simulated/floor/reinforced,
 /area/iskhod/dungeon/outside/zoo)
-"bV" = (
-/obj/structure/curtain/open/bed{
-	name = "tarnished curtain"
-	},
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "bW" = (
 /obj/effect/floor_decal/floordetail/edgedrain{
 	dir = 1
@@ -652,6 +639,12 @@
 /obj/structure/scrap/food/large,
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
+"ch" = (
+/mob/living/carbon/superior/wurm/iron,
+/obj/effect/decal/cleanable/rubble,
+/obj/effect/decal/cleanable/blood/gibs,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "ci" = (
 /obj/structure/table/marble,
 /obj/item/bodybag/cryobag,
@@ -696,6 +689,14 @@
 /obj/item/reagent_containers/glass/bucket,
 /turf/simulated/floor/asteroid/dirt/flood,
 /area/iskhod/dungeon/outside/farm)
+"cq" = (
+/obj/item/remains/human,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "cr" = (
 /obj/structure/window/reinforced{
 	dir = 8
@@ -788,9 +789,15 @@
 /turf/simulated/floor/plating/under,
 /area/iskhod/dungeon/outside/caverns)
 "cI" = (
-/mob/living/carbon/superior/wurm/iron,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
+/obj/structure/bed/chair/sofa/brown/left{
+	dir = 1
+	},
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
+"cJ" = (
+/obj/item/beartrap/armed,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "cK" = (
 /obj/effect/floor_decal/border/techfloor/orange{
 	icon = 'icons/mob/blob.dmi';
@@ -909,21 +916,15 @@
 /obj/landmark/join/late/cryo_outsider,
 /turf/simulated/floor/industrial,
 /area/iskhod/dungeon/outside/caverns)
-"dc" = (
-/obj/structure/closet/cabinet,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
-"dg" = (
-/obj/structure/table/woodentable{
-	flipped = 1;
-	dir = 1
-	},
-/obj/structure/bed/chair/custom/wood{
-	dir = 4;
-	pixel_x = null
-	},
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
+"de" = (
+/mob/living/carbon/superior/wurm/osmium,
+/turf/simulated/floor/rock/dark,
+/area/iskhod/dungeon/outside/caverns)
+"df" = (
+/obj/effect/decal/cleanable/blood/gibs/body,
+/obj/item/mop,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "dh" = (
 /obj/structure/multiz/stairs/active/bottom,
 /turf/simulated/floor/industrial/navy_slates_fixed,
@@ -957,6 +958,14 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild4,
+/area/iskhod/outside/forest)
+"dm" = (
+/obj/structure/multiz/stairs/active,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
 /area/iskhod/outside/forest)
 "dn" = (
 /obj/random/junk,
@@ -1010,6 +1019,12 @@
 	temperature = 240
 	},
 /area/iskhod/outside/forest)
+"ds" = (
+/obj/machinery/light/small{
+	dir = 1
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "dt" = (
 /obj/item/remains/lizard,
 /turf/simulated/floor/asteroid/dirt/flood,
@@ -1084,11 +1099,6 @@
 /obj/random/cigarettes,
 /turf/simulated/floor/reinforced,
 /area/iskhod/outside/forest)
-"dI" = (
-/obj/structure/table/standard,
-/obj/item/storage/firstaid/regular,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "dJ" = (
 /obj/structure/closet/crate/bin,
 /turf/simulated/floor/wood,
@@ -1112,9 +1122,6 @@
 	},
 /turf/simulated/floor/plating/under,
 /area/iskhod/dungeon/outside/zoo)
-"dM" = (
-/turf/simulated/wall/r_wall/iskhod_purple,
-/area/iskhod/dungeon/outside/caverns)
 "dO" = (
 /obj/item/trash/cigbutt/toha,
 /turf/simulated/floor/snow/smooth{
@@ -1124,6 +1131,12 @@
 	temperature = 240
 	},
 /area/iskhod/outside/forest)
+"dP" = (
+/obj/structure/table/steel_reinforced,
+/obj/item/organ/internal/eyes/prosthetic/fbp,
+/obj/item/tool/wirecutters,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "dR" = (
 /turf/unsimulated/mineral/cold,
 /area/iskhod/outside/forest)
@@ -1143,18 +1156,34 @@
 /obj/random/material_resources,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/caverns)
+"dW" = (
+/mob/living/carbon/superior/wurm/osmium,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
+"dY" = (
+/obj/structure/flora/rock/variant2,
+/obj/effect/decal/cleanable/blood,
+/obj/item/organ/internal/vital/heart{
+	pixel_y = 10;
+	pixel_x = -3
+	},
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "dZ" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/dungeon/outside/zoo)
 "ea" = (
-/obj/structure/closet/random_tech,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
-"eb" = (
-/obj/machinery/mech_recharger,
-/obj/effect/decal/mecha_wreckage/ripley,
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/bed/roller,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "ec" = (
@@ -1185,11 +1214,14 @@
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
 "eh" = (
-/obj/structure/bed/chair/comfy/beige{
-	dir = 1
+/obj/structure/window/basic{
+	dir = 4;
+	pixel_x = 3
 	},
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
+/obj/structure/table/standard,
+/obj/item/organ_module/active/multitool/miner,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "ei" = (
 /turf/simulated/floor/snow/smooth{
 	icon_state = "snow0";
@@ -1439,6 +1471,15 @@
 /obj/structure/invislight,
 /turf/simulated/floor/industrial/bricks,
 /area/iskhod/dungeon/outside/zoo)
+"fc" = (
+/obj/effect/decal/cleanable/rubble,
+/mob/living/carbon/superior/wurm/silver,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "fd" = (
 /obj/structure/table/reinforced,
 /obj/item/device/kit/paint/durand/gator,
@@ -1492,10 +1533,6 @@
 /obj/random/credits,
 /turf/simulated/floor/industrial/cafe_large,
 /area/iskhod/dungeon/outside/zoo)
-"fn" = (
-/obj/effect/decal/cleanable/blood/gibs/body,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "fo" = (
 /obj/effect/decal/cleanable/rubble,
 /obj/structure/flora/small/snow/rock3,
@@ -1562,17 +1599,6 @@
 /obj/item/remains/lizard,
 /turf/simulated/floor/asteroid/dirt/flood,
 /area/iskhod/dungeon/outside/farm)
-"fz" = (
-/obj/structure/bed/chair/sofa/beige/right{
-	dir = 8
-	},
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
-"fA" = (
-/obj/structure/table/standard,
-/obj/item/device/lighting/toggleable/lamp,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "fB" = (
 /obj/structure/multiz/stairs/enter,
 /turf/simulated/floor/asteroid/shale{
@@ -1733,17 +1759,6 @@
 "fX" = (
 /turf/simulated/floor/asteroid/grass/colonialbeach,
 /area/iskhod/dungeon/outside/zoo)
-"fY" = (
-/obj/machinery/door/blast/shutters{
-	density = 0;
-	dir = 2;
-	icon_state = "shutter0";
-	id = "visitation_lockdown";
-	name = 'Mech bay";
-	opacity = 0
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "fZ" = (
 /obj/item/material/baseballbat/uranium,
 /obj/structure/table/marble,
@@ -1845,11 +1860,6 @@
 /mob/living/simple/opossum,
 /turf/simulated/floor/asteroid/grass/jungle,
 /area/iskhod/dungeon/outside/zoo)
-"gr" = (
-/obj/structure/table/steel_reinforced,
-/obj/machinery/light/small,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "gs" = (
 /obj/effect/floor_decal/industrial_plant/steel_grate_border,
 /obj/effect/floor_decal/industrial/warningdust,
@@ -1872,6 +1882,10 @@
 	name = "Tu-68 Red Star";
 	dynamic_lighting = 1
 	})
+"gw" = (
+/obj/machinery/door/blast/shutters,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "gx" = (
 /obj/effect/spider/stickyweb,
 /obj/effect/spider/stickyweb,
@@ -1982,6 +1996,16 @@
 	temperature = 240
 	},
 /area/iskhod/dungeon/outside/caverns)
+"gN" = (
+/obj/effect/decal/cleanable/blood/gibs,
+/obj/item/organ/internal/liver,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "gO" = (
 /obj/random/mob/xenomorphs,
 /turf/simulated/floor/asteroid/dirt/flood,
@@ -2005,11 +2029,9 @@
 	},
 /area/iskhod/dungeon/outside/caverns)
 "gU" = (
-/obj/structure/bed/chair/sofa/beige/left{
-	dir = 8
-	},
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
+/obj/item/material/shard,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "gV" = (
 /obj/effect/floor_decal/industrial_plant,
 /obj/item/storage/deferred/crate/ak,
@@ -2019,14 +2041,9 @@
 	dynamic_lighting = 1
 	})
 "gW" = (
-/obj/effect/decal/cleanable/blood/gibs/body,
-/turf/simulated/floor/snow/smooth{
-	icon_state = "snow0";
-	oxygen = 21.8366;
-	nitrogen = 82.1472;
-	temperature = 240
-	},
-/area/iskhod/outside/forest)
+/obj/structure/bed/chair/office/dark,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "gX" = (
 /turf/simulated/floor/tiled/derelict/red_white_edges,
 /area/iskhod/dungeon/outside/caverns)
@@ -2078,9 +2095,6 @@
 /obj/item/ammo_magazine/kurz_50,
 /turf/simulated/floor/tiled/dark/danger,
 /area/iskhod/outside/forest)
-"he" = (
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "hf" = (
 /obj/structure/multiz/stairs{
 	dir = 4
@@ -2097,6 +2111,12 @@
 /obj/structure/flora/ausbushes/lavendergrass,
 /turf/simulated/floor/asteroid/grass,
 /area/iskhod/dungeon/outside/zoo)
+"hi" = (
+/obj/structure/bed/chair/wood{
+	dir = 4
+	},
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "hj" = (
 /obj/effect/spider/stickyweb,
 /obj/random/junk/low_chance,
@@ -2299,12 +2319,6 @@
 /obj/effect/decal/cleanable/rubble,
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
-"hN" = (
-/obj/structure/table/rack/shelf,
-/obj/item/mecha_parts/mecha_equipment/tool/cable_layer,
-/obj/item/mecha_parts/mecha_equipment/tool/extinguisher,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "hP" = (
 /obj/structure/flora/rock/variant2,
 /turf/simulated/floor/rock/grey,
@@ -2434,6 +2448,12 @@
 	temperature = 240
 	},
 /area/iskhod/dungeon/outside/caverns)
+"in" = (
+/obj/machinery/atmospherics/pipe/simple/visible{
+	dir = 9
+	},
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "ip" = (
 /obj/structure/salvageable/computer_os{
 	dir = 8
@@ -2468,6 +2488,15 @@
 	color = "#880808"
 	},
 /area/iskhod/dungeon/outside/caverns)
+"it" = (
+/obj/item/tool/knife/ritual,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "iu" = (
 /obj/effect/decal/mecha_wreckage/ripley/deathripley,
 /turf/simulated/floor/asteroid/shale{
@@ -2553,6 +2582,12 @@
 	name = "Tu-68 Red Star";
 	dynamic_lighting = 1
 	})
+"iH" = (
+/obj/structure/barricade,
+/obj/structure/grille,
+/obj/effect/decal/cleanable/rubble,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "iI" = (
 /obj/structure/flora/ausbushes/pointybush,
 /turf/simulated/floor/asteroid/grass/colonial2,
@@ -2641,6 +2676,10 @@
 /obj/random/common_oddities/low_chance,
 /turf/simulated/floor/tiled/derelict/red_white_edges,
 /area/iskhod/dungeon/outside/caverns)
+"jc" = (
+/obj/structure/table/steel_reinforced,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "jg" = (
 /mob/living/simple/hostile/nightmare,
 /turf/simulated/floor/wood/wild4,
@@ -2707,10 +2746,6 @@
 "jt" = (
 /obj/structure/multiz/stairs/active/bottom,
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/dungeon/outside/caverns)
-"ju" = (
-/obj/effect/decal/cleanable/rubble,
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "jw" = (
 /obj/effect/floor_decal/industrial_plant,
@@ -2816,6 +2851,12 @@
 	temperature = 240
 	},
 /area/iskhod/dungeon/outside/caverns)
+"jM" = (
+/obj/structure/bed/chair/sofa/brown/right{
+	dir = 1
+	},
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "jN" = (
 /obj/item/stack/rods/random,
 /obj/effect/decal/cleanable/rubble,
@@ -2871,10 +2912,10 @@
 "jW" = (
 /turf/simulated/open,
 /area/iskhod/outside/forest)
-"jY" = (
-/obj/structure/grille/broken,
-/obj/effect/decal/cleanable/rubble,
-/mob/living/carbon/superior/wurm/diamond,
+"jX" = (
+/obj/machinery/light/small{
+	dir = 4
+	},
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "jZ" = (
@@ -2912,6 +2953,10 @@
 	},
 /turf/simulated/floor/asteroid/dirt/flood,
 /area/iskhod/dungeon/outside/zoo)
+"kc" = (
+/obj/item/remains/deer,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "kd" = (
 /obj/machinery/light/floor{
 	dir = 4
@@ -3016,6 +3061,12 @@
 	dir = 8
 	},
 /area/iskhod/dungeon/outside/zoo)
+"ku" = (
+/obj/structure/table/rack/shelf,
+/obj/item/mecha_parts/mecha_equipment/tool/cable_layer,
+/obj/item/mecha_parts/mecha_equipment/tool/extinguisher,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "kv" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /obj/machinery/light{
@@ -3045,15 +3096,6 @@
 	temperature = 240
 	},
 /area/iskhod/outside/forest)
-"kA" = (
-/obj/effect/decal/cleanable/rubble,
-/mob/living/carbon/superior/wurm/silver,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
 "kB" = (
 /obj/effect/floor_decal/industrial/caution{
 	dir = 4
@@ -3108,10 +3150,6 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/carpet/bcarpet,
 /area/iskhod/dungeon/outside/zoo)
-"kK" = (
-/obj/item/material/shard,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "kL" = (
 /obj/effect/window_lwall_spawn/smartspawn/onestar,
 /turf/simulated/floor/tiled/derelict/red_white_edges,
@@ -3192,6 +3230,14 @@
 /obj/effect/decal/cleanable/rubble,
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
+"la" = (
+/obj/machinery/cooking/oven,
+/obj/machinery/atmospherics/pipe/simple/visible{
+	dir = 5;
+	tag = "icon-intact (NORTHEAST)"
+	},
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "lb" = (
 /obj/structure/table/steel_reinforced,
 /obj/random/claymore,
@@ -3201,6 +3247,10 @@
 "lc" = (
 /obj/item/remains/xeno,
 /turf/simulated/floor/asteroid/dirt/flood,
+/area/iskhod/dungeon/outside/caverns)
+"ld" = (
+/obj/structure/bed/roller,
+/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "le" = (
 /obj/structure/table/reinforced,
@@ -3234,6 +3284,10 @@
 /obj/machinery/biogenerator,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/farm)
+"lk" = (
+/obj/structure/table/bench/wooden,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "ll" = (
 /obj/structure/bed/chair/custom/onestar/red{
 	dir = 1
@@ -3431,9 +3485,8 @@
 /turf/simulated/wall/iskhod_red,
 /area/iskhod/dungeon/outside/caverns)
 "lV" = (
-/obj/structure/barricade,
-/obj/structure/grille,
-/obj/effect/decal/cleanable/rubble,
+/obj/structure/table/steel_reinforced,
+/obj/item/paper_bin,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "lW" = (
@@ -3681,15 +3734,17 @@
 /obj/random/powercell/low_chance,
 /turf/simulated/floor/tiled/derelict/red_white_edges,
 /area/iskhod/dungeon/outside/caverns)
+"mN" = (
+/mob/living/simple/hostile/sargoyle,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "mO" = (
 /obj/item/stack/material/bone,
 /turf/simulated/floor/rock/grey,
-/area/iskhod/dungeon/outside/caverns)
-"mP" = (
-/obj/machinery/light/small{
-	dir = 1
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "mR" = (
 /turf/simulated/floor/icewater,
@@ -3752,10 +3807,6 @@
 /obj/item/grenade/frag/pipebomb,
 /turf/simulated/floor/industrial/sierra,
 /area/iskhod/outside/forest)
-"ne" = (
-/obj/item/remains/ribcage,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "ng" = (
 /obj/structure/low_wall/iskhod,
 /turf/simulated/floor/reinforced,
@@ -3790,15 +3841,6 @@
 	name = "Tu-68 Red Star";
 	dynamic_lighting = 1
 	})
-"nn" = (
-/obj/item/material/shard,
-/obj/effect/decal/cleanable/rubble,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
 "no" = (
 /obj/effect/floor_decal/border/techfloor/orange{
 	icon = 'icons/mob/blob.dmi';
@@ -3871,6 +3913,10 @@
 /mob/living/carbon/superior/robot/gp/synth,
 /turf/simulated/floor/tiled/derelict/white_small_edges,
 /area/iskhod/dungeon/outside/caverns)
+"nx" = (
+/obj/machinery/light/small,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "ny" = (
 /obj/structure/boulder,
 /turf/simulated/floor/asteroid/dirt/flood,
@@ -3937,8 +3983,8 @@
 /turf/simulated/wall/r_wall,
 /area/iskhod/dungeon/outside/caverns)
 "nM" = (
-/obj/effect/decal/cleanable/blood/gibs,
-/turf/simulated/floor/industrial/navy_large_slates,
+/mob/living/carbon/superior/wurm/silver,
+/turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
 "nN" = (
 /obj/structure/closet/oldstyle,
@@ -4074,11 +4120,6 @@
 /turf/simulated/floor/asteroid/dirt/dark{
 	color = "#750008"
 	},
-/area/iskhod/dungeon/outside/caverns)
-"oi" = (
-/obj/effect/decal/cleanable/blood/gibs/body,
-/obj/item/mop,
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "oj" = (
 /obj/item/emp_mine,
@@ -4296,11 +4337,24 @@
 	},
 /turf/simulated/floor/plating/under,
 /area/iskhod/dungeon/outside/zoo)
+"oT" = (
+/mob/living/carbon/superior/wurm,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "oU" = (
 /obj/structure/table/woodentable,
 /obj/random/cloth/gloves,
 /obj/random/cloth/helmet,
 /turf/simulated/floor/wood/wild4,
+/area/iskhod/dungeon/outside/caverns)
+"oV" = (
+/mob/living/carbon/superior/wurm,
+/obj/effect/decal/cleanable/blood/gibs/body,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
 /area/iskhod/dungeon/outside/caverns)
 "oW" = (
 /obj/item/organ_module/sanguin_stash,
@@ -4333,10 +4387,6 @@
 /obj/structure/table/rack/shelf,
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
-"pc" = (
-/mob/living/carbon/superior/wurm/osmium,
-/turf/simulated/floor/rock/dark,
-/area/iskhod/dungeon/outside/caverns)
 "pd" = (
 /obj/effect/floor_decal/industrial_plant/steel_grate_alt,
 /obj/structure/multiz/ladder,
@@ -4345,7 +4395,7 @@
 	name = "Derelict submarine"
 	})
 "pf" = (
-/obj/structure/bed/chair,
+/obj/item/remains/ribcage,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "pg" = (
@@ -4364,6 +4414,11 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/dungeon/outside/zoo)
+"pj" = (
+/obj/structure/table/standard,
+/obj/item/device/lighting/toggleable/lamp,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "pk" = (
 /obj/structure/table/woodentable,
 /obj/random/cloth/backpack,
@@ -4400,18 +4455,6 @@
 /obj/structure/flora/pottedplant/flower,
 /turf/simulated/floor/wood/wild1,
 /area/iskhod/outside/forest)
-"pr" = (
-/obj/structure/window/basic{
-	dir = 4;
-	pixel_x = 3
-	},
-/obj/structure/table/standard,
-/obj/item/storage/firstaid/adv,
-/obj/machinery/light/small{
-	dir = 1
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "ps" = (
 /obj/structure/flora/ausbushes/fullgrass{
 	color = "#9e1515"
@@ -4475,23 +4518,9 @@
 /obj/effect/decal/cleanable/rubble,
 /turf/simulated/floor/rock/grey,
 /area/iskhod/dungeon/outside/caverns)
-"pA" = (
-/obj/effect/decal/cleanable/rubble,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
 "pB" = (
 /obj/structure/invislight,
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/outside/forest)
-"pC" = (
-/obj/structure/bed/chair/wood{
-	dir = 4
-	},
-/turf/simulated/floor/wood_old,
 /area/iskhod/outside/forest)
 "pE" = (
 /obj/structure/flora/small/lavarock1,
@@ -4558,23 +4587,20 @@
 /area/derelict{
 	name = "Derelict submarine"
 	})
-"pR" = (
-/obj/item/tool/crowbar,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "pS" = (
 /obj/random/scrap/sparse_even,
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/outside/forest)
+"pT" = (
+/obj/structure/table/steel_reinforced,
+/obj/structure/window/reinforced{
+	dir = 1
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "pU" = (
 /obj/structure/closet/l3closet/janitor,
 /turf/simulated/floor/tiled/derelict/white_big_edges,
-/area/iskhod/dungeon/outside/caverns)
-"pV" = (
-/obj/structure/table/steel_reinforced,
-/obj/item/organ/internal/eyes/prosthetic/fbp,
-/obj/item/tool/wirecutters,
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "pW" = (
 /obj/structure/sink/basin,
@@ -4585,9 +4611,14 @@
 /turf/simulated/floor/industrial/sierra,
 /area/iskhod/outside/forest)
 "pY" = (
-/obj/structure/dogbed,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
+/obj/machinery/shower{
+	dir = 4;
+	icon_state = "shower"
+	},
+/obj/structure/window/basic,
+/obj/structure/curtain/open/shower/closed,
+/turf/simulated/floor/tiled/white/techfloor_grid,
+/area/iskhod/dungeon/outside/caverns)
 "pZ" = (
 /obj/structure/mopbucket,
 /mob/living/carbon/superior/robot/gp/custodian,
@@ -4676,15 +4707,6 @@
 	},
 /turf/simulated/floor/wood,
 /area/iskhod/dungeon/outside/zoo)
-"qq" = (
-/obj/item/remains/human,
-/obj/item/clothing/head/hardhat/blue,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
 "qr" = (
 /turf/simulated/floor/beach/water/jungle,
 /area/iskhod/dungeon/outside/caverns)
@@ -4709,12 +4731,6 @@
 	},
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
-"qw" = (
-/obj/machinery/door/unpowered/simple/wood{
-	color = "#9a977b"
-	},
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "qx" = (
 /obj/item/ammo_casing/pistol_35/spent/hv,
 /turf/simulated/floor/tiled/dark/danger,
@@ -4740,12 +4756,11 @@
 /obj/structure/table/bench/steel,
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
-"qG" = (
-/obj/machinery/atmospherics/pipe/simple/visible{
-	dir = 4
-	},
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
+"qF" = (
+/obj/structure/grille/broken,
+/obj/structure/boulder,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "qH" = (
 /obj/item/stack/material/bone,
 /obj/effect/decal/cleanable/rubble,
@@ -4817,6 +4832,12 @@
 	},
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/caverns)
+"qU" = (
+/obj/structure/bed/chair{
+	dir = 4
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "qV" = (
 /obj/structure/table/reinforced,
 /obj/random/toolbox,
@@ -4831,14 +4852,6 @@
 /obj/structure/table/onestar,
 /obj/item/pc_part/drive/disk/design/surgery,
 /turf/simulated/floor/tiled/derelict,
-/area/iskhod/dungeon/outside/caverns)
-"ra" = (
-/mob/living/carbon/superior/wurm/diamond,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
 /area/iskhod/dungeon/outside/caverns)
 "rb" = (
 /obj/structure/table/reinforced,
@@ -4860,6 +4873,11 @@
 /obj/structure/closet/onestar/tier2,
 /turf/simulated/floor/tiled/derelict/red_white_edges,
 /area/iskhod/dungeon/outside/caverns)
+"rd" = (
+/obj/structure/table/rack/shelf,
+/obj/item/storage/firstaid/fire,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "re" = (
 /obj/structure/closet/crate/trashcart,
 /turf/simulated/floor/tiled/derelict/white_small_edges,
@@ -4868,6 +4886,10 @@
 /obj/item/ammo_magazine/m12/beanbag,
 /turf/simulated/floor/tiled/dark/cargo,
 /area/iskhod/outside/forest)
+"rg" = (
+/obj/effect/decal/cleanable/rubble,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "rh" = (
 /obj/structure/table/rack/shelf,
 /obj/item/clothing/mask/costume/animal/frog,
@@ -4893,6 +4915,11 @@
 /area/derelict{
 	name = "Derelict submarine"
 	})
+"rk" = (
+/obj/effect/window_lwall_spawn,
+/obj/structure/barricade,
+/turf/simulated/floor/plating/under,
+/area/iskhod/outside/forest)
 "rl" = (
 /obj/structure/sign/departmentold/restroom,
 /turf/simulated/wall/r_wall,
@@ -4909,18 +4936,6 @@
 /obj/random/junk,
 /turf/simulated/floor/industrial,
 /area/iskhod/dungeon/outside/caverns)
-"rq" = (
-/obj/structure/window/basic{
-	dir = 4;
-	pixel_x = 3
-	},
-/obj/structure/table/standard,
-/obj/item/storage/firstaid/toxin,
-/obj/machinery/light/small{
-	dir = 1
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "rr" = (
 /obj/structure/table/onestar,
 /obj/item/device/defib_kit/compact/combat/loaded,
@@ -4932,16 +4947,6 @@
 /area/derelict{
 	name = "Derelict submarine"
 	})
-"ru" = (
-/obj/structure/multiz/stairs/active{
-	dir = 1
-	},
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/outside/forest)
 "rv" = (
 /obj/item/stack/material/sandstone,
 /obj/item/stack/ore,
@@ -4959,6 +4964,15 @@
 "rx" = (
 /obj/random/junk,
 /turf/simulated/floor/industrial/navy_slates_fixed,
+/area/iskhod/dungeon/outside/caverns)
+"ry" = (
+/obj/machinery/shower{
+	dir = 4;
+	icon_state = "shower"
+	},
+/obj/structure/window/basic,
+/obj/structure/curtain/open/shower,
+/turf/simulated/floor/tiled/white/techfloor_grid,
 /area/iskhod/dungeon/outside/caverns)
 "rz" = (
 /obj/item/trash/candy/proteinbar,
@@ -4997,14 +5011,6 @@
 /mob/living/simple/hostile/hell_pig/slepnir,
 /turf/simulated/floor/asteroid/grass,
 /area/iskhod/dungeon/outside/zoo)
-"rG" = (
-/obj/structure/table/standard,
-/obj/item/storage/freezer/medical,
-/obj/machinery/light/small{
-	dir = 1
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "rH" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/chemdart,
@@ -5180,6 +5186,11 @@
 	name = "Tu-68 Red Star";
 	dynamic_lighting = 1
 	})
+"sh" = (
+/obj/structure/catwalk,
+/obj/structure/railing,
+/turf/simulated/floor/plating/under,
+/area/iskhod/outside/forest)
 "si" = (
 /obj/structure/multiz/stairs/active{
 	dir = 8
@@ -5316,6 +5327,11 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/dungeon/outside/zoo)
+"sI" = (
+/obj/structure/table/steel_reinforced,
+/obj/item/organ_module/active/hud/welder,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "sJ" = (
 /obj/item/mine/excelsior{
 	armed = 1;
@@ -5409,6 +5425,14 @@
 /obj/random/junk/low_chance,
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
+"sW" = (
+/obj/structure/table/standard,
+/obj/item/storage/freezer/medical,
+/obj/machinery/light/small{
+	dir = 1
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "sX" = (
 /obj/structure/multiz/stairs{
 	dir = 8
@@ -5464,10 +5488,6 @@
 	},
 /turf/simulated/floor/wood,
 /area/iskhod/dungeon/outside/zoo)
-"tf" = (
-/mob/living/carbon/superior/wurm/diamond,
-/turf/simulated/floor/rock/dark,
-/area/iskhod/dungeon/outside/caverns)
 "tg" = (
 /obj/structure/table/rack/shelf,
 /obj/machinery/door/blast/shutters/glass,
@@ -5508,6 +5528,10 @@
 	name = "Tu-68 Red Star";
 	dynamic_lighting = 1
 	})
+"tl" = (
+/obj/machinery/power/port_gen/pacman/diesel,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "to" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
@@ -5520,15 +5544,6 @@
 	},
 /turf/simulated/floor/asteroid/grass/jungle,
 /area/iskhod/dungeon/outside/zoo)
-"tq" = (
-/obj/structure/table/steel_reinforced,
-/obj/structure/window/reinforced{
-	dir = 8
-	},
-/obj/item/paper/crumpled,
-/obj/item/pen/multi,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "tr" = (
 /obj/random/cluster/spiders,
 /obj/random/junk/low_chance,
@@ -5547,7 +5562,10 @@
 	},
 /area/iskhod/dungeon/outside/caverns)
 "tu" = (
-/obj/machinery/light/floor,
+/obj/machinery/door/window/brigdoor/northleft{
+	dir = 4;
+	req_access = list()
+	},
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "tv" = (
@@ -5577,6 +5595,10 @@
 /obj/structure/flora/ausbushes/lavendergrass,
 /turf/simulated/floor/asteroid/grass,
 /area/iskhod/dungeon/outside/zoo)
+"ty" = (
+/mob/living/carbon/superior/wurm/iron,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "tz" = (
 /obj/structure/bed/padded,
 /obj/random/furniture/bedsheet,
@@ -5740,12 +5762,6 @@
 /obj/machinery/door/airlock/hatch,
 /turf/simulated/wall/iskhod_blue,
 /area/iskhod/dungeon/outside/caverns)
-"tY" = (
-/obj/structure/table/rack/shelf,
-/obj/item/storage/firstaid/fire,
-/obj/item/storage/firstaid/regular,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "tZ" = (
 /obj/structure/flora/small/lavarock1,
 /turf/simulated/floor/asteroid/dirt/flood,
@@ -5830,6 +5846,9 @@
 /obj/item/stack/material/bone,
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
+"um" = (
+/turf/simulated/wall/r_wall/iskhod_purple,
+/area/iskhod/dungeon/outside/caverns)
 "un" = (
 /obj/effect/floor_decal/industrial_plant/steel_grate_alt,
 /obj/structure/salvageable/data_os{
@@ -5913,18 +5932,29 @@
 	color = "#750008"
 	},
 /area/iskhod/dungeon/outside/caverns)
-"uz" = (
-/obj/effect/window_lwall_spawn/reinforced,
-/turf/simulated/floor/plating/under,
-/area/iskhod/dungeon/outside/caverns)
 "uA" = (
-/obj/machinery/door/airlock/science,
-/turf/simulated/floor/industrial/navy_large_slates,
+/obj/effect/decal/cleanable/rubble,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
 /area/iskhod/dungeon/outside/caverns)
 "uB" = (
 /obj/structure/flora/small/lavarock1,
 /turf/simulated/floor/asteroid/dirt,
 /area/iskhod/dungeon/outside/zoo)
+"uC" = (
+/obj/structure/table/woodentable{
+	flipped = 1;
+	dir = 1
+	},
+/obj/structure/bed/chair/custom/wood{
+	dir = 4;
+	pixel_x = null
+	},
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "uD" = (
 /obj/effect/floor_decal/industrial/warningdust{
 	dir = 4
@@ -5948,14 +5978,9 @@
 	},
 /area/iskhod/dungeon/outside/caverns)
 "uG" = (
-/mob/living/carbon/superior/wurm,
-/obj/effect/decal/cleanable/rubble,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
+/obj/structure/closet/cabinet,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "uH" = (
 /obj/item/stack/rods/random,
 /obj/effect/decal/cleanable/rubble,
@@ -6055,13 +6080,6 @@
 	},
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
-"va" = (
-/obj/structure/bonfire/permanent,
-/obj/structure/railing{
-	dir = 4
-	},
-/turf/simulated/floor/asteroid/dirt/flood,
-/area/iskhod/outside/forest)
 "vb" = (
 /obj/random/mob/render/low_chance,
 /turf/simulated/floor/asteroid/dirt/flood,
@@ -6071,11 +6089,6 @@
 /obj/item/stack/material/bone,
 /obj/effect/decal/cleanable/rubble,
 /turf/simulated/floor/rock/grey,
-/area/iskhod/dungeon/outside/caverns)
-"vd" = (
-/obj/structure/table/steel_reinforced,
-/obj/item/storage/toolbox/mechanical,
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "ve" = (
 /turf/simulated/floor/industrial/white_large_slates,
@@ -6148,17 +6161,12 @@
 	},
 /area/iskhod/dungeon/outside/caverns)
 "vo" = (
-/obj/item/remains/human,
-/obj/item/clothing/head/hardhat/blue,
-/obj/effect/decal/cleanable/blood/gibs/body,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
+/obj/structure/window/reinforced{
+	dir = 8
 	},
-/area/iskhod/dungeon/outside/caverns)
-"vp" = (
-/obj/random/closet_tech,
+/obj/structure/window/reinforced{
+	dir = 1
+	},
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "vq" = (
@@ -6207,11 +6215,6 @@
 /area/derelict{
 	name = "Derelict submarine"
 	})
-"vy" = (
-/obj/effect/decal/cleanable/rubble,
-/obj/structure/boulder,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "vz" = (
 /obj/item/oddity/common/rusted_sword,
 /turf/simulated/floor/rock/grey,
@@ -6248,6 +6251,14 @@
 "vF" = (
 /turf/simulated/wall/untinted/onestar,
 /area/iskhod/dungeon/outside/caverns)
+"vG" = (
+/obj/structure/table/woodentable{
+	flipped = 1;
+	dir = 4
+	},
+/obj/item/beartrap/armed,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "vH" = (
 /obj/effect/floor_decal/industrial_plant/steel_grate_alt,
 /mob/living/simple/hostile/creature/tissue{
@@ -6297,6 +6308,12 @@
 /obj/item/remains/human,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/caverns)
+"vQ" = (
+/obj/structure/closet/crate/bin{
+	name = "trash bin"
+	},
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "vR" = (
 /obj/structure/table/steel_reinforced,
 /turf/simulated/floor/tiled/steel/danger,
@@ -6314,10 +6331,6 @@
 	},
 /turf/simulated/floor/plating/under,
 /area/iskhod/dungeon/outside/zoo)
-"vT" = (
-/obj/random/closet_maintloot,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "vU" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /obj/structure/flora/ausbushes/ywflowers,
@@ -6329,6 +6342,11 @@
 /obj/item/reagent_containers/condiment/flour,
 /turf/simulated/floor/wood/wild1,
 /area/iskhod/outside/forest)
+"vX" = (
+/obj/structure/table/standard,
+/obj/item/storage/firstaid/regular,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "vY" = (
 /obj/structure/catwalk,
 /obj/random/gun_fancy,
@@ -6357,6 +6375,10 @@
 /obj/structure/table/onestar,
 /obj/item/oddity/secdocs,
 /turf/simulated/floor/tiled/derelict,
+/area/iskhod/dungeon/outside/caverns)
+"wg" = (
+/obj/structure/bed/chair,
+/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "wi" = (
 /obj/effect/decal/cleanable/dirt,
@@ -6458,20 +6480,6 @@
 	},
 /turf/simulated/floor/asteroid/dirt/flood,
 /area/iskhod/dungeon/outside/zoo)
-"wv" = (
-/obj/structure/flora/rock/variant2,
-/obj/effect/decal/cleanable/blood,
-/obj/item/organ/internal/vital/heart{
-	pixel_y = 10;
-	pixel_x = -3
-	},
-/turf/simulated/floor/snow/smooth{
-	icon_state = "snow0";
-	oxygen = 21.8366;
-	nitrogen = 82.1472;
-	temperature = 240
-	},
-/area/iskhod/outside/forest)
 "ww" = (
 /turf/simulated/floor/tiled/dark/danger,
 /area/iskhod/outside/forest)
@@ -6523,15 +6531,6 @@
 "wF" = (
 /obj/machinery/vending/plasmaresearch,
 /turf/simulated/floor/industrial/sierra,
-/area/iskhod/outside/forest)
-"wG" = (
-/obj/random/mob/tahca,
-/turf/simulated/floor/snow/smooth{
-	icon_state = "snow0";
-	oxygen = 21.8366;
-	nitrogen = 82.1472;
-	temperature = 240
-	},
 /area/iskhod/outside/forest)
 "wH" = (
 /obj/item/remains/tajaran,
@@ -6625,6 +6624,12 @@
 /obj/structure/flora/rock,
 /turf/simulated/floor/asteroid/grass/jungle,
 /area/iskhod/dungeon/outside/zoo)
+"wY" = (
+/obj/structure/curtain/open/bed{
+	name = "tarnished curtain"
+	},
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "wZ" = (
 /obj/structure/table/onestar,
 /obj/random/junkfood,
@@ -6642,8 +6647,13 @@
 /obj/random/knife/low_chance,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/outside/forest)
-"xd" = (
-/turf/simulated/wall/r_wall/iskhod_blue,
+"xc" = (
+/obj/item/storage/belt/webbing,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
 /area/iskhod/dungeon/outside/caverns)
 "xe" = (
 /obj/structure/salvageable/data_os{
@@ -6653,11 +6663,15 @@
 /area/derelict{
 	name = "Derelict submarine"
 	})
-"xg" = (
-/obj/structure/bed/chair/sofa/brown/left{
-	dir = 1
+"xf" = (
+/obj/effect/decal/cleanable/blood/gibs,
+/obj/item/organ/internal/stomach,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
 	},
-/turf/simulated/floor/wood_old,
 /area/iskhod/outside/forest)
 "xh" = (
 /turf/simulated/floor/industrial/bricks,
@@ -6735,6 +6749,14 @@
 "xv" = (
 /turf/simulated/wall/wood_old,
 /area/iskhod/outside/forest)
+"xx" = (
+/mob/living/carbon/superior/wurm/osmium,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "xy" = (
 /obj/random/material_ore,
 /turf/simulated/floor/snow/smooth{
@@ -6792,6 +6814,15 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/wood,
 /area/iskhod/dungeon/outside/zoo)
+"xF" = (
+/obj/effect/decal/cleanable/rubble,
+/obj/structure/boulder,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "xG" = (
 /obj/structure/table/glass,
 /obj/item/device/transfer_valve,
@@ -6836,6 +6867,10 @@
 /obj/random/mecha_equipment/low_chance,
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/outside/forest)
+"xN" = (
+/obj/effect/decal/cleanable/blood/gibs,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "xO" = (
 /obj/effect/floor_decal/industrial_plant,
 /obj/effect/floor_decal/border/techfloor/orange{
@@ -6883,15 +6918,10 @@
 	name = "murky water"
 	},
 /area/iskhod/dungeon/outside/caverns)
-"xV" = (
-/obj/structure/flora/small/lavarock2,
-/turf/simulated/floor/snow/smooth{
-	icon_state = "snow0";
-	oxygen = 21.8366;
-	nitrogen = 82.1472;
-	temperature = 240
-	},
-/area/iskhod/outside/forest)
+"xU" = (
+/obj/structure/closet/secure_closet/freezer/blood,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "xX" = (
 /obj/structure/table/bench/marble,
 /turf/simulated/floor/wood/wild1,
@@ -7023,14 +7053,6 @@
 	},
 /turf/simulated/floor/tiled/dark/brown_perforated,
 /area/iskhod/dungeon/outside/caverns)
-"ys" = (
-/obj/structure/table/steel_reinforced,
-/obj/structure/window/reinforced{
-	dir = 1
-	},
-/obj/item/storage/ration_pack,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "yt" = (
 /obj/machinery/light{
 	dir = 4
@@ -7041,6 +7063,10 @@
 /obj/effect/window_lwall_spawn/reinforced,
 /turf/simulated/floor/wood,
 /area/iskhod/dungeon/outside/zoo)
+"yv" = (
+/obj/machinery/atmospherics/pipe/simple/visible,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "yx" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
@@ -7094,14 +7120,6 @@
 /obj/item/pizzabox/meat,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/farm)
-"yI" = (
-/mob/living/carbon/superior/wurm/osmium,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
 "yK" = (
 /obj/effect/floor_decal/industrial_plant,
 /obj/structure/largecrate/animal/piano,
@@ -7119,6 +7137,19 @@
 /obj/random/medical_lowcost/low_chance,
 /obj/item/implant/excelsior/broken,
 /turf/simulated/floor/industrial/navy_slates_fixed,
+/area/iskhod/dungeon/outside/caverns)
+"yM" = (
+/obj/structure/catwalk,
+/obj/structure/railing{
+	dir = 8
+	},
+/turf/simulated/floor/plating/under,
+/area/iskhod/outside/forest)
+"yN" = (
+/obj/machinery/door/airlock/glass_medical{
+	name = "Triage"
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "yO" = (
 /obj/structure/shuttle/engine/propulsion,
@@ -7141,6 +7172,14 @@
 	},
 /turf/simulated/floor/beach/water/ocean{
 	color = "#880808"
+	},
+/area/iskhod/dungeon/outside/caverns)
+"yR" = (
+/obj/item/tool/knife/boot,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
 	},
 /area/iskhod/dungeon/outside/caverns)
 "yS" = (
@@ -7170,10 +7209,6 @@
 /obj/random/cloth/shoes,
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/outside/forest)
-"yW" = (
-/obj/structure/table/standard,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "yX" = (
 /obj/structure/flora/ausbushes/stalkybush,
 /obj/machinery/light{
@@ -7206,9 +7241,9 @@
 /obj/item/reagent_containers/snacks/chocolateegg,
 /turf/simulated/floor/carpet/bcarpet,
 /area/iskhod/dungeon/outside/zoo)
-"zb" = (
+"zc" = (
 /obj/structure/table/steel_reinforced,
-/obj/machinery/door/window/brigdoor/northleft,
+/obj/structure/window/reinforced,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "zd" = (
@@ -7241,9 +7276,13 @@
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/outside/forest)
 "zj" = (
-/obj/structure/table/woodentable,
-/obj/item/device/lighting/toggleable/lamp,
-/turf/simulated/floor/wood_old,
+/obj/structure/catwalk,
+/obj/structure/railing{
+	dir = 8
+	},
+/obj/structure/multiz/ladder,
+/obj/structure/railing,
+/turf/simulated/floor/plating/under,
 /area/iskhod/outside/forest)
 "zk" = (
 /obj/structure/flora/rock/variant2,
@@ -7265,14 +7304,6 @@
 /obj/structure/flora/ausbushes/sunnybush,
 /turf/simulated/floor/asteroid/grass,
 /area/iskhod/dungeon/outside/zoo)
-"zp" = (
-/obj/effect/decal/cleanable/rubble,
-/obj/structure/boulder,
-/obj/machinery/light/small{
-	dir = 8
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "zq" = (
 /obj/structure/table/marble,
 /obj/item/reagent_containers/snacks/chickenburger,
@@ -7288,16 +7319,13 @@
 /obj/machinery/recharge_station,
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/outside/forest)
-"zv" = (
-/obj/machinery/door/blast/shutters{
-	density = 0;
-	dir = 2;
-	icon_state = "shutter0";
-	id = "visitation_lockdown";
-	name = 'Mech bay";
-	opacity = 0
-	},
-/obj/structure/boulder,
+"zx" = (
+/obj/structure/grille/broken,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
+"zy" = (
+/obj/structure/table/steel_reinforced,
+/obj/item/clothing/glasses/welding,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "zz" = (
@@ -7393,10 +7421,22 @@
 /obj/item/storage/bag/trash,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/outside/forest)
+"zK" = (
+/obj/effect/decal/cleanable/blood/gibs/body,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "zL" = (
 /obj/structure/flora/ausbushes/sparsegrass,
 /turf/simulated/floor/asteroid/grass/colonial1,
 /area/iskhod/dungeon/outside/zoo)
+"zM" = (
+/obj/item/clothing/head/helmet/faceshield/altyn,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "zN" = (
 /obj/machinery/light{
 	dir = 8
@@ -7451,11 +7491,6 @@
 	},
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
-"zU" = (
-/obj/machinery/light/small,
-/obj/structure/mopbucket,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "zV" = (
 /obj/structure/flora/small/lavarock2,
 /obj/machinery/light,
@@ -7474,6 +7509,11 @@
 /area/derelict{
 	name = "Derelict submarine"
 	})
+"zY" = (
+/obj/structure/table/steel_reinforced,
+/obj/machinery/door/window/brigdoor/northleft,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "zZ" = (
 /obj/item/stock_parts/smes_coil,
 /turf/simulated/floor/tiled/dark/cargo,
@@ -7497,9 +7537,8 @@
 /obj/random/toolbox,
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
-"Ae" = (
-/obj/structure/table/standard,
-/obj/item/oddity/common/paper_omega,
+"Ag" = (
+/obj/random/closet_tech,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Ah" = (
@@ -7617,10 +7656,6 @@
 	},
 /turf/simulated/floor/plating/under,
 /area/iskhod/dungeon/outside/zoo)
-"AF" = (
-/obj/structure/bed/chair/office/dark,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "AG" = (
 /obj/item/stack/ore/strangerock,
 /turf/simulated/floor/rock/dark,
@@ -7633,14 +7668,6 @@
 /obj/structure/table/standard,
 /obj/item/storage/fancy/vials,
 /turf/simulated/floor/industrial/white_large_slates,
-/area/iskhod/dungeon/outside/caverns)
-"AL" = (
-/obj/item/gun/projectile/colt,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
 /area/iskhod/dungeon/outside/caverns)
 "AM" = (
 /obj/structure/table/bench/marble,
@@ -7664,14 +7691,10 @@
 /turf/simulated/floor/tiled/steel/danger,
 /area/iskhod/dungeon/outside/zoo)
 "AP" = (
-/obj/effect/decal/cleanable/rubble,
-/obj/structure/boulder,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
+/obj/structure/table/woodentable,
+/obj/item/tool/fireaxe/woodsman,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "AR" = (
 /obj/structure/closet/crate,
 /obj/random/material_ore,
@@ -7683,11 +7706,6 @@
 /obj/random/material_ore/low_chance,
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
-"AS" = (
-/obj/structure/table/woodentable,
-/obj/item/oddity/common/paper_crumpled,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "AU" = (
 /obj/machinery/shower,
 /obj/random/mob/xenomorphs,
@@ -7712,18 +7730,20 @@
 	temperature = 240
 	},
 /area/iskhod/dungeon/outside/caverns)
+"AZ" = (
+/obj/structure/dogbed,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "Ba" = (
 /obj/effect/spider/stickyweb,
 /turf/unsimulated/mineral/cold,
 /area/iskhod/dungeon/outside/caverns)
-"Bc" = (
-/obj/effect/decal/cleanable/blood/gibs,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
+"Bb" = (
+/obj/machinery/atmospherics/pipe/simple/visible{
+	dir = 4
 	},
-/area/iskhod/dungeon/outside/caverns)
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "Bd" = (
 /turf/simulated/floor/industrial/bricks,
 /area/iskhod/dungeon/outside/zoo)
@@ -7785,11 +7805,23 @@
 /obj/machinery/light/floor,
 /turf/simulated/floor/tiled/derelict/white_small_edges,
 /area/iskhod/dungeon/outside/caverns)
+"Bo" = (
+/obj/structure/table/steel_reinforced,
+/obj/machinery/door/window/brigdoor/northleft{
+	dir = 2
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "Bp" = (
 /obj/effect/decal/cleanable/rubble,
 /obj/random/mob/xenomorphs,
 /turf/simulated/floor/rock/grey,
 /area/iskhod/dungeon/outside/caverns)
+"Bq" = (
+/obj/effect/window_lwall_spawn,
+/obj/structure/curtain/black,
+/turf/simulated/floor/plating/under,
+/area/iskhod/outside/forest)
 "Br" = (
 /obj/structure/medical_stand,
 /turf/simulated/floor/tiled/derelict/white_small_edges,
@@ -7798,11 +7830,6 @@
 /obj/item/remains/ribcage,
 /turf/simulated/floor/asteroid/dirt/flood,
 /area/iskhod/dungeon/outside/caverns)
-"Bt" = (
-/obj/item/reagent_containers/glass/bottle/petrel,
-/obj/structure/table/woodentable,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "Bu" = (
 /obj/effect/floor_decal/industrial_plant,
 /obj/effect/floor_decal/industrial/warningdust{
@@ -7869,6 +7896,11 @@
 	name = "Tu-68 Red Star";
 	dynamic_lighting = 1
 	})
+"BG" = (
+/obj/machinery/mech_recharger,
+/obj/effect/decal/mecha_wreckage/ripley,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "BH" = (
 /obj/machinery/door/airlock/multi_tile/metal/mait,
 /turf/simulated/shuttle/floor/mining{
@@ -7895,6 +7927,12 @@
 /obj/random/closet,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/caverns)
+"BL" = (
+/obj/machinery/atmospherics/pipe/simple/visible{
+	dir = 6
+	},
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "BM" = (
 /obj/structure/boulder,
 /turf/simulated/floor/industrial/navy_slates_fixed,
@@ -7932,6 +7970,14 @@
 	temperature = 240
 	},
 /area/iskhod/outside/forest)
+"BT" = (
+/mob/living/carbon/superior/wurm,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "BU" = (
 /obj/structure/table/rack/shelf,
 /obj/item/oddity/common/broken_key,
@@ -7994,11 +8040,6 @@
 /obj/machinery/door/airlock/hatch,
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
-"Ce" = (
-/obj/structure/table/woodentable,
-/obj/item/material/ashtray,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "Cf" = (
 /obj/machinery/door/unpowered/simple/wood,
 /turf/simulated/floor/industrial/grey_slates_long,
@@ -8037,27 +8078,14 @@
 /obj/random/structures/os,
 /turf/simulated/floor/tiled/derelict/red_white_edges,
 /area/iskhod/dungeon/outside/caverns)
-"Cl" = (
-/obj/structure/window/basic{
-	dir = 4;
-	pixel_x = 3
-	},
-/obj/structure/medical_stand,
-/turf/simulated/floor/industrial/navy_large_slates,
+"Cm" = (
+/mob/living/carbon/superior/wurm/iron,
+/turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
 "Cn" = (
 /mob/living/simple/redpanda/fae,
 /turf/simulated/floor/asteroid/grass/colonial1,
 /area/iskhod/dungeon/outside/zoo)
-"Co" = (
-/obj/item/tool/knife/ritual,
-/turf/simulated/floor/snow/smooth{
-	icon_state = "snow0";
-	oxygen = 21.8366;
-	nitrogen = 82.1472;
-	temperature = 240
-	},
-/area/iskhod/outside/forest)
 "Cp" = (
 /turf/simulated/wall/untinted/onestar_reinforced,
 /area/iskhod/dungeon/outside/caverns)
@@ -8087,6 +8115,9 @@
 	temperature = 240
 	},
 /area/iskhod/outside/forest)
+"Cv" = (
+/turf/simulated/wall/r_wall/iskhod_blue,
+/area/iskhod/dungeon/outside/caverns)
 "Cw" = (
 /obj/machinery/autolathe/industrial,
 /turf/simulated/floor/tiled/white,
@@ -8211,11 +8242,6 @@
 /obj/machinery/chemical_dispenser,
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/dungeon/outside/caverns)
-"CR" = (
-/obj/structure/grille/broken,
-/obj/structure/boulder,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "CS" = (
 /obj/random/material_ore/low_chance,
 /turf/simulated/mineral/frostyrock,
@@ -8246,10 +8272,6 @@
 "CW" = (
 /obj/machinery/floodlight,
 /turf/simulated/floor/industrial/navy_slates_fixed,
-/area/iskhod/dungeon/outside/caverns)
-"CX" = (
-/obj/machinery/light/small,
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "CY" = (
 /obj/random/structures/os,
@@ -8325,14 +8347,6 @@
 /area/derelict{
 	name = "Derelict submarine"
 	})
-"Dn" = (
-/obj/item/device/gps/science,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
 "Do" = (
 /obj/structure/railing/grey,
 /obj/structure/railing/grey{
@@ -8417,13 +8431,9 @@
 /obj/random/mob/undergroundmob,
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
-"DD" = (
-/obj/item/storage/pill_bottle/tramadol,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
+"DC" = (
+/mob/living/carbon/superior/wurm/diamond,
+/turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
 "DE" = (
 /obj/structure/table/reinforced,
@@ -8434,7 +8444,19 @@
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
 "DH" = (
-/turf/simulated/wall/wood,
+/obj/item/tool/crowbar,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
+"DI" = (
+/obj/structure/catwalk,
+/obj/structure/railing{
+	dir = 1;
+	icon_state = "railing0";
+	layer = 4.1
+	},
+/obj/structure/table/standard,
+/obj/item/tool/pickaxe,
+/turf/simulated/floor/plating/under,
 /area/iskhod/outside/forest)
 "DJ" = (
 /obj/item/contraband/poster/placed/popculture/wintercoming,
@@ -8490,10 +8512,6 @@
 	color = "#750008"
 	},
 /area/iskhod/dungeon/outside/caverns)
-"DS" = (
-/obj/item/beartrap/armed,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "DT" = (
 /obj/random/traps,
 /turf/simulated/floor/snow/smooth{
@@ -8644,6 +8662,11 @@
 /obj/machinery/photocopier,
 /turf/simulated/floor/tiled/derelict,
 /area/iskhod/dungeon/outside/caverns)
+"Eu" = (
+/obj/structure/low_wall,
+/obj/structure/barricade,
+/turf/simulated/floor/plating/under,
+/area/iskhod/outside/forest)
 "Ev" = (
 /obj/effect/floor_decal/industrial/warningdust{
 	dir = 8
@@ -8668,13 +8691,6 @@
 	temperature = 240
 	},
 /area/iskhod/outside/forest)
-"EA" = (
-/obj/structure/table/steel_reinforced,
-/obj/machinery/door/window/brigdoor/northleft{
-	dir = 2
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "EB" = (
 /obj/machinery/power/smes/dummysimple,
 /obj/structure/cable/yellow,
@@ -8696,6 +8712,13 @@
 /obj/structure/girder,
 /turf/simulated/open,
 /area/iskhod/dungeon/outside/caverns)
+"EE" = (
+/obj/structure/table/woodentable{
+	flipped = 1
+	},
+/obj/item/reagent_containers/syringe/drugs_recreational,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "EF" = (
 /obj/item/remains/human,
 /turf/simulated/floor/asteroid/dirt/flood,
@@ -8710,14 +8733,26 @@
 /obj/structure/undies_wardrobe,
 /turf/simulated/floor/tiled/white,
 /area/iskhod/dungeon/outside/farm)
+"EJ" = (
+/mob/living/carbon/superior/wurm/diamond,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "EK" = (
 /obj/item/stack/ore,
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
 "EL" = (
-/obj/machinery/door/unpowered/simple/wood,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
+/obj/structure/table/steel_reinforced,
+/obj/machinery/light/small{
+	dir = 1
+	},
+/obj/item/clothing/head/hardhat/blue,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "EM" = (
 /obj/machinery/body_scanconsole,
 /turf/simulated/floor/industrial/white_large_slates,
@@ -8731,14 +8766,6 @@
 	icon_state = "9,23"
 	},
 /area/iskhod/dungeon/outside/zoo)
-"EO" = (
-/obj/item/storage/belt/webbing,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
 "EP" = (
 /obj/random/closet,
 /turf/simulated/floor/tiled/dark/cargo,
@@ -8759,18 +8786,6 @@
 "ET" = (
 /obj/effect/decal/cleanable/rubble,
 /turf/simulated/mineral/frostyrock,
-/area/iskhod/dungeon/outside/caverns)
-"EU" = (
-/obj/structure/boulder,
-/obj/machinery/door/blast/shutters{
-	density = 0;
-	dir = 2;
-	icon_state = "shutter0";
-	id = "visitation_lockdown";
-	name = 'Mech bay";
-	opacity = 0
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "EV" = (
 /obj/structure/table/onestar,
@@ -8836,6 +8851,15 @@
 	color = "#880808"
 	},
 /area/iskhod/dungeon/outside/caverns)
+"Ff" = (
+/obj/effect/decal/cleanable/blood/gibs,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "Fg" = (
 /obj/structure/table/onestar,
 /obj/item/toy/plushie/cat,
@@ -8905,6 +8929,12 @@
 /obj/structure/door_assembly,
 /turf/simulated/floor/tiled/derelict,
 /area/iskhod/dungeon/outside/caverns)
+"Ft" = (
+/obj/machinery/door/airlock/centcom{
+	name = "Robotics"
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "Fu" = (
 /obj/machinery/door/airlock/hatch,
 /turf/simulated/shuttle/floor/mining{
@@ -8961,10 +8991,12 @@
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/outside/forest)
 "FD" = (
-/obj/structure/table/woodentable,
-/obj/item/device/lighting/toggleable/lantern,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
+/obj/structure/closet/secure_closet/engineering_electrical,
+/obj/machinery/light/small{
+	dir = 4
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "FE" = (
 /obj/structure/table/marble,
 /obj/structure/window/reinforced{
@@ -9044,9 +9076,10 @@
 /turf/simulated/mineral/frostyrock,
 /area/iskhod/dungeon/outside/caverns)
 "FV" = (
-/obj/structure/bed/double,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
+/obj/effect/decal/cleanable/rubble,
+/obj/structure/boulder,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "FX" = (
 /obj/random/junk/low_chance,
 /obj/random/junk,
@@ -9108,6 +9141,12 @@
 /obj/random/scrap/dense_weighted,
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
+"Gg" = (
+/obj/machinery/door/unpowered/simple/wood{
+	color = "#9a977b"
+	},
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "Gh" = (
 /mob/living/simple/hostile/bear/excelsior,
 /turf/simulated/floor/asteroid/shale{
@@ -9154,11 +9193,6 @@
 "Go" = (
 /obj/item/gun_upgrade/barrel/mag_accel,
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest)
-"Gp" = (
-/obj/structure/low_wall,
-/obj/structure/barricade,
-/turf/simulated/floor/plating/under,
 /area/iskhod/outside/forest)
 "Gq" = (
 /obj/effect/floor_decal/border/techfloor/orange{
@@ -9215,11 +9249,6 @@
 /mob/living/simple/hostile/bear/polar,
 /turf/simulated/floor/icewater,
 /area/iskhod/dungeon/outside/caverns)
-"GA" = (
-/obj/structure/table/steel_reinforced,
-/obj/item/clothing/glasses/welding,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "GB" = (
 /obj/item/part/gun/grip/excel,
 /turf/simulated/floor/reinforced,
@@ -9229,12 +9258,6 @@
 /obj/random/cloth/belt,
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/outside/forest)
-"GD" = (
-/mob/living/carbon/superior/wurm,
-/obj/effect/decal/cleanable/rubble,
-/obj/effect/decal/cleanable/blood/gibs,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "GE" = (
 /obj/machinery/light/small{
 	dir = 4;
@@ -9243,9 +9266,10 @@
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/outside/forest)
 "GF" = (
-/obj/machinery/atmospherics/pipe/simple/visible,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
+/obj/structure/bed/roller,
+/obj/effect/decal/cleanable/blood,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "GG" = (
 /turf/simulated/floor/wood_old,
 /area/iskhod/dungeon/outside/caverns)
@@ -9253,16 +9277,6 @@
 /obj/item/stack/rods/random,
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
-"GI" = (
-/obj/effect/decal/cleanable/blood/gibs,
-/obj/item/organ/internal/liver,
-/turf/simulated/floor/snow/smooth{
-	icon_state = "snow0";
-	oxygen = 21.8366;
-	nitrogen = 82.1472;
-	temperature = 240
-	},
-/area/iskhod/outside/forest)
 "GJ" = (
 /obj/structure/railing/grey{
 	dir = 4
@@ -9283,19 +9297,16 @@
 	name = "Tu-68 Red Star";
 	dynamic_lighting = 1
 	})
-"GL" = (
-/obj/structure/flora/small/lavarock1,
-/turf/simulated/floor/snow/smooth{
-	icon_state = "snow0";
-	oxygen = 21.8366;
-	nitrogen = 82.1472;
-	temperature = 240
-	},
-/area/iskhod/outside/forest)
 "GM" = (
 /obj/item/device/lighting/toggleable/lantern,
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
+"GN" = (
+/obj/structure/bed/chair/sofa/beige/left{
+	dir = 8
+	},
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "GP" = (
 /obj/random/mob/prepper,
 /turf/simulated/floor/reinforced,
@@ -9318,15 +9329,6 @@
 	dir = 4
 	},
 /turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
-"GT" = (
-/obj/structure/boulder,
-/obj/effect/decal/cleanable/rubble,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
 /area/iskhod/dungeon/outside/caverns)
 "GU" = (
 /obj/structure/table/onestar,
@@ -9402,7 +9404,7 @@
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/zoo)
 "Hi" = (
-/obj/structure/bed/chair/sofa/brown/right{
+/obj/structure/bed/chair/comfy/beige{
 	dir = 1
 	},
 /turf/simulated/floor/wood_old,
@@ -9421,6 +9423,15 @@
 /obj/structure/scrap/food/large,
 /turf/simulated/floor/asteroid/dirt/flood,
 /area/iskhod/dungeon/outside/caverns)
+"Hm" = (
+/obj/structure/table/woodentable,
+/obj/item/device/lighting/toggleable/lamp,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
+"Hn" = (
+/obj/structure/barricade,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "Ho" = (
 /obj/structure/multiz/stairs/active{
 	dir = 1
@@ -9503,6 +9514,10 @@
 /obj/machinery/light/floor,
 /turf/simulated/floor/tiled/derelict/white_small_edges,
 /area/iskhod/dungeon/outside/caverns)
+"HC" = (
+/obj/item/material/shard,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "HE" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/white,
@@ -9513,10 +9528,14 @@
 /turf/simulated/floor/asteroid/dirt/flood,
 /area/iskhod/outside/forest)
 "HG" = (
-/obj/structure/coatrack,
-/obj/item/clothing/suit/storage/greatcoat/overcoatblack/brown,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
+/obj/structure/boulder,
+/obj/effect/decal/cleanable/rubble,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "HH" = (
 /obj/structure/table/rack/shelf,
 /obj/item/gun/projectile/dartgun,
@@ -9540,6 +9559,12 @@
 "HM" = (
 /obj/structure/flora/tree/snow/five,
 /turf/unsimulated/mineral/cold,
+/area/iskhod/dungeon/outside/caverns)
+"HO" = (
+/mob/living/carbon/superior/wurm,
+/obj/effect/decal/cleanable/rubble,
+/obj/effect/decal/cleanable/blood/gibs,
+/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "HP" = (
 /obj/structure/table/steel,
@@ -9568,14 +9593,6 @@
 	},
 /turf/simulated/floor/beach/water/swamp,
 /area/iskhod/dungeon/outside/zoo)
-"HT" = (
-/mob/living/carbon/superior/wurm/silver,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
 "HU" = (
 /obj/machinery/power/shield_generator{
 	name = "prototype shield generator";
@@ -9595,14 +9612,9 @@
 /obj/random/handmade_tool,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/farm)
-"HW" = (
-/obj/structure/bed/chair/office/dark{
-	dir = 8
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "HX" = (
-/obj/structure/grille/broken,
+/obj/structure/table/standard,
+/obj/item/device/defib_kit/loaded,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Ia" = (
@@ -9650,6 +9662,18 @@
 	color = "#880808"
 	},
 /area/iskhod/dungeon/outside/caverns)
+"Ii" = (
+/obj/structure/window/basic{
+	dir = 4;
+	pixel_x = 3
+	},
+/obj/structure/table/standard,
+/obj/item/storage/firstaid/toxin,
+/obj/machinery/light/small{
+	dir = 1
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "Ij" = (
 /obj/structure/table/rack/shelf,
 /obj/item/clothing/suit/space/bomb,
@@ -9663,6 +9687,11 @@
 /obj/machinery/cryopod/dormitory,
 /obj/landmark/join/late/dormitory_outsider,
 /turf/simulated/floor/industrial,
+/area/iskhod/dungeon/outside/caverns)
+"Im" = (
+/obj/machinery/light/small,
+/obj/structure/mopbucket,
+/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "In" = (
 /turf/simulated/floor/snow/smooth{
@@ -9686,6 +9715,16 @@
 /area/derelict{
 	name = "Derelict submarine"
 	})
+"Iq" = (
+/obj/structure/multiz/stairs/active{
+	dir = 1
+	},
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "Ir" = (
 /obj/item/oddity/common/rusted_sword,
 /obj/effect/decal/cleanable/rubble,
@@ -9713,15 +9752,6 @@
 /obj/random/cloth/backpack,
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/outside/forest)
-"Iv" = (
-/obj/structure/catwalk,
-/obj/structure/railing{
-	dir = 8
-	},
-/obj/structure/multiz/ladder,
-/obj/structure/railing,
-/turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest)
 "Iw" = (
 /obj/effect/decal/cleanable/generic,
 /obj/random/junk,
@@ -9738,6 +9768,14 @@
 /obj/effect/decal/cleanable/rubble,
 /turf/simulated/floor/asteroid/dirt/flood,
 /area/iskhod/dungeon/outside/caverns)
+"Iz" = (
+/obj/item/device/gps/science,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "IB" = (
 /obj/item/stool/padded,
 /obj/item/ammo_casing/shotgun/spent,
@@ -9751,10 +9789,6 @@
 /obj/machinery/cash_register,
 /turf/simulated/floor/carpet/bcarpet,
 /area/iskhod/dungeon/outside/zoo)
-"ID" = (
-/mob/living/carbon/superior/wurm,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "IF" = (
 /obj/effect/floor_decal/industrial_plant,
 /obj/structure/closet/secure_closet/freezer/fridge,
@@ -9795,6 +9829,14 @@
 	temperature = 240
 	},
 /area/iskhod/outside/forest)
+"IL" = (
+/obj/structure/window/basic{
+	dir = 4;
+	pixel_x = 3
+	},
+/obj/structure/medical_stand,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "IM" = (
 /obj/structure/curtain/open/shower,
 /obj/machinery/shower{
@@ -9822,6 +9864,10 @@
 "IQ" = (
 /mob/living/simple/hostile/carp,
 /turf/simulated/floor/beach/water/jungle,
+/area/iskhod/dungeon/outside/caverns)
+"IR" = (
+/obj/machinery/light/floor,
+/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "IS" = (
 /obj/structure/bed/chair/office{
@@ -9855,10 +9901,9 @@
 	},
 /area/iskhod/dungeon/outside/caverns)
 "IW" = (
-/obj/machinery/door/window/brigdoor/northleft{
-	dir = 4;
-	req_access = list()
-	},
+/obj/structure/table/rack/shelf,
+/obj/item/mecha_parts/mecha_equipment/tool/drill,
+/obj/item/mecha_parts/mecha_equipment/tool/hydraulic_clamp,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "IX" = (
@@ -9900,10 +9945,6 @@
 /obj/random/mob/mukwah,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/caverns)
-"Jf" = (
-/obj/machinery/mech_recharger,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "Jg" = (
 /obj/structure/table/standard,
 /obj/item/storage/firstaid/surgery/traitor,
@@ -9912,10 +9953,6 @@
 "Jh" = (
 /obj/item/remains/tajaran,
 /turf/simulated/floor/rock/dark,
-/area/iskhod/dungeon/outside/caverns)
-"Ji" = (
-/mob/living/carbon/superior/wurm/osmium,
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Jj" = (
 /obj/structure/windoor_assembly,
@@ -9938,14 +9975,17 @@
 /obj/structure/sign/departmentold/janitorial,
 /turf/simulated/wall/r_wall,
 /area/iskhod/dungeon/outside/zoo)
+"Jo" = (
+/obj/structure/table/steel_reinforced,
+/obj/machinery/light/small,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "Jp" = (
 /mob/living/simple/hostile/tengcharge,
 /turf/simulated/floor/asteroid/grass,
 /area/iskhod/dungeon/outside/zoo)
 "Jq" = (
-/obj/item/material/shard{
-	material = wood
-	},
+/obj/item/tool/shovel,
 /turf/simulated/floor/wood_old,
 /area/iskhod/outside/forest)
 "Jr" = (
@@ -10011,8 +10051,12 @@
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
 "JD" = (
-/obj/structure/table/steel_reinforced,
-/turf/simulated/floor/industrial/navy_large_slates,
+/mob/living/carbon/superior/wurm/iron,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
 /area/iskhod/dungeon/outside/caverns)
 "JE" = (
 /obj/structure/table/reinforced,
@@ -10041,6 +10085,11 @@
 /area/derelict{
 	name = "Derelict submarine"
 	})
+"JI" = (
+/obj/structure/table/standard,
+/obj/item/oddity/common/paper_omega,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "JJ" = (
 /obj/mecha/working/ripley/deathripley,
 /turf/simulated/floor/asteroid/shale{
@@ -10194,6 +10243,15 @@
 /obj/structure/flora/rock/variant1,
 /turf/simulated/floor/asteroid/dirt,
 /area/iskhod/dungeon/outside/zoo)
+"Ki" = (
+/obj/structure/railing,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "Kj" = (
 /obj/effect/floor_decal/industrial_plant,
 /obj/structure/closet/crate/radiation,
@@ -10219,6 +10277,10 @@
 	temperature = 240
 	},
 /area/iskhod/outside/forest)
+"Km" = (
+/mob/living/carbon/superior/wurm/silver,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "Kn" = (
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/drinks/carafe,
@@ -10239,6 +10301,12 @@
 /obj/random/science,
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/dungeon/outside/zoo)
+"Kr" = (
+/obj/machinery/atmospherics/pipe/simple/visible{
+	dir = 10
+	},
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "Ks" = (
 /obj/random/junk/low_chance,
 /turf/simulated/floor/asteroid/shale{
@@ -10248,7 +10316,8 @@
 	},
 /area/iskhod/dungeon/outside/trashcave)
 "Kt" = (
-/obj/structure/bed/roller,
+/obj/effect/decal/cleanable/rubble,
+/obj/structure/multiz/ladder/up,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Kv" = (
@@ -10274,12 +10343,6 @@
 /obj/random/powercell,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/farm)
-"Kz" = (
-/obj/machinery/atmospherics/pipe/simple/visible{
-	dir = 9
-	},
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "KA" = (
 /obj/random/mob/roaches,
 /turf/simulated/floor/asteroid/shale{
@@ -10322,10 +10385,6 @@
 /obj/random/rations,
 /turf/simulated/floor/industrial,
 /area/iskhod/dungeon/outside/caverns)
-"KI" = (
-/obj/item/tool/shovel,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "KK" = (
 /obj/structure/flora/small/trailrockb3,
 /turf/simulated/floor/rock/dark,
@@ -10360,17 +10419,11 @@
 	},
 /area/iskhod/outside/forest)
 "KP" = (
-/mob/living/carbon/superior/wurm/silver,
-/turf/simulated/floor/rock/dark,
-/area/iskhod/dungeon/outside/caverns)
-"KQ" = (
-/mob/living/simple/hostile/sargoyle,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
+/obj/structure/bed/chair/sofa/beige/right{
+	dir = 8
 	},
-/area/iskhod/dungeon/outside/caverns)
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "KR" = (
 /obj/structure/table/marble,
 /obj/item/soap,
@@ -10446,24 +10499,10 @@
 	},
 /turf/simulated/floor/industrial/bricks,
 /area/iskhod/dungeon/outside/zoo)
-"Ld" = (
-/obj/structure/table/steel_reinforced,
-/obj/machinery/light/small{
-	dir = 1
-	},
-/obj/item/clothing/head/hardhat/blue,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "Le" = (
 /obj/random/junkfood,
 /obj/structure/table/rack/shelf,
 /turf/simulated/floor/industrial/navy_slates_fixed,
-/area/iskhod/dungeon/outside/caverns)
-"Lf" = (
-/obj/machinery/light/floor{
-	dir = 4
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Lg" = (
 /obj/structure/window/reinforced{
@@ -10827,12 +10866,26 @@
 	},
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/caverns)
+"Mk" = (
+/mob/living/simple/hostile/hell_pig/slepnir,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "Ml" = (
 /obj/random/closet_maintloot,
 /obj/machinery/light,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/zoo)
+"Mm" = (
+/obj/item/reagent_containers/glass/bottle/petrel,
+/obj/structure/table/woodentable,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "Mo" = (
 /obj/random/material_ore/low_chance,
 /turf/simulated/floor/asteroid/shale{
@@ -10854,6 +10907,11 @@
 /obj/item/oddity/common/rusted_sword,
 /obj/effect/decal/cleanable/rubble,
 /turf/simulated/floor/rock/dark,
+/area/iskhod/dungeon/outside/caverns)
+"Mr" = (
+/obj/structure/boulder,
+/obj/machinery/door/blast/shutters,
+/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Ms" = (
 /obj/structure/flora/ausbushes/ppflowers,
@@ -10891,13 +10949,6 @@
 /obj/machinery/dnaforensics,
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/dungeon/outside/zoo)
-"My" = (
-/obj/structure/table/steel_reinforced,
-/obj/structure/window/reinforced{
-	dir = 1
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "Mz" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/shuttle/floor/mining{
@@ -10909,10 +10960,7 @@
 /turf/simulated/floor/asteroid/dirt/mud,
 /area/iskhod/dungeon/outside/zoo)
 "MB" = (
-/obj/machinery/door/blast/shutters{
-	dir = 2;
-	name = "Mech bay"
-	},
+/obj/random/closet_maintloot,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "MC" = (
@@ -11032,11 +11080,10 @@
 /turf/simulated/floor/asteroid/grass/colonial1,
 /area/iskhod/dungeon/outside/zoo)
 "MP" = (
-/obj/machinery/light/small{
-	dir = 4
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
+/obj/structure/table/woodentable,
+/obj/item/oddity/common/paper_crumpled,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "MQ" = (
 /obj/structure/multiz/stairs/enter/bottom,
 /turf/simulated/floor/reinforced,
@@ -11056,15 +11103,14 @@
 	},
 /turf/simulated/floor/asteroid/grass,
 /area/iskhod/dungeon/outside/zoo)
-"MU" = (
-/obj/effect/decal/cleanable/rubble,
-/obj/structure/multiz/ladder/up,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "MV" = (
 /obj/random/junk,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/farm)
+"MW" = (
+/obj/effect/window_lwall_spawn/reinforced,
+/turf/simulated/floor/plating/under,
+/area/iskhod/dungeon/outside/caverns)
 "MX" = (
 /obj/structure/table/rack/shelf,
 /obj/random/junkfood,
@@ -11104,7 +11150,7 @@
 /turf/simulated/floor/wood,
 /area/iskhod/dungeon/outside/zoo)
 "Ne" = (
-/mob/living/carbon/superior/wurm/silver,
+/obj/structure/boulder,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Nf" = (
@@ -11170,13 +11216,6 @@
 /obj/random/contraband,
 /obj/random/lowkeyrandom,
 /turf/simulated/floor/tiled/dark/gray_platform,
-/area/iskhod/outside/forest)
-"Nr" = (
-/obj/structure/catwalk,
-/obj/structure/railing{
-	dir = 8
-	},
-/turf/simulated/floor/plating/under,
 /area/iskhod/outside/forest)
 "Ns" = (
 /obj/structure/table/woodentable,
@@ -11521,8 +11560,8 @@
 /obj/item/reagent_containers/cooking/container/pan,
 /turf/simulated/floor/tiled/cafe,
 /area/iskhod/dungeon/outside/farm)
-"Oy" = (
-/obj/machinery/door/window/brigdoor/northleft,
+"Ox" = (
+/obj/machinery/mech_recharger,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Oz" = (
@@ -11545,10 +11584,6 @@
 /obj/structure/reagent_dispensers/water_cooler,
 /turf/simulated/floor/wood/wild1,
 /area/iskhod/outside/forest)
-"OD" = (
-/obj/machinery/power/port_gen/pacman/diesel,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "OE" = (
 /obj/structure/table/onestar,
 /obj/item/stack/material/platinum/random,
@@ -11568,15 +11603,21 @@
 	temperature = 240
 	},
 /area/iskhod/dungeon/outside/caverns)
-"OI" = (
+"OJ" = (
+/obj/item/remains/human,
+/obj/item/clothing/suit/armor/flakvest,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
+"OK" = (
+/obj/structure/grille/broken,
+/obj/effect/decal/cleanable/rubble,
 /mob/living/carbon/superior/wurm/diamond,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
-"OJ" = (
-/obj/structure/table/woodentable,
-/obj/item/tool/fireaxe/woodsman,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "OL" = (
 /obj/machinery/repair_station,
 /turf/simulated/floor/tiled/white,
@@ -11593,6 +11634,11 @@
 /obj/structure/flora/ausbushes/fullgrass,
 /turf/simulated/floor/asteroid/grass,
 /area/iskhod/dungeon/outside/zoo)
+"OP" = (
+/obj/structure/table/woodentable,
+/obj/item/device/lighting/toggleable/lantern,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "OR" = (
 /obj/structure/closet/crate/large,
 /turf/simulated/floor/reinforced,
@@ -11656,15 +11702,6 @@
 "Pc" = (
 /obj/machinery/door/blast/regular,
 /turf/simulated/floor/tiled/dark/techfloor_grid,
-/area/iskhod/dungeon/outside/caverns)
-"Pd" = (
-/obj/structure/window/basic{
-	dir = 4;
-	pixel_x = 3
-	},
-/obj/structure/table/standard,
-/obj/item/organ_module/active/multitool/miner,
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Pe" = (
 /obj/structure/railing/grey{
@@ -11850,12 +11887,6 @@
 	temperature = 240
 	},
 /area/iskhod/outside/forest)
-"PI" = (
-/obj/machinery/atmospherics/pipe/simple/visible{
-	dir = 6
-	},
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "PJ" = (
 /obj/structure/largecrate,
 /turf/simulated/floor/snow/smooth{
@@ -11901,20 +11932,6 @@
 /obj/random/handmade_tool,
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
-"PQ" = (
-/obj/machinery/door/airlock/centcom{
-	name = "Robotics"
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
-"PR" = (
-/obj/structure/multiz/stairs/active,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/outside/forest)
 "PS" = (
 /obj/structure/cable/yellow{
 	d1 = 2;
@@ -11923,10 +11940,6 @@
 	},
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/farm)
-"PT" = (
-/obj/item/remains/deer,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "PU" = (
 /obj/structure/railing,
 /obj/effect/floor_decal/border/techfloor/orange{
@@ -11967,10 +11980,6 @@
 	color = "#880808"
 	},
 /area/iskhod/dungeon/outside/caverns)
-"Qa" = (
-/obj/structure/medical_stand,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "Qc" = (
 /mob/living/simple/hostile/carp/shark{
 	color = "#8B0000";
@@ -11979,12 +11988,8 @@
 /turf/simulated/floor/industrial/concrete_bricks,
 /area/iskhod/dungeon/outside/caverns)
 "Qd" = (
-/obj/item/remains/human,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
+/mob/living/carbon/superior/wurm/diamond,
+/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Qe" = (
 /obj/effect/floor_decal/industrial_plant/steel_warning,
@@ -12016,16 +12021,6 @@
 /obj/structure/closet/crate,
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
-"Qm" = (
-/obj/effect/decal/cleanable/blood/gibs,
-/obj/item/organ/internal/stomach,
-/turf/simulated/floor/snow/smooth{
-	icon_state = "snow0";
-	oxygen = 21.8366;
-	nitrogen = 82.1472;
-	temperature = 240
-	},
-/area/iskhod/outside/forest)
 "Qn" = (
 /obj/machinery/light{
 	dir = 4
@@ -12051,22 +12046,6 @@
 	dir = 8
 	},
 /turf/simulated/floor/rock/dark,
-/area/iskhod/dungeon/outside/caverns)
-"Qs" = (
-/obj/structure/catwalk,
-/obj/structure/railing{
-	dir = 1;
-	icon_state = "railing0";
-	layer = 4.1
-	},
-/obj/structure/table/standard,
-/obj/item/tool/pickaxe,
-/turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest)
-"Qu" = (
-/obj/structure/table/rack/shelf,
-/obj/item/storage/firstaid/fire,
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Qv" = (
 /obj/random/scrap/dense_weighted,
@@ -12104,11 +12083,16 @@
 /obj/structure/flora/rock,
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
-"QF" = (
-/obj/structure/catwalk,
-/obj/structure/railing,
-/turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest)
+"QG" = (
+/obj/item/remains/human,
+/obj/item/clothing/head/hardhat/blue,
+/obj/effect/decal/cleanable/blood/gibs/body,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "QJ" = (
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/blood/OPlus,
@@ -12140,10 +12124,23 @@
 	color = "#880808"
 	},
 /area/iskhod/dungeon/outside/caverns)
+"QO" = (
+/obj/random/mob/tahca,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "QP" = (
 /obj/structure/closet/crate/trashcart,
 /turf/simulated/floor/reinforced,
 /area/iskhod/dungeon/outside/caverns)
+"QQ" = (
+/obj/structure/bed/double,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "QR" = (
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/snow/smooth{
@@ -12154,10 +12151,13 @@
 	},
 /area/iskhod/outside/forest)
 "QS" = (
-/obj/structure/bed/chair{
-	dir = 4
+/obj/item/material/shard,
+/obj/effect/decal/cleanable/rubble,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
 	},
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "QT" = (
 /obj/item/organ/internal/bone/r_leg,
@@ -12202,6 +12202,14 @@
 /obj/random/cloth/helmet,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/caverns)
+"Ra" = (
+/obj/effect/decal/cleanable/rubble,
+/obj/structure/boulder,
+/obj/machinery/light/small{
+	dir = 8
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "Rb" = (
 /turf/simulated/floor/holofloor/carpet,
 /area/iskhod/outside/forest{
@@ -12223,12 +12231,6 @@
 "Rf" = (
 /obj/random/mob/xenomorphs,
 /turf/simulated/floor/tiled/derelict,
-/area/iskhod/dungeon/outside/caverns)
-"Rg" = (
-/mob/living/carbon/superior/wurm/iron,
-/obj/effect/decal/cleanable/rubble,
-/obj/effect/decal/cleanable/blood/gibs,
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Rh" = (
 /obj/effect/floor_decal/industrial_plant/steel_grate_alt,
@@ -12317,6 +12319,13 @@
 	},
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/farm)
+"Ru" = (
+/obj/machinery/door/window/brigdoor/northleft{
+	dir = 8;
+	req_access = list(3)
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "Rv" = (
 /obj/item/remains,
 /turf/simulated/floor/asteroid/dirt/flood,
@@ -12358,6 +12367,9 @@
 "RE" = (
 /turf/simulated/floor/asteroid/dirt/flood,
 /area/iskhod/dungeon/outside/zoo)
+"RG" = (
+/turf/simulated/wall/wood,
+/area/iskhod/outside/forest)
 "RH" = (
 /turf/simulated/floor/tiled/dark/techfloor_grid,
 /area/iskhod/dungeon/outside/caverns)
@@ -12416,14 +12428,6 @@
 /obj/random/traps/low_chance,
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/outside/forest)
-"RR" = (
-/mob/living/carbon/superior/wurm/iron,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
 "RS" = (
 /obj/structure/flora/rock/variant1,
 /obj/machinery/light{
@@ -12443,27 +12447,11 @@
 /mob/living/simple/hostile/bear/mukwah,
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
-"RW" = (
-/obj/structure/window/reinforced{
-	dir = 8
-	},
-/obj/structure/bed/roller,
+"RX" = (
+/obj/structure/table/steel_reinforced,
+/obj/item/storage/toolbox/mechanical,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
-"RX" = (
-/obj/structure/catwalk,
-/obj/structure/railing{
-	dir = 8
-	},
-/obj/structure/railing{
-	dir = 1;
-	icon_state = "railing0";
-	layer = 4.1
-	},
-/obj/structure/table/standard,
-/obj/item/clothing/head/hardhat/orange,
-/turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest)
 "RY" = (
 /obj/structure/flora/rock/variant1,
 /turf/simulated/floor/asteroid/dirt/flood,
@@ -12499,17 +12487,17 @@
 	temperature = 240
 	},
 /area/iskhod/dungeon/outside/caverns)
-"Sf" = (
-/obj/structure/salvageable/autolathe_os,
-/turf/simulated/floor/industrial/navy_slates_fixed,
-/area/iskhod/dungeon/outside/caverns)
-"Sg" = (
-/obj/item/clothing/head/helmet/faceshield/altyn,
+"Se" = (
+/mob/living/carbon/superior/wurm/silver,
 /turf/simulated/floor/asteroid/shale{
 	nitrogen = 82.1472;
 	oxygen = 24.8937;
 	temperature = 240
 	},
+/area/iskhod/dungeon/outside/caverns)
+"Sf" = (
+/obj/structure/salvageable/autolathe_os,
+/turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
 "Sh" = (
 /obj/machinery/light{
@@ -12535,10 +12523,14 @@
 	},
 /area/iskhod/outside/forest)
 "Sk" = (
-/obj/structure/table/steel_reinforced,
-/obj/structure/window/reinforced,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
+/obj/structure/flora/small/lavarock1,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "Sl" = (
 /obj/structure/medical_stand,
 /obj/random/mob/xenomorphs,
@@ -12591,6 +12583,15 @@
 /obj/item/device/kit/paint/odysseus/murderody,
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/outside/forest)
+"St" = (
+/obj/effect/decal/cleanable/blood/gibs/body,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "Su" = (
 /obj/random/scrap,
 /turf/simulated/floor/asteroid/shale{
@@ -12599,6 +12600,10 @@
 	temperature = 240
 	},
 /area/iskhod/dungeon/outside/trashcave)
+"Sv" = (
+/obj/machinery/door/window/brigdoor/northleft,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "Sw" = (
 /obj/effect/floor_decal/industrial_plant,
 /obj/effect/floor_decal/industrial/warningdust/corner{
@@ -12653,6 +12658,10 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/zoo)
+"SG" = (
+/obj/machinery/door/unpowered/simple/wood,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "SH" = (
 /obj/structure/table/rack/shelf,
 /obj/item/storage/box/phosphorous,
@@ -12666,6 +12675,10 @@
 /obj/machinery/door/airlock/hatch,
 /obj/random/traps/low_chance,
 /turf/simulated/floor/industrial/navy_slates_fixed,
+/area/iskhod/dungeon/outside/caverns)
+"SJ" = (
+/obj/structure/medical_stand,
+/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "SK" = (
 /obj/structure/multiz/stairs/enter{
@@ -12789,18 +12802,6 @@
 /obj/item/ammo_casing/heavy_rifle_408/spent,
 /turf/simulated/floor/tiled/dark/cargo,
 /area/iskhod/outside/forest)
-"Tj" = (
-/obj/structure/table/woodentable{
-	flipped = 1;
-	dir = 4
-	},
-/obj/item/beartrap/armed,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
-"Tk" = (
-/obj/structure/table/bench/wooden,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "Tm" = (
 /obj/effect/floor_decal/industrial/caution{
 	dir = 8
@@ -12851,6 +12852,14 @@
 /obj/structure/low_wall,
 /obj/effect/window_lwall_spawn,
 /turf/simulated/floor/plating/under,
+/area/iskhod/dungeon/outside/caverns)
+"Tv" = (
+/obj/item/storage/pill_bottle/tramadol,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
 /area/iskhod/dungeon/outside/caverns)
 "Tw" = (
 /obj/item/frame/apc,
@@ -12923,15 +12932,6 @@
 /obj/effect/decal/cleanable/blood,
 /turf/simulated/floor/rock/dark,
 /area/iskhod/dungeon/outside/caverns)
-"TH" = (
-/obj/random/mob/tahca/low_chance,
-/turf/simulated/floor/snow/smooth{
-	icon_state = "snow0";
-	oxygen = 21.8366;
-	nitrogen = 82.1472;
-	temperature = 240
-	},
-/area/iskhod/outside/forest)
 "TJ" = (
 /obj/machinery/light{
 	dir = 8
@@ -13029,6 +13029,12 @@
 /obj/random/lowkeyrandom,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/caverns)
+"TY" = (
+/obj/machinery/light/floor{
+	dir = 4
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "TZ" = (
 /obj/structure/multiz/stairs/enter{
 	dir = 1
@@ -13062,6 +13068,10 @@
 /obj/item/reagent_containers/drinks/coffee,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/farm)
+"Ud" = (
+/obj/effect/decal/cleanable/blood,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "Ue" = (
 /obj/machinery/light{
 	dir = 8
@@ -13224,16 +13234,8 @@
 /obj/structure/flora/rock,
 /turf/simulated/floor/rock/grey,
 /area/iskhod/dungeon/outside/caverns)
-"UE" = (
-/mob/living/carbon/superior/wurm,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
 "UF" = (
-/obj/structure/closet/secure_closet/freezer/blood,
+/obj/machinery/door/airlock/centcom,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "UG" = (
@@ -13284,9 +13286,11 @@
 /obj/structure/flora/ausbushes/ppflowers,
 /turf/simulated/floor/asteroid/grass/jungle,
 /area/iskhod/dungeon/outside/zoo)
-"UT" = (
-/mob/living/carbon/superior/wurm/iron,
-/turf/simulated/floor/rock/dark,
+"UU" = (
+/obj/structure/bed/chair/office/dark{
+	dir = 8
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "UV" = (
 /obj/structure/table/steel_reinforced,
@@ -13344,14 +13348,6 @@
 /obj/structure/multiz/ladder/up,
 /turf/simulated/floor/tiled/dark/techfloor_grid,
 /area/iskhod/dungeon/outside/caverns)
-"Vi" = (
-/obj/machinery/cooking/oven,
-/obj/machinery/atmospherics/pipe/simple/visible{
-	dir = 5;
-	tag = "icon-intact (NORTHEAST)"
-	},
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "Vj" = (
 /obj/structure/closet/oldstyle,
 /obj/item/clothing/under/overalls/utilitygrey,
@@ -13486,10 +13482,6 @@
 /obj/random/junkfood/onlypizza,
 /turf/simulated/floor/tiled/derelict/red_white_edges,
 /area/iskhod/dungeon/outside/caverns)
-"VC" = (
-/obj/structure/barricade,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "VD" = (
 /obj/structure/flora/tree/snow/snow,
 /turf/simulated/floor/snow/smooth{
@@ -13518,7 +13510,9 @@
 	dynamic_lighting = 1
 	})
 "VG" = (
-/obj/machinery/door/airlock/centcom,
+/obj/structure/table/rack/shelf,
+/obj/item/storage/firstaid/fire,
+/obj/item/storage/firstaid/regular,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "VH" = (
@@ -13544,11 +13538,6 @@
 	temperature = 240
 	},
 /area/iskhod/dungeon/outside/caverns)
-"VL" = (
-/obj/structure/bed/roller,
-/obj/effect/decal/cleanable/blood,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "VM" = (
 /mob/living/carbon/superior/human/excelsior/excel_ak,
 /turf/simulated/floor/snow/smooth{
@@ -13557,10 +13546,6 @@
 	nitrogen = 82.1472;
 	temperature = 240
 	},
-/area/iskhod/outside/forest)
-"VN" = (
-/obj/effect/decal/cleanable/blood,
-/turf/simulated/floor/wood_old,
 /area/iskhod/outside/forest)
 "VO" = (
 /obj/machinery/bioprinter/prosthetics,
@@ -13595,12 +13580,6 @@
 /obj/item/organ_module/active/multitool/medical,
 /turf/simulated/floor/tiled/white,
 /area/iskhod/outside/forest)
-"VV" = (
-/obj/structure/closet/crate/bin{
-	name = "trash bin"
-	},
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "VW" = (
 /obj/random/material_ore/low_chance,
 /obj/random/material_ore/low_chance,
@@ -13626,6 +13605,14 @@
 	color = "#4f0606"
 	},
 /area/iskhod/dungeon/outside/caverns)
+"VY" = (
+/obj/item/gun/projectile/colt,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "Wb" = (
 /mob/living/simple/hostile/dino{
 	faction = "deathclaw"
@@ -13642,13 +13629,12 @@
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
 "We" = (
-/obj/structure/window/reinforced{
-	dir = 8
+/obj/item/gun/projectile/automatic/bastard,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
 	},
-/obj/structure/window/reinforced{
-	dir = 1
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Wf" = (
 /obj/structure/flora/rock/variant2,
@@ -13689,19 +13675,22 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/bricks,
 /area/iskhod/outside/forest)
+"Wl" = (
+/obj/structure/window/basic{
+	dir = 4;
+	pixel_x = 3
+	},
+/obj/structure/table/standard,
+/obj/item/storage/firstaid/adv,
+/obj/machinery/light/small{
+	dir = 1
+	},
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "Wm" = (
 /mob/living/simple/pig,
 /turf/simulated/floor/asteroid/grass/jungle,
 /area/iskhod/dungeon/outside/zoo)
-"Wn" = (
-/mob/living/simple/hostile/hell_pig/slepnir,
-/turf/simulated/floor/snow/smooth{
-	icon_state = "snow0";
-	oxygen = 21.8366;
-	nitrogen = 82.1472;
-	temperature = 240
-	},
-/area/iskhod/outside/forest)
 "Wo" = (
 /obj/structure/sign/warning/lethal_turrets,
 /turf/simulated/wall/r_wall,
@@ -13756,6 +13745,11 @@
 /obj/structure/flora/ausbushes/ppflowers,
 /turf/simulated/floor/asteroid/grass/colonial2,
 /area/iskhod/dungeon/outside/zoo)
+"Wy" = (
+/obj/structure/table/woodentable,
+/obj/item/material/ashtray,
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "Wz" = (
 /obj/effect/decal/cleanable/rubble,
 /obj/effect/decal/cleanable/rubble,
@@ -13775,13 +13769,9 @@
 /obj/item/device/restoration,
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/outside/forest)
-"WD" = (
-/obj/item/tool/knife/boot,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
+"WE" = (
+/obj/structure/closet/random_tech,
+/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "WF" = (
 /obj/machinery/vending/sovietsoda,
@@ -13854,11 +13844,6 @@
 /obj/effect/decal/cleanable/rubble,
 /obj/structure/boulder,
 /turf/simulated/floor/rock/dark,
-/area/iskhod/dungeon/outside/caverns)
-"WU" = (
-/obj/structure/table/steel_reinforced,
-/obj/item/paper_bin,
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "WV" = (
 /obj/structure/multiz/stairs/active/bottom{
@@ -13975,6 +13960,10 @@
 /obj/landmark/corpse/excelsior,
 /turf/simulated/floor/reinforced,
 /area/iskhod/outside/forest)
+"Xs" = (
+/obj/machinery/door/airlock/science,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "Xt" = (
 /obj/structure/flora/grass/brown,
 /turf/simulated/floor/snow,
@@ -14051,13 +14040,6 @@
 	},
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/dungeon/outside/caverns)
-"XI" = (
-/obj/item/material/shard{
-	material = wood
-	},
-/obj/item/device/lighting/glowstick/flare/torch,
-/turf/simulated/floor/wood_old,
-/area/iskhod/outside/forest)
 "XJ" = (
 /obj/machinery/floodlight,
 /turf/simulated/floor/industrial,
@@ -14104,19 +14086,6 @@
 /area/derelict{
 	name = "Derelict submarine"
 	})
-"XS" = (
-/obj/structure/table/rack/shelf,
-/obj/item/mecha_parts/mecha_equipment/tool/drill,
-/obj/item/mecha_parts/mecha_equipment/tool/hydraulic_clamp,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
-"XT" = (
-/obj/structure/closet/secure_closet/engineering_electrical,
-/obj/machinery/light/small{
-	dir = 4
-	},
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
 "XU" = (
 /obj/item/remains/robot,
 /turf/simulated/floor/tiled/dark/gray_platform,
@@ -14126,6 +14095,20 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/zoo)
+"XW" = (
+/obj/structure/catwalk,
+/obj/structure/railing{
+	dir = 8
+	},
+/obj/structure/railing{
+	dir = 1;
+	icon_state = "railing0";
+	layer = 4.1
+	},
+/obj/structure/table/standard,
+/obj/item/clothing/head/hardhat/orange,
+/turf/simulated/floor/plating/under,
+/area/iskhod/outside/forest)
 "XX" = (
 /turf/simulated/floor/industrial/black_large_slates,
 /area/derelict{
@@ -14149,11 +14132,6 @@
 /obj/machinery/washing_machine,
 /obj/item/clothing/accessory,
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/dungeon/outside/caverns)
-"Yb" = (
-/obj/structure/table/steel_reinforced,
-/obj/item/organ_module/active/hud/welder,
-/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Yc" = (
 /obj/random/mob/prepper_ranged,
@@ -14200,18 +14178,14 @@
 /turf/simulated/floor/asteroid/grass,
 /area/iskhod/dungeon/outside/zoo)
 "Yj" = (
-/obj/structure/boulder,
-/turf/simulated/floor/industrial/navy_large_slates,
-/area/iskhod/dungeon/outside/caverns)
-"Yk" = (
-/obj/effect/decal/cleanable/blood/gibs,
-/turf/simulated/floor/snow/smooth{
-	icon_state = "snow0";
-	oxygen = 21.8366;
+/mob/living/carbon/superior/wurm,
+/obj/effect/decal/cleanable/rubble,
+/turf/simulated/floor/asteroid/shale{
 	nitrogen = 82.1472;
+	oxygen = 24.8937;
 	temperature = 240
 	},
-/area/iskhod/outside/forest)
+/area/iskhod/dungeon/outside/caverns)
 "Yl" = (
 /obj/structure/window/basic/iskhod{
 	dir = 8
@@ -14268,6 +14242,15 @@
 /turf/simulated/floor/beach/water/ocean{
 	color = "#880808"
 	},
+/area/iskhod/dungeon/outside/caverns)
+"Yx" = (
+/obj/structure/table/steel_reinforced,
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/item/paper/crumpled,
+/obj/item/pen/multi,
+/turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/dungeon/outside/caverns)
 "Yy" = (
 /obj/effect/window_lwall_spawn/reinforced,
@@ -14363,15 +14346,6 @@
 /mob/living/carbon/superior/wurm,
 /turf/simulated/floor/rock/grey,
 /area/iskhod/dungeon/outside/caverns)
-"YM" = (
-/obj/item/remains/human,
-/obj/item/clothing/suit/armor/flakvest,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
 "YN" = (
 /obj/machinery/light{
 	dir = 8
@@ -14417,14 +14391,6 @@
 /obj/item/storage/firstaid/surgery/traitor,
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/dungeon/outside/zoo)
-"YY" = (
-/obj/item/gun/projectile/automatic/bastard,
-/turf/simulated/floor/asteroid/shale{
-	nitrogen = 82.1472;
-	oxygen = 24.8937;
-	temperature = 240
-	},
-/area/iskhod/dungeon/outside/caverns)
 "YZ" = (
 /obj/effect/decal/cleanable/rubble,
 /turf/simulated/floor/snow/smooth{
@@ -14455,10 +14421,13 @@
 /turf/simulated/floor/tiled/steel,
 /area/iskhod/dungeon/outside/zoo)
 "Zc" = (
-/obj/effect/window_lwall_spawn,
-/obj/structure/curtain/black,
-/turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest)
+/obj/structure/table/steel_reinforced,
+/obj/structure/window/reinforced{
+	dir = 1
+	},
+/obj/item/storage/ration_pack,
+/turf/simulated/floor/industrial/navy_large_slates,
+/area/iskhod/dungeon/outside/caverns)
 "Ze" = (
 /obj/structure/table/rack/shelf,
 /obj/random/rubber_ammo,
@@ -14548,15 +14517,6 @@
 	temperature = 240
 	},
 /area/iskhod/dungeon/outside/farm)
-"Zv" = (
-/obj/machinery/shower{
-	dir = 4;
-	icon_state = "shower"
-	},
-/obj/structure/window/basic,
-/obj/structure/curtain/open/shower/closed,
-/turf/simulated/floor/tiled/white/techfloor_grid,
-/area/iskhod/dungeon/outside/caverns)
 "Zx" = (
 /obj/structure/boulder,
 /obj/effect/decal/cleanable/rubble,
@@ -14628,6 +14588,9 @@
 	temperature = 240
 	},
 /area/iskhod/dungeon/outside/caverns)
+"ZG" = (
+/turf/simulated/floor/wood_old,
+/area/iskhod/outside/forest)
 "ZH" = (
 /obj/machinery/door/airlock/highsecurity,
 /turf/simulated/floor/industrial/navy_large_slates,
@@ -14676,6 +14639,15 @@
 "ZQ" = (
 /turf/simulated/floor/asteroid/dirt/dust,
 /area/iskhod/dungeon/outside/caverns)
+"ZR" = (
+/obj/structure/flora/small/lavarock2,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "ZS" = (
 /obj/structure/catwalk,
 /turf/simulated/floor/plating/under,
@@ -200786,7 +200758,7 @@ gc
 gc
 gc
 gc
-pc
+de
 gc
 gc
 gc
@@ -201149,7 +201121,7 @@ gc
 gc
 gc
 gc
-pc
+de
 iw
 iw
 iw
@@ -201384,7 +201356,7 @@ iw
 iw
 iw
 gc
-pc
+de
 gc
 gc
 gc
@@ -201748,7 +201720,7 @@ iw
 iw
 iw
 iw
-pc
+de
 gc
 gc
 gc
@@ -212920,7 +212892,7 @@ iw
 iw
 gc
 gc
-UT
+Cm
 iw
 iw
 iw
@@ -218354,7 +218326,7 @@ iw
 iw
 gc
 gc
-UT
+Cm
 gc
 iw
 iw
@@ -219565,7 +219537,7 @@ iw
 gc
 gc
 gc
-UT
+Cm
 gc
 gc
 iw
@@ -222593,7 +222565,7 @@ iw
 gc
 gc
 gc
-KP
+nM
 gc
 iw
 iw
@@ -224101,7 +224073,7 @@ iw
 iw
 iw
 gc
-KP
+nM
 gc
 gc
 gc
@@ -228032,7 +228004,7 @@ gc
 gc
 gc
 gc
-tf
+DC
 iw
 Rj
 Lk
@@ -234674,7 +234646,7 @@ iw
 iw
 iw
 iw
-tf
+DC
 gc
 gc
 gc
@@ -238013,7 +237985,7 @@ gc
 gc
 gc
 gc
-UT
+Cm
 gc
 gc
 iw
@@ -238613,7 +238585,7 @@ iw
 iw
 iw
 gc
-UT
+Cm
 gc
 gc
 gc
@@ -256491,23 +256463,23 @@ AN
 AN
 AN
 AN
-xd
-xd
-xd
-AP
-Yj
+Cv
+Cv
+Cv
+xF
+Ne
 dU
-xd
-xd
-xd
+Cv
+Cv
+Cv
 AN
-xd
-xd
-xd
-xd
-xd
-xd
-xd
+Cv
+Cv
+Cv
+Cv
+Cv
+Cv
+Cv
 AN
 AN
 AN
@@ -256795,21 +256767,21 @@ AN
 AN
 AN
 AN
-AP
-AP
+xF
+xF
 AN
-ne
-zp
+pf
+Ra
 AN
 AN
-vy
+FV
 dU
-Ji
-dU
-dU
+dW
 dU
 dU
-xd
+dU
+dU
+Cv
 AN
 AN
 AN
@@ -257096,22 +257068,22 @@ AN
 AN
 AN
 AN
-AP
-Yj
+xF
+Ne
 AN
-Yj
+Ne
 dU
-cI
-ju
-PT
-ju
-MP
-dU
-dU
+ty
+rg
+kc
+rg
+jX
 dU
 dU
 dU
-xd
+dU
+dU
+Cv
 AN
 AN
 AN
@@ -257399,26 +257371,26 @@ AN
 AN
 AN
 AN
-xd
+Cv
 AN
-xd
-xd
-xd
-pA
-MU
-GT
-xd
-xd
-xd
-xd
+Cv
+Cv
+Cv
+uA
+Kt
+HG
+Cv
+Cv
+Cv
+Cv
 dU
 dU
-xd
-xd
-xd
-xd
-xd
-xd
+Cv
+Cv
+Cv
+Cv
+Cv
+Cv
 AN
 iw
 iw
@@ -257712,15 +257684,15 @@ AN
 AN
 AN
 AN
-xd
+Cv
 dU
 dU
-xd
-ae
-ae
-Zv
-ae
-xd
+Cv
+ry
+ry
+pY
+ry
+Cv
 AN
 iw
 iw
@@ -258010,19 +257982,19 @@ AN
 AN
 AN
 AN
-xd
-xd
-xd
-xd
-xd
+Cv
+Cv
+Cv
+Cv
+Cv
 dU
-Ji
-xd
-Ne
+dW
+Cv
+Km
 dU
-ju
-CX
-xd
+rg
+nx
+Cv
 Oj
 Oj
 iw
@@ -258312,20 +258284,20 @@ AN
 AN
 AN
 AN
-xd
-vT
+Cv
+MB
 dU
 dU
-xd
-mP
+Cv
+ds
 dU
-VG
+UF
 dU
-ju
+rg
 dU
-kA
-pA
-pA
+fc
+uA
+uA
 Oj
 Oj
 iw
@@ -258614,19 +258586,19 @@ AN
 AN
 AN
 AN
-xd
-vT
+Cv
+MB
 dU
 dU
-VG
+UF
 dU
 dU
-xd
-XT
-ea
-ea
-ea
-xd
+Cv
+FD
+WE
+WE
+WE
+Cv
 AN
 Oj
 Oj
@@ -258916,19 +258888,19 @@ AN
 AN
 AN
 AN
-xd
-vT
+Cv
+MB
 dU
-vp
-xd
+Ag
+Cv
 dU
 dU
-xd
-xd
-xd
-xd
-xd
-xd
+Cv
+Cv
+Cv
+Cv
+Cv
+Cv
 AN
 iw
 iw
@@ -259218,14 +259190,14 @@ AN
 AN
 AN
 AN
-xd
-Yj
+Cv
+Ne
 dU
-vp
-xd
+Ag
+Cv
 dU
 dU
-xd
+Cv
 AN
 AN
 AN
@@ -259522,14 +259494,14 @@ AN
 AN
 Oj
 kT
-xd
-xd
-xd
-Lf
-Lf
-xd
-xd
-xd
+Cv
+Cv
+Cv
+TY
+TY
+Cv
+Cv
+Cv
 AN
 iw
 iw
@@ -259824,14 +259796,14 @@ AN
 Oj
 Oj
 AN
-xd
+Cv
 dU
-ju
+rg
 dU
-kK
+gU
 dU
 dU
-xd
+Cv
 AN
 iw
 iw
@@ -260127,13 +260099,13 @@ kT
 Oj
 kT
 Oj
-Rg
+ch
 NJ
-tq
-WU
+Yx
+lV
 NJ
 dU
-xd
+Cv
 AN
 iw
 iw
@@ -260428,13 +260400,13 @@ AN
 Oj
 Oj
 AN
-pA
-nn
-My
-HW
-nM
-Sk
-bk
+uA
+QS
+pT
+UU
+xN
+zc
+Ru
 NJ
 AN
 iw
@@ -260731,12 +260703,12 @@ AN
 AN
 AN
 NJ
-mP
-zb
-kK
-AF
-EA
-CX
+ds
+zY
+gU
+gW
+Bo
+nx
 NJ
 AN
 iw
@@ -261033,12 +261005,12 @@ AN
 AN
 AN
 NJ
-IW
-ys
+tu
+Zc
 dU
 dU
-JD
-kK
+jc
+gU
 NJ
 AN
 iw
@@ -261334,14 +261306,14 @@ AN
 AN
 AN
 AN
-dM
+um
 dU
 NJ
-uz
-VG
+MW
+UF
 NJ
 dU
-dM
+um
 AN
 iw
 iw
@@ -261636,14 +261608,14 @@ AN
 AN
 AN
 AN
-dM
+um
 dU
 dU
 dU
 dU
 dU
 dU
-dM
+um
 AN
 iw
 iw
@@ -261938,14 +261910,14 @@ AN
 AN
 AN
 AN
-dM
-dM
-dM
+um
+um
+um
 zT
 zT
-dM
-dM
-dM
+um
+um
+um
 AN
 iw
 iw
@@ -262242,10 +262214,10 @@ AN
 AN
 AN
 AN
-dM
+um
 dU
 dU
-dM
+um
 AN
 AN
 AN
@@ -262544,8 +262516,8 @@ AN
 AN
 AN
 AN
-dM
-cI
+um
+ty
 dU
 Oj
 Oj
@@ -262846,7 +262818,7 @@ AN
 AN
 AN
 AN
-dM
+um
 dU
 Oj
 Oj
@@ -263143,15 +263115,15 @@ AN
 AN
 AN
 AN
-dM
-dM
-dM
-dM
-dM
-dM
+um
+um
+um
+um
+um
+um
 dU
-zU
-dM
+Im
+um
 AN
 AN
 AN
@@ -263445,15 +263417,15 @@ AN
 AN
 AN
 AN
-dM
-Qu
+um
+rd
 dU
-QS
-fA
-dM
-ID
+qU
+pj
+um
+oT
 dU
-dM
+um
 AN
 AN
 AN
@@ -263747,20 +263719,20 @@ AN
 AN
 AN
 AN
-dM
-tY
+um
+VG
 dU
-yW
-Ae
-dM
+aM
+JI
+um
 dU
 dU
-dM
-dM
-dM
-dM
-dM
-dM
+um
+um
+um
+um
+um
+um
 AN
 iw
 iw
@@ -264049,20 +264021,20 @@ AN
 AN
 AN
 AN
-dM
-rG
+um
+sW
 dU
-We
-RW
-dM
-dU
-dU
-dM
-GA
+vo
+ea
+um
 dU
 dU
-pV
-dM
+um
+zy
+dU
+dU
+dP
+um
 AN
 iw
 iw
@@ -264351,20 +264323,20 @@ AN
 AN
 AN
 AN
-dM
-UF
+um
+xU
 dU
-Oy
-Qa
-dM
-dU
-dU
-dM
-Ld
+Sv
+SJ
+um
 dU
 dU
-gr
-dM
+um
+EL
+dU
+dU
+Jo
+um
 AN
 iw
 iw
@@ -264653,20 +264625,20 @@ AN
 AN
 AN
 AN
-dM
-dM
-uA
-dM
-dM
-dM
-oi
-CX
-dM
-vd
-OI
+um
+um
+Xs
+um
+um
+um
+df
+nx
+um
+RX
+Qd
 dU
-Yb
-dM
+sI
+um
 CO
 CO
 CO
@@ -264679,7 +264651,7 @@ iw
 iw
 iw
 iw
-GT
+HG
 Oj
 iw
 iw
@@ -264955,23 +264927,23 @@ AN
 AN
 AN
 AN
-dM
-Kt
+um
+ld
 dU
-pf
-Kt
-dM
+wg
+ld
+um
 dU
 dU
-PQ
+Ft
 dU
-ID
+oT
 dU
-tu
-fY
-ju
-Yj
-EU
+IR
+gw
+rg
+Ne
+Mr
 Oj
 iw
 Oj
@@ -264982,7 +264954,7 @@ iw
 iw
 iw
 iw
-pA
+uA
 iw
 iw
 iw
@@ -265257,23 +265229,23 @@ AN
 AN
 AN
 AN
-dM
-rq
+um
+Ii
 dU
 dU
-Cl
-dM
+IL
+um
 dU
-ID
-dM
+oT
+um
 dU
 dU
 dU
-tu
-MB
-ju
-ju
-zv
+IR
+gw
+rg
+rg
+Mr
 Oj
 Oj
 Oj
@@ -265283,8 +265255,8 @@ iw
 iw
 iw
 iw
-pA
-pA
+uA
+uA
 iw
 iw
 iw
@@ -265559,33 +265531,33 @@ AN
 AN
 AN
 AN
-dM
-VL
+um
+GF
 dU
 dU
-Kt
-dM
+ld
+um
 dU
 dU
-dM
-eb
-XS
-Jf
-hN
-dM
+um
+BG
+IW
+Ox
+ku
+um
 CO
 CO
 CO
 iw
 iw
 iw
-pA
-GT
+uA
+HG
 iw
 iw
 iw
 iw
-uG
+Yj
 iw
 iw
 iw
@@ -265861,20 +265833,20 @@ AN
 AN
 AN
 AN
-dM
-Pd
+um
+eh
 dU
 dU
-Cl
-dM
+IL
+um
 dU
 dU
-dM
-dM
-dM
-dM
-dM
-dM
+um
+um
+um
+um
+um
+um
 AN
 iw
 iw
@@ -265882,7 +265854,7 @@ iw
 iw
 iw
 iw
-pA
+uA
 jL
 jL
 iw
@@ -266163,15 +266135,15 @@ AN
 AN
 AN
 AN
-dM
-Kt
+um
+ld
 dU
 dU
 dU
-am
+yN
 dU
-CX
-dM
+nx
+um
 AN
 AN
 AN
@@ -266186,9 +266158,9 @@ iw
 iw
 iw
 jL
-pA
+uA
 iw
-UE
+BT
 jL
 iw
 iw
@@ -266465,15 +266437,15 @@ AN
 AN
 AN
 AN
-dM
-pr
+um
+Wl
 dU
-aM
-dI
-dM
-pR
-nM
-dM
+HX
+vX
+um
+DH
+xN
+um
 AN
 AN
 AN
@@ -266489,8 +266461,8 @@ iw
 iw
 jL
 jL
-UE
-UE
+BT
+BT
 iw
 iw
 iw
@@ -266767,15 +266739,15 @@ AN
 AN
 AN
 AN
-dM
-dM
-dM
-dM
-dM
-dM
+um
+um
+um
+um
+um
+um
 dU
 dU
-dM
+um
 AN
 AN
 AN
@@ -267074,10 +267046,10 @@ AN
 AN
 AN
 Oj
-pA
-pA
+uA
+uA
 dU
-dM
+um
 AN
 AN
 AN
@@ -267087,7 +267059,7 @@ iw
 CO
 iw
 iw
-UE
+BT
 jL
 jL
 iw
@@ -267377,16 +267349,16 @@ AN
 Oj
 Oj
 Oj
-pA
+uA
 dU
-dM
-dM
-dM
-dM
-dM
-dM
+um
+um
+um
+um
+um
+um
 iw
-AP
+xF
 dU
 jL
 jL
@@ -267678,18 +267650,18 @@ AN
 AN
 AN
 Oj
-dM
-ju
-pA
-ju
-GD
-ju
-pA
-HX
-UE
+um
+rg
+uA
+rg
+HO
+rg
+uA
+zx
+BT
 jL
 Oj
-pA
+uA
 jL
 iw
 iw
@@ -267980,16 +267952,16 @@ AN
 AN
 AN
 AN
-dM
+um
 Oj
-pA
+uA
 dU
 dU
-ju
-lV
-CR
-pA
-jY
+rg
+iH
+qF
+uA
+OK
 iw
 iw
 jL
@@ -268000,7 +267972,7 @@ iw
 iw
 iw
 iw
-yI
+xx
 iw
 iw
 iw
@@ -268011,7 +267983,7 @@ iw
 iw
 iw
 iw
-Sg
+zM
 iw
 iw
 iw
@@ -268282,13 +268254,13 @@ AN
 AN
 AN
 AN
-dM
+um
 Oj
-dM
-dM
-dM
-dM
-dM
+um
+um
+um
+um
+um
 iw
 iw
 CO
@@ -268296,7 +268268,7 @@ iw
 iw
 iw
 jL
-UE
+BT
 iw
 iw
 iw
@@ -268313,7 +268285,7 @@ iw
 iw
 iw
 iw
-YM
+OJ
 iw
 iw
 iw
@@ -268604,7 +268576,7 @@ iw
 iw
 iw
 iw
-Dn
+Iz
 jL
 jL
 iw
@@ -268613,10 +268585,10 @@ iw
 iw
 iw
 iw
-ra
+EJ
 jL
-AL
-Bc
+VY
+au
 jL
 iw
 iw
@@ -268900,14 +268872,14 @@ iw
 iw
 jL
 iw
-HT
+Se
 jL
 jL
 iw
 iw
 iw
 jL
-qq
+ac
 jL
 iw
 iw
@@ -268915,9 +268887,9 @@ iw
 iw
 iw
 iw
-EO
+xc
 jL
-ra
+EJ
 jL
 jL
 iw
@@ -269200,30 +269172,30 @@ iw
 iw
 iw
 jL
-UE
+BT
 iw
 jL
 jL
-RR
+JD
 jL
 iw
 jL
-UE
+BT
 jL
-RR
+JD
 jL
 iw
 iw
 iw
 iw
 iw
-UE
+BT
 jL
 jL
 jL
-WD
+yR
 jL
-vo
+QG
 iw
 iw
 iw
@@ -269504,8 +269476,8 @@ iw
 jL
 iw
 iw
-pA
-pA
+uA
+uA
 jL
 jL
 jL
@@ -269807,7 +269779,7 @@ jL
 iw
 iw
 iw
-pA
+uA
 iw
 iw
 iw
@@ -269822,12 +269794,12 @@ iw
 iw
 iw
 iw
-DD
-UE
-bj
-Bc
+Tv
+BT
+oV
+au
 jL
-ra
+EJ
 iw
 iw
 iw
@@ -270109,8 +270081,8 @@ jL
 iw
 iw
 iw
-pA
-GT
+uA
+HG
 iw
 iw
 iw
@@ -270126,8 +270098,8 @@ iw
 iw
 jL
 jL
-YY
-Qd
+We
+cq
 iw
 iw
 iw
@@ -270407,12 +270379,12 @@ iw
 iw
 iw
 jL
-RR
+JD
 iw
 iw
 iw
-pA
-pA
+uA
+uA
 iw
 iw
 iw
@@ -270714,7 +270686,7 @@ iw
 iw
 iw
 jL
-pA
+uA
 iw
 iw
 iw
@@ -270723,7 +270695,7 @@ iw
 iw
 iw
 jL
-pA
+uA
 jL
 jL
 jL
@@ -271025,8 +270997,8 @@ iw
 iw
 iw
 iw
-pA
-pA
+uA
+uA
 iw
 iw
 iw
@@ -271326,8 +271298,8 @@ iw
 iw
 iw
 iw
-GT
-pA
+HG
+uA
 iw
 iw
 iw
@@ -271614,7 +271586,7 @@ AN
 iw
 iw
 iw
-yI
+xx
 jL
 iw
 iw
@@ -271925,7 +271897,7 @@ iw
 iw
 iw
 jL
-pA
+uA
 iw
 iw
 iw
@@ -272227,8 +272199,8 @@ iw
 iw
 iw
 iw
-pA
-pA
+uA
+uA
 iw
 iw
 jL
@@ -272528,10 +272500,10 @@ iw
 iw
 iw
 iw
-GT
-pA
-pA
-HT
+HG
+uA
+uA
+Se
 jL
 jL
 iw
@@ -272825,13 +272797,13 @@ iw
 iw
 iw
 jL
-RR
+JD
 jL
 jL
 iw
 iw
 iw
-pA
+uA
 jL
 iw
 iw
@@ -289336,7 +289308,7 @@ jL
 jL
 jL
 jL
-KQ
+mN
 jL
 jL
 jL
@@ -290246,7 +290218,7 @@ OG
 OG
 OG
 jL
-KQ
+mN
 jL
 jL
 jL
@@ -291059,7 +291031,7 @@ Ps
 Ps
 Ps
 Ps
-Wn
+Mk
 Ps
 Ps
 Ps
@@ -291751,7 +291723,7 @@ jL
 jL
 jL
 jL
-KQ
+mN
 jL
 jL
 jL
@@ -292282,7 +292254,7 @@ Ps
 Ps
 Ps
 Ps
-TH
+bj
 Ps
 Ps
 Ps
@@ -294189,7 +294161,7 @@ Ps
 Ps
 Ps
 Ps
-wG
+QO
 Ps
 Ps
 Ps
@@ -295968,7 +295940,7 @@ jL
 jL
 jL
 jL
-KQ
+mN
 AN
 AN
 AN
@@ -320408,7 +320380,7 @@ Ps
 Ps
 kz
 Ps
-xV
+ZR
 Ps
 Ps
 Ps
@@ -321617,7 +321589,7 @@ Ps
 CG
 Ps
 Ps
-gW
+St
 Ps
 Ps
 Ps
@@ -321919,13 +321891,13 @@ Ps
 Ps
 Ps
 Ps
-Co
+it
 Ps
 Ps
 Ps
 Ps
 Ps
-xV
+ZR
 Ps
 Ps
 Ps
@@ -322222,7 +322194,7 @@ Ps
 Ps
 Ps
 Ps
-wv
+dY
 Ps
 Ps
 Ps
@@ -322522,7 +322494,7 @@ Ps
 Ps
 Ps
 Ps
-Qm
+xf
 Ps
 Ps
 Ps
@@ -322828,7 +322800,7 @@ Ps
 Ps
 Ps
 Ps
-GI
+gN
 Ps
 fL
 Ps
@@ -323124,7 +323096,7 @@ Ps
 Ps
 Ps
 Ps
-GL
+Sk
 Ps
 Ps
 Ps
@@ -323736,7 +323708,7 @@ Ps
 Ps
 Ps
 Ps
-GL
+Sk
 Ps
 Ps
 Ps
@@ -328019,10 +327991,10 @@ Ps
 FY
 Ps
 Ps
-VC
-VC
+Hn
+Hn
 xv
-he
+ZG
 Ps
 Ps
 Ps
@@ -328322,8 +328294,8 @@ Ps
 Ps
 Ps
 xv
-he
-Bt
+ZG
+Mm
 xv
 Ps
 nq
@@ -328592,7 +328564,7 @@ AN
 iw
 iw
 iw
-KQ
+mN
 jL
 jL
 jL
@@ -328624,8 +328596,8 @@ Ps
 Ps
 Ps
 xv
-he
-OD
+ZG
+tl
 xv
 Ps
 Ps
@@ -328926,7 +328898,7 @@ Ps
 Ps
 Ps
 xv
-qw
+Gg
 xv
 xv
 Ps
@@ -330130,7 +330102,7 @@ Ps
 an
 Ps
 xv
-dc
+uG
 xv
 xv
 xv
@@ -330432,13 +330404,13 @@ Ps
 Ps
 KO
 xv
-dg
-Jq
-ab
-GF
-Vi
+uC
+HC
+Kr
+yv
+la
 xv
-he
+ZG
 Ps
 Ps
 Ps
@@ -330733,14 +330705,14 @@ Ps
 Ps
 Ps
 Ps
-Gp
-DS
-he
-he
-VN
-qG
-zj
-aZ
+Eu
+cJ
+ZG
+ZG
+Ud
+Bb
+Hm
+rk
 Ps
 Ps
 Ps
@@ -331036,13 +331008,13 @@ Ps
 Ps
 Ps
 xv
-XI
-KI
-he
-PI
-Kz
-aE
-aZ
+aX
+Jq
+ZG
+BL
+in
+EE
+rk
 Ps
 Ps
 Ps
@@ -331337,13 +331309,13 @@ Ps
 Ps
 Ps
 Ps
-he
+ZG
 xv
-he
-he
-he
-he
-Hi
+ZG
+ZG
+ZG
+ZG
+jM
 xv
 Ps
 zP
@@ -331640,13 +331612,13 @@ Ps
 Ps
 Ps
 Ps
-DS
-fn
-he
-Tj
-he
-xg
-DS
+cJ
+zK
+ZG
+vG
+ZG
+cI
+cJ
 Ps
 Ps
 Ps
@@ -331916,7 +331888,7 @@ iw
 iw
 jL
 jL
-KQ
+mN
 iw
 iw
 iw
@@ -331941,14 +331913,14 @@ Ps
 Ps
 Ps
 Ps
-Yk
-he
+Ff
+ZG
 xv
 xv
-qw
+Gg
 xv
 xv
-VC
+Hn
 Ps
 Ps
 Ps
@@ -332318,7 +332290,7 @@ Ps
 Ps
 Ps
 Ps
-TH
+bj
 Ps
 Ps
 Ps
@@ -333147,7 +333119,7 @@ Ps
 Ps
 Ps
 Ps
-Ps
+Ki
 Ps
 KO
 Ps
@@ -334322,7 +334294,7 @@ AN
 AN
 AN
 jL
-UE
+BT
 AN
 AN
 AN
@@ -334620,7 +334592,7 @@ IT
 AN
 AN
 AN
-HT
+Se
 jL
 jL
 jL
@@ -335226,7 +335198,7 @@ jL
 AN
 jL
 jL
-UE
+BT
 AN
 AN
 AN
@@ -337257,10 +337229,10 @@ AN
 AN
 AN
 AN
-DH
-DH
-DH
-DH
+RG
+RG
+RG
+RG
 AN
 nq
 Ps
@@ -337559,11 +337531,11 @@ AN
 AN
 AN
 AN
-DH
-va
-va
-DH
-DH
+RG
+bp
+bp
+RG
+RG
 dR
 Ps
 Ps
@@ -337861,12 +337833,12 @@ AN
 AN
 AN
 AN
-DH
-he
-he
-he
-he
-Zc
+RG
+ZG
+ZG
+ZG
+ZG
+Bq
 Ps
 Ps
 Ps
@@ -338163,12 +338135,12 @@ AN
 AN
 AN
 AN
-DH
-Ce
-OJ
-eh
-he
-Zc
+RG
+Wy
+AP
+Hi
+ZG
+Bq
 Ps
 Ps
 Ps
@@ -338462,16 +338434,16 @@ AN
 AN
 AN
 AN
-DH
-DH
-DH
-DH
-fz
-gU
-he
-he
-DH
-DH
+RG
+RG
+RG
+RG
+KP
+GN
+ZG
+ZG
+RG
+RG
 Ps
 Ps
 Ps
@@ -338764,16 +338736,16 @@ AN
 AN
 AN
 AN
-DH
-he
-pY
-DH
-he
-he
-he
-he
-VV
-DH
+RG
+ZG
+AZ
+RG
+ZG
+ZG
+ZG
+ZG
+vQ
+RG
 zP
 Ps
 Ps
@@ -339066,16 +339038,16 @@ AN
 AN
 AN
 AN
-DH
-he
-he
-bV
-he
-he
-pC
-he
-he
-EL
+RG
+ZG
+ZG
+wY
+ZG
+ZG
+hi
+ZG
+ZG
+SG
 Ps
 Ps
 Ps
@@ -339368,16 +339340,16 @@ AN
 AN
 AN
 AN
-DH
-FV
-Tk
-DH
-he
-he
-AS
-FD
-HG
-DH
+RG
+QQ
+lk
+RG
+ZG
+ZG
+MP
+OP
+bv
+RG
 Ps
 Ps
 nq
@@ -339670,15 +339642,15 @@ AN
 AN
 AN
 AN
-DH
-DH
-DH
-DH
-DH
-DH
-DH
-DH
-DH
+RG
+RG
+RG
+RG
+RG
+RG
+RG
+RG
+RG
 dR
 Ps
 Ps
@@ -346966,7 +346938,7 @@ Ps
 Ps
 Ps
 Ps
-TH
+bj
 Ps
 Ps
 Ps
@@ -348004,9 +347976,9 @@ Ps
 Ps
 Ps
 Ps
-RX
-Nr
-Iv
+XW
+yM
+zj
 jW
 Ps
 Ps
@@ -348306,9 +348278,9 @@ Ps
 nq
 Ps
 Ps
-Qs
+DI
 tS
-QF
+sh
 Ps
 Ps
 Ps
@@ -353676,7 +353648,7 @@ Ps
 Ps
 Ps
 nq
-TH
+bj
 Ps
 Ps
 Ps
@@ -358208,7 +358180,7 @@ Ps
 Ps
 Ps
 Ps
-Wn
+Mk
 Ps
 Ps
 Ps
@@ -362118,7 +362090,7 @@ lw
 lw
 lw
 jL
-HT
+Se
 jL
 AN
 AN
@@ -367261,7 +367233,7 @@ jL
 jL
 jL
 jL
-yI
+xx
 jL
 jL
 jL
@@ -369998,7 +369970,7 @@ jL
 jL
 jL
 jL
-yI
+xx
 jL
 jL
 jL
@@ -372705,7 +372677,7 @@ jL
 jL
 jL
 jL
-yI
+xx
 jL
 jL
 jL
@@ -400151,7 +400123,7 @@ jW
 jW
 jW
 jW
-ru
+Iq
 aJ
 jL
 jL
@@ -400159,7 +400131,7 @@ jL
 jL
 jL
 fB
-PR
+dm
 jW
 jW
 jW
@@ -400453,7 +400425,7 @@ jW
 jW
 jW
 jW
-ru
+Iq
 aJ
 jL
 jL
@@ -400461,7 +400433,7 @@ jL
 jL
 jL
 fB
-PR
+dm
 jW
 jW
 jW
@@ -400755,7 +400727,7 @@ jW
 jW
 jW
 jW
-ru
+Iq
 aJ
 jL
 jL
@@ -400763,7 +400735,7 @@ jL
 jL
 jL
 fB
-PR
+dm
 jW
 jW
 jW
@@ -418622,8 +418594,8 @@ jW
 jW
 jW
 jW
-he
-he
+ZG
+ZG
 jW
 jW
 jW
@@ -418925,7 +418897,7 @@ jW
 jW
 jW
 jW
-he
+ZG
 jW
 jW
 jW
@@ -419224,10 +419196,10 @@ jW
 jW
 jW
 jW
-he
-he
-he
-he
+ZG
+ZG
+ZG
+ZG
 jW
 jW
 jW
@@ -419526,10 +419498,10 @@ jW
 jW
 jW
 jW
-he
-he
-he
-he
+ZG
+ZG
+ZG
+ZG
 jW
 jW
 jW
@@ -420732,11 +420704,11 @@ jW
 jW
 jW
 jW
-he
-he
-he
-he
-he
+ZG
+ZG
+ZG
+ZG
+ZG
 jW
 jW
 jW
@@ -421032,14 +421004,14 @@ jW
 jW
 jW
 jW
-he
+ZG
 jW
 jW
-he
-he
-he
-he
-he
+ZG
+ZG
+ZG
+ZG
+ZG
 jW
 jW
 jW
@@ -421334,14 +421306,14 @@ jW
 jW
 jW
 jW
-he
+ZG
 jW
-he
-he
-he
-he
-he
-he
+ZG
+ZG
+ZG
+ZG
+ZG
+ZG
 jW
 jW
 jW
@@ -421636,14 +421608,14 @@ jW
 jW
 jW
 jW
-he
-he
-he
-he
-he
-he
-he
-he
+ZG
+ZG
+ZG
+ZG
+ZG
+ZG
+ZG
+ZG
 jW
 jW
 jW
@@ -421938,14 +421910,14 @@ jW
 jW
 jW
 jW
-he
-he
-he
-he
-he
-he
-he
-he
+ZG
+ZG
+ZG
+ZG
+ZG
+ZG
+ZG
+ZG
 jW
 jW
 jW
@@ -422241,11 +422213,11 @@ jW
 jW
 jW
 jW
-he
-he
-he
-he
-he
+ZG
+ZG
+ZG
+ZG
+ZG
 jW
 jW
 jW
@@ -422543,11 +422515,11 @@ jW
 jW
 jW
 jW
-he
-he
-he
-he
-he
+ZG
+ZG
+ZG
+ZG
+ZG
 jW
 jW
 jW
