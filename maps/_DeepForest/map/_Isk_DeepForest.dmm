@@ -182,7 +182,11 @@
 /obj/structure/multiz/stairs/enter{
 	dir = 1
 	},
-/turf/simulated/open,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
 /area/iskhod/outside/forest)
 "aK" = (
 /obj/item/reagent_containers/snacks/bigroachburger{
@@ -875,6 +879,16 @@
 	},
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/outside/forest)
+"dm" = (
+/obj/structure/multiz/stairs/active{
+	dir = 1
+	},
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "dn" = (
 /obj/random/junk,
 /obj/effect/spider/stickyweb,
@@ -1454,7 +1468,11 @@
 /area/iskhod/dungeon/outside/farm)
 "fB" = (
 /obj/structure/multiz/stairs/enter,
-/turf/simulated/open,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
 /area/iskhod/outside/forest)
 "fC" = (
 /obj/structure/flora/big/bush1,
@@ -8733,7 +8751,11 @@
 /obj/structure/multiz/stairs/active{
 	dir = 1
 	},
-/turf/simulated/open,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
 /area/iskhod/dungeon/outside/caverns)
 "Hp" = (
 /obj/structure/flora/big/rocks1,
@@ -9482,6 +9504,14 @@
 /obj/random/science,
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/dungeon/outside/zoo)
+"Kr" = (
+/obj/structure/multiz/stairs/active,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "Ks" = (
 /obj/random/junk/low_chance,
 /turf/simulated/floor/asteroid/shale{
@@ -399003,7 +399033,7 @@ jW
 jW
 jW
 jW
-Rm
+dm
 aJ
 jL
 jL
@@ -399011,7 +399041,7 @@ jL
 jL
 jL
 fB
-Ke
+Kr
 jW
 jW
 jW
@@ -399305,7 +399335,7 @@ jW
 jW
 jW
 jW
-Rm
+dm
 aJ
 jL
 jL
@@ -399313,7 +399343,7 @@ jL
 jL
 jL
 fB
-Ke
+Kr
 jW
 jW
 jW
@@ -399607,7 +399637,7 @@ jW
 jW
 jW
 jW
-Rm
+dm
 aJ
 jL
 jL
@@ -399615,7 +399645,7 @@ jL
 jL
 jL
 fB
-Ke
+Kr
 jW
 jW
 jW
