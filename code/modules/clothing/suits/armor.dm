@@ -1848,14 +1848,14 @@ obj/item/clothing/suit/armor/vest/pink_armored_wintercoat
 	if(usr.canmove && !usr.stat && !usr.restrained())
 		if(!src.active)
 			to_chat(usr, "You squeeze the kaiser's gland, opening a small stitch.")
-			/var/old_faction = user.faction
-			if(user.faction == "spiders")
-				user.faction = "sproachder"
+			/var/old_faction = usr.faction
+			if(usr.faction == "spiders")
+				usr.faction = "sproachder"
 			else
-				user.faction = "roach"
+				usr.faction = "roach"
 		else
 			to_chat(usr, "You stretch the kaiser's gland, closing the stitch once more.")
-			user.faction = old_faction
+			usr.faction = old_faction
 		usr.update_action_buttons()
 
 /// End of lodge armor.
