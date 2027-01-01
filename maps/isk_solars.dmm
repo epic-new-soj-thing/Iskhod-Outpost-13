@@ -701,11 +701,8 @@
 	d2 = 2;
 	icon_state = "1-2"
 	},
-/obj/structure/cable/yellow{
-	d2 = 2;
-	icon_state = "0-2"
-	},
 /obj/structure/snowfall,
+/obj/structure/cable/yellow,
 /turf/simulated/floor/plating/under,
 /area/iskhod/engineering/solars)
 "BG" = (
@@ -806,9 +803,8 @@
 /area/iskhod/engineering/solars_control)
 "Er" = (
 /obj/machinery/power/solar,
-/obj/structure/cable{
-	d2 = 4;
-	icon_state = "0-4"
+/obj/structure/cable/yellow{
+	dir = 8
 	},
 /obj/structure/snowfall,
 /turf/simulated/floor/plating/under,
@@ -994,9 +990,8 @@
 /area/iskhod/engineering/solars)
 "Nz" = (
 /obj/machinery/power/solar,
-/obj/structure/cable{
-	d2 = 8;
-	icon_state = "0-8"
+/obj/structure/cable/yellow{
+	dir = 4
 	},
 /obj/structure/snowfall,
 /turf/simulated/floor/plating/under,
