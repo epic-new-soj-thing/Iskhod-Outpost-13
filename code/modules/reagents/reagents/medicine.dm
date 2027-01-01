@@ -2,7 +2,6 @@
 /datum/reagent/medicine
 	reagent_type = "Medicine"
 
-
 /datum/reagent/medicine/inaprovaline
 	name = "Inaprovaline"
 	id = "inaprovaline"
@@ -14,16 +13,14 @@
 	metabolism = REM * 0.5
 	scannable = TRUE
 	nerve_system_accumulations = -5
-	liver_dependent = FALSE // Emergency stabilizer that works without liver
 
 /datum/reagent/medicine/inaprovaline/affect_blood(mob/living/carbon/M, alien, effect_multiplier) // No more useless chem of leftover baycode with no inference on health due to pulse not affecting anything. - Seb
-	M.add_chemical_effect(CE_PULSE, -1)
+	M.add_chemical_effect(CE_PULSE, 1)
 	M.add_chemical_effect(CE_STABLE, 1) // Keeping these useless effects for the sake of RP.
 	M.add_chemical_effect(CE_PAINKILLER, 15 * effect_multiplier)
 	M.adjustOxyLoss(-0.5 * effect_multiplier) // Should help stall for time against oxyloss killing you to heavy bloodloss or lung/heart damage until your eventual rescue, but won't heal it outright.
 	M.add_chemical_effect(CE_OXYGENATED, 1)
 	M.add_chemical_effect(CE_BLOODCLOT, 0.1) // Emergency stop bleeding, still lowest tier
-	M.add_chemical_effect(CE_HEARTRESTART, effect_multiplier * 0.5) // Weak heart restart capability
 
 /datum/reagent/medicine/bicaridine
 	name = "Bicaridine"
@@ -36,7 +33,6 @@
 	overdose = REAGENTS_OVERDOSE
 	scannable = TRUE
 	nerve_system_accumulations = 15 // Basic chems shouldn't hurt the body as much as higher potency ones.
-	liver_dependent = FALSE // Basic trauma medicine should work in emergencies even without liver
 
 /datum/reagent/medicine/bicaridine/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
 	if(M.species?.reagent_tag == IS_CHTMANT || M.species?.reagent_tag == IS_SLIME)
@@ -107,7 +103,7 @@
 
 /datum/reagent/medicine/varceptol/affect_blood(var/mob/living/carbon/M, var/alien, var/removed)
 	M.heal_organ_damage(9 * removed, 0)
-	M.add_chemical_effect(CE_ANTITOX, 3)
+	M.add_chemical_effect(CE_ANTITOX, 3 * removed)
 
 /datum/reagent/medicine/meralyne
 	name = "Meralyne"
@@ -149,7 +145,6 @@
 	overdose = REAGENTS_OVERDOSE
 	scannable = TRUE
 	nerve_system_accumulations = 10
-	liver_dependent = TRUE // Burn medicine requiring liver processing
 
 /datum/reagent/medicine/kelotane/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
 	if(M.species?.reagent_tag == IS_CHTMANT)
@@ -204,7 +199,6 @@
 	scannable = TRUE
 	overdose = REAGENTS_OVERDOSE
 	nerve_system_accumulations = 0
-	liver_dependent = TRUE // Critical anti-toxin requiring liver processing
 
 /datum/reagent/medicine/dylovene/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
 	M.drowsyness = max(0, M.drowsyness - 0.6 * effect_multiplier)
@@ -253,7 +247,6 @@
 	color = "#225722"
 	scannable = TRUE
 	nerve_system_accumulations = -10
-	liver_dependent = FALSE // Liver healing medicine must work without liver
 
 /datum/reagent/medicine/carthatoline/affect_blood(var/mob/living/carbon/M, var/alien, effect_multiplier, var/removed = REM)
 	M.add_chemical_effect(CE_ANTITOX, 3 * (dose * 0.1)) //every 10u is 3 antitox, starts out slow but rapidly grows
@@ -294,7 +287,6 @@
 				return
 			if(C.damage > 0)
 				C.damage = max(C.damage - 5 * removed, 0)
-	M.add_chemical_effect(CE_HEARTRESTART, 1.5) // Strong heart restart capability
 
 /datum/reagent/medicine/dexalin
 	name = "Dexalin"
@@ -306,7 +298,6 @@
 	overdose = REAGENTS_OVERDOSE
 	scannable = TRUE
 	nerve_system_accumulations = 5
-	liver_dependent = FALSE // Oxygen medicine that works without liver
 
 /datum/reagent/medicine/dexalin/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
 	if(M.species?.reagent_tag == IS_CHTMANT)
@@ -327,7 +318,6 @@
 	overdose = REAGENTS_OVERDOSE * 0.5
 	scannable = TRUE
 	nerve_system_accumulations = 10
-	liver_dependent = FALSE // Advanced oxygen medicine that works without liver
 
 /datum/reagent/medicine/dexalinp/affect_blood(mob/living/carbon/M, alien, effect_multiplier, var/removed = REM)
 	M.adjustOxyLoss(-30 * effect_multiplier)
@@ -394,7 +384,6 @@
 	scannable = TRUE
 	overdose = REAGENTS_OVERDOSE
 	nerve_system_accumulations = 15
-	liver_dependent = FALSE // Broad-spectrum emergency medicine that works without liver
 
 /datum/reagent/medicine/tricordrazine/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
 	if(M.species?.reagent_tag == IS_CHTMANT)
@@ -428,7 +417,6 @@
 	metabolism = REM
 	scannable = TRUE
 	affects_dead = TRUE
-	liver_dependent = FALSE // Cryo medicine that works without liver
 
 /datum/reagent/medicine/cryoxadone/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
 	if(M.bodytemperature < 170)
@@ -451,7 +439,6 @@
 	metabolism = REM
 	scannable = TRUE
 	affects_dead = TRUE //This can even heal dead people.
-	liver_dependent = FALSE // Cryo medicine that works without liver
 
 /datum/reagent/medicine/cronexidone/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
 	if(M.bodytemperature < 170)
@@ -479,7 +466,6 @@
 	metabolism = REM
 	scannable = TRUE
 	affects_dead = TRUE
-	liver_dependent = FALSE // Cryo medicine that works without liver
 
 /datum/reagent/medicine/nanitefluid/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
 	if(M.bodytemperature < 170)
@@ -531,7 +517,6 @@ We don't use this but we might find use for it. Porting it since it was updated 
 	scannable = TRUE
 	metabolism = 0.1 // Who thought it was a good idea for such a mild painkiller to last a lifetime?
 	nerve_system_accumulations = -10
-	liver_dependent = FALSE // Basic painkiller that works without liver
 
 /datum/reagent/medicine/paracetamol/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
 	M.add_chemical_effect(CE_PAINKILLER, 25)
@@ -587,34 +572,6 @@ We don't use this but we might find use for it. Porting it since it was updated 
 	M.add_chemical_effect(CE_SLOWDOWN, 1)
 	if(prob(5 - (2 * M.stats.getMult(STAT_TGH))))
 		M.Stun(5)
-
-/datum/reagent/medicine/vecuronium_bromide
-	name = "Vecuronium Bromide"
-	id = "vecuronium_bromide"
-	description = "A neuromuscular blocking agent (paralytic). Fully incapacitates the target—they remain conscious and can only speak in a whisper, but cannot move. Used when a patient refuses general anaesthesia but must stay still for surgery. Pair with pain relief (e.g. Oxycodone). Overdose can cause dangerous respiratory depression."
-	taste_description = "metallic bitterness"
-	reagent_state = LIQUID
-	color = "#e46cd4"
-	metabolism = REM * 2
-	overdose = REAGENTS_OVERDOSE * 0.5
-	scannable = TRUE
-	nerve_system_accumulations = 20
-
-/datum/reagent/medicine/vecuronium_bromide/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
-	var/effective_dose = dose
-	if(issmall(M))
-		effective_dose *= 2
-	// Full paralysis: cannot move, remain conscious
-	if(effective_dose >= 0.5)
-		M.paralysis = max(M.paralysis, 6)
-	// Reduce speech to a whisper (default CE_SPEECH_VOLUME is 2; 1 = whisper)
-	M.add_chemical_effect(CE_SPEECH_VOLUME, 1)
-
-/datum/reagent/medicine/vecuronium_bromide/overdose(mob/living/carbon/M, alien)
-	..()
-	M.paralysis = max(M.paralysis, 8)
-	M.add_chemical_effect(CE_OXYGENATED, -0.5) // Respiratory depression
-	M.adjustOxyLoss(1)
 
 /* Church related chemicals */
 /datum/reagent/medicine/nepenthe  //Monomial super-painkiller
@@ -734,7 +691,6 @@ We don't use this but we might find use for it. Porting it since it was updated 
 	overdose = 5
 	scannable = TRUE
 	nerve_system_accumulations = 50
-	liver_dependent = FALSE // Neural stimulant that works directly on nervous system
 
 /datum/reagent/medicine/synaptizine/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
 	M.drowsyness = max(M.drowsyness - 5, 0)
@@ -762,14 +718,10 @@ We don't use this but we might find use for it. Porting it since it was updated 
 /datum/reagent/medicine/alkysine/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
 	if(ishuman(M))
 		var/mob/living/carbon/human/H = M
-		var/obj/item/organ/internal/vital/brain/B = H.random_organ_by_process(BP_BRAIN)
-		if(B && !BP_IS_ROBOTIC(B) && prob(75))
+		var/obj/item/organ/internal/vital/brain/B = H.internal_organs_by_efficiency[BP_BRAIN]
+		if(!BP_IS_ROBOTIC(B) && prob(75))
 			M.add_chemical_effect(CE_PAINKILLER, 10)
-			var/list/current_wounds = B.GetComponents(/datum/component/internal_wound)
-			if(LAZYLEN(current_wounds))
-				M.add_chemical_effect(CE_BRAINHEAL, 1)
-			// Direct brain damage healing - alkysine repairs neural tissue
-			M.adjustBrainLoss(-1.5 * effect_multiplier) // Heals 1.5 brain damage per tick
+			M.add_chemical_effect(CE_BRAINHEAL, 1)
 
 /datum/reagent/medicine/imidazoline
 	name = "Imidazoline"
@@ -930,7 +882,7 @@ We don't use this but we might find use for it. Porting it since it was updated 
 /datum/reagent/medicine/positive_ling
 	name = "Positive Paragenetic Marker"
 	id = "positiveling"
-	description = "The result of heating up Negative Paragenetic Marker in the prescence of Carrion blood. If you manage to obtain this, report the person to Rangers immediately (and discretely)."
+	description = "The result of heating up Negative Paragenetic Marker in the prescence of Carrion blood. If you manage to obtain this, report the person to Marshals immediately (and discretely)."
 	taste_description = "acid"
 	reagent_state = SOLID
 	color = "#910000"
@@ -1003,19 +955,6 @@ We don't use this but we might find use for it. Porting it since it was updated 
 	nerve_system_accumulations = -5
 
 /datum/reagent/medicine/spaceacillin/affect_blood(var/mob/living/carbon/M, var/alien, var/effect_multiplier)
-	if(ishuman(M))
-		var/mob/living/carbon/human/H = M
-		if(H.species && H.species.name == "Mycus")
-			// Antibiotics are lethal to fungal biology - deal toxin damage to internal organs
-			var/damage = 4 * effect_multiplier
-			var/list/obj/item/organ/internal/victims = list()
-			for(var/obj/item/organ/internal/I in H.internal_organs)
-				if(!BP_IS_ROBOTIC(I))
-					victims += I
-			if(victims.len)
-				var/obj/item/organ/internal/target = pick(victims)
-				target.take_damage(damage, TOX)
-			return
 	M.add_chemical_effect(CE_ANTIBIOTIC, 5)
 	M.add_chemical_effect(CE_ANTITOX, 1)
 
@@ -1029,14 +968,19 @@ We don't use this but we might find use for it. Porting it since it was updated 
 	touch_met = 5
 	nerve_system_accumulations = 0
 
+/datum/reagent/medicine/sterilizine/affect_touch(mob/living/carbon/M, alien, effect_multiplier)
+	for(var/obj/item/I in M.contents)
+		I.was_bloodied = null
+	M.was_bloodied = null
+
 /datum/reagent/medicine/sterilizine/touch_obj(var/obj/O)
-	// Use the object's clean_blood so it clears forensic markers
-	O.clean_blood()
-	return TRUE
+	O.was_bloodied = null
 
 /datum/reagent/medicine/sterilizine/touch_turf(var/turf/T)
-	// Use the turf's clean_blood to clear forensic markers on the turf
-	T.clean_blood()
+	for(var/obj/item/I in T.contents)
+		I.was_bloodied = null
+	for(var/obj/effect/decal/cleanable/blood/B in T)
+		qdel(B)
 	return TRUE
 
 /datum/reagent/medicine/leporazine
@@ -1181,7 +1125,7 @@ We don't use this but we might find use for it. Porting it since it was updated 
 	nerve_system_accumulations = -5
 
 /datum/reagent/medicine/quickclot/affect_blood(mob/living/carbon/M, alien, effect_multiplier, var/removed = REM)
-	M.add_chemical_effect(CE_BLOODCLOT, 0.70)	// Stops bleeding quickly - reduces blood loss to 30% of normal
+	M.add_chemical_effect(CE_BLOODCLOT, 0.25)
 
 /datum/reagent/medicine/quickclot/overdose(mob/living/carbon/M, alien, effect_multiplier)
 	M.add_chemical_effect(CE_BLOODCLOT, 0.75)
@@ -1371,7 +1315,7 @@ We don't use this but we might find use for it. Porting it since it was updated 
 
 /datum/reagent/medicine/purger/overdose(mob/living/carbon/M, alien)
 	. = ..()
-	M.add_chemical_effect(CE_PURGER, 3)
+	M.add_chemical_effect(CE_PURGER, 2)
 
 /datum/reagent/medicine/addictol
 	name = "Addictol"

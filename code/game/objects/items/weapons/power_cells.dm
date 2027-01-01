@@ -1,8 +1,8 @@
 //BIG CELLS - for APC, borgs and machinery.
 
 /obj/item/cell/large
-	name = "Frontier Logistics \"Robustcell 2000L\""
-	desc = "Frontier Logistics branded rechargeable L-standardized power cell. This one is the cheapest you can find."
+	name = "Lonestar \"Robustcell 2000L\""
+	desc = "Lonestar branded rechargeable L-standardized power cell. This one is the cheapest you can find."
 	icon_state = "b_st"
 	maxcharge = 2000
 	matter = list(MATERIAL_STEEL = 3, MATERIAL_PLASTIC = 3, MATERIAL_SILVER = 3)
@@ -10,24 +10,24 @@
 	price_tag = 150
 
 /obj/item/cell/large/high
-	name = "Frontier Logistics \"Robustcell 6000L\""
-	desc = "Frontier Logistics branded rechargeable L-standardized power cell. Popular and reliable version."
+	name = "Lonestar \"Robustcell 6000L\""
+	desc = "Lonestar branded rechargeable L-standardized power cell. Popular and reliable version."
 	icon_state = "b_hi"
 	origin_tech = list(TECH_POWER = 2)
 	maxcharge = 6000
 	price_tag = 200
 
 /obj/item/cell/large/super
-	name = "Frontier Logistics \"Robustcell 16000L\""
-	desc = "Frontier Logistics branded rechargeable L-standardized power cell. This industrial version can store even more energy."
+	name = "Lonestar \"Robustcell 16000L\""
+	desc = "Lonestar branded rechargeable L-standardized power cell. This industrial version can store even more energy."
 	icon_state = "b_sup"
 	origin_tech = list(TECH_POWER = 5)
 	maxcharge = 16000
 	price_tag = 250
 
 /obj/item/cell/large/hyper
-	name = "Frontier Logistics \"Robustcell-X 20000L\""
-	desc = "Frontier Logistics-brand rechargeable L-standardized power cell. This is the top of the class most advanced version of cell on the market."
+	name = "Lonestar \"Robustcell-X 20000L\""
+	desc = "Lonestar-brand rechargeable L-standardized power cell. This is the top of the class most advanced version of cell on the market."
 	icon_state = "b_hy"
 	origin_tech = list(TECH_POWER = 6)
 	maxcharge = 20000
@@ -48,39 +48,39 @@
 	starts_max_charge = FALSE
 
 /obj/item/cell/large/moebius
-	name = "Vesalius-Andra \"Power-Geyser 2000L\""
-	desc = "VA Biomechanics-brand rechargeable L-standardized power cell. This one is as cheap as Frontier Logistics models, yet improved in all senses."
+	name = "Soteria \"Power-Geyser 2000L\""
+	desc = "Soteria Institute-brand rechargeable L-standardized power cell. This one is as cheap as Lonestar models, yet improved in all senses."
 	icon_state = "meb_b_st"
 	maxcharge = 2000
 	price_tag = 200
 
 /obj/item/cell/large/moebius/high
-	name = "Vesalius-Andra \"Power-Geyser 8000L\""
-	desc = "Vesalius-Andra Laboratories branded rechargeable L-standardized power cell. Popular and reliable version."
+	name = "Soteria \"Power-Geyser 8000L\""
+	desc = "Soteria Laboratories branded rechargeable L-standardized power cell. Popular and reliable version."
 	icon_state = "meb_b_hi"
 	origin_tech = list(TECH_POWER = 2)
 	maxcharge = 8000
 	price_tag = 250
 
 /obj/item/cell/large/moebius/super
-	name = "Vesalius-Andra \"Power-Geyser 14000L\""
-	desc = "VA Biomechanics-brand rechargeable L-standardized power cell. This industrial version can store even more energy."
+	name = "Soteria \"Power-Geyser 14000L\""
+	desc = "Soteria Institute-brand rechargeable L-standardized power cell. This industrial version can store even more energy."
 	icon_state = "meb_b_sup"
 	origin_tech = list(TECH_POWER = 5)
 	maxcharge = 14000
 	price_tag = 300
 
 /obj/item/cell/large/moebius/hyper
-	name = "Vesalius-Andra \"Power-Geyser 18000L\""
-	desc = "VA Biomechanics-brand rechargeable L-standardized power cell. Regarded as the second most powerful cell on the market."
+	name = "Soteria \"Power-Geyser 18000L\""
+	desc = "Soteria Institute-brand rechargeable L-standardized power cell. Regarded as the second most powerful cell on the market."
 	icon_state = "meb_b_hy"
 	origin_tech = list(TECH_POWER = 6)
 	maxcharge = 18000
 	price_tag = 350
 
 /obj/item/cell/large/moebius/omega
-	name = "Vesalius-Andra \"Omega-Geyser 20000L\""
-	desc = "VA Biomechanics-brand rechargeable L-standardized power cell. This one being part of the Omega line, making it the be-all-end-all power cell of its type, yet to hit the open market."
+	name = "Soteria \"Omega-Geyser 20000L\""
+	desc = "Soteria Institute-brand rechargeable L-standardized power cell. This one being part of the Omega line, making it the be-all-end-all power cell of its type, yet to hit the open market."
 	icon_state = "meb_b_omega"
 	matter = list(MATERIAL_STEEL = 3, MATERIAL_PLASTIC = 3, MATERIAL_SILVER = 3, MATERIAL_GOLD = 6)
 	preloaded_reagents = list("lithium" = 15, "radium" = 10)
@@ -90,8 +90,8 @@
 	price_tag = 450 // takes silver and gold to print, might as well toss in an extra bit of value
 
 /obj/item/cell/large/moebius/nuclear
-	name = "Vesalius-Andra \"Atomcell 14000L\""
-	desc = "VA Biomechanics branded rechargeable L-standardized power cell. This version able to recharge itself over time."
+	name = "Soteria \"Atomcell 14000L\""
+	desc = "Soteria Institute branded rechargeable L-standardized power cell. This version able to recharge itself over time."
 	icon_state = "meb_b_nu"
 	autorecharging = TRUE
 	origin_tech = list(TECH_POWER = 6)
@@ -152,8 +152,8 @@
 //MEDIUM CELLS - for energy weapons and large devices
 
 /obj/item/cell/medium
-	name = "Frontier Logistics \"Robustcell 600M\""
-	desc = "Frontier Logistics branded rechargeable M-standardized power cell. This one is the cheapest you can find."
+	name = "Lonestar \"Robustcell 600M\""
+	desc = "Lonestar branded rechargeable M-standardized power cell. This one is the cheapest you can find."
 	icon_state = "m_st"
 	w_class = ITEM_SIZE_SMALL
 	force = WEAPON_FORCE_HARMLESS
@@ -169,8 +169,8 @@
 	starts_max_charge = FALSE
 
 /obj/item/cell/medium/high
-	name = "Frontier Logistics \"Robustcell 800M\""
-	desc = "Frontier Logistics branded rechargeable M-standardized power cell. Popular and reliable version."
+	name = "Lonestar \"Robustcell 800M\""
+	desc = "Lonestar branded rechargeable M-standardized power cell. Popular and reliable version."
 	icon_state = "m_hi"
 	origin_tech = list(TECH_POWER = 2)
 	maxcharge = 800
@@ -181,16 +181,16 @@
 	starts_max_charge = FALSE
 
 /obj/item/cell/medium/super
-	name = "Frontier Logistics \"Robustcell 1000M\""
-	desc = "Frontier Logistics-brand rechargeable M-standardized power cell. This industrial version can store even more energy."
+	name = "Lonestar \"Robustcell 1000M\""
+	desc = "Lonestar-brand rechargeable M-standardized power cell. This industrial version can store even more energy."
 	icon_state = "m_sup"
 	origin_tech = list(TECH_POWER = 5)
 	maxcharge = 1000
 	price_tag = 170
 
 /obj/item/cell/medium/hyper
-	name = "Frontier Logistics \"Robustcell-X 1600M\""
-	desc = "Frontier Logistics branded rechargeable M-standardized power cell. This is the top of the class most advanced version of cell on the market."
+	name = "Lonestar \"Robustcell-X 1600M\""
+	desc = "Lonestar branded rechargeable M-standardized power cell. This is the top of the class most advanced version of cell on the market."
 	icon_state = "m_hy"
 	origin_tech = list(TECH_POWER = 6)
 	maxcharge = 1600
@@ -215,39 +215,39 @@
 	starts_max_charge = FALSE
 
 /obj/item/cell/medium/moebius
-	name = "Vesalius-Andra \"Power-Geyser 800M\""
-	desc = "Vesalius-Andra branded rechargeable M-standardized power cell. This one is as cheap as Frontier Logistics models come."
+	name = "Soteria \"Power-Geyser 800M\""
+	desc = "Soteria branded rechargeable M-standardized power cell. This one is as cheap as Lonestar models come."
 	icon_state = "meb_m_st"
 	maxcharge = 800
 	price_tag = 140
 
 /obj/item/cell/medium/moebius/high
-	name = "Vesalius-Andra \"Power-Geyser 1000M\""
-	desc = "VA Biomechanics branded rechargeable M-standardized power cell. Popular and reliable version."
+	name = "Soteria \"Power-Geyser 1000M\""
+	desc = "Soteria Institute branded rechargeable M-standardized power cell. Popular and reliable version."
 	icon_state = "meb_m_hi"
 	origin_tech = list(TECH_POWER = 2)
 	maxcharge = 1000
 	price_tag = 160
 
 /obj/item/cell/medium/moebius/super
-	name = "Vesalius-Andra \"Power-Geyser 1200M\""
-	desc = "VA Biomechanics branded rechargeable M-standardized power cell. This industrial version can store even more energy."
+	name = "Soteria \"Power-Geyser 1200M\""
+	desc = "Soteria Institute branded rechargeable M-standardized power cell. This industrial version can store even more energy."
 	icon_state = "meb_m_sup"
 	origin_tech = list(TECH_POWER = 5)
 	maxcharge = 1200
 	price_tag = 180
 
 /obj/item/cell/medium/moebius/hyper
-	name = "Vesalius-Andra \"Power-Geyser 1400M\""
-	desc = "VA Biomechanics branded rechargeable M-standardized power cell. Regarded as the second most powerful cell on the market."
+	name = "Soteria \"Power-Geyser 1400M\""
+	desc = "Soteria Institute branded rechargeable M-standardized power cell. Regarded as the second most powerful cell on the market."
 	icon_state = "meb_m_hy"
 	origin_tech = list(TECH_POWER = 6)
 	maxcharge = 1400
 	price_tag = 200
 
 /obj/item/cell/medium/moebius/omega
-	name = "Vesalius-Andra \"Omega-Geyser 1600M\""
-	desc = "VA Biomechanics branded rechargeable M-standardized power cell. This one being part of the Omega line, making it the be-all-end-all power cell of its type, yet to hit the open market."
+	name = "Soteria \"Omega-Geyser 1600M\""
+	desc = "Soteria Institute branded rechargeable M-standardized power cell. This one being part of the Omega line, making it the be-all-end-all power cell of its type, yet to hit the open market."
 	icon_state = "meb_m_omega"
 	matter = list(MATERIAL_STEEL = 2, MATERIAL_PLASTIC = 2, MATERIAL_SILVER = 2, MATERIAL_GOLD = 4)
 	preloaded_reagents = list("lithium" = 10, "radium" = 5)
@@ -257,8 +257,8 @@
 	price_tag = 225
 
 /obj/item/cell/medium/moebius/nuclear
-	name = "Vesalius-Andra \"Atomcell 1000M\""
-	desc = "VA Biomechanics branded rechargeable M-standardized power cell. This version able to recharge itself over time."
+	name = "Soteria \"Atomcell 1000M\""
+	desc = "Soteria Institute branded rechargeable M-standardized power cell. This version able to recharge itself over time."
 	icon_state = "meb_m_nu"
 	autorecharging = TRUE
 	matter = list(MATERIAL_STEEL = 2, MATERIAL_PLASTIC = 2, MATERIAL_SILVER = 2, MATERIAL_URANIUM = 4)
@@ -266,16 +266,6 @@
 	origin_tech = list(TECH_POWER = 6)
 	maxcharge = 1000
 	price_tag = 250
-
-/obj/item/cell/medium/destiny
-	name = "GP-SI \"Destiny\" 2500M"
-	desc = "An M-standardized power cell with Atomcell-style self-recharge. Used in the \"Destiny\" energy pistol."
-	icon_state = "meb_m_nu"
-	autorecharging = TRUE
-	autorecharge_rate = 0.03
-	recharge_time = 4
-	maxcharge = 2500
-	price_tag = 0
 
 /obj/item/cell/medium/greyson
 	name = "GP-SI \"Posi-cell 1600M\""
@@ -315,8 +305,8 @@
 //SMALL CELLS - for small devices, such as flashlights, analyzers and HUDs.
 
 /obj/item/cell/small
-	name = "Frontier Logistics \"Robustcell 100S\""
-	desc = "Frontier Logistics branded rechargeable S-standardized power cell. This one is the cheapest you can find."
+	name = "Lonestar \"Robustcell 100S\""
+	desc = "Lonestar branded rechargeable S-standardized power cell. This one is the cheapest you can find."
 	icon_state = "s_st"
 	w_class = ITEM_SIZE_TINY
 	force = WEAPON_FORCE_HARMLESS
@@ -332,8 +322,8 @@
 	starts_max_charge = FALSE
 
 /obj/item/cell/small/high
-	name = "Frontier Logistics \"Robustcell 200S\""
-	desc = "Frontier Logistics branded rechargeable S-standardized power cell. Popular and reliable version."
+	name = "Lonestar \"Robustcell 200S\""
+	desc = "Lonestar branded rechargeable S-standardized power cell. Popular and reliable version."
 	icon_state = "s_hi"
 	origin_tech = list(TECH_POWER = 2)
 	maxcharge = 200
@@ -344,16 +334,16 @@
 	starts_max_charge = FALSE
 
 /obj/item/cell/small/super
-	name = "Frontier Logistics \"Robustcell 300S\""
-	desc = "Frontier Logistics branded rechargeable S-standardized power cell. This industrial version can store even more energy."
+	name = "Lonestar \"Robustcell 300S\""
+	desc = "Lonestar branded rechargeable S-standardized power cell. This industrial version can store even more energy."
 	icon_state = "s_sup"
 	origin_tech = list(TECH_POWER = 5)
 	maxcharge = 300
 	price_tag = 75
 
 /obj/item/cell/small/hyper
-	name = "Frontier Logistics \"Robustcell-X 500S\""
-	desc = "Frontier Logistics branded rechargeable S-standardized power cell. This is the top of the class most advanced version of cell on the market."
+	name = "Lonestar \"Robustcell-X 500S\""
+	desc = "Lonestar branded rechargeable S-standardized power cell. This is the top of the class most advanced version of cell on the market."
 	icon_state = "s_hy"
 	origin_tech = list(TECH_POWER = 6)
 	maxcharge = 500
@@ -374,39 +364,39 @@
 	starts_max_charge = FALSE
 
 /obj/item/cell/small/moebius
-	name = "Vesalius-Andra \"Power-Geyser 120S\""
-	desc = "VA Biomechanics branded rechargeable S-standardized power cell. This one is cheap, yet better than Frontier Logistics models for same price."
+	name = "Soteria \"Power-Geyser 120S\""
+	desc = "Soteria Institute branded rechargeable S-standardized power cell. This one is cheap, yet better than Lonestar models for same price."
 	icon_state = "meb_s_st"
 	maxcharge = 120
 	price_tag = 60
 
 /obj/item/cell/small/moebius/high
-	name = "Vesalius-Andra \"Power-Geyser 250S\""
-	desc = "VA Biomechanics branded rechargeable S-standardized power cell. Popular and reliable version."
+	name = "Soteria \"Power-Geyser 250S\""
+	desc = "Soteria Institute branded rechargeable S-standardized power cell. Popular and reliable version."
 	icon_state = "meb_s_hi"
 	origin_tech = list(TECH_POWER = 2)
 	maxcharge = 250
 	price_tag = 75
 
 /obj/item/cell/small/moebius/super
-	name = "Vesalius-Andra \"Power-Geyser 300S\""
-	desc = "VA Biomechanics branded rechargeable S-standardized power cell. This industrial version can store even more energy."
+	name = "Soteria \"Power-Geyser 300S\""
+	desc = "Soteria Institute branded rechargeable S-standardized power cell. This industrial version can store even more energy."
 	icon_state = "meb_s_sup"
 	origin_tech = list(TECH_POWER = 5)
 	maxcharge = 300
 	price_tag = 85
 
 /obj/item/cell/small/moebius/hyper
-	name = "Vesalius-Andra \"Power-Geyser 400S\""
-	desc = "VA Biomechanics branded rechargeable S-standardized power cell. Regarded as the second most powerful cell on the market."
+	name = "Soteria \"Power-Geyser 400S\""
+	desc = "Soteria Institute branded rechargeable S-standardized power cell. Regarded as the second most powerful cell on the market."
 	icon_state = "meb_s_hy"
 	origin_tech = list(TECH_POWER = 6)
 	maxcharge = 400
 	price_tag = 100
 
 /obj/item/cell/small/moebius/omega
-	name = "Vesalius-Andra \"Omega-Geyser 500S\""
-	desc = "VA Biomechanics branded rechargeable S-standardized power cell. This one being part of the Omega line making it the be-all-end-all power cell of its type, yet to hit the open market."
+	name = "Soteria \"Omega-Geyser 500S\""
+	desc = "Soteria Institute branded rechargeable S-standardized power cell. This one being part of the Omega line making it the be-all-end-all power cell of its type, yet to hit the open market."
 	icon_state = "meb_s_omega"
 	matter = list(MATERIAL_STEEL = 1, MATERIAL_PLASTIC = 1, MATERIAL_SILVER = 1, MATERIAL_GOLD = 2)
 	preloaded_reagents = list("radium" = 5)
@@ -416,8 +406,8 @@
 	price_tag = 115
 
 /obj/item/cell/small/moebius/nuclear
-	name = "Vesalius-Andra \"Atomcell 300S\""
-	desc = "VA Biomechanics branded rechargeable S-standardized microreactor cell. Recharges itself over time."
+	name = "Soteria \"Atomcell 300S\""
+	desc = "Soteria Institute branded rechargeable S-standardized microreactor cell. Recharges itself over time."
 	icon_state = "meb_s_nu"
 	autorecharging = TRUE
 	origin_tech = list(TECH_POWER = 6)
@@ -427,8 +417,8 @@
 	price_tag = 130
 
 /obj/item/cell/small/moebius/pda
-	name = "Vesalius-Andra \"Atomcell 50S\""
-	desc = "VA Biomechanics branded S-standardized microreactor cell. Recharges itself over time."
+	name = "Soteria \"Atomcell 50S\""
+	desc = "Soteria Institute branded S-standardized microreactor cell. Recharges itself over time."
 	icon_state = "meb_pda"
 	origin_tech = list(TECH_POWER = 4)
 	matter = list(MATERIAL_STEEL = 1, MATERIAL_PLASTIC = 1, MATERIAL_URANIUM = 1)
@@ -477,7 +467,7 @@
 
 // One cell to rule them all!
 /obj/item/cell/large/hydrogen
-	name = "Vesalius-Andra \"Fusion-Link\" Fuel-Cell Adapter"
+	name = "Soteria \"Fusion-Link\" Fuel-Cell Adapter"
 	desc = "An advanced device designed to convert the power held within regular cryo-sealed hydrogen fuel cell into power suitable for most electronic systems."
 	icon_state = "hydrogen"
 	max_chargerate = 0 // Cannot be charged
@@ -550,7 +540,7 @@
 
 // A cell powered by an ameridian core. It is self-charging and used in the Ameridian Knight Rig, where it cannot be removed.
 /obj/item/cell/large/ameridian
-	name = "Vesalius-Andra \"Radiocore\" Ameridian Cell"
+	name = "Soteria \"Radiocore\" Ameridian Cell"
 	desc = "An advanced device designed to extract power from ameridian cores. However it can only extract power while not in use."
 	icon_state = "ameridian"
 	maxcharge = 20000
@@ -655,33 +645,3 @@
 	name = "handmade manual recharger"
 	desc = "A handmade manual crank charger. Barely capable of charging cells."
 	charge_per_cycle = 10
-
-/obj/item/cell/small/marqua
-	name = "Mar'Quaian power cell (500S)"
-	desc = "A compact, highly efficient Mar'Quaian power cell. Its internal arrays allow for rapid energy recovery."
-	icon_state = "mar_s_omega"
-	maxcharge = 500
-	autorecharging = TRUE
-	autorecharge_rate = 0.1
-	matter = list(MATERIAL_PLASTEEL = 1, MATERIAL_SILVER = 1, MATERIAL_GOLD = 1, MATERIAL_PLATINUM = 1, MATERIAL_URANIUM = 3)
-	price_tag = 500
-
-/obj/item/cell/medium/marqua
-	name = "Mar'Quaian power cell (2000M)"
-	desc = "A sleek, polished power cell of Mar'Quaian design. It utilizes advanced energy-capturing lattices to self-recharge at an impressive rate."
-	icon_state = "mar_m_omega"
-	maxcharge = 2000
-	autorecharging = TRUE
-	autorecharge_rate = 0.1
-	matter = list(MATERIAL_PLASTEEL = 2, MATERIAL_SILVER = 2, MATERIAL_GOLD = 2, MATERIAL_PLATINUM = 2, MATERIAL_URANIUM = 5)
-	price_tag =1000
-
-/obj/item/cell/large/marqua_big
-	name = "Mar'Quaian power cell (2500L)"
-	desc = "A massive Mar'Quaian power cell with unprecedented capacity, suitable for heavy machinery and large rigs."
-	icon_state = "mar_b_omega"
-	maxcharge = 2500
-	autorecharging = TRUE
-	autorecharge_rate = 0.2
-	matter = list(MATERIAL_PLASTEEL = 4, MATERIAL_SILVER = 4, MATERIAL_GOLD = 4, MATERIAL_PLATINUM = 4, MATERIAL_URANIUM = 10)
-	price_tag = 1200

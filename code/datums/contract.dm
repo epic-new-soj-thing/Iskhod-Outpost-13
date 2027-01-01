@@ -2,19 +2,19 @@ GLOBAL_LIST_EMPTY(various_antag_contracts)		// Contracts from "Various" employer
 GLOBAL_LIST_EMPTY(excel_antag_contracts)		// Excelsior contracts
 GLOBAL_LIST_EMPTY(blackshield_antag_contracts)	// Excelsior contracts
 GLOBAL_LIST_INIT(antag_item_targets,list(
-		"the facility director's antique laser gun" = /obj/item/gun/energy/captain,
+		"the premier's antique laser gun" = /obj/item/gun/energy/captain,
 		"a hand teleporter" = /obj/item/hand_tele,
 		"an RCD" = /obj/item/rcd,
 		"a jetpack" = /obj/item/tank/jetpack,
-		"a facility director's jumpsuit" = /obj/item/clothing/under/rank/captain,
+		"a premier's jumpsuit" = /obj/item/clothing/under/rank/captain,
 		"a functional AI" = /obj/item/device/aicard,
-		"the Chief Engineer's advanced voidsuit control module" = /obj/item/rig/ce,
-		"the outpost blueprints" = /obj/item/blueprints,
+		"the Guild Master's advanced voidsuit control module" = /obj/item/rig/ce,
+		"the colony blueprints" = /obj/item/blueprints,
 		"a sample of slime extract" = /obj/item/slime_extract,
 		"a piece of corgi meat" = /obj/item/reagent_containers/snacks/meat/corgi,
-		"a Vesalius-Andra research overseer's jumpsuit" = /obj/item/clothing/under/rank/expedition_overseer,
-		"a chief engineer's jumpsuit" = /obj/item/clothing/under/rank/exultant,
-		"a Vesalius-Andra biolab overseer's jumpsuit" = /obj/item/clothing/under/rank/moebius_biolab_officer,
+		"a Soteria research overseer's jumpsuit" = /obj/item/clothing/under/rank/expedition_overseer,
+		"a guild master's jumpsuit" = /obj/item/clothing/under/rank/exultant,
+		"a Soteria biolab overseer's jumpsuit" = /obj/item/clothing/under/rank/moebius_biolab_officer,
 		"a warrant officer's jumpsuit" = /obj/item/clothing/under/rank/ih_commander,
 		"a steward's jumpsuit" = /obj/item/clothing/under/rank/first_officer,
 		"the hypospray" = /obj/item/reagent_containers/hypospray,
@@ -279,19 +279,19 @@ GLOBAL_LIST_INIT(blackshield_item_targets,list(
 		"a hand teleporter" = /obj/item/hand_tele,
 		"an RCD" = /obj/item/rcd,
 		"a jetpack" = /obj/item/tank/jetpack,
-		"a facility director's jumpsuit" = /obj/item/clothing/under/rank/captain,
+		"a premier's jumpsuit" = /obj/item/clothing/under/rank/captain,
 		"a functional AI" = /obj/item/device/aicard,
-		"the CE advanced voidsuit control module" = /obj/item/rig/ce,
+		"the GM advanced voidsuit control module" = /obj/item/rig/ce,
 		"the station blueprints" = /obj/item/blueprints,
 		"a sample of slime extract" = /obj/item/slime_extract,
 		"a piece of corgi meat" = /obj/item/reagent_containers/snacks/meat/corgi,
 		"a CRO's jumpsuit" = /obj/item/clothing/under/rank/expedition_overseer,
-		"a CEs's jumpsuit" = /obj/item/clothing/under/rank/exultant,
+		"a GMs's jumpsuit" = /obj/item/clothing/under/rank/exultant,
 		"a CMO's jumpsuit" = /obj/item/clothing/under/rank/moebius_biolab_officer,
 		"a CO's jumpsuit" = /obj/item/clothing/under/rank/ih_commander,
 		"a Steward's jumpsuit" = /obj/item/clothing/under/rank/first_officer,
 		"the hypospray" = /obj/item/reagent_containers/hypospray,
-		// "the facility director's pinpointer" = /obj/item/pinpointer, // DISABLED - pinpointer not available
+		// "the premier's pinpointer" = /obj/item/pinpointer, // DISABLED - pinpointer not available
 		"an ablative armor vest" = /obj/item/clothing/suit/armor/laserproof,
 		"an Ironhammer hardsuit control module" = /obj/item/rig/combat/ironhammer
 	)
@@ -491,7 +491,7 @@ GLOBAL_LIST_INIT(blackshield_item_targets,list(
 	name = "Overthrow"
 	reward = 1000
 	command_bias = 100 // Also a bit hacky
-	desc_text = "and destabilize the outpost by either killing or converting them."
+	desc_text = "and destabilize the colony by either killing or converting them."
 
 /datum/antag_contract/excel/targeted/liberate
 	name = "Liberate"
@@ -563,4 +563,3 @@ GLOBAL_LIST_INIT(blackshield_item_targets,list(
 
 /datum/antag_contract/blackshield/appropriate/can_place()
 	return ..() && target_type
-

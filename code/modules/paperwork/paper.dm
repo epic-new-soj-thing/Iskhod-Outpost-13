@@ -37,12 +37,10 @@
 	var/datum/language/language = LANGUAGE_COMMON // Language the paper was written in. Editable by users up until something's actually written
 
 	var/crayon_pen = FALSE
-	var/blood_pen = FALSE  // Written in blood (e.g. from basin); runes accept this for spell inscriptions.
 
 	var/deffont = "Verdana"
 	var/signfont = "Times New Roman"
 	var/crayonfont = "Comic Sans MS"
-	var/list/signature_field_indices = list()  // 1-based field IDs that use signature style (not easily replicated)
 
 /obj/item/paper/ui_host(mob/user)
 	if(istype(loc, /obj/structure/noticeboard))
@@ -112,18 +110,6 @@
 		name = title
 	info = html_encode(text)
 	info = parsepencode(text)
-	signature_field_indices = list()
-	var/laststart = 1
-	var/idx = 0
-	while(idx < MAX_FIELDS)
-		var/istart = findtext(info, "<span class=\"paper_field", laststart)
-		if(istart == 0)
-			break
-		idx++
-		var/span_tag = copytext(info, istart, min(istart + 60, length(info) + 1))
-		if(findtext(span_tag, "paper_signature"))
-			signature_field_indices += idx
-		laststart = istart + 1
 	update_icon()
 	update_space(info)
 	updateinfolinks()
@@ -332,19 +318,6 @@
 			textindex = iend
 			break
 
-	if (!links && (id in signature_field_indices))
-		// Signature field: render written text in signfont + italic so it cannot be easily replicated
-		var/start = findtext(text, ">") + 1
-		var/end = findtext(text, "</font>")
-		var/inner = (start > 1 && end) ? copytext(text, start, end) : text
-		var/ink_color = "black"
-		var/color_start = findtext(text, " color=")
-		if(color_start)
-			color_start += 7
-			var/color_end = findtext(text, ">", color_start)
-			if(color_end)
-				ink_color = copytext(text, color_start, color_end)
-		text = "<font face=\"[signfont]\" color='[ink_color]'><i>[inner]</i></font>"
 	if (links)
 		var/before = copytext(info_links, 1, textindex)
 		var/after = copytext(info_links, textindex)
@@ -399,10 +372,10 @@
 		t = replacetext(t, "\[logo\]", "")
 
 	if (iscrayon)
-		t = "<font face=\"[crayonfont]\" color='[P ? P.colour : "black"]'><b>[t]</b></font>"
+		t = "<font face=\"[crayonfont]\" color=[P ? P.colour : "black"]><b>[t]</b></font>"
 		crayon_pen = TRUE
 	else
-		t = "<font face=\"[deffont]\" color='[P ? P.colour : "black"]'>[t]</font>"
+		t = "<font face=\"[deffont]\" color=[P ? P.colour : "black"]>[t]</font>"
 
 	t = pencode2html(t)
 
@@ -454,28 +427,24 @@
 
 	if(href_list["write"])
 		var/id = href_list["write"]
+		//var/t = strip_html_simple(input(usr, "What text do you wish to add to " + (id=="end" ? "the end of the paper" : "field "+id) + "?", "[name]", null),8192) as message
 
 		if(free_space <= 0)
 			to_chat(usr, "<span class='info'>There isn't enough space left on \the [src] to write anything.</span>")
 			return
 
-		var/obj/item/i = usr.get_active_hand()
+		var/t =  sanitize(input("Enter what you want to write:", "Write", null, null) as message, free_space, extra = 0)
+
+		if(!t)
+			return
+
+		var/obj/item/i = usr.get_active_hand() // Check to see if he still got that darn pen, also check if he's using a crayon or pen.
+		var/iscrayon = 0
 		if(!istype(i, /obj/item/pen))
 			return
-		var/iscrayon = istype(i, /obj/item/pen/crayon)
 
-		var/t
-		var/field_id = (id != "end") ? text2num(id) : 0
-		if(field_id && (field_id in signature_field_indices))
-			if(istype(i, /obj/item/pen/chameleon))
-				t = get_signature(i, usr)
-			else
-				var/obj/item/card/id/id_card = usr.GetIdCard()
-				t = (id_card && id_card.registered_name) ? id_card.registered_name : (usr.real_name || "Anonymous")
-		else
-			t = sanitize(input("Enter what you want to write:", "Write", null, null) as message, free_space, extra = 0)
-			if(!t)
-				return
+		if(istype(i, /obj/item/pen/crayon))
+			iscrayon = 1
 
 
 		// if paper is not in usr, then it must be near them, or in a clipboard or folder, which must be in or near usr
@@ -639,7 +608,7 @@
 
 /obj/item/paper/Court
 	name = "Judgement"
-	info = "For crimes against the Iskhod Outpost, the offender is sentenced to:<BR>\n<BR>\n"
+	info = "For crimes against the Nadezhda colony, the offender is sentenced to:<BR>\n<BR>\n"
 
 /obj/item/paper/crumpled
 	name = "paper scrap"

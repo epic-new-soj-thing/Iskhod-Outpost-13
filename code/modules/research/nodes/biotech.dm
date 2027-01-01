@@ -16,7 +16,6 @@
 							/datum/design/research/item/medical/autopsy_scanner,
 							/datum/design/research/item/beaker/smoll,
 							/datum/design/research/item/beaker/big,
-							/datum/design/research/item/medical/micropipetter,
 							/datum/design/research/item/implant/pad,
 							/datum/design/research/item/implant/track
 						)
@@ -54,8 +53,7 @@
 
 	unlocks_designs = list(	/datum/design/research/circuit/med_data,
 							/datum/design/research/circuit/operating,
-							/datum/design/research/item/medical/roller_bed,
-							/datum/design/research/item/medical/hypospray
+							/datum/design/research/item/medical/roller_bed
 						)
 /*
 /datum/technology/virology
@@ -168,7 +166,7 @@
 */
 /datum/technology/basic_medical_tools
 	name = "Basic Medical Tools"
-	desc = "Mass Spectrometry method. Experimental surgical, laser tools. Medical sensors integrated HUD in hud-glass and large revival electrical shocks. Artificial quick dry bone gel composite."
+	desc = "Mass Spectrometry method. Experimental surgical, laser tools. Medical sensors intergrated HUD in hud-glass and large revival electrical shocks. Artificial quick dry bone gel composite."
 	tech_type = RESEARCH_BIOTECH
 
 	x = 0.4
@@ -182,7 +180,6 @@
 	unlocks_designs = list(	/datum/design/research/item/medical/mass_spectrometer,
 							/datum/design/research/item/medical/reagent_scanner,
 							/datum/design/research/item/medical/defibs,
-							/datum/design/research/item/medical/jumper_kit,
 							/datum/design/research/item/scalpel_laser,
 							/datum/design/research/item/clothing/health,
 							/datum/design/research/item/bonegel,
@@ -244,7 +241,6 @@
 							/datum/design/research/structure/bidontrigger,
 							/datum/design/research/item/medical/compact_defibs,
 							/datum/design/research/item/implant/alarm,
-							/datum/design/research/item/implant/alarm_psionic,
 							/datum/design/research/item/petite_scanner)
 
 /datum/technology/tracker_tablet
@@ -301,7 +297,7 @@
 
 /datum/technology/top_biotech
 	name = "Augmentations' Biotech"
-	desc = "Body augmentations in the way of Vesalius-Andra-brand prosthesis and implantable omnitools."
+	desc = "Body augmentations in the way of Soteria-brand prosthesis and implantable omnitools."
 	tech_type = RESEARCH_BIOTECH
 
 	x = 0.7

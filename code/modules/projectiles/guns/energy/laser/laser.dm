@@ -70,7 +70,7 @@
 	icon_state = "caplaser"
 	item_state = "caplaser"
 	item_charge_meter = TRUE
-	desc = "This self-recharging weapon is old, yet still robust and reliable. It's marked with an old Greyson Positronic brand, a distant reminder of what this corporation was before it fell to ruin. It can switch between laser, stun, ion, and plasma settings. Also has the ablity to have a Master Unmaker integrated into it."
+	desc = "This self-recharging weapon is old, yet still robust and reliable. It's marked with an old Greyson Positronic brand, a distant reminder of what this corporation was before it fell to ruin. Also has the ablity to have a Master Unmaker integrated into it."
 	force = WEAPON_FORCE_PAINFUL
 	fire_sound = 'sound/weapons/energy/laser_pistol.ogg'
 	slot_flags = SLOT_BELT|SLOT_BACK|SLOT_HOLSTER
@@ -78,16 +78,11 @@
 	can_dual = TRUE
 	projectile_type = /obj/item/projectile/beam
 	origin_tech = null
-	self_recharge = FALSE
-	suitable_cell = /obj/item/cell/medium
-	cell_type = /obj/item/cell/medium/destiny // 2500 M-cell, Atomcell recharge rate
+	self_recharge = TRUE
 	price_tag = 2250
 	gun_tags = list(GUN_LASER, GUN_ENERGY, GUN_SCOPE)
 	init_firemodes = list(
-		list(mode_name="laser", mode_desc="Standard lethal laser", projectile_type=/obj/item/projectile/beam/midlaser, fire_sound='sound/weapons/energy/laser_pistol.ogg', charge_cost=100, icon="kill"),
-		list(mode_name="stun", mode_desc="Stun beam to disable targets", projectile_type=/obj/item/projectile/energy/electrode/stunshot, fire_sound='sound/weapons/energy/Taser.ogg', charge_cost=200, icon="stun"),
-		list(mode_name="ion", mode_desc="Ion bolt to disrupt electronics", projectile_type=/obj/item/projectile/ion, fire_sound='sound/weapons/energy/pulsegunfire.ogg', charge_cost=400, icon="stun"),
-		list(mode_name="plasma", mode_desc="Plasma bolt", projectile_type=/obj/item/projectile/plasma/light, fire_sound='sound/weapons/energy/vaporize.ogg', charge_cost=200, icon="destroy"),
+		WEAPON_NORMAL,
 		WEAPON_CHARGE
 	)
 	twohanded = FALSE
@@ -96,12 +91,6 @@
 
 	wield_delay = 0.3 SECOND
 	wield_delay_factor = 0.2 // 20 vig
-
-/obj/item/gun/energy/captain/Initialize()
-	. = ..()
-	if(!cell)
-		cell = new cell_type(src)
-	update_icon()
 
 /obj/item/gun/energy/zwang
 	name = "\"Zwang\" energy revolver"
@@ -112,13 +101,13 @@
 	item_state = "zwang"
 	item_charge_meter = TRUE
 	can_dual = TRUE
-	charge_cost = 50
+	charge_cost = 160
 	matter = list(MATERIAL_PLASTEEL = 13, MATERIAL_PLASTIC = 6, MATERIAL_SILVER = 6)
 	price_tag = 1400
 
 	init_firemodes = list(
-		list(mode_name="stunshot", projectile_type=/obj/item/projectile/energy/electrode, fire_sound = 'sound/weapons/energy/Taser.ogg', charge_cost = 100, icon="stun"),
-		list(mode_name="lethal", projectile_type=/obj/item/projectile/beam/midlaser, fire_sound='sound/weapons/energy/laser_pistol.ogg', charge_cost = 100, icon="kill"),
+		list(mode_name="stunshot", projectile_type=/obj/item/projectile/energy/electrode/stunshot, fire_sound = 'sound/weapons/energy/Taser.ogg', fire_delay=35, icon="stun"),
+		list(mode_name="lethal", projectile_type=/obj/item/projectile/beam/midlaser, fire_sound='sound/weapons/energy/laser_pistol.ogg', fire_delay=10, icon="kill"),
 	)
 	serial_type = "NM"
 
@@ -126,21 +115,10 @@
 	wield_delay_factor = 0.2 // 20 vig
 
 /obj/item/gun/energy/zwang/update_icon()
-	// Determine base icon state based on firemode
-	var/base_state = "zwang"  // default
-	if(firemodes && firemodes.len && sel_mode <= firemodes.len)
-		var/datum/firemode/current_mode = firemodes[sel_mode]
-		if(current_mode && current_mode.name == "stunshot")
-			base_state = "tazer_zwang"
-		else if(current_mode && current_mode.name == "lethal")
-			base_state = "laser_zwang"
-
-	// Set the modifystate so parent update_icon uses our base state
-	modifystate = base_state
-
-	// Call parent to handle battery charge levels
 	..()
-
-	// If charge_meter is disabled, just use the base state
-	if(!charge_meter)
-		icon_state = base_state
+	cut_overlays()
+	var/datum/firemode/current_mode = firemodes[sel_mode]
+	if(current_mode.name == "stunshot")
+		add_overlay("tazer_zwang")
+	else
+		add_overlay("laser_zwang")

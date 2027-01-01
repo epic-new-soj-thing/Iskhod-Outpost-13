@@ -19,7 +19,7 @@
 	var/yminus	= -3	//Ditto for Y
 
 /obj/item/stamp/captain
-	name = "facility director's rubber stamp"
+	name = "premier's rubber stamp"
 	icon_state = "stamp-cap"
 	xplus = 0
 	yminus = -1
@@ -29,7 +29,7 @@
 	icon_state = "stamp-hop"
 
 /obj/item/stamp/hos
-	name = "ranger captain's rubber stamp"
+	name = "warrant officer's rubber stamp"
 	icon_state = "stamp-hos"
 
 /obj/item/stamp/hos2
@@ -37,23 +37,23 @@
 	icon_state = "stamp-bsc"
 
 /obj/item/stamp/warden
-	name = "lieutenant's rubber stamp"
+	name = "supply specialist's rubber stamp"
 	icon_state = "stamp-spec"
 
 /obj/item/stamp/ce
-	name = "guild chief engineer's rubber stamp"
+	name = "guild master's rubber stamp"
 	icon_state = "stamp-ce"
 
 /obj/item/stamp/pr
-	name = "priest's rubber stamp"
+	name = "prime's rubber stamp"
 	icon_state = "stamp-pr"
 
 /obj/item/stamp/rd
-	name = "vesalius-andra research overseer's rubber stamp"
+	name = "chief research overseer's rubber stamp"
 	icon_state = "stamp-rd"
 
 /obj/item/stamp/cmo
-	name = "vesalius-andra biolab overseer's rubber stamp"
+	name = "chief biolab overseer's rubber stamp"
 	icon_state = "stamp-cmo"
 
 /obj/item/stamp/denied
@@ -67,7 +67,7 @@
 	stamp_flags = STAMP_GENERIC
 
 /obj/item/stamp/qm
-	name = "quartermaster's stamp"
+	name = "surface operations manager's stamp"
 	icon_state = "stamp-qm"
 
 /obj/item/stamp/fr
@@ -81,7 +81,7 @@
 	stamp_flags = STAMP_ADMIN
 
 /obj/item/stamp/cc/nm
-	name = "iskhod rangers official's stamp"
+	name = "marshal official's stamp"
 
 /obj/item/stamp/cc/bs
 	name = "blackshield official's stamp"
@@ -93,10 +93,10 @@
 	name = "prospector's official mark"
 
 /obj/item/stamp/cc/si
-	name = "vesalius-andra's official seal"
+	name = "soteria's official seal"
 
 /obj/item/stamp/cc/ls
-	name = "frontier logistics official's stamp"
+	name = "lonestar official's stamp"
 
 /obj/item/stamp/cc/guilg
 	name = "artificers guild official's stamp"
@@ -129,4 +129,3 @@
 			yplus = chosen_stamp.yplus
 			yminus = chosen_stamp.yminus
 			stamp_flags = chosen_stamp.stamp_flags & ~(STAMP_ADMIN | STAMP_DOCUMENT) //No cloning admin stamps, if we ever make any.
-

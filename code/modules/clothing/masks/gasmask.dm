@@ -248,15 +248,6 @@
 		usr.update_action_buttons()
 		return 1 //Or you could just use this instead of making another subtype just for races
 
-/obj/item/clothing/mask/gas/avon_s10_pink
-	name = "C-10 Gas Mask"
-	desc = "A modern reproduction of an ancient but effective gas mask design from centuries ago on earth. While its primitive design is virtually unchanged, the air is still pure."
-	icon_state = "s10_pink"
-
-/obj/item/clothing/mask/gas/avon_s10_purple
-	name = "Avon S-10 Gas Mask"
-	desc = "An original ancient design from centuries ago originating on Earth, miraculously sourced in a functional state. While its design is primitive, the air is still pure. This one has been decorated with purple accents."
-	icon_state = "s10_purple"
 
 //Sprite by INFRARED_BARON
 /obj/item/clothing/mask/gas/big_shot
@@ -288,9 +279,8 @@
 
 /obj/item/clothing/mask/gas/bigguy
 	name = "compact rebreather"
-	desc = "A small, Frontier Logistics-brand rebreather designed to regulate the flux of gasses fed to its user. Taking it off will not make you die...unless you're in a non-breathable environment." // It won't be extremely painful either. - Seb
+	desc = "A small, Lonestar-brand rebreather designed to regulate the flux of gasses fed to its user. Taking it off will not make you die...unless you're in a non-breathable environment." // It won't be extremely painful either. - Seb
 	flags_inv = BLOCKFACEHAIR
-	w_class = ITEM_SIZE_SMALL
 	body_parts_covered = FACE
 	icon_state = "bane"
 	is_alts = FALSE
@@ -309,13 +299,12 @@
 	armor_list = list(melee = 0, bullet = 0, energy = 0, bomb = 0, bio = 100, rad = 80)
 	is_alts = FALSE
 
-/obj/item/clothing/mask/gas/artificer/sleek
+/obj/item/clothing/mask/gas/guild_rebreather
 	name = "artificer's rebreather"
-	desc = "A sleek industrial rebreather bearing the colors of the artificer's guild."
+	desc = "An industrial gas mask bearing the colors of the artificer's guild."
 	icon_state = "bane_guild" // Sprites by Ezoken/Dromkii
 	armor_list = list(melee = 0, bullet = 0, energy = 0, bomb = 0, bio = 30, rad = 40) // Half coverage, half bonuses.
 	flags_inv = BLOCKFACEHAIR
-	w_class = ITEM_SIZE_SMALL
 	body_parts_covered = FACE
 	is_alts = FALSE
 
@@ -383,30 +372,30 @@
 
 /obj/item/clothing/mask/gas/bigguy/sleekguy
 	name = "sleek grey rebreather"
-	desc = "A small, Vesalius-Andra-brand rebreather designed to regulate the flux of gasses fed to its user." // take that Frontier Logistics, no longer will you have a monopoly on cool facewear -Mus
+	desc = "A small, Soteria-brand rebreather designed to regulate the flux of gasses fed to its user." // take that Lonestar, no longer will you have a monopoly on cool facewear -Mus
 	icon_state = "srebreath"
 
 /obj/item/clothing/mask/gas/bigguy/sleekblueguy
 	name = "sleek blue rebreather"
-	desc = "A small, Vesalius-Andra-brand rebreather designed to regulate the flux of gasses fed to its user. This one is blue and has a Vesalius-Andra Medical marking"
+	desc = "A small, Soteria-brand rebreather designed to regulate the flux of gasses fed to its user. This one is blue and has a Soteria Medical marking"
 	icon_state = "srebreath_blue"
 
 /obj/item/clothing/mask/gas/bigguy/sleekgoldguy
 	name = "sleek gold rebreather"
-	desc = "A small, Vesalius-Andra-brand rebreather designed to regulate the flux of gasses fed to its user. This one is gold and has a Frontier Logistics marking."
+	desc = "A small, Soteria-brand rebreather designed to regulate the flux of gasses fed to its user. This one is gold and has a Lonestar marking."
 	icon_state = "srebreath_gold"
 
 /obj/item/clothing/mask/gas/bigguy/sleekorangeguy
 	name = "sleek orange rebreather"
-	desc = "A small, Vesalius-Andra-brand rebreather designed to regulate the flux of gasses fed to its user. This one is orange and has a Guild marking."
+	desc = "A small, Soteria-brand rebreather designed to regulate the flux of gasses fed to its user. This one is orange and has a Guild marking."
 	icon_state = "srebreath_orange"
 
 /obj/item/clothing/mask/gas/bigguy/sleekmarshalguy
 	name = "sleek marshal rebreather"
-	desc = "A small, Vesalius-Andra-brand rebreather designed to regulate the flux of gasses fed to its user. This one carries the Ranger colors and has thicker filters."
+	desc = "A small, Soteria-brand rebreather designed to regulate the flux of gasses fed to its user. This one carries the Marshal colors and has thicker filters."
 	icon_state = "srebreath_marshal"
 
 /obj/item/clothing/mask/gas/bigguy/sleekpurpleguy
 	name = "sleek purple rebreather"
-	desc = "A small, Vesalius-Andra-brand rebreather designed to regulate the flux of gasses fed to its user. This one is purple and has a Vesalius-Andra Research marking."
+	desc = "A small, Soteria-brand rebreather designed to regulate the flux of gasses fed to its user. This one is purple and has a Soteria Research marking."
 	icon_state = "srebreath_purple"

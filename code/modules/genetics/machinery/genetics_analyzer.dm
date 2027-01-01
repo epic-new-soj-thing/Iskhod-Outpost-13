@@ -8,7 +8,7 @@
 #define MENU_ANALYZE_RESULT 8
 /*
 =========================================================================================================================================
-Vesalius-Andra Genetic Analyzer
+Soteria Genetic Analyzer
 
 This is the workhorse of the department. Every other machine in the department is built to eventually allow genetic sample plates to be
 loaded into this device for analysis. Without this machine, players are left in the dark about which mutations are being produced, and
@@ -17,7 +17,7 @@ cannot isolate or combine desired genes.
 
 */
 /obj/machinery/genetics/gene_analyzer
-	name = "Vesalius-Andra Genetic Analyzer"
+	name = "Soteria Genetic Analyzer"
 	desc = "An extremely complex device made to analyze the patterns in DNA and apply them to other creatures."
 	density = TRUE
 	anchored = TRUE
@@ -226,10 +226,7 @@ cannot isolate or combine desired genes.
 				for(var/mut_key in known_mutations)
 					if(!console.known_mutations[mut_key])
 						console.known_mutations[mut_key] = known_mutations[mut_key]
-						var/base_value = known_mutations[mut_key]
-						// Buff genetics: base 1.5x, advanced genes (higher gene_research_value) scale further
-						var/advanced_mult = (base_value > 1000) ? (1.0 + (base_value - 1000) / 2000) : 1.0
-						awarding_points += round(base_value * 1.5 * advanced_mult)
+						awarding_points += known_mutations[mut_key]
 
 				if(awarding_points > 0)
 					console.files.adjust_research_points(awarding_points) // Give the points

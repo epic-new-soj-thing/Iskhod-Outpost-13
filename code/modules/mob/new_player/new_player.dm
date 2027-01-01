@@ -68,7 +68,7 @@
 
 	output += "</div>"
 
-	panel = new(src, "Welcome","Welcome", 250, 340, src)
+	panel = new(src, "Welcome","Welcome", 210, 280, src)
 	panel.set_window_options("can_close=0")
 	panel.set_content(output)
 	panel.open()
@@ -346,7 +346,7 @@
 		if(character.mind.assigned_role != "Robot")
 			CreateModularRecord(character)
 			data_core.manifest_inject(character)
-			// Matchmaking disabled
+			matchmaker.do_matchmaking()
 			SSticker.minds += character.mind//Cyborgs and AIs handle this in the transform proc.	//TODO!!!!! ~Carn
 
 			//Grab some data from the character prefs for use in random news procs.
@@ -377,7 +377,7 @@ GLOBAL_VAR_CONST(TGUI_LATEJOIN_EVAC_NONE, "None")
 		list("key" = "med", "flag" = MEDICAL),
 		list("key" = "sci", "flag" = SCIENCE),
 		list("key" = "chr", "flag" = CHURCH),
-		list("key" = "car", "flag" = FL),
+		list("key" = "sup", "flag" = LSS),
 		list("key" = "eng", "flag" = ENGINEERING),
 		list("key" = "pro", "flag" = PROSPECTORS),
 		list("key" = "civ", "flag" = CIVILIAN),
@@ -518,8 +518,13 @@ GLOBAL_VAR_CONST(TGUI_LATEJOIN_EVAC_NONE, "None")
 	if(mind)
 		mind.active = 0//we wish to transfer the key manually
 		mind.original = new_character
-		// Matchmaking is disabled; do not create relationship datums from preferences.
-		mind.gen_relations_info = null
+		if(client.prefs.relations.len)
+			for(var/T in client.prefs.relations)
+				var/TT = matchmaker.relation_types[T]
+				var/datum/relation/R = new TT
+				R.holder = mind
+				R.info = client.prefs.relations_info[T]
+			mind.gen_relations_info = client.prefs.relations_info["general"]
 		mind.transfer_to(new_character)					//won't transfer key since the mind is not active
 
 	if(SSticker.random_players)
@@ -534,10 +539,6 @@ GLOBAL_VAR_CONST(TGUI_LATEJOIN_EVAC_NONE, "None")
 	new_character.name = real_name
 	new_character.dna.ready_dna(new_character)
 	new_character.dna.b_type = client.prefs.b_type
-	// Mycus, Folken and Aulvae always use blood type X
-	if(new_character.species && (new_character.species.name in list("Mycus", "Folken", "Aulvae")))
-		new_character.dna.b_type = "X"
-		new_character.b_type = "X"
 	new_character.sync_organ_dna()
 	if(client.prefs.disabilities)
 		// Set defer to 1 if you add more crap here so it only recalculates struc_enzymes once. - N3X

@@ -6,7 +6,7 @@
 	},
 /obj/structure/bookcase,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "f" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/firealarm{
@@ -16,29 +16,29 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/filth,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "g" = (
 /obj/machinery/light,
 /obj/structure/bookcase,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "j" = (
 /obj/structure/bookcase,
 /obj/item/oddity/common/old_newspaper,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "p" = (
 /obj/machinery/camera/network/colony_underground{
 	dir = 1
 	},
 /obj/structure/bookcase,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "r" = (
 /obj/machinery/atmospherics/unary/vent_pump,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "t" = (
 /obj/machinery/button/remote/airlock{
 	id = "FS1";
@@ -49,30 +49,30 @@
 /obj/structure/table/standard,
 /obj/item/newspaper,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "v" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 5
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "w" = (
 /obj/structure/bookcase,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "y" = (
 /obj/item/device/lighting/toggleable/lamp,
 /obj/structure/table/standard,
 /obj/random/lowkeyrandom/low_chance,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "A" = (
 /obj/structure/table/standard,
 /obj/item/paper_bin,
 /obj/random/lowkeyrandom/low_chance,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "B" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/light{
@@ -87,12 +87,12 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "G" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/filth,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "L" = (
 /obj/machinery/disposal,
 /obj/effect/floor_decal/industrial/box/red,
@@ -104,12 +104,12 @@
 	pixel_x = -22
 	},
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "R" = (
 /obj/structure/bookcase,
 /obj/item/oddity/common/paper_bundle,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "T" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -119,20 +119,20 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "V" = (
 /obj/structure/bed/chair,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "W" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "Z" = (
 /obj/structure/disposalpipe/segment,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 
 (1,1,1) = {"
 B

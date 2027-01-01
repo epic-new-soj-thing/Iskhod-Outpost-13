@@ -9,8 +9,6 @@
 	var/fingerprintslast
 	var/list/blood_DNA
 	var/was_bloodied
-	/// If TRUE, visible blood overlay was cleaned but was_bloodied/DNA preserved for forensics (luminol still shows).
-	var/blood_visually_cleaned = FALSE
 	var/blood_color
 	var/last_bumped = 0
 	var/pass_flags = 0
@@ -193,8 +191,6 @@
 	if(was_bloodied && !fluorescent)
 		fluorescent = 1
 		blood_color = COLOR_LUMINOL
-		update_icon()
-		update_icon()
 	return
 
 /atom/proc/assume_air(datum/gas_mixture/giver)
@@ -202,9 +198,6 @@
 
 /atom/proc/remove_air(amount)
 	return null
-
-/atom/proc/fluid_contact(obj/effect/fluid/source, depth)
-	return
 
 /atom/proc/return_air()
 	if(loc)
@@ -400,26 +393,14 @@ its easier to just keep the beam vertical.
 			user.client.statpanel = "Examine"
 
 	if(reagents)
-		var/can_see_reagents_inside = (reagent_flags & TRANSPARENT) || user.can_see_reagents()
-		if(can_see_reagents_inside)
+		if(reagent_flags & TRANSPARENT)
 			to_chat(user, SPAN_NOTICE("It contains:"))
 			var/return_value = user.can_see_reagents()
 			var/cop_vision = user.can_see_illegal_reagents()
 			var/bar_vision = user.can_see_common_reagents()
-
-			var/has_sirc_access = FALSE
-			if(ishuman(user))
-				var/mob/living/carbon/human/H = user
-				if(istype(H.glasses, /obj/item/clothing/glasses/powered/science))
-					var/obj/item/clothing/glasses/powered/science/S = H.glasses
-					if(S.active) has_sirc_access = TRUE
-
 			if(return_value == TRUE) //Show each individual reagent
 				for(var/datum/reagent/R in reagents.reagent_list)
-					var/display_name = R.name
-					if(has_sirc_access)
-						display_name = "<a href='?src=[REF(src)];action=sirc_inspect;reagent=[R.type]'>[R.name]</a>"
-					to_chat(user, SPAN_NOTICE("[R.volume] units of [display_name]"))
+					to_chat(user, SPAN_NOTICE("[R.volume] units of [R.name]"))
 			// Only display reagents marked as "Common", IE, a regular person will know what it is and does.
 			else if(bar_vision)
 				var/misc_reagent = 0
@@ -468,17 +449,6 @@ its easier to just keep the beam vertical.
 	LEGACY_SEND_SIGNAL(src, COMSIG_EXAMINE, user, distance)
 
 	return distance == -1 || (get_dist(src, user) <= distance) || isobserver(user)
-
-/atom/Topic(href, href_list)
-	..()
-	if(href_list["action"] == "sirc_inspect")
-		if(ishuman(usr))
-			var/mob/living/carbon/human/H = usr // usr required for Topic hrefs
-			if(istype(H.glasses, /obj/item/clothing/glasses/powered/science))
-				var/obj/item/clothing/glasses/powered/science/S = H.glasses
-				if(S.active)
-					var/reagent_path = text2path(href_list["reagent"])
-					S.open_sirc(usr, reagent_path)
 
 // called by mobs when e.g. having the atom as their machine, pulledby, loc (AKA mob being inside the atom) or buckled var set.
 // see code/modules/mob/mob_movement.dm for more.
@@ -579,12 +549,9 @@ its easier to just keep the beam vertical.
 		//Deal with gloves the pass finger/palm prints.
 		if(!ignoregloves)
 			if(H.gloves != src)
-				var/obj/item/clothing/gloves/G = H.gloves
-				if(istype(G) && G.clipped)
-					// Clipped gloves transfer prints!
-				else if(prob(75) && istype(G, /obj/item/clothing/gloves/latex))
+				if(prob(75) && istype(H.gloves, /obj/item/clothing/gloves/latex))
 					return FALSE
-				else if(G && !istype(G, /obj/item/clothing/gloves/latex))
+				else if(H.gloves && !istype(H.gloves, /obj/item/clothing/gloves/latex))
 					return FALSE
 
 		//More adminstuffz
@@ -668,40 +635,29 @@ its easier to just keep the beam vertical.
 	if(A.fingerprints && fingerprints)
 		A.fingerprints |= fingerprints.Copy()            //detective
 	if(A.fingerprintshidden && fingerprintshidden)
-		A.fingerprintshidden |= fingerprintshidden.Copy()    //admin
-	A.fingerprintslast = fingerprintslast
+		A.fingerprintshidden |= fingerprintshidden.Copy()    //admin	A.fingerprintslast = fingerprintslast
 
 
 //returns 1 if made bloody, returns 0 otherwise
-/atom/proc/add_blood(mob/living/L)
+/atom/proc/add_blood(mob/living/carbon/human/M)
 
 	if(flags & NOBLOODY)
 		return FALSE
 
-	if(!blood_DNA || !istype(blood_DNA, /list))
+	if(!blood_DNA || !istype(blood_DNA, /list))	//if our list of DNA doesn't exist yet (or isn't a list) initialise it.
 		blood_DNA = list()
 
 	was_bloodied = TRUE
-
-	if(isliving(L))
-		if(iscarbon(L))
-			var/mob/living/carbon/C = L
-			if(!istype(C.dna, /datum/dna))
-				C.dna = new /datum/dna(null)
-				C.dna.real_name = C.real_name
-			if(C.dna.unique_enzymes)
-				blood_DNA[C.dna.unique_enzymes] = C.dna.b_type
-			if(istype(C, /mob/living/carbon/human))
-				var/mob/living/carbon/human/H = C
-				if(H.species)
-					blood_color = H.species.blood_color
-		else
-			// For non-carbons, track by name as a fallback
-			blood_DNA[L.name] = "UNKNOWN"
-
-	if(!blood_color)
-		blood_color = COLOR_BLOOD_HUMAN
-
+	blood_color = "#A10808"
+	if(istype(M))
+		if (!istype(M.dna, /datum/dna))
+			M.dna = new /datum/dna(null)
+			M.dna.real_name = M.real_name
+		M.check_dna()
+		if (M.species)
+			blood_color = M.species.blood_color
+			if(!blood_color)
+				return FALSE
 	return TRUE
 
 /atom/proc/add_vomit_floor(mob/living/carbon/M, var/toxvomit = FALSE)
@@ -713,36 +669,12 @@ its easier to just keep the beam vertical.
 			this.icon_state = "vomittox_[pick(1, 4)]"
 
 /atom/proc/clean_blood()
-	was_bloodied = FALSE
-	blood_visually_cleaned = FALSE
+	if(!simulated)
+		return
 	fluorescent = 0
 	if(istype(blood_DNA, /list))
 		blood_DNA = null
-	return TRUE
-
-
-// Like clean_blood but preserves the was_bloodied flag and the blood_DNA list.
-// Removes visible overlays/fluorescent state, and returns TRUE if any visible
-// blood overlays/decals were removed (so callers can update inventories/UI).
-// If clean_dna is TRUE, forensic DNA traces are also removed.
-/atom/proc/clean_blood_preserve_was(var/clean_dna = FALSE)
-	. = FALSE
-	// Turn off luminol/fluorescent state but do not touch was_bloodied
-	if(fluorescent)
-		fluorescent = 0
-		. = TRUE
-	if(clean_dna && istype(blood_DNA, /list))
-		blood_DNA = null
-		. = TRUE
-	// If this atom has an item-style blood overlay image, remove it (look clean but keep was_bloodied)
-	if(istype(src, /obj/item))
-		var/obj/item/I = src
-		if(I.blood_overlay)
-			I.cut_overlay(I.blood_overlay)
-			I.blood_overlay = null
-			. = TRUE
-		I.blood_visually_cleaned = TRUE
-	return .
+		return TRUE
 
 /atom/proc/get_global_map_pos()
 	if(!islist(global_map) || isemptylist(global_map)) return

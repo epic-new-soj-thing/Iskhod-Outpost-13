@@ -1,4 +1,4 @@
-environment = "Iskhod-Outpost-13.dme"
+environment = "sojourn-iskhod.dme"
 
 [langserver]
 dreamchecker = true

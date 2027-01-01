@@ -1,11 +1,10 @@
 /datum/trade_station/boozefood
 	name_pool = list(
-		"LTB 'Vermouth'" = "Frontier Logistics's Trade Beacon 'Vermouth' \"Best Drinks! Best Beverages! Ingredients for your cooks! Anything that is needed for your private bars and more!"
+		"LTB 'Vermouth'" = "Lonestar's Trade Beacon 'Vermouth' \"Best Drinks! Best Beverages! Ingredients for your cooks! Anything that is needed for your private bars and more!"
 	)
 	uid = "commissary"
 	tree_x = 0.42
 	tree_y = 0.9
-	export_point_cost_mult = 1
 	start_discovered = TRUE
 	spawn_always = TRUE
 	base_income = 1600

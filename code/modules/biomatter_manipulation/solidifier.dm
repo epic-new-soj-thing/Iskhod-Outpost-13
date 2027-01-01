@@ -8,7 +8,7 @@
 
 /obj/machinery/biomatter_solidifier
 	name = "biomatter solidifier"
-	desc = "An Absolute machine that converts liquid biomatter into the solid. Tending the life of the bunker demands such tools."
+	desc = "A Church of the Absolute machine that converts liquid biomatter into the solid."
 	icon = 'icons/obj/machines/simple_nt_machines.dmi'
 	icon_state = "solidifier"
 	density = TRUE

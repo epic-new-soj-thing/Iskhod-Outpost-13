@@ -14,7 +14,7 @@
 
 	// With external, this is the name of an organisation
 	// Adding a funding source makes the game pay them out of thin air.
-	// Adding in a department flag (see Iskhod-Outpost-13/code/__DEFINES/jobs.dm) will make it draw form said account to wire funds for payment of wages.
+	// Adding in a department flag (see sojourn-iskhod/code/__DEFINES/jobs.dm) will make it draw form said account to wire funds for payment of wages.
 	// This is takes form the source budget_bage + wages per person
 	var/funding_source
 
@@ -24,10 +24,6 @@
 	// Budget for crew salaries. Summed up initial wages of department's personnel
 	var/budget_personnel = 0
 
-	var/insurance_limit = 500
-	var/insurance_premium = 50
-	var/elective_reduction = 0.5 // 50% discount on elective procedures
-	var/work_coverage = 0 // Percentage covered for work-related injuries
 
 	// How much account failed to pay to employees. Used for emails
 	var/total_debt = 0
@@ -42,7 +38,7 @@
 	Command
 **************/
 /datum/department/command
-	name = "Iskhod Council"
+	name = "Nadezhda Council"
 	id = DEPARTMENT_COMMAND
 	/*
 	The command account is the ship account. It is the master account that retainer departments are paid from,
@@ -53,39 +49,25 @@
 	to a much lower starting value
 	*/
 	account_initial_balance = 57800 //50k for emergencies, 7800 for the wages if both have nepotism to last 5 hour shift if it comes to it, shouldn't ever need any more.
-	jobs_in_department = list("/datum/job/facility_director","/datum/job/pg")
-	insurance_limit = 2000
-	insurance_premium = 100
-	elective_reduction = 0.8
-	work_coverage = 0.8
+	jobs_in_department = list("/datum/job/premier","/datum/job/pg")
 
 /*************
 	Retainers
 **************/
 //These departments are paid out of colony funding
 /datum/department/ironhammer
-	name = "Iskhod Rangers"
+	name = "Nadezhda Marshals"
 	id = DEPARTMENT_SECURITY
 	//With nepotism a full team 21 125 in 5 hours
-	account_initial_balance = 30000 //Required to run a full roster with nepotism and almost 4k for expenses.
-	jobs_in_department = list("/datum/job/swo","/datum/job/supsec","/datum/job/inspector","/datum/job/officer","/datum/job/officerjr","/datum/job/medspec")
-	insurance_limit = 1500
-	insurance_premium = 40
-	elective_reduction = 0.6
-	work_coverage = 1.0
+	account_initial_balance = 25000 //Required to run a full roster with nepotism and almost 4k for expenses.
+	jobs_in_department = list("/datum/job/swo","/datum/job/supsec","/datum/job/inspector","/datum/job/officer","/datum/job/officerjr")
 
-/* BLACKSHIELD IS MERGED WITH SECURITY, THIS DATUM IS NOT REFERENCED ANY WHERE IN THE CODEBASE
 /datum/department/blackshield
 	name = "Blackshield Division"
-	id = DEPARTMENT_SECURITY
+	id = DEPARTMENT_BLACKSHIELD
 	//With nepotism a full team 21 125 in 5 hours
 	account_initial_balance = 21200 //Required to run full roster with nepotism and basically nothing else.
-	jobs_in_department = list("/datum/job/swo","/datum/job/supsec","/datum/job/officer","/datum/job/officerjr")
-	insurance_limit = 1500
-	insurance_premium = 40
-	elective_reduction = 0.6
-	work_coverage = 1.0
-*/
+	jobs_in_department = list("/datum/job/smc","/datum/job/serg","/datum/job/medspec","/datum/job/trooper","/datum/job/cadet")
 
 /datum/department/technomancers
 	name = "Artificer's Guild"
@@ -93,107 +75,75 @@
 	account_initial_balance = 17000 //17000 to cover some expenses but not that much
 	//Full team with nepotism in 5 hours is 15600
 	jobs_in_department = list("/datum/job/chief_engineer","/datum/job/technomancer","/datum/job/apprentice")
-	insurance_limit = 1200
-	insurance_premium = 40
-	elective_reduction = 0.5
-	work_coverage = 1.0
 
 
 /datum/department/civilian
-	name = "Iskhod Contractors"
+	name = "Nadezhda Contractors"
 	id = DEPARTMENT_CIVILIAN
 	account_initial_balance = 0
 	//No standing balance is kept in the account, this is just for paying gardener, janitor and actor
-	jobs_in_department = list("/datum/job/clubmanager","/datum/job/clubworker","/datum/job/hydro","/datum/job/artist","/datum/job/janitor","/datum/job/librarian")
-	insurance_limit = 500
-	insurance_premium = 50
-	elective_reduction = 0.4
-	work_coverage = 0.5
+	jobs_in_department = list("/datum/job/clubmanager","/datum/job/clubworker","/datum/job/hydro","/datum/job/artist","/datum/job/janitor")
 
 /******************
 	Benefactors
 *******************/
 //Departments subsidised by an external organisation. These pay their own employees
 /datum/department/moebius_medical
-	name = "Vesalius-Andra: Medical Division"
+	name = "Soteria Institution: Medical Division"
 	id = DEPARTMENT_MEDICAL
 	//30225 in 5 hours with full crew + nepotism
 	account_initial_balance = 30250 //Covers crew-cost. Rest should be made up for by medical fees and chem sales.
-	jobs_in_department = list("/datum/job/cmo","/datum/job/doctor","/datum/job/paramedic","/datum/job/psychiatrist","/datum/job/medstudent")
-	insurance_limit = 1000000 // Effectively free
-	insurance_premium = 0
-	elective_reduction = 1 // 100% discount
-	work_coverage = 1.0
+	jobs_in_department = list("datum/job/cmo","/datum/job/doctor","/datum/job/recovery_team","/datum/job/psychiatrist","/datum/job/medstudent")
 
 /datum/department/moebius_research
-	name = "Vesalius-Andra: Research Division"
+	name = "Soteria Institution: Research Division"
 	id = DEPARTMENT_SCIENCE
 	//24375 in 5 hours with full crew + nepotism
 	account_initial_balance = 24500 //Covers wages of employees. Sell posis and whatever else to make up for material cost.
 	jobs_in_department = list("/datum/job/rd","/datum/job/scientist","/datum/job/roboticist","/datum/job/scistudent","/datum/job/robostudent")
-	insurance_limit = 800
-	insurance_premium = 60
-	elective_reduction = 0.6
-	work_coverage = 0.8
 
 /datum/department/church
-	name = "Absolute"
+	name = "Church of the Absolute"
 	id = DEPARTMENT_CHURCH
 	account_initial_balance = 17000 //17000 to cover some expenses but not that much
 	//Full team with nepotism in 5 hours is 15600
-	jobs_in_department = list("/datum/job/chaplain","/datum/job/acolyte")
-	insurance_limit = 750
-	insurance_premium = 40
-	elective_reduction = 0.4
-	work_coverage = 0.5
+	jobs_in_department = list ("/datum/job/chaplain","/datum/job/acolyte")
 
 /******************
 	Independant
 *******************/
 //Self funds and pays wages out of its earnings
 /datum/department/guild
-	name = "Frontier Logistics"
-	id = DEPARTMENT_SERVICE
+	name = "Lonestar Shipping Solutions"
+	id = DEPARTMENT_LSS
 
 	/*
-		The FL account represents the holdings of the local branch, and SOM.
+		The LSS account represents the holdings of the local branch, and SOM.
 	*/
 	/* if you want to change this remember to do so in code\game\gamemodes\score.dm as well,
 	if you manage to get this variable refferenced there you're a better man than me. godspeed
 	*/
-	//Note: FL isnt accounted for wages when starting money as they have the easyest ways to make money
+	//Note: LSS isnt accounted for wages when starting money as they have the easyest ways to make money
 	account_initial_balance = 18200 //Has a lot of workers to pay - but their /entire/ job is literally to make money. Should cover the base nessessities of hourly payment.
 	jobs_in_department = list("/datum/job/merchant","/datum/job/cargo_tech","/datum/job/mining")
-	insurance_limit = 600
-	insurance_premium = 50
-	elective_reduction = 0.4
-	work_coverage = 0.7
 
 /datum/department/prospector
 	name = "Prospectors"
 	id = DEPARTMENT_PROSPECTOR
 	//With only the Foreman currently being paid, after 8 hours, it totals to 4800 of payment, leaving an ample 1700 left.
 	account_initial_balance = 6500 //With how Prospectors no longer get paid, they no longer need such an inflated department balance
-	jobs_in_department = list("/datum/job/foreman","/datum/job/salvager","/datum/job/pro","/datum/job/fence")
-	insurance_limit = 300
-	insurance_premium = 25
-	elective_reduction = 0.2
-	work_coverage = 0.5
+	jobs_in_department = list("/datum/job/foreman","/datum/job/salvager","/datum/job/pro","/datm/job/fence")
 
 /datum/department/independent
 	name = "Independent Allied Factions"
 	id = DEPARTMENT_INDEPENDENT
 	jobs_in_department = list("/datum/job/outsider","/datum/job/assistant","/datum/job/foreigner")
-	insurance_limit = 200
-	insurance_premium = 80
-	elective_reduction = 0.2
-	work_coverage = 0.3
 
 /datum/department/lodge
 	name = "Lodge"
 	id = DEPARTMENT_LODGE
-//	jobs_in_department = list()
-	jobs_in_department = list("/datum/job/off_colony_hunt_master","/datum/job/off_colony_hunter","/datum/job/off_colony_herbalist")
+	jobs_in_department = list()
+//	jobs_in_department = list("/datum/job/off_colony_hunt_master","/datum/job/off_colony_hunter","/datum/job/off_colony_herbalist")
 
 /datum/department/greyson_positronic
 	name = "Greyson Positronic"
@@ -258,9 +208,9 @@
 	dept = DEPARTMENT_MEDICAL
 
 /datum/perk/experienced/Lonestar
-	name = "Experienced: Frontier Logistics"
-	dept = DEPARTMENT_SERVICE
-	gain_text = "Yay? Frontier Logistics!!!"
+	name = "Experienced: Lonestar"
+	dept = DEPARTMENT_LSS
+	gain_text = "Yay? Lonestar!!!"
 
 /datum/perk/experienced/Lonestar/Station
 	subPerk = TRUE
@@ -275,7 +225,7 @@
 	desc = "Another boring description"
 
 /datum/perk/experienced/Cult
-	name = "Experienced: Church of the Gamer Absolute"
+	name = "Experienced: Church of the Gamer Word"
 	dept = DEPARTMENT_CHURCH
 
 /datum/perk/experienced/Service
@@ -292,12 +242,10 @@
 
 /datum/perk/experienced/blokeshield
 	name = "Experienced: Friendly Fire Militia"
-	dept = DEPARTMENT_SECURITY
+	dept = DEPARTMENT_BLACKSHIELD
 
 /datum/perk/experienced/unaligned
 	name = "Experienced: Other"
 	dept = DEPARTMENT_INDEPENDENT
 
 //No, there is no experience perk for the Premiere, as the point of the position is suffering.
-
-

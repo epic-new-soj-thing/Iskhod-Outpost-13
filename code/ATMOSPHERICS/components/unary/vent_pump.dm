@@ -32,8 +32,6 @@
 	var/external_pressure_bound = EXTERNAL_PRESSURE_BOUND
 	var/internal_pressure_bound = INTERNAL_PRESSURE_BOUND
 
-	var/target_temperature = T20C
-
 	var/pressure_checks = PRESSURE_CHECKS
 	//1: Do not pass external_pressure_bound
 	//2: Do not pass internal_pressure_bound
@@ -144,7 +142,13 @@
 		use_power = NO_POWER_USE
 		return
 
-	if(!use_power || (stat & (NOPOWER|BROKEN)) || welded)
+	if(!use_power)
+		return 0
+
+	if(stat & (NOPOWER|BROKEN))
+		return 0
+
+	if(welded)
 		return 0
 
 	var/list/environments = get_target_environments(src, expanded_range)
@@ -159,52 +163,24 @@
 		if (!environment)
 			continue
 
-		// 1. HVAC - Handle heating/cooling first so pressure changes are detected in the same tick
-		if(environment.total_moles)
-			var/thermalChange = environment.get_thermal_energy_change(target_temperature)
-			if(abs(thermalChange) > 5) // Subtle threshold to avoid constant micro-adjustments
-				var/energy_used = min(abs(thermalChange), power_rating) // Use up to power_rating for HVAC
-				if(thermalChange > 0)
-					environment.add_thermal_energy(energy_used)
-				else
-					environment.add_thermal_energy(-energy_used)
-				transfer_happened = TRUE
-
 		if (!environment.total_moles && !air_contents.total_moles)
 			continue
 
-		// 2. Gas Transfer & Pressure Regulation
+		//Figure out the target pressure difference
 		var/pressure_delta = get_pressure_delta(environment)
-		if(abs(pressure_delta) > 0.5)
-			if(pressure_delta > 0) // Normal operation in the chosen direction
-				if(pump_direction) //internal -> external (Release)
-					var/transfer_moles = calculate_transfer_moles(air_contents, environment, pressure_delta)
-					var/draw = pump_gas(src, air_contents, environment, transfer_moles, power_rating)
-					if(draw >= 0)
-						power_draw += draw
-						transfer_happened = TRUE
-				else //external -> internal (Siphon)
-					var/transfer_moles = calculate_transfer_moles(environment, air_contents, pressure_delta, (network)? network.volume : 0)
-					transfer_moles = min(transfer_moles, environment.total_moles*air_contents.volume/environment.volume)
-					var/draw = pump_gas(src, environment, air_contents, transfer_moles, power_rating)
-					if(draw >= 0)
-						power_draw += draw
-						transfer_happened = TRUE
-			else if(pressure_checks & PRESSURE_CHECK_EXTERNAL) // Negative delta: room off target, regulate
-				var/abs_delta = -pressure_delta
-				if(pump_direction) // Release mode, but room too high -> Siphon back into pipe
-					var/transfer_moles = calculate_transfer_moles(environment, air_contents, abs_delta, (network)? network.volume : 0)
-					transfer_moles = min(transfer_moles, environment.total_moles*air_contents.volume/environment.volume)
-					var/draw = pump_gas(src, environment, air_contents, transfer_moles, power_rating)
-					if(draw >= 0)
-						power_draw += draw
-						transfer_happened = TRUE
-				else // Siphon mode, but room too low -> Release from pipe to equalise
-					var/transfer_moles = calculate_transfer_moles(air_contents, environment, abs_delta)
-					var/draw = pump_gas(src, air_contents, environment, transfer_moles, power_rating)
-					if(draw >= 0)
-						power_draw += draw
-						transfer_happened = TRUE
+		//src.visible_message("DEBUG >>> [src]: pressure_delta = [pressure_delta]")
+
+		if(pressure_delta > 0.5)
+			if(pump_direction) //internal -> external
+				var/transfer_moles = calculate_transfer_moles(air_contents, environment, pressure_delta)
+				power_draw += pump_gas(src, air_contents, environment, transfer_moles, power_rating)
+			else //external -> internal
+				var/transfer_moles = calculate_transfer_moles(environment, air_contents, pressure_delta, (network)? network.volume : 0)
+
+				//limit flow rate from turfs
+				transfer_moles = min(transfer_moles, environment.total_moles*air_contents.volume/environment.volume)	//group_multiplier gets divided out here
+				power_draw += pump_gas(src, environment, air_contents, transfer_moles, power_rating)
+			transfer_happened = TRUE
 
 	if(transfer_happened)
 		last_power_draw = power_draw
@@ -218,28 +194,18 @@
 	var/pressure_delta = DEFAULT_PRESSURE_DELTA
 	var/environment_pressure = environment.return_pressure()
 
-	if(pump_direction) //internal -> external (Release)
+	if(pump_direction) //internal -> external
 		if(pressure_checks & PRESSURE_CHECK_EXTERNAL)
-			pressure_delta = min(pressure_delta, external_pressure_bound - environment_pressure)
+			pressure_delta = min(pressure_delta, external_pressure_bound - environment_pressure) //increasing the pressure here
 		if(pressure_checks & PRESSURE_CHECK_INTERNAL)
-			// If we are releasing (delta > 0), don't empty pipe below bound.
-			// If we are regulating/siphoning (delta < 0), don't overfill pipe above bound.
-			if(pressure_delta > 0)
-				pressure_delta = min(pressure_delta, air_contents.return_pressure() - internal_pressure_bound)
-			else if(pressure_delta < 0)
-				pressure_delta = max(pressure_delta, -(internal_pressure_bound - air_contents.return_pressure()))
-	else //external -> internal (Siphon)
+			pressure_delta = min(pressure_delta, air_contents.return_pressure() - internal_pressure_bound) //decreasing the pressure here
+	else //external -> internal
 		if(pressure_checks & PRESSURE_CHECK_EXTERNAL)
-			pressure_delta = min(pressure_delta, environment_pressure - external_pressure_bound)
+			pressure_delta = min(pressure_delta, environment_pressure - external_pressure_bound) //decreasing the pressure here
 		if(pressure_checks & PRESSURE_CHECK_INTERNAL)
-			// If we are siphoning (delta > 0), don't overfill pipe above bound.
-			// If we are regulating/releasing (delta < 0), don't empty pipe below bound.
-			if(pressure_delta > 0)
-				pressure_delta = min(pressure_delta, internal_pressure_bound - air_contents.return_pressure())
-			else if(pressure_delta < 0)
-				pressure_delta = max(pressure_delta, -(air_contents.return_pressure() - internal_pressure_bound))
+			pressure_delta = min(pressure_delta, internal_pressure_bound - air_contents.return_pressure()) //increasing the pressure here
 
-	return clamp(pressure_delta, -DEFAULT_PRESSURE_DELTA, DEFAULT_PRESSURE_DELTA)
+	return pressure_delta
 
 /obj/machinery/atmospherics/unary/vent_pump/proc/broadcast_status()
 	if(!radio_connection)
@@ -259,7 +225,6 @@
 		"checks" = pressure_checks,
 		"internal" = internal_pressure_bound,
 		"external" = external_pressure_bound,
-		"target_temp" = target_temperature,
 		"timestamp" = world.time,
 		"sigtype" = "status",
 		"power_draw" = last_power_draw,
@@ -359,9 +324,6 @@
 			external_pressure_bound + text2num(signal.data["adjust_external_pressure"]),
 			ONE_ATMOSPHERE*50
 		)
-
-	if(signal.data["set_temperature"] != null)
-		target_temperature = text2num(signal.data["set_temperature"])
 
 	if(signal.data["init"] != null)
 		name = signal.data["init"]

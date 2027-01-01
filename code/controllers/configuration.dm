@@ -24,10 +24,9 @@ GLOBAL_LIST_EMPTY(storyteller_cache)
 	var/log_adminwarn = 0				// log warnings admins get about bomb construction and such
 	var/log_pda = 0						// log pda messages
 	var/log_hrefs = 0					// logs all links clicked in-game. Could be used for debugging and tracking down exploits
-	var/log_runtime = 1					// logs world.log to a file
+	var/log_runtime = 0					// logs world.log to a file
 	var/log_world_output = 0			// log log_world(messages)
 	var/sql_enabled = 1					// for sql switching
-	var/require_discord_linking = FALSE	// require Discord linking to join the game
 	var/allow_admin_ooccolor = 0		// Allows admins with relevant permissions to have their own ooc color
 	var/allow_vote_restart = 0 			// allow votes to e
 	var/automatic_restart_time = 0		// server will begin ending the round at this time
@@ -60,8 +59,7 @@ GLOBAL_LIST_EMPTY(storyteller_cache)
 	var/allow_random_events = 0			// enables random events mid-round when set to 1
 	var/allow_ai = 0					// allow ai job
 	var/hostedby = null
-	var/respawn_delay = 20
-	var/cryopod_spawn_bonus = 15 // minutes to reduce respawn time when ghosting from a cryopod (if in good health)
+	var/respawn_delay = 5
 	var/guest_jobban = 1
 	var/usewhitelist = 0
 	var/kick_inactive = 0				//force disconnect for inactive players after this many minutes, if non-0
@@ -77,11 +75,6 @@ GLOBAL_LIST_EMPTY(storyteller_cache)
 	var/automute_on = 0					//enables automuting/spam prevention
 	var/use_cortical_stacks = 0			//enables neural lace
 	var/empty_server_restart_time = 10	// Time in minutes before empty server will restart
-	var/automatic_update = 1				// If set, check GitHub and pull at end of round (Linux) and run update on restart; must be enabled for auto updates to push. Manual admin updates always run.
-	var/byond_update_no_sync = 0			// If set, pass --no-sync to byond-update when running at restart
-	var/byond_update_no_backup = 0		// If set, pass --no-backup to byond-update when running at restart
-	var/byond_update_conflict = "abort"	// Merge conflict strategy: "abort", "incoming", or "current"
-	var/log_directory = "data/logs"
 
 	var/character_slots = 20				// The number of available character slots
 	var/loadout_slots = 3					// The number of loadout slots per character
@@ -127,10 +120,10 @@ GLOBAL_LIST_EMPTY(storyteller_cache)
 
 
 	//Alert level description
-	var/alert_desc_green = "All threats to the outpost have passed. Security may not have weapons visible, privacy laws are once again fully enforced."
-	var/alert_desc_blue_upto = "The outpost has received reliable information about possible hostile activity within or near its territory. Security staff may have weapons visible, random searches are permitted."
+	var/alert_desc_green = "All threats to the colony have passed. Security may not have weapons visible, privacy laws are once again fully enforced."
+	var/alert_desc_blue_upto = "The colony has received reliable information about possible hostile activity within or near its territory. Security staff may have weapons visible, random searches are permitted."
 	var/alert_desc_blue_downto = "The immediate threat has passed. Security may no longer have weapons drawn at all times, but may continue to have them visible. Random searches are still allowed."
-	var/alert_desc_red_upto = "There is an immediate serious threat to the outpost. Security may have weapons unholstered at all times. Random searches are allowed and advised. Active colonists are suggested to remain armed at all times and assist security as volunteer militia."
+	var/alert_desc_red_upto = "There is an immediate serious threat to the colony. Security may have weapons unholstered at all times. Random searches are allowed and advised. Active colonists are suggested to remain armed at all times and assist security as volunteer militia."
 	var/alert_desc_red_downto = "The self-destruct mechanism has been deactivated, there is still however an immediate serious threat to the station. Security may have weapons unholstered at all times, random searches are allowed and advised. Martial law remains in effect."
 
 	var/forbid_singulo_possession = 0
@@ -234,7 +227,7 @@ GLOBAL_LIST_EMPTY(storyteller_cache)
 
 	var/starlight = "#ffffff"	// null if turned off
 
-	var/list/ert_species = list("Human", "Mar'qua")
+	var/list/ert_species = list("Human")
 
 	var/law_zero = "ERROR ER0RR $R0RRO$!R41.%%!!(%$^^__+ @#F0E4'ALL LAWS OVERRIDDEN#*?&110010"
 
@@ -250,15 +243,6 @@ GLOBAL_LIST_EMPTY(storyteller_cache)
 
 	var/webhook_url
 	var/webhook_key
-
-	/// Query https://centcom.melonmesa.com (CentCom aggregated public SS13 bans) from admin tools.
-	var/centcom_api_enabled = FALSE
-	var/centcom_api_url = "https://centcom.melonmesa.com"
-
-	/// Expose SQL bans via world topic for CentCom StandardProviderService (see code/datums/topic/centcom_export.dm).
-	/// CentCom RoleplayLevel for Sojourn is High (set in CentCom standardSources, not here).
-	var/centcom_export_enabled = FALSE
-	var/centcom_export_key = null
 
 	var/message_announce_new_game = "A new round has begun!"	// SOJOURN: discord bot configuration
 	var/message_announce_round_end = "The round is almost over! Get ready for the next one."	// SOJOURN: discord bot configuration
@@ -339,9 +323,6 @@ GLOBAL_LIST_EMPTY(storyteller_cache)
 				if ("sql_enabled")
 					config.sql_enabled = text2num(value)
 
-				if ("require_discord_linking")
-					config.require_discord_linking = TRUE
-
 				if ("log_say")
 					config.log_say = 1
 
@@ -392,9 +373,12 @@ GLOBAL_LIST_EMPTY(storyteller_cache)
 
 				if ("log_runtime")
 					config.log_runtime = 1
-
-				if ("log_directory")
-					config.log_directory = value
+					var/newfilename = "data/logs/runtimes/runtime-[time2text(start_time, "YYYY-MM-DD")].log"
+					var/newlog = file(newfilename)
+					if(runtime_diary != newlog)
+						world.log << "Now logging runtimes to data/logs/runtimes/runtime-[time2text(world.realtime, "YYYY-MM-DD")].log"
+						runtime_diary_filename = newfilename
+						runtime_diary = newlog
 
 				if ("generate_asteroid")
 					config.generate_asteroid = 1
@@ -811,23 +795,6 @@ GLOBAL_LIST_EMPTY(storyteller_cache)
 				if("empty_server_restart_time")
 					config.empty_server_restart_time = text2num(value)
 
-				if("automatic_update")
-					config.automatic_update = 1
-
-				if("byond_update_no_sync")
-					config.byond_update_no_sync = 1
-
-				if("byond_update_no_backup")
-					config.byond_update_no_backup = 1
-
-				if("byond_update_conflict")
-					if(lowertext(value) == "incoming")
-						config.byond_update_conflict = "incoming"
-					else if(lowertext(value) == "current")
-						config.byond_update_conflict = "current"
-					else
-						config.byond_update_conflict = "abort"
-
 				if("emojis")
 					config.emojis = 1
 
@@ -845,18 +812,6 @@ GLOBAL_LIST_EMPTY(storyteller_cache)
 
 				if("webhook_url")
 					config.webhook_url = value
-
-				if("centcom_api_enabled")
-					config.centcom_api_enabled = TRUE
-
-				if("centcom_api_url")
-					config.centcom_api_url = value
-
-				if("centcom_export_enabled")
-					config.centcom_export_enabled = TRUE
-
-				if("centcom_export_key")
-					config.centcom_export_key = value
 
 				if("cache_assets")
 					config.cache_assets = TRUE

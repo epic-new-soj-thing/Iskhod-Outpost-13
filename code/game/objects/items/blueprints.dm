@@ -1,6 +1,6 @@
 /obj/item/blueprints
-	name = "outpost blueprints"
-	desc = "Blueprints of the Oolony. There is a \"Classified\" stamp and several coffee stains on it."
+	name = "colony blueprints"
+	desc = "Blueprints of the colony. There is a \"Classified\" stamp and several coffee stains on it."
 	icon = 'icons/obj/items.dmi'
 	icon_state = "blueprints"
 	attack_verb = list("attacked", "bapped", "hit")
@@ -48,7 +48,7 @@
 	var/area/A = get_area(usr)
 	var/text = {"
 <h2>[station_name()] blueprints</h2>
-<small>Property of Iskhod Outpost. For council members only. Store in high-secure storage.</small><hr>
+<small>Property of Nadezhda Colony. For council members only. Store in high-secure storage.</small><hr>
 "}
 	switch (get_area_type())
 		if (AREA_SPACE)

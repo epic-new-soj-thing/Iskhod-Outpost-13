@@ -1,19 +1,15 @@
 
-/obj/item/clothing/suit/greatcoat //weird how there wasn't a parent obj before I came to fix all this
-	//name = "debugman's greatcoat"
-	//desc = "Yell at a coder if you see this."
-	body_parts_covered = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
-	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
-	min_cold_protection_temperature = T0C - 40 //baby its cold outside
-
 /obj/item/clothing/suit/greatcoat/cap
-	name = "facility director's greatcoat"
+	name = "premier's greatcoat"
 	desc = "A green greatcoat. Makes you feel like the leader you are supposed to be."
 	icon_state = "cap_coat"  //Sprites from Eris
 	item_state = "cap_coat"
 	blood_overlay_type = "coat"
 	permeability_coefficient = 0.50
 	armor_list = list(melee =8, bullet = 8, energy = 3, bomb = 5, bio = 0, rad = 0)
+	body_parts_covered = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
+	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
+	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
 
 /obj/item/clothing/suit/greatcoat/cap/verb/toggle_style()
@@ -26,9 +22,9 @@
 
 	var/mob/M = usr
 	var/list/options = list()
-	options["Facility Director Greatcoat"] = "cap_coat"
-	options["Facility Director old Greatcoat"] = "cap_coat-old"
-	options["Facility Director's old Cloaked Greatcoat"] = "cap_coat_cloak-old"
+	options["Premier Greatcoat"] = "cap_coat"
+	options["Premier old Greatcoat"] = "cap_coat-old"
+	options["Premiers old Cloaked Greatcoat"] = "cap_coat_cloak-old"
 	var/choice = input(M,"What kind of style do you want?","Adjust Style") as null|anything in options
 
 	if(src && choice && !M.incapacitated() && Adjacent(M))
@@ -56,6 +52,9 @@
 		bio = 100,
 		rad = 100
 	)
+	body_parts_covered = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
+	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
+	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
 	stiffness = LIGHT_STIFFNESS
 
@@ -74,6 +73,9 @@
 		bio = 100,
 		rad = 100
 	)
+	body_parts_covered = UPPER_TORSO|ARMS|LOWER_TORSO
+	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO
+	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
 
 /obj/item/clothing/suit/greatcoat/nt_wintercoat //Sprite recolour from a Civ13 open github skyrim hidden piece with a few change ups to match our pallet -Dongels
@@ -92,6 +94,9 @@
 		bio = 100,
 		rad = 50
 	)
+	body_parts_covered = UPPER_TORSO|ARMS|LOWER_TORSO
+	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO
+	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
 
 /obj/item/clothing/suit/greatcoat/nt_wintercoat/verb/toggle_style()
@@ -124,6 +129,9 @@
 	item_state = "greatcoat"
 	blood_overlay_type = "coat"
 	permeability_coefficient = 0.50
+	body_parts_covered = UPPER_TORSO|ARMS
+	cold_protection = UPPER_TORSO|ARMS
+	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
 
 /obj/item/clothing/suit/greatcoat/general/greatcoat_brown
@@ -133,6 +141,9 @@
 	item_state = "greatcoat_brown"
 	blood_overlay_type = "coat"
 	permeability_coefficient = 0.50
+	body_parts_covered = UPPER_TORSO|ARMS
+	cold_protection = UPPER_TORSO|ARMS
+	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
 
 /obj/item/clothing/suit/storage/greatcoat/overcoatblack
@@ -178,6 +189,9 @@
 	item_state = "cossackcoat"
 	blood_overlay_type = "coat"
 	permeability_coefficient = 0.50
+	body_parts_covered = UPPER_TORSO|ARMS
+	cold_protection = UPPER_TORSO|ARMS
+	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
 
 /obj/item/clothing/suit/greatcoat/cossackcoat/edgelord
@@ -209,6 +223,9 @@
 	item_state = "os_overcoat"
 	blood_overlay_type = "coat"
 	armor_list = list(melee = 7, bullet = 2, energy = 6, bomb = 25, bio = 0, rad = 40)
+	body_parts_covered = UPPER_TORSO|ARMS
+	cold_protection = UPPER_TORSO|ARMS
+	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
 	stiffness = LIGHT_STIFFNESS
 
@@ -219,6 +236,8 @@
 	item_state = "os_overcoat"
 	blood_overlay_type = "coat"
 	armor_list = list(melee = 1, bullet = 1, energy = 3, bomb = 0, bio = 0, rad = 25)
+	body_parts_covered = UPPER_TORSO|ARMS
+	cold_protection = UPPER_TORSO|ARMS
+	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
 	stiffness = LIGHT_STIFFNESS
-

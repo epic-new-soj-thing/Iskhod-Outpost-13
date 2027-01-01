@@ -392,8 +392,10 @@
 			if(internalsHud)
 				internalsHud.icon_state = "internal0"
 			breather.internal = null
-	// Gas should only be delivered when someone is actually breathing from the mask
-	// Removed inappropriate gas venting when no patient is connected
+	else if (valve_opened)
+		var/datum/gas_mixture/removed = tank.remove_air(0.01)
+		var/datum/gas_mixture/environment = loc.return_air()
+		environment.merge(removed)
 
 	//Reagent Stuff
 	if(attached)

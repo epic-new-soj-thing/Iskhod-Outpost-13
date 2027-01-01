@@ -345,10 +345,7 @@ SUBSYSTEM_DEF(job)
 
 		if(H.mind && (job.head_position || job.department_account_access))
 			var/remembered_info = ""
-			var/dept_id = job.department
-			if(dept_id == DEPARTMENT_SUPPLY)
-				dept_id = DEPARTMENT_SERVICE // Frontier Logistics account is keyed under SERVICE
-			var/datum/money_account/department_account = department_accounts[dept_id]
+			var/datum/money_account/department_account = department_accounts[job.department]
 			if(department_account)
 				remembered_info += "<b>Your department's account number is:</b> #[department_account.account_number]<br>"
 				remembered_info += "<b>Your department's account pin is:</b> [department_account.remote_access_pin]<br>"
@@ -371,9 +368,9 @@ SUBSYSTEM_DEF(job)
 					return H.Robotize()
 				if("AI")
 					return H
-				if("Facility Director")
+				if("Premier")
 					var/sound/announce_sound = (SSticker.current_state <= GAME_STATE_SETTING_UP)? null : sound('sound/misc/boatswain.ogg', volume=20)
-					captain_announcement.Announce("Facility Director [H.real_name] has signed in.", new_sound=announce_sound)
+					captain_announcement.Announce("Premier [H.real_name] has signed in.", new_sound=announce_sound)
 
 		if(istype(H)) //give humans wheelchairs, if they need them.
 			var/obj/item/organ/external/l_leg = H.get_organ(BP_L_LEG)
@@ -762,4 +759,3 @@ SUBSYSTEM_DEF(job)
 	//The cache is also a copy of the original, so that people don't get the smart idea to hold the datum and update it elsewhere.
 	if(playtime_cache[ckey] == null) playtime_cache[ckey] = list() // This should never be true, but I don't trust you lot to make sure you read before writing.
 	playtime_cache[ckey][job_key] = new /datum/playtime(datum)
-

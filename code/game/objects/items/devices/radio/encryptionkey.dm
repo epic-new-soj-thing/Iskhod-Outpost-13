@@ -31,27 +31,32 @@
 /obj/item/device/encryptionkey/headset_bs
 	name = "blackshield radio encryption key"
 	icon_state = "sec_cypherkey"
-	channels = list("Security" = 1, "Security(I)" = 1)	//Ranger coms taken away due to abuse by regular troopers. Sergeant and CO have maintained theirs.
+	channels = list("Blackshield" = 1)	//Marshal coms taken away due to abuse by regular troopers. Sergeant and CO have maintained theirs.
 
 /obj/item/device/encryptionkey/headset_bs/corps
 	name = "corpsman radio encryption key"
 	icon_state = "mil_cypherkey"
-	channels = list("Security" = 1, "Security(I)" = 1, "Medical(I)" = 1)
+	channels = list("Blackshield" = 1, "Medical(I)" = 1)
 
 /obj/item/device/encryptionkey/headset_bs/sergeant
 	name = "sergeant radio encryption key"
 	icon_state = "mil_cypherkey"	//Someone should give this a new sprite at some point and change this text when they do. I'm too lazy to. -Rebel0
-	channels = list("Security" = 1, "Security(I)" = 1,)
+	channels = list("Blackshield" = 1, "Marshal" = 1)
 
 /obj/item/device/encryptionkey/headset_mar
 	name = "security radio encryption key"
 	icon_state = "sec_cypherkey"
-	channels = list("Security" = 1, "Security(I)" = 1)
+	channels = list("Marshal" = 1, "Blackshield" = 1)
 
 /obj/item/device/encryptionkey/headset_eng
 	name = "guild radio encryption key"
 	icon_state = "eng_cypherkey"
 	channels = list("Engineering" = 1)
+
+/obj/item/device/encryptionkey/headset_rob
+	name = "sotiera robotics radio encryption key"
+	icon_state = "rob_cypherkey"
+	channels = list("Engineering" = 1, "Science" = 1)
 
 /obj/item/device/encryptionkey/headset_church
 	name = "church radio encryption key"
@@ -59,24 +64,14 @@
 	channels = list("Church" = 1)
 
 /obj/item/device/encryptionkey/headset_sci
-	name = "vesalius-andra science radio encryption key"
+	name = "soteria science radio encryption key"
 	icon_state = "sci_cypherkey"
-	channels = list("Science" = 1)
-
-/obj/item/device/encryptionkey/headset_rob
-	name = "vesalius-andra roboticist radio encryption key"
-	icon_state = "rob_cypherkey"
-	channels = list("Science" = 1, "Engineering" = 1, "Medical(I)" = 1)
+	channels = list("Science" = 1, "Medical" = 1)
 
 /obj/item/device/encryptionkey/headset_moebius
-	name = "vesalius-andra medical encryption key"
+	name = "soteria medical encryption key"
 	icon_state = "med_cypherkey"
-	channels = list("Medical" = 1, "Medical(I)" = 1)
-
-/obj/item/device/encryptionkey/headset_para
-	name = "paramedic radio encryption key"
-	icon_state = "mil_cypherkey"
-	channels = list("Medical" = 1, "Medical(I)" = 1, "Security(I)" = 1)
+	channels = list("Science" = 1, "Medical" = 1, "Medical(I)" = 1)
 
 /obj/item/device/encryptionkey/headset_com
 	name = "council command radio encryption key"
@@ -84,34 +79,34 @@
 	channels = list("Command" = 1)
 
 /obj/item/device/encryptionkey/heads/captain
-	name = "facility director's encryption key"
+	name = "premier's encryption key"
 	icon_state = "cap_cypherkey"
-	channels = list("Command" = 1, "Prospector" = 1,  "Engineering" = 0, "Church" = 0, "Science" = 0, "Medical" = 1, "Medical(I)" = 1, "Supply" = 0, "Service" = 0, "Security(I)" = 1, "Security" = 1, "Plasmatag B" = 0, "Plasmatag R" = 0, "Plasmatag G" = 0, "Plasmatag Y" = 0)
+	channels = list("Command" = 1, "Prospector" = 1,  "Engineering" = 0, "Church" = 0, "Science" = 0, "Medical" = 0, "Supply" = 0, "Service" = 0, "Blackshield" = 1, "Marshal" = 1, "Plasmatag B" = 0, "Plasmatag R" = 0, "Plasmatag G" = 0, "Plasmatag Y" = 0)
 
 /obj/item/device/encryptionkey/heads/ai_integrated
 	name = "ai integrated encryption key"
 	desc = "Integrated encryption key"
 	icon_state = "cap_cypherkey"
-	channels = list("Command" = 1, "Prospector" = 1,  "Engineering" = 1, "Church" = 1, "Science" = 1, "Medical" = 1, "Medical(I)" = 1, "Supply" = 1, "Service" = 1, "AI Private" = 1, "Security(I)" = 1, "Security" = 1, "Plasmatag B" = 1, "Plasmatag R" = 1, "Plasmatag G" = 1, "Plasmatag Y" = 1)
+	channels = list("Command" = 1, "Prospector" = 1,  "Engineering" = 1, "Church" = 1, "Science" = 1, "Medical" = 1, "Supply" = 1, "Service" = 1, "AI Private" = 1, "Blackshield" = 1, "Marshal" = 1, "Plasmatag B" = 1, "Plasmatag R" = 1, "Plasmatag G" = 1, "Plasmatag Y" = 1)
 
 /obj/item/device/encryptionkey/heads/rd
 	name = "research overseer's encryption key"
 	icon_state = "rd_cypherkey"
-	channels = list("Science" = 1, "Medical(I)" = 1, "Command" = 1)
+	channels = list("Science" = 1, "Medical" = 1, "Command" = 1)
 	translate_binary = 1
 
 /obj/item/device/encryptionkey/heads/moebius
 	name = "biolab overseer's encryption key"
 	icon_state = "rd_cypherkey"
-	channels = list("Medical" = 1, "Medical(I)" = 1, "Security(I)" = 1, "Command" = 1)
+	channels = list("Science" = 1, "Medical" = 1, "Medical(I)" = 1, "Command" = 1)
 
 /obj/item/device/encryptionkey/heads/hos
 	name = "security commander's encryption key"
 	icon_state = "hos_cypherkey"
-	channels = list("Command" = 1, "Security(I)" = 1, "Security" = 1)
+	channels = list("Command" = 1, "Blackshield" = 1, "Marshal" = 1)
 
 /obj/item/device/encryptionkey/heads/ce
-	name = "chief engineer's encryption key"
+	name = "guild master's encryption key"
 	icon_state = "ce_cypherkey"
 	channels = list("Engineering" = 1, "Command" = 1)
 
@@ -123,10 +118,10 @@
 /obj/item/device/encryptionkey/heads/hop
 	name = "steward's encryption key"
 	icon_state = "hop_cypherkey"
-	channels = list("Command" = 1, "Prospector" = 1,  "Engineering" = 0, "Church" = 0, "Science" = 0, "Medical" = 1, "Medical(I)" = 1, "Supply" = 0, "Service" = 0, "Security(I)" = 1, "Security" = 1, "Plasmatag B" = 0, "Plasmatag R" = 0, "Plasmatag G" = 0, "Plasmatag Y" = 0)
+	channels = list("Command" = 1, "Prospector" = 1,  "Engineering" = 0, "Church" = 0, "Science" = 0, "Medical" = 0, "Supply" = 0, "Service" = 0, "Blackshield" = 1, "Marshal" = 1, "Plasmatag B" = 0, "Plasmatag R" = 0, "Plasmatag G" = 0, "Plasmatag Y" = 0)
 
 /obj/item/device/encryptionkey/heads/merchant
-	name = "frontier logistics executive radio encryption key"
+	name = "lonestar executive radio encryption key"
 	icon_state = "qm_cypherkey"
 	channels = list("Supply" = 1, "Command" = 1, "Service" = 1)
 
@@ -136,12 +131,12 @@
 	channels = list("Church" = 1, "Command" = 1)
 
 /obj/item/device/encryptionkey/headset_cargo
-	name = "frontier logistics radio encryption key"
+	name = "lonestar radio encryption key"
 	icon_state = "cargo_cypherkey"
 	channels = list("Supply" = 1, "Service" = 1)
 
 /obj/item/device/encryptionkey/headset_service
-	name = "frontier logistics service radio encryption key"
+	name = "lonestar service radio encryption key"
 	icon_state = "srv_cypherkey"
 	channels = list("Service" = 1)
 
@@ -174,4 +169,3 @@
 /obj/item/device/encryptionkey/headset_greenteam
 	name = "entertainment radio key"
 	channels = list("Plasmatag G" = 1)
-

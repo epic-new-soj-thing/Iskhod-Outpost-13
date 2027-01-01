@@ -245,7 +245,7 @@
 /datum/reagent/drug/psi_juice
 	name = "Cerebrix"
 	id = "psi_juice"
-	description = "A rare chemical originally developed by the Vesalius-Andra, this quasi-stimulant enhances the mind of a psion and restores their psi essence. However its highly addictive and highly \
+	description = "A rare chemical originally developed by the Soteria, this quasi-stimulant enhances the mind of a psion and restores their psi essence. However its highly addictive and highly \
 	dangerous if overdosed. Useless to non-psions. Has a secondary effect when drank that causes the user to enhance their cognitive abilities."
 	taste_description = "ascension"
 	color = "#E700E7"
@@ -420,7 +420,6 @@
 		M.emote(pick("twitch", "blink_r", "shiver"))
 	M.add_chemical_effect(CE_SPEEDBOOST, 0.5)
 	M.add_chemical_effect(CE_PULSE, 2)
-	M.add_chemical_effect(CE_HEARTRESTART, effect_multiplier) // Powerful stimulant can restart heart
 	M.nutrition = max(M.nutrition - 0.5 * effect_multiplier, 0)
 	M.stats.addTempStat(STAT_VIG, -STAT_LEVEL_EXPERT, 60 SECONDS)
 
@@ -476,24 +475,29 @@
 				var/obj/item/organ/internal/N = H.random_organ_by_process(OP_BONE)
 				create_overdose_wound(N, M, /datum/component/internal_wound/organic/permanent, "mutagenic growth")
 
-/datum/reagent/drug/nanofluid
-	name = "Nanofluid"
-	id = "nanofluid"
-	description =  "A highly advanced universal Erythropoiesis-stimulant. Functions as universal blood substitute at a 2:1 ratio (1 unit nanofluid restores as much as 2 units of blood). \
-	Typically reserved for high-end paramedic services or military hospitals. Must be stored at temperatures not significantly higher than the human body."
+/datum/reagent/drug/nanoblood
+	name = "Nanoblood"
+	id = "nanoblood"
+	description =  "A highly dangerous and highly advanced Erythropoiesis-stimulant. Typically reserved for high-end paramedic services or military hospitals - any instance where the \
+	low LD-50 and difficulty of synthesis can be considered acceptable in the face of its rapid effectiveness even in low doses. Must be stored at temperatures not significantly higher\
+	than the human body."
 	taste_description = "copper and batteries"
 	reagent_state = LIQUID
 	metabolism = REM
-	overdose = 0
-	color = "#B0B8C4"
+	overdose = REAGENTS_OVERDOSE/10
+	color = "#492626"
 
-/datum/reagent/drug/nanofluid/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
-	// 2:1 blood to nanofluid ratio - 1 unit nanofluid = 2 units blood restoration
-	M.add_chemical_effect(CE_BLOODRESTORE, 2 * effect_multiplier)
+/datum/reagent/drug/nanoblood/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
+	M.add_chemical_effect(CE_BLOODRESTORE, 4.5 * effect_multiplier)
+
+/datum/reagent/drug/nanoblood/overdose(var/mob/living/carbon/M, var/alien)
+	M.add_side_effect("Headache", 11) //hypertension
+	M.add_chemical_effect(CE_PULSE, 2)
+	M.adjustCloneLoss(6) //rapidly growing cancer, it was nice knowing you friend.
 
 
 /datum/reagent/drug/nanobad
-	name = "Ruined Nanofluid"
+	name = "Ruined Nanoblood"
 	id = "nanobad"
 	taste_description = "rotting copper"
 	reagent_state = LIQUID
@@ -501,7 +505,7 @@
 	overdose = REAGENTS_OVERDOSE/10
 	color = "#8a0303"
 	description = "A highly dangerous and highly advanced Erythropoiesis-stimulant that has been improperly stored. Generally identifiable by an off-color, if it has not been kept in incorrect\
-	 conditions for too long it will likely still work albeit notably less potently, though side effects are highly likely. Ruined nanofluid."
+	 conditions for too long it will likely still work albeit notably less potently, though side effects are highly likely."
 
 /datum/reagent/drug/nanobad/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
 	M.add_chemical_effect(CE_BLOODRESTORE, 3 * effect_multiplier)
@@ -565,67 +569,5 @@
 	M.add_chemical_effect(CE_SLOWDOWN, 1)
 	M.adjustNutrition(-25)
 
-/datum/reagent/drug/nosfernium/overdose(var/mob/living/carbon/human/M, var/alien)
+datum/reagent/drug/nosfernium/overdose(var/mob/living/carbon/human/M, var/alien)
 	M.adjustBrainLoss(5) // This is meant to be lethal. If you survive this give your doctor a pat on the back.
-
-/datum/reagent/nitrous_oxide
-	name = "Nitrous Oxide"
-	id = "nitrous_oxide"
-	description = "A chemical compound used as an anaesthetic and for pain relief."
-	taste_description = "nothing"
-	reagent_state = GAS
-	color = "#D3D3D3"
-	metabolism = REM * 10
-	overdose = REAGENTS_OVERDOSE / 3 // Even 10 is a lot of this
-	scannable = TRUE
-	nerve_system_accumulations = -10 //Sedative
-
-/datum/reagent/nitrous_oxide/affect_blood(mob/living/carbon/M, removed)
-	var/effective_dose = dose / 2
-	dose *= 0.75 // Reduce the dose to prevent buildup from little N2O
-	if(M.species?.reagent_tag == IS_SLIME)
-		return
-	if(issmall(M))
-		effective_dose *= 2
-	if(effective_dose < 1)
-		if(effective_dose == metabolism * 2 || prob(10))
-			M.emote("giggle")
-	else if(effective_dose < 1.5)
-		M.eye_blurry = max(M.eye_blurry, 10)
-		if(prob(20))
-			M.emote(pick("giggle", "laugh"))
-	else if(effective_dose < 5)
-		if(prob(50))
-			M.Weaken(2)
-		if(prob(30))
-			M.emote("giggle")
-		M.drowsyness = max(M.drowsyness, 20)
-	else
-		M.sleeping = max(M.sleeping, 20)
-		M.drowsyness = max(M.drowsyness, 60)
-	M.add_chemical_effect(CE_PULSE, -1)
-
-/datum/reagent/nitrous_oxide/xenon
-	name = "Xenon"
-	id = "xenon"
-	description = "A nontoxic gas used as a general anaesthetic."
-	taste_description = "nothing"
-	color = COLOR_GRAY80
-
-/datum/reagent/nitrous_oxide/xenon/affect_blood(mob/living/carbon/M, removed)
-	var/effective_dose = dose / 2
-	dose *= 0.75 // Reduce the dose to prevent buildup from little N2O
-	if(M.species?.reagent_tag == IS_SLIME)
-		return
-	if(issmall(M))
-		effective_dose *= 2
-	if(effective_dose < 1.5)
-		M.eye_blurry = max(M.eye_blurry, 10)
-	else if(effective_dose < 5)
-		if(prob(50))
-			M.Weaken(2)
-		M.drowsyness = max(M.drowsyness, 20)
-	else
-		M.sleeping = max(M.sleeping, 20)
-		M.drowsyness = max(M.drowsyness, 60)
-	M.add_chemical_effect(CE_PULSE, -1)

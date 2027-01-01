@@ -79,8 +79,6 @@
 	var/mob/remoteview_target = null
 	var/remoteviewer = FALSE //for Glassification breakdown
 	var/hand_blood_color
-	/// Writes in blood remaining from the current palm cut; only cutting your palm (e.g. ritual knife) grants this and the write verbs. 0 = cannot write in blood.
-	var/blood_writes_remaining = 0
 
 	var/gunshot_residue
 	var/holding_back // Are you trying not to hurt your opponent?
@@ -92,7 +90,6 @@
 	mob_swap_flags = ~HEAVY
 
 	var/flash_protection = 0				// Total level of flash protection
-	var/ear_protection = 0					// Total level of ear protection
 	var/psi_blocking = 0					// Total level of psi protection
 	var/psi_blocking_additive = 0			// Added level of psi protection, form things like perks or other such things.
 	var/equipment_tint_total = 0			// Total level of visualy impairing items

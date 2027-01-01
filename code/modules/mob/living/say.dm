@@ -9,8 +9,8 @@ var/list/department_radio_keys = list(
 	"m" = "Medical",
 	"j" = "Medical(I)",
 	"e" = "Engineering",
-	"s" = "Security",
-	"b" = "Security(I)",
+	"s" = "Marshal",
+	"b" = "Blackshield",
 	"w" = "whisper",
 	"y" = "Mercenary",
 	"u" = "Supply",
@@ -291,9 +291,9 @@ var/list/channel_to_radio_key = new
 	INVOKE_ASYNC(GLOBAL_PROC, .proc/animate_speechbubble, speech_bubble, speech_bubble_recipients, 30)
 
 	if(ismouse(src))
-		INVOKE_ASYNC(src, /atom/movable/proc/animate_chat, "Squeak!", speaking, italics, speech_bubble_recipients, 40, src)
+		INVOKE_ASYNC(src, /atom/movable/proc/animate_chat, "Squeak!", speaking, italics, speech_bubble_recipients, 40)
 	else
-		INVOKE_ASYNC(src, /atom/movable/proc/animate_chat, message, speaking, italics, speech_bubble_recipients, 40, src)
+		INVOKE_ASYNC(src, /atom/movable/proc/animate_chat, message, speaking, italics, speech_bubble_recipients, 40)
 
 	for(var/obj/O as anything in listening_obj)
 		spawn(0)

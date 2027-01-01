@@ -82,59 +82,6 @@
 	heating_point = 523
 	heating_products = list("toxin")
 
-/datum/reagent/toxin/amatoxin/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
-	if(ishuman(M))
-		var/mob/living/carbon/human/H = M
-		if(H.species?.reagent_tag == IS_MARQUA)
-			// Powerful psychedelic for Marqua instead of toxin
-			M.hallucination(80 * effect_multiplier, 75 * effect_multiplier)
-			M.druggy = max(M.druggy, 40 * effect_multiplier)
-			M.make_jittery(5 * effect_multiplier)
-			if(prob(8))
-				M.emote(pick("twitch", "giggle", "laugh"))
-			return
-	..()
-	// Liver damage for species amatoxin hurts (blood: mild)
-	if(ishuman(M))
-		var/mob/living/carbon/human/H = M
-		var/obj/item/organ/internal/liver/L = H.random_organ_by_process(OP_LIVER)
-		if(L && !BP_IS_ROBOTIC(L))
-			L.take_damage(2 * effect_multiplier, TOX)
-
-/datum/reagent/toxin/amatoxin/affect_ingest(mob/living/carbon/M, alien, effect_multiplier)
-	if(ishuman(M))
-		var/mob/living/carbon/human/H = M
-		if(H.species?.reagent_tag == IS_MARQUA)
-			M.hallucination(100 * effect_multiplier, 80 * effect_multiplier)
-			M.druggy = max(M.druggy, 50 * effect_multiplier)
-			M.make_jittery(8 * effect_multiplier)
-			if(prob(12))
-				M.emote(pick("twitch", "giggle", "laugh"))
-			return
-	..()
-	// Liver damage for species amatoxin hurts (ingestion hits liver harder)
-	if(ishuman(M))
-		var/mob/living/carbon/human/H = M
-		var/obj/item/organ/internal/liver/L = H.random_organ_by_process(OP_LIVER)
-		if(L && !BP_IS_ROBOTIC(L))
-			L.take_damage(4 * effect_multiplier, TOX)
-
-/datum/reagent/toxin/amatoxin/overdose(mob/living/carbon/M, alien)
-	if(ishuman(M))
-		var/mob/living/carbon/human/H = M
-		if(H.species?.reagent_tag == IS_MARQUA)
-			// Intensified trip at overdose, but liver still takes damage
-			var/obj/item/organ/internal/liver/L = H.random_organ_by_process(OP_LIVER)
-			if(L && !BP_IS_ROBOTIC(L))
-				L.take_damage(4, TOX)
-			M.hallucination(150, 100)
-			M.druggy = max(M.druggy, 80)
-			M.make_jittery(15)
-			if(prob(20))
-				M.emote(pick("twitch", "giggle", "laugh", "smile"))
-			return
-	..()
-
 /datum/reagent/toxin/carpotoxin
 	name = "Carpotoxin"
 	id = "carpotoxin"
@@ -294,48 +241,46 @@
 /datum/reagent/toxin/potassium_chloride
 	name = "Potassium Chloride"
 	id = "potassium_chloride"
-	description = "A salt used in lethal injection. Stops the heart; even small doses are deadly when in the bloodstream."
+	description = "A delicious salt that arrests the heart if injected there."
 	taste_description = "salt"
 	reagent_state = SOLID
 	color = "#FFFFFF"
-	strength = 2
-	overdose = 5
+	strength = 0
+	overdose = REAGENTS_OVERDOSE
 	nerve_system_accumulations = 45
-
-/datum/reagent/toxin/potassium_chloride/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
-	..()
-	if(ishuman(M))
-		var/mob/living/carbon/human/H = M
-		if(H.stat != DEAD)
-			M.add_chemical_effect(CE_NOPULSE, 1)
-			H.Weaken(3)
 
 /datum/reagent/toxin/potassium_chloride/overdose(mob/living/carbon/M, alien)
 	..()
 	if(ishuman(M))
 		var/mob/living/carbon/human/H = M
-		if(H.stat != DEAD)
-			M.add_chemical_effect(CE_NOPULSE, 1)
-			H.adjustOxyLoss(8)
-			H.Weaken(8)
+		if(H.stat != 1)
+			if(H.losebreath >= 10)
+				H.losebreath = max(10, H.losebreath - 10)
+			H.adjustOxyLoss(2)
+			H.Weaken(10)
+		M.add_chemical_effect(CE_NOPULSE, 1)
 
 
 /datum/reagent/toxin/potassium_chlorophoride
 	name = "Potassium Chlorophoride"
 	id = "potassium_chlorophoride"
-	description = "A specific chemical based on Potassium Chloride to arrest the heart for surgery. Stops the heart without causing oxygen deprivation."
+	description = "A specific chemical based on Potassium Chloride to arrest the heart for surgery."
 	taste_description = "salt"
 	reagent_state = SOLID
 	color = "#FFFFFF"
-	strength = 0
+	strength = 1
 	overdose = 20
 	nerve_system_accumulations = 85
 
 /datum/reagent/toxin/potassium_chlorophoride/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
+	..()
 	if(ishuman(M))
 		var/mob/living/carbon/human/H = M
 		if(H.stat != 1)
-			H.Weaken(5)
+			if(H.losebreath >= 10)
+				H.losebreath = max(10, M.losebreath-10)
+			H.adjustOxyLoss(2)
+			H.Weaken(10)
 		M.add_chemical_effect(CE_NOPULSE, 1)
 
 /datum/reagent/toxin/zombiepowder
@@ -879,107 +824,3 @@
 		M.apply_effect(agony_amount, HALLOSS, 0)
 		if(prob(5))
 			to_chat(M, SPAN_DANGER("You feel like your insides are burning!"))
-
-/datum/reagent/toxin/boron
-	name = "Boron"
-	id = "boron"
-	description = "A toxic metalloid element."
-	taste_description = "bitterness"
-	reagent_state = SOLID
-	color = "#8B4513"
-	strength = 2
-	metabolism = REM * 0.75
-	nerve_system_accumulations = 40
-
-/datum/reagent/toxin/boron/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
-	..()
-	if(prob(10))
-		M.adjustBrainLoss(1)
-
-/datum/reagent/toxin/bromide
-	name = "Bromide"
-	id = "bromide"
-	description = "A toxic halogen compound."
-	taste_description = "bitter chemical"
-	reagent_state = LIQUID
-	color = "#8B0000"
-	strength = 2
-	nerve_system_accumulations = 35
-
-/datum/reagent/toxin/bromide/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
-	..()
-	if(prob(15))
-		M.confused = max(M.confused, 3)
-
-/datum/reagent/toxin/methyl_bromide
-	name = "Methyl Bromide"
-	id = "methyl_bromide"
-	description = "A highly toxic pesticide gas."
-	taste_description = "acrid chemical"
-	reagent_state = GAS
-	color = "#FF6347"
-	strength = 3
-	metabolism = REM * 0.5
-	nerve_system_accumulations = 50
-
-/datum/reagent/toxin/methyl_bromide/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
-	..()
-	if(prob(20))
-		var/datum/gas_mixture/environment = M.loc.return_air()
-		if(environment)
-			environment.adjust_gas(GAS_METHYL_BROMIDE, volume * 0.1)
-
-/datum/reagent/toxin/chlorine
-	name = "Chlorine"
-	id = "chlorine"
-	description = "A toxic halogen gas that causes severe organ damage throughout the body."
-	taste_description = "bleach"
-	reagent_state = GAS
-	color = "#C5F72D"
-	overdose = 5 // really, really bad
-	strength = 4 // Increased base toxicity
-	metabolism = REM * 0.75
-	nerve_system_accumulations = 80 // Increased nerve damage
-
-/datum/reagent/toxin/chlorine/affect_ingest(mob/living/carbon/M, alien, effect_multiplier)
-	// When ingested, chlorine still causes severe damage but slightly reduced
-	affect_blood(M, alien, effect_multiplier * 0.9) // 90% effectiveness when ingested
-
-/datum/reagent/toxin/chlorine/affect_touch(mob/living/carbon/M, alien, effect_multiplier)
-	// When touching skin, chlorine causes chemical burns and absorbs into bloodstream
-	if(ishuman(M))
-		var/mob/living/carbon/human/H = M
-		// Direct skin damage from chemical burns
-		for(var/obj/item/organ/external/E in H.organs)
-			if(E && !BP_IS_ROBOTIC(E))
-				E.take_damage(1 * effect_multiplier, BURN) // Chemical burns on skin
-				if(prob(15 * effect_multiplier))
-					to_chat(H, SPAN_DANGER("Your [E.name] burns from chlorine exposure!"))
-	
-	// Some chlorine absorbs through skin into bloodstream (reduced effectiveness)
-	affect_blood(M, alien, effect_multiplier * 0.3) // 30% absorption through skin
-
-/datum/reagent/toxin/chlorine/affect_blood(mob/living/carbon/M, alien, effect_multiplier)
-	..()
-	// Chlorine causes massive organ damage to all organs
-	if(ishuman(M))
-		var/mob/living/carbon/human/H = M
-		
-		// Damage all internal organs severely
-		for(var/obj/item/organ/internal/I in H.internal_organs)
-			if(I && !BP_IS_ROBOTIC(I)) // Don't damage robotic organs
-				I.take_damage(5 * effect_multiplier)
-				if(prob(20 * effect_multiplier))
-					to_chat(H, SPAN_DANGER("You feel a burning sensation in your [I.name]!"))
-		
-		// Also damage external organs (skin, muscle tissue)
-		for(var/obj/item/organ/external/E in H.organs)
-			if(E && !BP_IS_ROBOTIC(E))
-				E.take_damage(2 * effect_multiplier, BRUTE) // Both brute and burn damage
-				E.take_damage(1 * effect_multiplier, BURN) // Both brute and burn damage
-	
-	// Release chlorine gas into environment
-	if(prob(15))
-		var/datum/gas_mixture/environment = M.loc.return_air()
-		if(environment)
-			environment.adjust_gas(GAS_CHLORINE, volume * 0.1)

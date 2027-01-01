@@ -313,10 +313,7 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/tool/tape_roll/fiber/robotic(src) //Window repair
 	src.modules += new /obj/item/tool/weldingtool/robotic/weaker(src) //hardsuits.
 	src.modules += new /obj/item/device/scanner/health(src)
-	src.modules += new /obj/item/gripper/universal(src)
-	src.modules += new /obj/item/gun/energy/borg/pistol(src)
-	src.emag += new /obj/item/melee/energy/sword(src)
-
+	src.modules += new /obj/item/gripper(src)
 	src.modules += new /obj/item/device/t_scanner(src)
 	src.modules += new /obj/item/gripper/upgrade(src)
 	src.modules += new /obj/item/pen/robopen(src)
@@ -324,6 +321,8 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/gripper/paperwork(src)
 	src.modules += new /obj/item/device/gps(src)
 	src.modules += new /obj/item/gripper/ammo(src)
+	src.modules += new /obj/item/gun/energy/borg/pistol(src)
+	src.emag += new /obj/item/melee/energy/sword(src)
 
 	var/datum/matter_synth/medicine = new /datum/matter_synth/medicine(10000)
 	synths += medicine
@@ -430,9 +429,7 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/tool/robotic_omni/surgery(src)
 	src.modules += new /obj/item/tool/weldingtool/robotic/weaker(src) //hardsuits.
 	src.modules += new /obj/item/tool/scalpel/laser/si/robo(src) //hardsuits.
-	src.modules += new /obj/item/gripper/universal(src)
-	src.modules += new /obj/item/gun/energy/borg/pistol(src)
-	src.emag += new /obj/item/melee/energy/sword(src)
+	src.modules += new /obj/item/gripper/chemistry(src)
 	src.modules += new /obj/item/reagent_containers/dropper/industrial(src)
 	src.modules += new /obj/item/reagent_containers/syringe/large(src)
 	src.modules += new /obj/item/reagent_containers/glass/beaker/large(src)
@@ -444,7 +441,6 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/reagent_containers/spray/sterilizine(src)
 	src.modules += new /obj/item/shockpaddles/robot(src)
 	src.modules += new /obj/item/roller_holder(src)
-	src.modules += new /obj/item/gripper/chemistry(src)
 	src.modules += new /obj/item/gripper/upgrade(src)
 	src.modules += new /obj/item/device/scanner/price(src)
 	src.modules += new /obj/item/pen/robopen(src)
@@ -453,6 +449,8 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/tool/sword/saber/injection_rapier(src)
 	src.modules += new /obj/item/device/gps(src)
 	src.modules += new /obj/item/gripper/ammo(src)
+	src.modules += new /obj/item/gun/energy/borg/pistol(src)
+	src.emag += new /obj/item/melee/energy/sword(src)
 
 	var/datum/matter_synth/medicine = new /datum/matter_synth/medicine(10000)
 	synths += medicine
@@ -586,10 +584,7 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/device/t_scanner(src)
 	src.modules += new /obj/item/device/scanner/gas(src)
 	src.modules += new /obj/item/taperoll/engineering(src)
-	src.modules += new /obj/item/gripper/universal(src)
-	src.modules += new /obj/item/gun/energy/borg/pistol(src)
-	src.emag += new /obj/item/tool/baton/robot(src)
-
+	src.modules += new /obj/item/gripper(src)
 	src.modules += new /obj/item/gripper/no_use/loader(src)
 	src.modules += new /obj/item/device/lightreplacer(src)
 	src.modules += new /obj/item/device/pipe_painter(src)
@@ -605,6 +600,8 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/form_printer(src)
 	src.modules += new /obj/item/gripper/paperwork(src)
 	src.modules += new /obj/item/gripper/ammo(src)
+	src.modules += new /obj/item/gun/energy/borg/pistol(src)
+	src.emag += new /obj/item/tool/baton/robot(src)
 
 	var/datum/matter_synth/metal = new /datum/matter_synth/metal(80000)
 	var/datum/matter_synth/plasteel = new /datum/matter_synth/plasteel(40000)
@@ -702,7 +699,7 @@ var/global/list/robot_modules = list(
 //Possible todo: Discuss giving security module some kind of lethal ranged weapon
 /obj/item/robot_module/security
 	name = "security robot module"
-	channels = list("Security" = 1, "Security(I)" = 1)
+	channels = list("Marshal" = 1, "Blackshield" = 1)
 	networks = list(NETWORK_SECURITY)
 	can_be_pushed = 0
 	supported_upgrades = list(/obj/item/borg/upgrade/tasercooler,
@@ -743,9 +740,9 @@ var/global/list/robot_modules = list(
 					"Contractor Tactical Alt" = "mmekasec",
 					"Contractor Foxtrot" = "mekasyndi_foxtrot",
 					"Contractor Traffic Light" = "fmekasyndi",
-					"Ranger Civil Servant" = "fmekasyndi_marshal", //Odio made this and for some reason named the original file slutty_bot.dmi so putting here so nobody will forget to shame him later for it.
+					"Marshal Civil Servant" = "fmekasyndi_marshal", //Odio made this and for some reason named the original file slutty_bot.dmi so putting here so nobody will forget to shame him later for it.
 					"Contractor Riot Stopper" = "mmekasyndi",
-					"Ranger Riot Unit" = "mmekasyndi_marshal",
+					"Marshal Riot Unit" = "mmekasyndi_marshal",
 					"Dullahan Riot Unit" = "dullahansyndi"
 				)
 
@@ -768,11 +765,7 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/borg/sight/hud/sec(src)
 	src.modules += new /obj/item/tool/hammer/ironhammer(src) //breaching!
 	src.modules += new /obj/item/gun/energy/bsrifle(src) //Clearing! Comes prepared to do warcrimes via incendiary rounds
-	src.modules += new /obj/item/gripper/universal(src)
-	src.emag += new /obj/item/melee/energy/sword(src)
-
 	src.modules += new /obj/item/gripper/ammo(src)
-	src.modules += new /obj/item/gripper/upgrade(src)
 	src.modules += new /obj/item/shield_projector/rectangle/borg_personal(src) //this is your lifeline, without it you are SCRAP
 	src.modules += new /obj/item/gripper/upgrade(src)
 	src.modules += new /obj/item/tool/robotic_omni/sec(src) //borrows and the like.
@@ -781,6 +774,8 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/device/gps(src)
 	src.modules += new /obj/item/pen/robopen(src)
 	src.modules += new /obj/item/form_printer(src)
+	src.modules += new /obj/item/gripper/paperwork(src)
+	src.emag += new /obj/item/melee/energy/sword(src)
 
 	//We are stronk so we get less no knockdowns
 	R?.stats?.addPerk(PERK_ASS_OF_CONCRETE)
@@ -836,9 +831,9 @@ var/global/list/robot_modules = list(
 					"Contractor Tactical Alt" = "mmekasec",
 					"Contractor Foxtrot" = "mekasyndi_foxtrot",
 					"Contractor Traffic Light" = "fmekasyndi",
-					"Ranger Civil Servant" = "fmekasyndi_marshal", //Odio made this and for some reason named the original file slutty_bot.dmi so putting here so nobody will forget to shame him later for it.
+					"Marshal Civil Servant" = "fmekasyndi_marshal", //Odio made this and for some reason named the original file slutty_bot.dmi so putting here so nobody will forget to shame him later for it.
 					"Contractor Riot Stopper" = "mmekasyndi",
-					"Ranger Riot Unit" = "mmekasyndi_marshal",
+					"Marshal Riot Unit" = "mmekasyndi_marshal",
 					"Dullahan Riot Unit" = "dullahansyndi"
 				)
 
@@ -868,7 +863,8 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/tool/knife/tacknife/robo(src)
 	src.modules += new /obj/item/taperoll/police(src)
 	src.modules += new /obj/item/gun/energy/riot(src)
-	src.modules += new /obj/item/gripper/universal(src)
+	src.modules += new /obj/item/gripper/ammo(src)
+	src.modules += new /obj/item/gripper/upgrade(src)
 	src.modules += new /obj/item/device/gps(src)
 	src.modules += new /obj/item/pen/robopen(src)
 	src.modules += new /obj/item/form_printer(src)
@@ -876,9 +872,6 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/device/holowarrant(src)
 	//src.modules += new /obj/item/book/manual/wiki/security_ironparagraphs(src) // book of marshal paragraphs
 	src.emag += new /obj/item/gun/energy/laser/mounted/cyborg(src)
-
-	src.modules += new /obj/item/gripper/ammo(src)
-	src.modules += new /obj/item/gripper/upgrade(src)
 
 	//We are stronk so we get less no knockdowns
 	R?.stats?.addPerk(PERK_ASS_OF_CONCRETE)
@@ -972,7 +965,17 @@ var/global/list/robot_modules = list(
 /obj/item/robot_module/custodial/New(var/mob/living/silicon/robot/R)
 	src.modules += new /obj/item/device/flash(src)
 	src.modules += new /obj/item/device/scanner/price(src)
-	src.modules += new /obj/item/gripper/universal(src)
+	src.modules += new /obj/item/gripper/service(src)
+	src.modules += new /obj/item/soap/deluxe(src)
+	src.modules += new /obj/item/storage/bag/robotic/trash(src)
+	src.modules += new /obj/item/mop(src)
+	src.modules += new /obj/item/device/lightreplacer(src)
+	src.modules += new /obj/item/reagent_containers/glass/bucket(src) // a hydroponist's bucket
+	src.modules += new /obj/item/matter_decompiler(src) // free drone remains for all
+	src.modules += new /obj/item/device/t_scanner(src)
+	src.modules += new /obj/item/tool/robotic_omni/cleaner(src)
+	src.modules += new /obj/item/tool/weldingtool/robotic(src)
+	src.modules += new /obj/item/gripper/upgrade(src)
 	src.modules += new /obj/item/device/gps(src)
 	src.modules += new /obj/item/pen/robopen(src)
 	src.modules += new /obj/item/form_printer(src)
@@ -980,17 +983,6 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/gripper/ammo(src)
 	src.modules += new /obj/item/gun/energy/smg(src) //superior arms due to janitor union /s. But really, this is because they're more likely to have to do fighting while roaming around cleaning
 	src.emag += new /obj/item/melee/energy/sword(src)
-	src.modules += new /obj/item/gripper/service(src)
-	src.modules += new /obj/item/soap/deluxe(src)
-	src.modules += new /obj/item/storage/bag/robotic/trash(src)
-	src.modules += new /obj/item/mop(src)
-	src.modules += new /obj/item/device/lightreplacer(src)
-	src.modules += new /obj/item/reagent_containers/glass/bucket(src)
-	src.modules += new /obj/item/matter_decompiler(src)
-	src.modules += new /obj/item/device/t_scanner(src)
-	src.modules += new /obj/item/tool/robotic_omni/cleaner(src)
-	src.modules += new /obj/item/tool/weldingtool/robotic(src)
-	src.modules += new /obj/item/gripper/upgrade(src)
 
 	//Silent cleaners
 	R?.stats?.addPerk(PERK_QUIET_AS_MOUSE)
@@ -1072,7 +1064,26 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/tool/robotic_omni/standard(src)
 	src.modules += new /obj/item/device/scanner/price(src)
 	src.modules += new /obj/item/device/flash(src)
-	src.modules += new /obj/item/gripper/universal(src)
+	src.modules += new /obj/item/gripper/service(src)
+	src.modules += new /obj/item/reagent_containers/glass/bucket(src)
+	src.modules += new /obj/item/tool/minihoe(src)
+	src.modules += new /obj/item/tool/hatchet/robo(src)
+	src.modules += new /obj/item/tool/multitool/robotic(src) //hydro
+	src.modules += new /obj/item/device/scanner/plant(src)
+	src.modules += new /obj/item/storage/bag/robotic/produce(src)
+	src.modules += new /obj/item/robot_harvester(src)
+	src.modules += new /obj/item/material/kitchen/rollingpin(src)
+	src.modules += new /obj/item/reagent_containers/condiment/enzyme(src)
+	src.modules += new /obj/item/flame/lighter/zippo(src)
+	src.modules += new /obj/item/soap(src) // a cheap bar of soap
+	src.modules += new /obj/item/reagent_containers/glass/rag(src) // a rag for.. yeah.. the primary tool of bartender
+	src.modules += new /obj/item/pen/robopen(src)
+	src.modules += new /obj/item/form_printer(src)
+	src.modules += new /obj/item/gripper/paperwork(src)
+	src.modules += new /obj/item/hand_labeler(src)
+	src.modules += new /obj/item/tool/tape_roll(src) //allows it to place flyers
+	src.modules += new /obj/item/stamp/denied(src) //why was this even a emagged item before smh
+	src.modules += new /obj/item/gripper/upgrade(src)
 	src.modules += new /obj/item/device/gps(src)
 	src.modules += new /obj/item/device/synthesized_instrument/synthesizer(src)
 	src.modules += new /obj/item/gun/energy/borg/pistol(src)
@@ -1093,25 +1104,6 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/tray/robotray(src)
 	src.modules += new /obj/item/reagent_containers/borghypo/service(src)
 	src.emag += new /obj/item/reagent_containers/drinks/bottle/small/beer_two(src)
-	src.modules += new /obj/item/gripper/service(src)
-	src.modules += new /obj/item/reagent_containers/glass/bucket(src)
-	src.modules += new /obj/item/tool/minihoe(src)
-	src.modules += new /obj/item/tool/hatchet/robo(src)
-	src.modules += new /obj/item/tool/multitool/robotic(src)
-	src.modules += new /obj/item/device/scanner/plant(src)
-	src.modules += new /obj/item/storage/bag/robotic/produce(src)
-	src.modules += new /obj/item/robot_harvester(src)
-	src.modules += new /obj/item/material/kitchen/rollingpin(src)
-	src.modules += new /obj/item/reagent_containers/condiment/enzyme(src)
-	src.modules += new /obj/item/soap(src)
-	src.modules += new /obj/item/reagent_containers/glass/rag(src)
-	src.modules += new /obj/item/pen/robopen(src)
-	src.modules += new /obj/item/form_printer(src)
-	src.modules += new /obj/item/gripper/paperwork(src)
-	src.modules += new /obj/item/hand_labeler(src)
-	src.modules += new /obj/item/tool/tape_roll(src)
-	src.modules += new /obj/item/stamp/denied(src)
-	src.modules += new /obj/item/gripper/upgrade(src)
 
 	//Seller and cleaner mix, so quite and knowing the deal!
 	R?.stats?.addPerk(PERK_QUIET_AS_MOUSE)
@@ -1186,12 +1178,17 @@ var/global/list/robot_modules = list(
 /obj/item/robot_module/miner/New(var/mob/living/silicon/robot/R)
 	src.modules += new /obj/item/tool/robotic_omni/miner(src)
 	src.modules += new /obj/item/tool/pickaxe/borgonly(src)
-	src.modules += new /obj/item/gun/projectile/shotgun/pump(src)
 	src.modules += new /obj/item/device/flash(src)
 	src.modules += new /obj/item/borg/sight/material(src)
 	src.modules += new /obj/item/storage/bag/robotic/ore(src)
 	src.modules += new /obj/item/storage/bag/robotic/sheetsnatcher(src)
-	src.modules += new /obj/item/gripper/universal(src)
+	src.modules += new /obj/item/gripper/miner(src)
+	src.modules += new /obj/item/gripper/no_use/loader(src) //They have to sell materials over desks at times.
+	src.modules += new /obj/item/device/scanner/mining(src)
+	src.modules += new /obj/item/device/t_scanner(src)
+	src.modules += new /obj/item/gun/energy/riot(src)
+	src.modules += new /obj/item/gripper/ammo(src)
+	src.modules += new /obj/item/gripper/upgrade(src)
 	src.modules += new /obj/item/device/scanner/price(src)
 	src.modules += new /obj/item/device/gps(src)
 	src.modules += new /obj/item/pen/robopen(src)
@@ -1199,13 +1196,6 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/gripper/paperwork(src)
 	src.modules += new /obj/item/device/ore_sonar(src)
 	src.emag += new /obj/item/melee/energy/sword(src)
-	src.modules += new /obj/item/gripper/miner(src)
-	src.modules += new /obj/item/gripper/no_use/loader(src)
-	src.modules += new /obj/item/device/scanner/mining(src)
-	src.modules += new /obj/item/device/t_scanner(src)
-	src.modules += new /obj/item/gun/energy/riot(src)
-	src.modules += new /obj/item/gripper/ammo(src)
-	src.modules += new /obj/item/gripper/upgrade(src)
 
 	//Seller so quite and knowing the deal!
 	R?.stats?.addPerk(PERK_MARKET_PROF)
@@ -1267,17 +1257,12 @@ var/global/list/robot_modules = list(
 /obj/item/robot_module/research/New(var/mob/living/silicon/robot/R)
 	src.modules += new /obj/item/device/flash(src)
 //	src.modules += new /obj/item/portable_destructive_analyzer(src) dosnt work
-	src.modules += new /obj/item/gripper/universal(src)
-	src.modules += new /obj/item/gripper/ammo(src)
-	src.modules += new /obj/item/gun/energy/borg/pistol(src)
-	src.modules += new /obj/item/device/gps(src)
-	src.emag += new /obj/item/melee/energy/sword(src)
 	src.modules += new /obj/item/gripper/research(src)
 	src.modules += new /obj/item/gripper/no_use/loader(src)
 	src.modules += new /obj/item/device/robotanalyzer(src)
 	src.modules += new /obj/item/card/robot(src)
 	src.modules += new /obj/item/tool/robotic_omni/sci(src)
-	src.modules += new /obj/item/tool/multitool/robotic(src)
+	src.modules += new /obj/item/tool/multitool/robotic(src) //hydro checks for tool rather then use
 	src.modules += new /obj/item/tool/weldingtool/robotic(src)
 	src.modules += new /obj/item/robot_harvester(src)
 	src.modules += new /obj/item/reagent_containers/syringe(src)
@@ -1295,6 +1280,10 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/storage/rped(src)
 	src.modules += new /obj/item/tool/sword/saber/deconstuctive_rapier(src)
 	src.modules += new /obj/item/gripper/upgrade(src)
+	src.modules += new /obj/item/gripper/ammo(src)
+	src.modules += new /obj/item/gun/energy/borg/pistol(src)
+	src.modules += new /obj/item/device/gps(src)
+	src.emag += new /obj/item/melee/energy/sword(src)
 
 	var/datum/matter_synth/nanite = new /datum/matter_synth/nanite(10000)
 	var/datum/matter_synth/wire = new /datum/matter_synth/wire(30)
@@ -1343,11 +1332,10 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/tool/tape_roll/fiber/robotic(src) //Window repair
 	src.modules += new /obj/item/device/t_scanner(src)
 	src.modules += new /obj/item/device/lightreplacer(src)
-	src.modules += new /obj/item/gripper/universal(src)
-	src.modules += new /obj/item/device/gps(src)
+	src.modules += new /obj/item/gripper(src)
 	src.modules += new /obj/item/soap(src)
 	src.modules += new /obj/item/gripper/no_use/loader(src)
-	src.modules += new /obj/item/gripper/chemistry(src)
+	src.modules += new /obj/item/gripper/chemistry(src)// For refilling autolathens with sillicon
 	src.modules += new /obj/item/storage/rped/compact(src)
 	src.modules += new /obj/item/extinguisher/advanced/robotic(src)
 	src.modules += new /obj/item/device/pipe_painter(src)
@@ -1358,6 +1346,7 @@ var/global/list/robot_modules = list(
 	src.modules += new /obj/item/form_printer(src)
 	src.modules += new /obj/item/gripper/paperwork(src)
 	src.modules += new /obj/item/gripper/upgrade(src)
+	src.modules += new /obj/item/device/gps(src)
 
 	//src.emag += new /obj/item/gun/energy/plasmacutter/mounted(src)
 	//src.emag.name = "Plasma Cutter"

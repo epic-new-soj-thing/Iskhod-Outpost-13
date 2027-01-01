@@ -12,12 +12,6 @@
 	icon_state = "assistant_formal"
 	item_state = "gy_suit"
 
-/obj/item/clothing/under/rank/hop
-	desc = "A specialized suit and tie dedicated to the Hospitality Manager."
-	name = "hospitality manager's uniform"
-	icon_state = "really_black_suit"
-	item_state = "really_black_suit"
-
 /obj/item/clothing/under/rank/bartender
 	desc = "An expensive shirt and tie with tailored pants."
 	name = "bartender's uniform"
@@ -52,8 +46,8 @@
 
 
 /obj/item/clothing/under/rank/captain //Alright, technically not a 'civilian' but its better then giving a .dm file for a single define.
-	desc = "An authoritative green uniform with gold flair denoting the rank of Facility Director."
-	name = "facility director's uniform"
+	desc = "An authoritative green uniform with gold flair denoting the rank of Premier."
+	name = "premier's uniform"
 	icon_state = "captain"  //Sprites from Eris
 	item_state = "b_suit"
 
@@ -67,9 +61,9 @@
 
 	var/mob/M = usr
 	var/list/options = list()
-	options["facility director's uniform"] = "captain"
-	options["facility director's old uniform"] = "captain-old"
-	options["facility director's formal uniform"] = "captain_formal"
+	options["premier's uniform"] = "captain"
+	options["premier's old uniform"] = "captain-old"
+	options["premier's formal uniform"] = "captain_formal"
 
 	var/choice = input(M,"What kind of style do you want?","Adjust Style") as null|anything in options
 
@@ -84,16 +78,16 @@
 		return 1
 
 /obj/item/clothing/under/rank/cargotech
-	name = "frontier logistics cargo uniform"
-	desc = "A grey and orange Frontier Logistics jumpsuit to fit Frontier Logistics regulations."
+	name = "lonestar cargo uniform"
+	desc = "A grey and orange Lonestar jumpsuit to fit Lonestar regulations."
 	icon_state = "cargotech"
 	item_state = "miner"
 
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS
 
 /obj/item/clothing/under/rank/cargoclerk
-	name = "frontier logistics office uniform"
-	desc = "A grey and orange Frontier Logistics suit to fit Frontier Logistics regulations."
+	name = "lonestar office uniform"
+	desc = "A grey and orange Lonestar suit to fit Lonestar regulations."
 	icon_state = "cargoclerk"
 	item_state = "miner"
 
@@ -101,7 +95,7 @@
 
 /obj/item/clothing/under/rank/preacher
 	desc = "A red ceremonial shirt tailored for Primes."
-	name = "Prime's uniform"
+	name = "prime's uniform"
 	icon_state = "preacher"
 	item_state = "w_suit"
 
@@ -132,8 +126,8 @@
 		return 1
 
 /obj/item/clothing/under/rank/acolyte
-	desc = "Ceremonial garb of the Absolute."
-	name = "Hand's vestments"
+	desc = "Ceremonial garb of the Absolute's vectors."
+	name = "vector's vestments"
 	icon_state = "acolyte"
 	item_state = "acolyte"
 
@@ -297,8 +291,8 @@
 	item_state = "artist"
 
 /obj/item/clothing/under/rank/miner
-	desc = "A snappy Frontier Logistics jumpsuit to handle the harshness of the mines."
-	name = "mining technician uniform"
+	desc = "A snappy Lonestar jumpsuit to handle the harshness of the mines."
+	name = "lonestar miner uniform"
 	icon_state = "miner"
 	item_state = "miner"
 
@@ -310,21 +304,7 @@
 	armor_list = list(melee = 1, bullet = 0, energy = 2, bomb = 0, bio = 0, rad = 5)
 
 /obj/item/clothing/under/rank/lonestar_gorka
-	name = "frontier logistics gorka jumpsuit"
-	desc = "An old gorka suit painted over with Frontier Logistics orange and black."
+	name = "lonestar gorka jumpsuit"
+	desc = "An old gorka suit painted over with Lonestar orange and black."
 	icon_state = "ls_gorka"
 	item_state = "ls_gorka"
-
-/obj/item/clothing/under/rank/librarian
-	name = "archivist's uniform"
-	desc = "A neat, comfortable outfit suitable for long hours among the stacks or out on assignment."
-	icon_state = "colony"
-	item_state = "colony"
-
-/obj/item/clothing/under/rank/journalist
-	name = "journalist's uniform"
-	desc = "A cheap but charming outfit, perfect for looking presentable while chasing a scoop."
-	icon_state = "colony"
-	item_state = "colony"
-
-

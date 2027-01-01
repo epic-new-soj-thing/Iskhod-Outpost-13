@@ -16,7 +16,7 @@
 	var/translate_hive = 0
 	var/obj/item/device/encryptionkey/keyslot1 = null
 	var/obj/item/device/encryptionkey/keyslot2 = null
-	var/ear_protection = EAR_PROTECTION_NONE
+
 	var/ks1type = /obj/item/device/encryptionkey
 	var/ks2type = null
 
@@ -95,13 +95,12 @@
 	adhoc_fallback = TRUE
 	ks2type = /obj/item/device/encryptionkey/headset_mar
 
-/obj/item/device/radio/headset/headset_sec/bowman		//Wearing a Ranger bowman aids against flashbangs. Same stats otherwise.
+/obj/item/device/radio/headset/headset_sec/bowman		//Wearing a Marshal bowman aids against flashbangs. Same stats otherwise.
 	name = "marshal bowman headset"
 	desc = "This headset is a premium quality headset made for only true operators! Ignore.. the ten credit price tag and the rattling noise it makes when you shake it. This has a small symbol denoting its built-in backup transmitter"
 	icon_state = "sec_headset_bowman"
 	item_state = "headset"
 	adhoc_fallback = TRUE
-	ear_protection = EAR_PROTECTION_MODERATE
 
 /obj/item/device/radio/headset/headset_blackshield
 	name = "blackshield radio headset"
@@ -125,7 +124,6 @@
 	icon_state = "bs_bowman_headset"
 	item_state = "bs_bowman_headset"
 	adhoc_fallback = TRUE
-	ear_protection = EAR_PROTECTION_MODERATE
 
 /obj/item/device/radio/headset/headset_blackshield/bowman/corps
 	name = "corpsman bowman headset"
@@ -187,7 +185,7 @@
 	desc = "Made specifically for the roboticists who cannot decide between departments."
 	icon_state = "rob_headset"
 	item_state = "headset"
-	ks2type = /obj/item/device/encryptionkey/headset_rob
+	ks2type = /obj/item/device/encryptionkey/headset_sci
 
 /obj/item/device/radio/headset/headset_med
 	name = "medical radio headset"
@@ -195,10 +193,6 @@
 	icon_state = "med_headset"
 	item_state = "headset"
 	ks2type = /obj/item/device/encryptionkey/headset_moebius
-
-/obj/item/device/radio/headset/headset_para
-	name = "paramedic radio headset"
-	ks2type = /obj/item/device/encryptionkey/headset_para
 
 /obj/item/device/radio/headset/headset_sci
 	name = "science radio headset"
@@ -215,7 +209,7 @@
 	ks2type = /obj/item/device/encryptionkey/headset_com
 
 /obj/item/device/radio/headset/heads/captain
-	name = "facility director's headset"
+	name = "premier's headset"
 	desc = "The headset of the arbiter and man with less power than he pretends he has."
 	icon_state = "com_headset"
 	item_state = "headset"
@@ -256,10 +250,9 @@
 	adhoc_fallback = TRUE
 	ks2type = /obj/item/device/encryptionkey/heads/hos
 
-/obj/item/device/radio/headset/heads/hos/bowman		//Wearing a Ranger bowman aids against flashbangs. Same stats otherwise.
+/obj/item/device/radio/headset/heads/hos/bowman		//Wearing a Marshal bowman aids against flashbangs. Same stats otherwise.
 	name = "warrant officer bowman headset"
 	desc = "The headset of the men who lock away your worthless lives, in a comfortable bowman style.\nThis has a small symbol denoting its built-in backup transmitter."
-	ear_protection = EAR_PROTECTION_MODERATE
 	icon_state = "wo_headset_bowman"
 
 /obj/item/device/radio/headset/heads/bscom
@@ -276,11 +269,10 @@
 	icon_state = "bs_bowman_headset"
 	item_state = "bs_bowman_headset"
 	adhoc_fallback = TRUE
-	ear_protection = EAR_PROTECTION_MODERATE
 	ks2type = /obj/item/device/encryptionkey/heads/hos
 
 /obj/item/device/radio/headset/heads/ce
-	name = "chief engineer's headset"
+	name = "guild master's headset"
 	desc = "The headset of the guy who is in charge of morons"
 	icon_state = "com_headset"
 	item_state = "headset"
@@ -308,7 +300,7 @@
 	ks2type = /obj/item/device/encryptionkey/heads/merchant
 
 /obj/item/device/radio/headset/heads/preacher
-	name = "Prime's headset"
+	name = "prime's headset"
 	desc = "The headset of the man who leads you to god and into the arms of a cult."
 	icon_state = "nt_com_headset"
 	item_state = "headset"
@@ -327,10 +319,6 @@
 	icon_state = "srv_headset"
 	item_state = "headset"
 	ks2type = /obj/item/device/encryptionkey/headset_service
-
-/obj/item/device/radio/headset/headset_service/alt
-	name = "service radio headset"
-	icon_state = "srv_headset"
 
 /obj/item/device/radio/headset/headset_pro
 	name = "prospector radio headset"
@@ -494,4 +482,3 @@
 			radio_text += ", "
 
 	radio_desc = radio_text
-

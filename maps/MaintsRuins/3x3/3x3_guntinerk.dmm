@@ -5,11 +5,11 @@
 /obj/random/ammo,
 /obj/random/gun_parts/low,
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "b" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "c" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/bed/chair/wood{
@@ -17,7 +17,7 @@
 	tag = "icon-wooden_chair (EAST)"
 	},
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "j" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/table/woodentable,
@@ -25,13 +25,13 @@
 /obj/item/tool/screwdriver,
 /obj/item/tool/wirecutters/pliers,
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "w" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/light/small,
 /obj/random/structures,
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "x" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/table/woodentable,
@@ -39,12 +39,12 @@
 /obj/random/ammo,
 /obj/random/gun_parts/low,
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "y" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 
 (1,1,1) = {"
 b

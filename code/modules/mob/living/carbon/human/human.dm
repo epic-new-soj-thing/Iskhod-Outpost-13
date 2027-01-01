@@ -56,10 +56,6 @@
 		sync_organ_dna()
 
 	make_blood()
-	// apply species-specific blood colour right away
-	if(species)
-		blood_color = species.blood_color
-		hand_blood_color = blood_color
 
 	sanity = new(src)
 
@@ -287,26 +283,32 @@
 //Trust me I'm an engineer
 //I think we'll put this shit right here
 var/list/rank_prefix = list(\
-	"Facility Director" = "Facility Director",\
-	"Steward" = "Steward",\
-	"Captain" = "Ranger Captain",\
-	"Operations Manager" = "Surface Manager",\
-	"Chief Engineer" = "Chief Engineer",\
-	"Medical Overseer" = "Medical Overseer",\
-	"Research Overseer" = "Research Overseer",\
-	"Prime" = "Prime",\
-	"Vector" = "Vector",\
-	"Foreman" = "Foreman",\
-	"Lieutenant" = "Lieutenant",\
-	"Detective" = "Detective",\
+	"Warrant Officer" = "Warrant Officer",\
+	"Supply Specialist" = "Specialist",\
 	"Ranger" = "Ranger",\
-	"Junior Ranger" = "Junior Ranger",\
+	"Marshal Officer" = "Officer",\
+	"Blackshield Commander" = "Commander",\
+	"Sergeant" = "Sergeant",\
+	"Corpsman" = "Corpsman",\
+	"Blackshield Trooper" = "Trooper",\
+	"Premier" = "Premier",\
+	"Steward" = "Steward",\
+	"Guild Master" = "Master",\
+	"Chief Biolab Overseer" = "Overseer",\
+	"Chief Research Overseer" = "Overseer",\
+	"Surface Operations Manager" = "Manager",\
+	"Prime" = "Prime",\
+	"Foreman" = "Foreman",\
+	"Lodge Hunt Master" = "Huntmaster",\
 	)
 
 /mob/living/carbon/human/proc/rank_prefix_name(name)
-	var/prefix = get_id_rank()
-	if(prefix)
-		return "[prefix] [name]"
+	if(get_id_rank())
+		if(findtext(name, " "))
+			name = copytext(name, findtext(name, " "))
+		else
+			name = " [name]"
+		name = get_id_rank() + name
 	return name
 
 
@@ -494,10 +496,10 @@ var/list/rank_prefix = list(\
 									counter++
 								if(ishuman(usr))
 									var/mob/living/carbon/human/U = usr
-									R.fields[text("com_[counter]")] = text("Made by [U.get_authentification_name()] ([U.get_assignment()]) on [addtext(time2text(world.realtime, "DDD MMM DD"), " ", time2text(world.timeofday, "hh:mm:ss"))], [game_year]<BR>[t1]")
+									R.fields[text("com_[counter]")] = text("Made by [U.get_authentification_name()] ([U.get_assignment()]) on [time2text(world.realtime, "DDD MMM DD hh:mm:ss")], [game_year]<BR>[t1]")
 								if(isrobot(usr))
 									var/mob/living/silicon/robot/U = usr
-									R.fields[text("com_[counter]")] = text("Made by [U.name] ([U.modtype] [U.braintype]) on [addtext(time2text(world.realtime, "DDD MMM DD"), " ", time2text(world.timeofday, "hh:mm:ss"))], [game_year]<BR>[t1]")
+									R.fields[text("com_[counter]")] = text("Made by [U.name] ([U.modtype] [U.braintype]) on [time2text(world.realtime, "DDD MMM DD hh:mm:ss")], [game_year]<BR>[t1]")
 
 	if (href_list["medical"])
 		if(hasHUD(usr,"medical"))
@@ -626,10 +628,10 @@ var/list/rank_prefix = list(\
 									counter++
 								if(ishuman(usr))
 									var/mob/living/carbon/human/U = usr
-									R.fields[text("com_[counter]")] = text("Made by [U.get_authentification_name()] ([U.get_assignment()]) on [addtext(time2text(world.realtime, "DDD MMM DD"), " ", time2text(world.timeofday, "hh:mm:ss"))], [game_year]<BR>[t1]")
+									R.fields[text("com_[counter]")] = text("Made by [U.get_authentification_name()] ([U.get_assignment()]) on [time2text(world.realtime, "DDD MMM DD hh:mm:ss")], [game_year]<BR>[t1]")
 								if(isrobot(usr))
 									var/mob/living/silicon/robot/U = usr
-									R.fields[text("com_[counter]")] = text("Made by [U.name] ([U.modtype] [U.braintype]) on [addtext(time2text(world.realtime, "DDD MMM DD"), " ", time2text(world.timeofday, "hh:mm:ss"))], [game_year]<BR>[t1]")
+									R.fields[text("com_[counter]")] = text("Made by [U.name] ([U.modtype] [U.braintype]) on [time2text(world.realtime, "DDD MMM DD hh:mm:ss")], [game_year]<BR>[t1]")
 
 	if (href_list["lookitem"])
 		var/obj/item/I = locate(href_list["lookitem"])
@@ -653,9 +655,6 @@ var/list/rank_prefix = list(\
 		return FLASH_PROTECTION_MODERATE
 
 	return flash_protection
-
-/mob/living/carbon/human/earcheck()
-	return ear_protection
 
 //Used by various things that knock people out by applying blunt trauma to the head.
 //Checks that the species has a "head" (brain containing organ) and that hit_zone refers to it.
@@ -900,7 +899,7 @@ var/list/rank_prefix = list(\
 /mob/living/carbon/human/revive()
 
 	if(species && !(species.flags & NO_BLOOD))
-		vessel.add_reagent(species.blood_reagent, species.blood_volume - vessel.total_volume)
+		vessel.add_reagent("blood",species.blood_volume-vessel.total_volume)
 		fixblood()
 
 	if(!client || !key) //Don't boot out anyone already in the mob.
@@ -916,12 +915,16 @@ var/list/rank_prefix = list(\
 
 	..()
 
-/mob/living/carbon/human/add_blood(mob/living/L)
+/mob/living/carbon/human/add_blood(mob/living/carbon/human/M)
 	if(!..())
 		return 0
+	//if this blood isn't already in the list, add it
+	if(istype(M))
+		if(!blood_DNA[M.dna.unique_enzymes])
+			blood_DNA[M.dna.unique_enzymes] = M.dna.b_type
 	hand_blood_color = blood_color
 	src.update_inv_gloves()	//handles bloody hands over-lays and updating
-	// Writing in blood requires cutting your palm; getting hands wet with blood does not grant the write verbs.
+	add_verb(src, /mob/living/carbon/human/proc/bloody_doodle)
 	return 1 //we applied blood to the item
 
 /mob/living/carbon/human/proc/get_full_print()
@@ -931,49 +934,15 @@ var/list/rank_prefix = list(\
 		return md5(chem_effects[CE_DYNAMICFINGERS])
 	return md5(dna.uni_identity)
 
-/mob/living/carbon/human/clean_blood_preserve_was(var/clean_feet)
-	. = ..()
-
-	if(gloves)
-		if(gloves.clean_blood_preserve_was())
-			update_inv_gloves()
-			. = TRUE
-	else
-		if(bloody_hands || blood_writes_remaining)
-			bloody_hands = 0
-			blood_writes_remaining = 0
-			remove_verb(src, /mob/living/carbon/human/proc/bloody_doodle)
-			remove_verb(src, /mob/living/carbon/human/proc/bloody_write_paper)
-			update_inv_gloves()
-			. = TRUE
-
-	gunshot_residue = null
-
-	if(clean_feet)
-		if(shoes)
-			if(shoes.clean_blood_preserve_was())
-				update_inv_shoes()
-				. = TRUE
-		else
-			if(feet_blood_color)
-				feet_blood_color = null
-				update_inv_shoes()
-				. = TRUE
-
-	return .
-
 /mob/living/carbon/human/clean_blood(var/clean_feet)
-	. = ..()
+	.=..()
 
 	if(gloves)
 		if(gloves.clean_blood())
 			update_inv_gloves()
 	else
-		if(bloody_hands || blood_writes_remaining)
+		if(bloody_hands)
 			bloody_hands = 0
-			blood_writes_remaining = 0
-			remove_verb(src, /mob/living/carbon/human/proc/bloody_doodle)
-			remove_verb(src, /mob/living/carbon/human/proc/bloody_write_paper)
 			update_inv_gloves()
 
 	gunshot_residue = null
@@ -1086,212 +1055,48 @@ var/list/rank_prefix = list(\
 
 	to_chat(usr, "You must[self ? "" : " both"] remain still until counting is finished.")
 	if(do_mob(usr, src, 60))
-		var/pulse_msg = "<span class='notice'>[self ? "Your" : "[src]'s"] pulse is [src.get_pulse(GETPULSE_HAND)].</span>"
-		to_chat(usr, pulse_msg)
-
-		// Add shock-related feedback
-		if(src.shock_stage)
-			var/shock_feedback = ""
-			if(src.shock_stage >= 20 && src.shock_stage < 60)
-				shock_feedback = "[self ? "Your" : "[src]'s"] heartbeat feels rapid and somewhat irregular."
-			else if(src.shock_stage >= 60 && src.shock_stage < 100)
-				shock_feedback = "[self ? "Your" : "[src]'s"] pulse feels very fast and noticeably irregular."
-			else if(src.shock_stage >= 100 && src.shock_stage < 140)
-				shock_feedback = "[self ? "Your" : "[src]'s"] pulse is racing and extremely irregular!"
-			else if(src.shock_stage >= 140)
-				shock_feedback = "[self ? "Your" : "[src]'s"] pulse is dangerously erratic, alternating between fast and slow!"
-
-			if(shock_feedback)
-				to_chat(usr, "<span class='warning'>[shock_feedback]</span>")
-
+		to_chat(usr, "<span class='notice'>[self ? "Your" : "[src]'s"] pulse is [src.get_pulse(GETPULSE_HAND)].</span>")
 	else
 		to_chat(usr, SPAN_WARNING("You failed to check the pulse. Try again."))
 
-/mob/living/carbon/human/proc/get_settable_dislocations()
-	var/list/dislocated_limbs = list()
-
-	for(var/limb_tag in list(BP_L_ARM, BP_R_ARM, BP_L_LEG, BP_R_LEG))
-		var/obj/item/organ/external/limb = get_organ(limb_tag)
-		if(!limb || limb.is_stump())
-			continue
-
-		var/obj/item/organ/internal/bone = limb.get_bone()
-		if(!bone)
-			continue
-
-		var/datum/component/internal_wound/organic/bone_blunt/dislocation/dislocation_wound = bone.GetComponent(/datum/component/internal_wound/organic/bone_blunt/dislocation)
-		if(dislocation_wound)
-			dislocated_limbs += limb
-
-	return dislocated_limbs
-
-/mob/living/carbon/human/verb/set_dislocated_limb()
-	set category = "Object"
-	set name = "Reset dislocated limb"
-	set desc = "Force a dislocated arm or leg back into place."
-	set src in view(1)
-
-	if(usr != src)
-		to_chat(usr, SPAN_WARNING("You can only do this to yourself."))
-		return
-
-	if(stat || restrained())
-		return
-
-	var/list/dislocated_limbs = get_settable_dislocations()
-	if(!LAZYLEN(dislocated_limbs))
-		to_chat(src, SPAN_NOTICE("You don't have any dislocated arms or legs to reset."))
-		return
-
-	var/obj/item/organ/external/target_limb
-	if(LAZYLEN(dislocated_limbs) == 1)
-		target_limb = dislocated_limbs[1]
-	else
-		var/list/choices = list()
-		for(var/obj/item/organ/external/limb in dislocated_limbs)
-			choices["[capitalize(limb.name)] ([limb.joint])"] = limb
-
-		var/selection = input(src, "Which dislocation do you try to reset?", "Reset Dislocation") as null|anything in choices
-		if(!selection)
-			return
-		target_limb = choices[selection]
-
-	if(!target_limb || !Adjacent(src))
-		return
-
-	visible_message(
-		SPAN_WARNING("[src] braces [target_limb.name] and starts forcing the [target_limb.joint] back into place!"),
-		SPAN_WARNING("You brace your [target_limb.name] and start forcing the [target_limb.joint] back into place...")
-	)
-
-	if(!do_after(src, 25, target_limb))
-		to_chat(src, SPAN_WARNING("You lose your grip before you can reset it."))
-		return
-
-	var/obj/item/organ/internal/bone = target_limb.get_bone()
-	if(!bone)
-		to_chat(src, SPAN_WARNING("You can't find the right leverage now."))
-		return
-
-	var/datum/component/internal_wound/organic/bone_blunt/dislocation/dislocation_wound = bone.GetComponent(/datum/component/internal_wound/organic/bone_blunt/dislocation)
-	if(!dislocation_wound)
-		to_chat(src, SPAN_NOTICE("It already seems to be in place."))
-		return
-
-	var/dislocation_state = dislocation_wound.severity
-	bone.remove_wound(dislocation_wound)
-	playsound(loc, 'sound/weapons/jointORbonebreak.ogg', 50, 1, -1)
-	shock_stage += max(10, dislocation_state * 8)
-	if(!((species.flags & NO_PAIN) || (PAIN_LESS in mutations)))
-		emote("scream")
-
-	if(dislocation_state <= 1)
-		custom_pain("A blinding bolt of pain tears through your [target_limb.joint]!", 1)
-		adjustHalLoss(18)
-		Weaken(1)
-		visible_message(
-			SPAN_NOTICE("[src] resets [src]'s [target_limb.joint] with a sharp pop."),
-			SPAN_DANGER("You reset your [target_limb.joint] with a sharp pop. The pain is excruciating, but you avoid further damage.")
-		)
-		return
-
-	custom_pain("Unbearable agony explodes through your [target_limb.name]!", 1)
-	adjustHalLoss(32)
-	Weaken(2)
-	var/bio_stat = stats?.getStat(STAT_BIO) || 0
-	var/fracture_chance = clamp(30 + (dislocation_state * 4) - round(bio_stat * 0.7), 10, 85)
-	var/hemorrhage_chance = clamp(20 + (dislocation_state * 3) - round(bio_stat * 0.5), 5, 75)
-
-	var/fracture_triggered = FALSE
-	var/hemorrhage_triggered = FALSE
-
-	if(prob(fracture_chance))
-		bone.add_wound(/datum/component/internal_wound/organic/bone_fracture)
-		fracture_triggered = TRUE
-
-	if(prob(hemorrhage_chance))
-		var/list/bleed_targets = target_limb.internal_organs.Copy()
-		bleed_targets -= bone
-		var/obj/item/organ/internal/bleed_target
-		if(LAZYLEN(bleed_targets))
-			bleed_target = pick(bleed_targets)
-		else
-			bleed_target = bone
-
-		bleed_target?.add_wound(/datum/component/internal_wound/organic/blunt/hemorrhage)
-		hemorrhage_triggered = TRUE
-
-	if(fracture_triggered || hemorrhage_triggered)
-		visible_message(
-			SPAN_DANGER("[src] yanks [src]'s [target_limb.joint] back into place with a sickening crack."),
-			SPAN_DANGER("You wrench your [target_limb.joint] back into place, but something tears inside.")
-		)
-	else
-		visible_message(
-			SPAN_NOTICE("[src] forces [src]'s [target_limb.joint] back into place."),
-			SPAN_NOTICE("You force your [target_limb.joint] back into place. It is agonizing, but nothing else seems to worsen.")
-		)
-
 /mob/living/carbon/human/proc/set_species(var/new_species, var/default_color, var/rebuild_organs = TRUE)
-	if(!new_species)
-		if(dna)
+	if(!dna)
+		if(!new_species)
+			new_species = "Human"
+	else
+		if(!new_species)
 			new_species = dna.species
 		else
-			new_species = SPECIES_HUMAN
+			dna.species = new_species
 
+	// No more invisible screaming wheelchairs because of set_species() typos.
 	if(!all_species[new_species])
 		new_species = SPECIES_HUMAN
 
-	if(species && species.name == new_species && !rebuild_organs)
-		return
+	if(species)
 
-	var/datum/species/old_species = species
+		if(species.name && species.name == new_species)
+			return
+		if(species.language)
+			remove_language(species.language)
+		if(species.default_language)
+			remove_language(species.default_language)
+		// Clear out their species abilities.
+		species.remove_inherent_verbs(src)
+		holder_type = null
+
 	species = all_species[new_species]
-
-	if(dna)
-		dna.species = new_species
-
-	// Mycus, Folken and Aulvae use blood type X
-	if(species.name in list("Mycus", "Folken", "Aulvae"))
-		b_type = "X"
-		if(dna)
-			dna.b_type = "X"
-
-	if(species.blood_color)
-		blood_color = species.blood_color
-		hand_blood_color = blood_color
-
-	if(old_species)
-		if(old_species.language)
-			remove_language(old_species.language)
-		if(old_species.default_language)
-			remove_language(old_species.default_language)
-		old_species.remove_inherent_verbs(src)
-
-	holder_type = species.holder_type
 
 	set_form(species.default_form, default_color)
 
 	if(species.language)
 		add_language(species.language)
+
 	if(species.default_language)
 		add_language(species.default_language)
 
-	species.add_inherent_verbs(src)
-
-	// migrate vessel contents if our blood reagent changed
-	if(vessel && old_species && old_species.blood_reagent && species.blood_reagent && old_species.blood_reagent != species.blood_reagent)
-		var/vol = vessel.get_reagent_amount(old_species.blood_reagent)
-		if(vol)
-			// remove old reagent and re-add under new type preserving data
-			vessel.remove_reagent(old_species.blood_reagent, vol)
-			vessel.add_reagent(species.blood_reagent, vol, get_blood_data())
-			vessel.update_total()
-
-	// if we somehow had no vessel (e.g. non-human->human conversion), create one now
-	if(!vessel)
-		make_blood()
-
+	if(species.holder_type)
+		holder_type = species.holder_type
 
 	icon_state = lowertext(species.name)
 
@@ -1311,15 +1116,12 @@ var/list/rank_prefix = list(\
 		if(QDELETED(src))	// Needed because mannequins will continue this proc and runtime after being qdel'd
 			return
 		regenerate_icons()
-		// ensure blood colour matches species after any change
-		blood_color = species.blood_color
-		hand_blood_color = blood_color
 		if(!QDELETED(src))
 			if(vessel.total_volume < species.blood_volume)
 				vessel.maximum_volume = species.blood_volume
-				vessel.add_reagent(species.blood_reagent, species.blood_volume - vessel.total_volume)
+				vessel.add_reagent("blood", species.blood_volume - vessel.total_volume)
 			else if(vessel.total_volume > species.blood_volume)
-				vessel.remove_reagent(species.blood_reagent, vessel.total_volume - species.blood_volume)
+				vessel.remove_reagent("blood", vessel.total_volume - species.blood_volume)
 				vessel.maximum_volume = species.blood_volume
 			fixblood()
 
@@ -1389,33 +1191,25 @@ var/list/rank_prefix = list(\
 			return
 
 		var/datum/body_modification/BM
-		var/static/list/limb_creation_order = list(BP_CHEST, BP_GROIN, BP_HEAD, BP_L_ARM, BP_R_ARM, BP_L_LEG, BP_R_LEG)
 
-		for(var/limb_tag in limb_creation_order)
-			if(!(limb_tag in species.has_limbs))
-				continue
-			var/datum/organ_description/OD = species.has_limbs[limb_tag]
-			var/datum/body_modification/PBM = Pref.get_modification(OD.parent_organ_base)
-
-			if(PBM && (PBM.nature == MODIFICATION_SILICON || PBM.nature == MODIFICATION_REMOVED))
-				BM = PBM
-			else
-				BM = Pref.get_modification(limb_tag)
-
-			if(!BM || !(limb_tag in BM.body_parts))
-				OD.create_organ(src)
-			else if(BM.is_allowed(limb_tag, Pref, src))
-				BM.create_organ(src, OD, Pref.modifications_colors[limb_tag])
+		for(var/tag in species.has_limbs)
+			BM = Pref.get_modification(tag)
+			var/datum/organ_description/OD = species.has_limbs[tag]
+			//var/datum/body_modification/PBM = Pref.get_modification(OD.parent_organ_base)
+			//if(PBM && (PBM.nature == MODIFICATION_SILICON || PBM.nature == MODIFICATION_REMOVED))
+			//	BM = PBM
+			if(BM.is_allowed(tag, Pref, src))
+				BM.create_organ(src, OD, Pref.modifications_colors[tag])
 			else
 				OD.create_organ(src)
 
 		for(var/tag in species.has_process)
 			BM = Pref.get_modification(tag)
-			if(!BM || !BM.is_allowed(tag, Pref, src))
+			if(BM.is_allowed(tag, Pref, src))
+				BM.create_organ(src, species.has_process[tag], Pref.modifications_colors[tag])
+			else
 				var/organ_type = species.has_process[tag]
 				new organ_type(src)
-			else
-				BM.create_organ(src, species.has_process[tag], Pref.modifications_colors[tag])
 
 		var/datum/category_item/setup_option/core_implant/I = Pref.get_option("Core implant")
 		if(I)
@@ -1443,11 +1237,8 @@ var/list/rank_prefix = list(\
 
 	else
 		var/organ_type
-		var/static/list/limb_creation_order = list(BP_CHEST, BP_GROIN, BP_HEAD, BP_L_ARM, BP_R_ARM, BP_L_LEG, BP_R_LEG)
 
-		for(var/limb_tag in limb_creation_order)
-			if(!(limb_tag in species.has_limbs))
-				continue
+		for(var/limb_tag in species.has_limbs)
 			var/datum/organ_description/OD = species.has_limbs[limb_tag]
 			var/obj/item/I = organs_by_name[limb_tag]
 			if(I && I.type == OD.default_type)
@@ -1473,16 +1264,6 @@ var/list/rank_prefix = list(\
 					C.install_default_modules_by_path(mind.assigned_job)
 					C.security_clearance = mind.assigned_job.security_clearance
 
-	for(var/limb_tag in species.has_limbs)
-		var/obj/item/organ/external/E = organs_by_name[limb_tag]
-		if(!E)
-			log_debug("rebuild_organs: [src] ([src.ckey]) missing limb [limb_tag] after rebuild.")
-			continue
-		if(limb_tag != BP_CHEST && E.parent_organ_base)
-			var/obj/item/organ/external/parent_organ = get_organ(E.parent_organ_base)
-			if(!parent_organ || parent_organ.owner != src)
-				log_debug("rebuild_organs: [src] ([src.ckey]) limb [limb_tag] has invalid parent [E.parent_organ_base] after rebuild.")
-
 	for(var/obj/item/organ/internal/carrion/C in organs_to_readd)
 		C.replaced(get_organ(C.parent_organ_base))
 
@@ -1502,10 +1283,8 @@ var/list/rank_prefix = list(\
 	if (usr != src)
 		return 0 //something is terribly wrong
 
-	if (!blood_writes_remaining)
+	if (!bloody_hands)
 		remove_verb(src, /mob/living/carbon/human/proc/bloody_doodle)
-		remove_verb(src, /mob/living/carbon/human/proc/bloody_write_paper)
-		return
 
 	if (src.gloves)
 		to_chat(src, SPAN_WARNING("Your [src.gloves] are getting in the way."))
@@ -1530,77 +1309,23 @@ var/list/rank_prefix = list(\
 		to_chat(src, SPAN_WARNING("There is no space to write on!"))
 		return
 
-	// One write per cut, max 30 characters per write; 5 writes per palm cut.
-	var/max_length = 30
-	var/message = sanitize(input("Write a message. It cannot be longer than [max_length] characters. ([blood_writes_remaining] writes left this cut).","Blood writing", ""))
+	var/max_length = bloody_hands * 30 //tweeter style
+
+	var/message = sanitize(input("Write a message. It cannot be longer than [max_length] characters.","Blood writing", ""))
 
 	if (message)
+		var/used_blood_amount = round(length(message) / 30, 1)
+		bloody_hands = max(0, bloody_hands - used_blood_amount) //use up some blood
+
 		if (length(message) > max_length)
-			message = copytext(message, 1, max_length + 1)
-			to_chat(src, SPAN_WARNING("You only have enough blood for [max_length] characters this write."))
-		blood_writes_remaining--
-		bloody_hands = max(0, bloody_hands - 1)
-		update_inv_gloves(1)
+			message += "-"
+			to_chat(src, SPAN_WARNING("You ran out of blood to write with!"))
 
 		var/obj/effect/decal/cleanable/blood/writing/W = new(T)
 		W.basecolor = (hand_blood_color) ? hand_blood_color : "#A10808"
 		W.update_icon()
 		W.message = message
 		W.add_fingerprint(src)
-		if (!blood_writes_remaining)
-			bloody_hands = 0
-			update_inv_gloves(1)
-			remove_verb(src, /mob/living/carbon/human/proc/bloody_doodle)
-			remove_verb(src, /mob/living/carbon/human/proc/bloody_write_paper)
-
-/mob/living/carbon/human/proc/bloody_write_paper()
-	set category = "IC"
-	set name = "Write in blood on paper"
-	set desc = "Use blood on your hands to inscribe a spell name or message on a sheet of paper you are holding."
-
-	if (src.stat)
-		return
-	if (usr != src)
-		return
-	if (!blood_writes_remaining)
-		remove_verb(src, /mob/living/carbon/human/proc/bloody_doodle)
-		remove_verb(src, /mob/living/carbon/human/proc/bloody_write_paper)
-		return
-	if (src.gloves)
-		to_chat(src, SPAN_WARNING("Your [src.gloves] are getting in the way."))
-		return
-	var/obj/item/paper/P = null
-	if (istype(get_active_hand(), /obj/item/paper))
-		P = get_active_hand()
-	else if (istype(get_inactive_hand(), /obj/item/paper))
-		P = get_inactive_hand()
-	if (!P)
-		to_chat(src, SPAN_WARNING("Hold a sheet of paper in your hand to inscribe it in blood."))
-		return
-	if (P.crumpled)
-		to_chat(src, SPAN_WARNING("\The [P] is too crumpled to write on."))
-		return
-	// One write per cut, max 30 characters per write; 5 writes per palm cut.
-	var/max_length = 30
-	var/message = sanitize(input(src, "Inscribe a message (e.g. a spell name like Babel. or Mist.). Max [max_length] characters. ([blood_writes_remaining] writes left this cut).", "Write in blood on paper", "") as text, max_length)
-	if (!message)
-		return
-	if (length(message) > max_length)
-		message = copytext(message, 1, max_length + 1)
-	blood_writes_remaining--
-	bloody_hands = max(0, bloody_hands - 1)
-	update_inv_gloves(1)
-	P.blood_pen = TRUE
-	var/blood_html = "<font color=\"[hand_blood_color ? hand_blood_color : "#A10808"]\">[html_encode(message)]</font>"
-	P.info = (P.info ? P.info + "<BR>" : "") + blood_html
-	P.updateinfolinks()
-	P.update_icon()
-	to_chat(src, SPAN_NOTICE("You inscribe [message] on the paper in blood."))
-	if (!blood_writes_remaining)
-		bloody_hands = 0
-		update_inv_gloves(1)
-		remove_verb(src, /mob/living/carbon/human/proc/bloody_doodle)
-		remove_verb(src, /mob/living/carbon/human/proc/bloody_write_paper)
 
 /mob/living/carbon/human/can_inject(var/mob/user, var/error_msg, var/target_zone)
 	. = 1
@@ -1725,11 +1450,29 @@ var/list/rank_prefix = list(\
 	return
 
 //generates realistic-ish pulse output based on preset levels
+/mob/living/carbon/human/proc/get_pulse(var/method)	//method 0 is for hands, 1 is for machines, more accurate
+	var/temp = 0
+	switch(pulse())
+		if(PULSE_NONE)
+			return "0"
+		if(PULSE_SLOW)
+			temp = rand(40, 60)
+		if(PULSE_NORM)
+			temp = rand(60, 90)
+		if(PULSE_FAST)
+			temp = rand(90, 120)
+		if(PULSE_2FAST)
+			temp = rand(120, 160)
+		if(PULSE_THREADY)
+			return method ? ">250" : "extremely weak and fast, patient's artery feels like a thread"
+	return "[method ? temp : temp + rand(-10, 10)]"
+//			output for machines^	^^^^^^^output for people^^^^^^^^^
 
-/mob/living/carbon/human/pulse()
+/mob/living/carbon/human/proc/pulse()
 	if(stat == DEAD || !(organ_list_by_process(OP_HEART).len))
 		return PULSE_NONE
-	return ..()
+	else
+		return pulse
 
 /mob/living/carbon/human/verb/lookup()
 	set name = "Look up"

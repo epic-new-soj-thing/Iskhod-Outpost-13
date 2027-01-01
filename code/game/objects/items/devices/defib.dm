@@ -3,7 +3,7 @@
 
 //backpack item
 /obj/item/device/defib_kit
-	name = "auto-resuscitator"
+	name = "defibrillator"
 	desc = "A device that delivers powerful shocks to detachable paddles that resuscitate incapacitated patients."
 	icon = 'icons/obj/defibrillator.dmi'
 	icon_state = "defibunit"
@@ -176,8 +176,8 @@
 */
 
 /obj/item/device/defib_kit/compact
-	name = "compact auto-resuscitator"
-	desc = "A belt-equipped auto-resuscitator that can be rapidly deployed."
+	name = "compact defibrillator"
+	desc = "A belt-equipped defibrillator that can be rapidly deployed."
 	icon_state = "defibcompact"
 	item_state = "defibcompact"
 	w_class = ITEM_SIZE_NORMAL
@@ -191,9 +191,8 @@
 	cell_type = /obj/item/cell/medium
 
 /obj/item/device/defib_kit/compact/combat
-	name = "combat auto-resuscitator"
-	icon_state = "defibcompact_adv"
-	desc = "A belt-equipped blood-red and blue belted auto-resuscitator that can be rapidly deployed. Does not have the restrictions or safeties of conventional auto-resuscitators and can revive through space suits."
+	name = "combat defibrillator"
+	desc = "A belt-equipped blood-red defibrillator that can be rapidly deployed. Does not have the restrictions or safeties of conventional defibrillators and can revive through space suits."
 	paddle_type = /obj/item/shockpaddles/linked/combat
 
 	oxygain = 40
@@ -203,8 +202,8 @@
 
 
 /obj/item/device/defib_kit/compact/combat/adv
-	name = "advanced auto-resuscitator"
-	desc = "A belt-equipped VA branded auto-resuscitator that can be rapidly deployed. Does not have the restrictions or safeties of conventional auto-resuscitators and can revive through space suits."
+	name = "advanced defibrillator"
+	desc = "A belt-equipped SI branded defibrillator that can be rapidly deployed. Does not have the restrictions or safeties of conventional defibrillators and can revive through space suits."
 	paddle_type = /obj/item/shockpaddles/linked/combat/advanced
 	icon_state = "advdefibcompact"
 
@@ -222,16 +221,15 @@
 	chargetime = (1 SECONDS)
 
 /obj/item/shockpaddles/linked/combat/advanced
-	name = "advanced auto-resuscitator paddles"
+	name = "advanced defibrillator paddles"
 	desc = "A pair of ploymore-gripped paddles with flat metals surfaces that are used to deliver powerful controled electric shocks."
 	si_only = TRUE
 	advanced_pads = TRUE
-	works_on_synthetics = TRUE // SI defib works on both organics and synths
 
 //paddles
 
 /obj/item/shockpaddles
-	name = "auto-resuscitator paddles"
+	name = "defibrillator paddles"
 	desc = "A pair of plastic-gripped paddles with flat metal surfaces that are used to deliver powerful electric shocks."
 	icon = 'icons/obj/defibrillator.dmi'
 	icon_state = "defibpaddles"
@@ -249,7 +247,6 @@
 	var/chargecost = 500 //units of charge per zap	//With the default APC level cell, this allows 4 shocks
 	var/burn_damage_amt = 5
 	var/use_on_synthetic = 0 //If 1, this is only useful on FBPs, if 0, this is only useful on fleshies
-	var/works_on_synthetics = FALSE //If TRUE, can be used on both organics and synths (e.g. SI advanced defib)
 
 	var/advanced_pads = FALSE
 	var/si_only = FALSE
@@ -310,10 +307,9 @@
 
 //Checks for various conditions to see if the mob is revivable
 /obj/item/shockpaddles/proc/can_defib(mob/living/carbon/human/H) //This is checked before doing the defib operation
-	// Jumper and SI defib can target synths/FBPs (they have NO_SCAN)
-	if((H.species.flags & NO_SCAN) && !use_on_synthetic && !works_on_synthetics)
+	if((H.species.flags & NO_SCAN))
 		return "buzzes: \"Unrecogized physiology. Operation aborted.\""
-	else if(H.isSynthetic() && !use_on_synthetic && !works_on_synthetics)
+	else if(H.isSynthetic() && !use_on_synthetic)
 		return "buzzes: \"Synthetic Body. Operation aborted.\""
 	else if(!H.isSynthetic() && use_on_synthetic)
 		return "buzzes: \"Organic Body. Operation aborted.\""
@@ -330,7 +326,7 @@
 
 	var/deadtime = world.time - H.timeofdeath
 	if (deadtime > DEFIB_TIME_LIMIT && !H.isSynthetic())
-		return "buzzes: \"Resuscitation failed - Excessive neural degeneration. Begin neural regeneration before further attempts.\""
+		return "buzzes: \"Resuscitation failed - Excessive neural degeneration. Further attempts futile.\""
 /* commenting this out for now due to it seeming to be a bit *too* sensitive.
 	if(H.getBrainLoss() >= 200)
 		return "buzzes: \"Resuscitation failed - Massive neural damage. Further attempts futile.\""
@@ -339,13 +335,12 @@
 
 	if(H.isSynthetic())
 		if(H.health + H.getOxyLoss() + H.getToxLoss() <= HEALTH_THRESHOLD_DEAD)
-			return "buzzes: \"Resuscitation failed - Severe bodily damage makes recovery of patient impossible via jumper cables. Begin manual repair before further attempts.\""
+			return "buzzes: \"Resuscitation failed - Severe damage detected. Begin manual repair before further attempts futile.\""
 
 	else if(H.health + H.getOxyLoss() <= HEALTH_THRESHOLD_DEAD || (HUSK in H.mutations) || can_defib(H))
-		return "buzzes: \"Resuscitation failed - Severe bodily damage makes recovery of patient impossible via auto-resuscitator. Begin medical intervention before further attempts.\""
+		return "buzzes: \"Resuscitation failed - Severe tissue damage makes recovery of patient impossible via defibrillator. Further attempts futile.\""
 
-	// Skip vital organ check for synths when using jumper cables - they're meant to be revivable in a bad state
-	var/bad_vital_organ = (H.isSynthetic() && use_on_synthetic) ? null : check_vital_organs(H)
+	var/bad_vital_organ = check_vital_organs(H)
 	if(bad_vital_organ)
 		return bad_vital_organ
 
@@ -388,7 +383,7 @@
 	if(!heart)
 		return TRUE
 
-	var/blood_volume = round((H.vessel.get_reagent_amount(H.species.blood_reagent)/H.species.blood_volume)*100)
+	var/blood_volume = round((H.vessel.get_reagent_amount("blood")/H.species.blood_volume)*100)
 	if(!heart || heart.is_broken())
 		blood_volume *= 0.3
 	else if(heart.is_bruised())
@@ -611,7 +606,7 @@
 
 		M.stats.changeStat(stat_to_change, -rngStatRemoved)
 		log_and_message_admins("Removed [-rngStatRemoved] to the [stat_to_change] stat of [M.real_name]")
-
+	
 	if(!M.stats.getPerk(PERK_REZ_SICKNESS) && !M.stats.getPerk(PERK_REZ_SICKNESS_SEVERE) && !M.stats.getPerk(PERK_REZ_SICKNESS_FATAL))
 		switch(M.stats.getStat(STAT_TGH))
 			if(-1200 to 40)
@@ -625,15 +620,15 @@
 				log_and_message_admins("Added mild revival sickness to [M].")
 	*/
 /obj/item/shockpaddles/proc/apply_brain_damage(mob/living/carbon/human/H, var/deadtime)
+	if(deadtime < DEFIB_TIME_LOSS) return
+
 	if(!H.should_have_process(BP_BRAIN)) return //no brain
 
 	var/obj/item/organ/internal/vital/brain/brain = H.random_organ_by_process(BP_BRAIN)
 	if(!brain) return //no brain
 
-	// Defibrillation process: first remove all brain damage, then apply 80 brain damage
-	// This represents the trauma of electrical shock to restart the heart
-	H.setBrainLoss(0) // Clear all existing brain damage
-	H.adjustBrainLoss(80) // Apply 80 brain damage as revival penalty
+	var/brain_damage = CLAMP((deadtime - DEFIB_TIME_LOSS)/(DEFIB_TIME_LIMIT - DEFIB_TIME_LOSS)*brain.max_damage, H.getBrainLoss(), brain.max_damage)
+	H.setBrainLoss(brain_damage)
 
 /obj/item/shockpaddles/proc/make_announcement(var/message, var/msg_class)
 	audible_message("<b>\The [src]</b> [message]", "\The [src] vibrates slightly.")
@@ -664,8 +659,8 @@
 	..()
 
 /obj/item/shockpaddles/robot
-	name = "auto-resuscitator paddles"
-	desc = "A pair of advanced resuscitator paddles powered by a robot's internal power cell, able to penetrate thick clothing."
+	name = "defibrillator paddles"
+	desc = "A pair of advanced shockpaddles powered by a robot's internal power cell, able to penetrate thick clothing."
 	chargecost = 50
 	combat = 1
 	use_on_synthetic = 0
@@ -685,8 +680,8 @@
 		return (R.cell && R.cell.checked_use(charge_amt))
 
 /obj/item/shockpaddles/robot/combat
-	name = "combat auto-resuscitator paddles"
-	desc = "A pair of advanced resuscitator paddles powered by a robot's internal power cell, able to penetrate thick clothing.  This version \
+	name = "combat defibrillator paddles"
+	desc = "A pair of advanced shockpaddles powered by a robot's internal power cell, able to penetrate thick clothing.  This version \
 	appears to be optimized for combat situations, foregoing the safety inhabitors in favor of a faster charging time."
 	safety = 0
 	chargetime = (1 SECONDS)
@@ -741,7 +736,7 @@
 
 
 /obj/item/shockpaddles/standalone
-	desc = "A pair of resuscitator paddles powered by a small battery."
+	desc = "A pair of shockpaddles powered by a small battery."
 
 	chargecost = 20
 
@@ -791,8 +786,8 @@
 	. = ..()
 
 /obj/item/shockpaddles/robot
-	name = "auto-resuscitator paddles"
-	desc = "A pair of advanced resuscitator paddles powered by a robot's internal power cell, able to penetrate thick clothing."
+	name = "defibrillator paddles"
+	desc = "A pair of advanced shockpaddles powered by a robot's internal power cell, able to penetrate thick clothing."
 	chargecost = 50
 	combat = 1
 	icon_state = "defibpaddles0"
@@ -810,15 +805,15 @@
 		return (R.cell && R.cell.checked_use(charge_amt))
 
 /obj/item/shockpaddles/robot/combat
-	name = "combat auto-resuscitator paddles"
-	desc = "A pair of advanced resuscitation paddles powered by a robot's internal power cell, able to penetrate thick clothing.  This version \
+	name = "combat defibrillator paddles"
+	desc = "A pair of advanced shockpaddles powered by a robot's internal power cell, able to penetrate thick clothing.  This version \
 	appears to be optimized for combat situations, foregoing the safety inhabitors in favor of a faster charging time."
 	safety = 0
 	chargetime = (10)
 
 /* From the Bay port, this doesn't seem to have a sprite.
 /obj/item/shockpaddles/standalone/contractor
-	name = "auto-resuscitator paddles"
+	name = "defibrillator paddles"
 	desc = "A pair of unusual looking paddles powered by an experimental miniaturized reactor. It possesses both the ability to penetrate armor and to deliver powerful shocks."
 	icon = 'icons/obj/weapons.dmi'
 	icon_state = "defibpaddles0"
@@ -828,7 +823,7 @@
 	chargetime = (1 SECONDS)
 */
 
-//FBP Auto-resuscitators
+//FBP Defibs
 /obj/item/device/defib_kit/jumper_kit
 	name = "jumper cable kit"
 	desc = "A device that delivers powerful shocks to detachable jumper cables that are capable of reviving prosthetics chests."
@@ -840,45 +835,15 @@
 /obj/item/device/defib_kit/jumper_kit/loaded
 	cell_type = /obj/item/cell/large
 
-/obj/item/device/defib_kit/compact/jumper_advanced
-	name = "advanced jumper cable kit"
-	desc = "A VA branded jumper cable kit that can be rapidly deployed. Does not have the restrictions or safeties of conventional jumper kits and can revive synths through space suits."
-	icon_state = "jumperunit_adv"
-	item_state = "jumperunit_adv"
-	suitable_cell = /obj/item/cell/large
-	paddle_type = /obj/item/shockpaddles/linked/jumper/advanced
-	oxygain = 40
-
-/obj/item/device/defib_kit/compact/jumper_advanced/loaded
-	cell_type = /obj/item/cell/large/moebius/high
-
 /obj/item/shockpaddles/linked/jumper
 	name = "jumper cables"
 	icon_state = "jumperpaddles"
 	item_state = "jumperpaddles"
 	use_on_synthetic = 1
 
-/obj/item/shockpaddles/linked/jumper/update_icon()
-	icon_state = "jumperpaddles[wielded]"
-	item_state = "jumperpaddles[wielded]"
-	if(cooldown)
-		icon_state = "jumperpaddles[wielded]_cooldown"
-
-/obj/item/shockpaddles/linked/jumper/advanced
-	name = "advanced jumper cables"
-	desc = "A pair of polymere-gripped jumper cables with flat metal surfaces used to deliver powerful controlled shocks to synthetic lifeforms."
-	icon_state = "jumperpaddles"
-	item_state = "jumperpaddles"
-	combat = 1
-	safety = 0
-	chargetime = (1 SECONDS)
-	si_only = TRUE
-	advanced_pads = TRUE
-	use_on_synthetic = 1
-
 /obj/item/shockpaddles/robot/jumper
 	name = "jumper cables"
-	desc = "A pair of advanced resuscitator paddles powered by a robot's internal power cell, able to penetrate thick clothing."
+	desc = "A pair of advanced shockpaddles powered by a robot's internal power cell, able to penetrate thick clothing."
 	icon_state = "jumperpaddles0"
 	item_state = "jumperpaddles0"
 	use_on_synthetic = 1

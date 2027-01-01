@@ -29,8 +29,8 @@
 	icon_state = "frozenstar"
 
 /obj/structure/sign/faction/moebius
-	name = "Vesalius-Andra Laboratories"
-	desc = "A sign depicting the insignia of VA Biomechanics, the pharmaceutical and research organisation."
+	name = "Soteria Laboratories"
+	desc = "A sign depicting the insignia of Soteria Institute, the pharmaceutical and research organisation."
 	icon_state = "moebius"
 
 /obj/structure/sign/faction/neotheology
@@ -53,8 +53,8 @@
 	icon_state = "wall_cross_gold"
 
 /obj/structure/sign/faction/astersguild
-	name = "Frontier Logistics Corporation"
-	desc = "A sign depicting the insignia of Frontier Logistics, LLC; the transport monopolists."
+	name = "Lonestar Corporation"
+	desc = "A sign depicting the insignia of Lonestar Shipping Solutions, LLC; the transport monopolists."
 	icon_state = "astersguild"
 
 /obj/structure/sign/faction/technomancers

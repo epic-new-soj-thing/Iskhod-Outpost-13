@@ -365,9 +365,8 @@ GLOBAL_LIST_INIT(blacklisted_builds, list(
 
 	send_resources()
 
-	if(prefs.lastchangelog != changelog_hash) // Highlight the changelog button so players know there are updates.
-		to_chat(src, span_notice("You have unread updates in the changelog. Click the Changelog button to see what's new."))
-		winset(src, "rpane.changelog", "background-color=#3e6189;font-style=bold")
+	if(prefs.lastchangelog != changelog_hash) //bolds the changelog button on the interface so we know there are updates.
+		to_chat(src, span_info("You have unread updates in the changelog."))
 		if(config.aggressive_changelog)
 			changelog()
 
@@ -401,23 +400,10 @@ GLOBAL_LIST_INIT(blacklisted_builds, list(
 		admins -= src
 	QDEL_NULL(tooltips)
 	QDEL_NULL(loot_panel)
-	var/num_id = text2num("[src.id]")
-	if(dbcon.IsConnected() && num_id && num_id > 0)
-		var/DBQuery/query = dbcon.NewQuery("UPDATE `players` SET `last_seen` = Now() WHERE `id` = '[num_id]'")
+	if(dbcon.IsConnected())
+		var/DBQuery/query = dbcon.NewQuery("UPDATE `players` SET `last_seen` = Now() WHERE `id` = '[src.id]'")
 		if(!query.Execute())
-			// Check if it's a connection error and attempt to reconnect once
-			if(findtext(query.ErrorMsg(), "MySQL server has gone away") || findtext(query.ErrorMsg(), "Lost connection"))
-				log_debug("Player update DB: Connection lost, attempting to reconnect...")
-				if(establish_db_connection())
-					var/DBQuery/retry_query = dbcon.NewQuery("UPDATE `players` SET `last_seen` = Now() WHERE `id` = '[num_id]'")
-					if(!retry_query.Execute())
-						log_world("Failed to update players table for user with id [src.id] (retry). Error message: [retry_query.ErrorMsg()].")
-				else
-					log_debug("Failed to reconnect to database for player update (id [src.id])")
-			else
-				log_debug("Failed to update players table for user with id [src.id]. Error message: [query.ErrorMsg()].")
-	else if(!num_id || num_id <= 0)
-		log_world("Skipping player update for [ckey] - invalid player ID ([src.id])")
+			log_world("Failed to update players table for user with id [src.id]. Error message: [query.ErrorMsg()].")
 	Master.UpdateTickRate()
 	..() //Even though we're going to be hard deleted there are still some things that want to know the destroy is happening
 	return QDEL_HINT_HARDDEL_NOW
@@ -538,7 +524,7 @@ GLOBAL_LIST_INIT(blacklisted_builds, list(
 		// Get existing player from DB
 		var/DBQuery/query = dbcon.NewQuery("SELECT `id`, `registered`, `first_seen` from `players` WHERE `ckey` = '[src.ckey]'")
 		if(!query.Execute())
-			log_debug("Failed to get player record for user with ckey '[src.ckey]'. Error message: [query.ErrorMsg()].")
+			log_world("Failed to get player record for user with ckey '[src.ckey]'. Error message: [query.ErrorMsg()].")
 
 		// Not their first time here
 		else if(query.NextRow())
@@ -553,17 +539,7 @@ GLOBAL_LIST_INIT(blacklisted_builds, list(
 			var/DBQuery/query_update = dbcon.NewQuery("UPDATE `players` SET `last_seen` = Now(), `ip` = '[src.address]', `cid` = '[src.computer_id]', `byond_version` = '[src.byond_version]', `country` = '[src.country_code]' WHERE `id` = [src.id]")
 
 			if(!query_update.Execute())
-				// Check if it's a connection error and attempt to reconnect once
-				if(findtext(query_update.ErrorMsg(), "MySQL server has gone away") || findtext(query_update.ErrorMsg(), "Lost connection"))
-					log_debug("Player login DB: Connection lost, attempting to reconnect...")
-					if(establish_db_connection())
-						var/DBQuery/retry_update = dbcon.NewQuery("UPDATE `players` SET `last_seen` = Now(), `ip` = '[src.address]', `cid` = '[src.computer_id]', `byond_version` = '[src.byond_version]', `country` = '[src.country_code]' WHERE `id` = [src.id]")
-						if(!retry_update.Execute())
-							log_world("Failed to update players table for user with id [src.id] (retry). Error message: [retry_update.ErrorMsg()].")
-					else
-						log_debug("Failed to reconnect to database for player login update (id [src.id])")
-				else
-					log_world("Failed to update players table for user with id [src.id]. Error message: [query_update.ErrorMsg()].")
+				log_world("Failed to update players table for user with id [src.id]. Error message: [query_update.ErrorMsg()].")
 
 		//Panic bunker - player not in DB, so they get kicked
 		else if(config.panic_bunker && !holder && !deadmin_holder && !(ckey in GLOB.PB_bypass))

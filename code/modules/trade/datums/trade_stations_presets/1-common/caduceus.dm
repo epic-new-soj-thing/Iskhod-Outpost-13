@@ -9,7 +9,6 @@
 	uid = "moe_basic"
 	spawn_always = TRUE
 	markup = COMMON_GOODS
-	export_point_cost_mult = 1
 	offer_limit = 20
 	base_income = 1600
 	wealth = 0
@@ -52,9 +51,7 @@
 			/obj/item/reagent_containers/blood/BPlus,
 			/obj/item/reagent_containers/blood/BMinus,
 			/obj/item/reagent_containers/blood/OPlus,
-			/obj/item/reagent_containers/blood/OMinus,
-			/obj/item/reagent_containers/blood/plant,
-			/obj/item/reagent_containers/blood/slime
+			/obj/item/reagent_containers/blood/OMinus
 		),
 		"Protection" = list(
 			/obj/item/clothing/suit/radiation = good_data("Radiation Suit", list(3, 4), 600),

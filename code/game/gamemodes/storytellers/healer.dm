@@ -1,7 +1,7 @@
 /datum/storyteller/healer
 	config_tag = "healer"
 	name = "The Healer"
-	welcome = "Welcome to the Iskhod Outpost! We hope you enjoy your stay!"
+	welcome = "Welcome to the Nadezhda colony! We hope you enjoy your stay!"
 	description = "Peaceful and relaxed storyteller who will try to help the colony a little."
 
 	gain_mult_mundane = 1.1
@@ -17,5 +17,5 @@
 	EVENT_LEVEL_MUNDANE = 0, //Mundane
 	EVENT_LEVEL_MODERATE = 0, //Moderate
 	EVENT_LEVEL_MAJOR = 0, //Major
-	EVENT_LEVEL_ROLESET = 0 //Roleset
+	EVENT_LEVEL_ROLESET = -999 //Roleset
 	)

@@ -79,8 +79,8 @@ var/global/datum/computer_file/data/email_account/service/payroll/payroll_mailer
 
 	payroll_mailer = new
 
-	// News channels are created at global init, and DB loading happens
-	// when the database connection is established (in world/proc/connectDB).
+	news_network.CreateFeedChannel("Nyx Daily", "SolGov Minister of Information", 1, 1)
+	news_network.CreateFeedChannel("The Gibson Gazette", "Editor Mike Hammers", 1, 1)
 
 	for(var/loc_type in typesof(/datum/trade_destination) - /datum/trade_destination)
 		var/datum/trade_destination/D = new loc_type
@@ -94,12 +94,6 @@ var/global/datum/computer_file/data/email_account/service/payroll/payroll_mailer
 
 	station_account = department_accounts[DEPARTMENT_COMMAND]
 
-	for(var/obj/item/device/eftpos/medical/M in world)
-		M.initialize_linked_account()
-
-	for(var/obj/item/device/eftpos/medical/roboticist/R in world)
-		R.initialize_linked_account()
-
 	for(var/obj/machinery/vending/V in GLOB.machines)
 		if(V.vendor_department)
 			V.earnings_account = department_accounts[V.vendor_department]
@@ -109,12 +103,12 @@ var/global/datum/computer_file/data/email_account/service/payroll/payroll_mailer
 	economy_init = 1
 	return 1
 
+
 /proc/create_department_account(var/datum/department/department)
 	next_account_number = rand(111111, 999999)
 
 	var/datum/money_account/department_account = new()
 	department_account.account_name = "[department.name] Account"
-	department_account.owner_name = department.name
 	department_account.account_number = rand(111111, 999999)
 	department.account_number = department_account.account_number
 	department_account.wage = (department.budget_base + department.budget_personnel)
@@ -124,11 +118,11 @@ var/global/datum/computer_file/data/email_account/service/payroll/payroll_mailer
 	department_account.wage = department.get_total_budget()
 
 	department_account.department_id = department.id
-	if(department.id in DEPARTMENT_SERVICE)
+	if(department.id in DEPARTMENT_LSS)
 		department_account.can_make_accounts = TRUE
 
 	//create an entry in the account transaction log for when it was created
-	var/datum/transaction/T = new(department.account_initial_balance, department_account.owner_name, "Account creation", "Frontier Logistics Terminal #277")
+	var/datum/transaction/T = new(department.account_initial_balance, department_account.owner_name, "Account creation", "Lonestar Shipping Solutions Terminal #277")
 	T.date = "2 April, 2649"
 	T.time = "11:24"
 

@@ -1,5 +1,5 @@
 /datum/job/chief_engineer
-	title = "Chief Engineer"
+	title = "Guild Master"
 	flag = GUILDMASTER
 	head_position = 1
 	department = DEPARTMENT_ENGINEERING
@@ -7,17 +7,14 @@
 	faction = MAP_FACTION
 	total_positions = 1
 	spawn_positions = 1
-	supervisors = "the Facility Director and the Iskhod Council"
+	supervisors = "the Nadezhda Council"
 	difficulty = "Medium."
 	selection_color = "#c7b97b"
 	req_admin_notify = 1
 	playtimerequired = 1200
 	wage = WAGE_COMMAND
-	hud_icon = "chiefengineer"
-
-
 	ideal_character_age = 50
-	minimum_character_age = 30
+	minimum_character_age = 25
 	health_modifier = 5
 
 	disallow_species = list(FORM_SOTSYNTH, FORM_BSSYNTH, FORM_CHURCHSYNTH, FORM_NASHEF)
@@ -48,40 +45,38 @@
 							 /datum/computer_file/program/shield_control,
 							 /datum/computer_file/program/reports)
 
-	description = "The Chief Engineer is the head of the Artificers Guild, a group of skilled engineers. This colony is your pride.<br>\
+	description = "The Guild Master is the head of the Artificers Guild, a group of skilled engineers. This colony is your pride.<br>\
 	You are to keep the colony running and constantly improve it as much as you are able. Let none question the efficacy of your labors.<br>\
 	As a leader, it is far more efficient for you to delegate work than attempting to solve everything yourself - spread the labor.<br>\
 	Machinery across the colony is your responsibility. Let no outsiders interfere or intrude into your domain - even Command staff are no exception.<br>\
 	Treat every Guild member like your family. Keep them paid, fed and safe. You may be a part of the wider colony, but your own come first."
 
-	duties = "Manage the Engineers - set tasks and areas of focus.<br>\
-	Strive to protect the rights of your Engineers, as well as their safety and health.<br>\
+	duties = "Manage the Guild Adepts - set tasks and areas of focus.<br>\
+	Strive to protect the rights of your Adepts, as well as their safety and health.<br>\
 	Conduct your own repairs and projects as required - especially when low staffed. "
 
 	perks = list(PERK_INSPIRATION, PERK_HANDYMAN)
 
 /obj/landmark/join/start/chief_engineer
-	name = "Chief Engineer"
+	name = "Guild Master"
 	icon_state = "player-orange-officer"
 	join_tag = /datum/job/chief_engineer
 
 
 /datum/job/technomancer
-	title = "Guild Engineer"
+	title = "Guild Adept"
 	flag = ADEPT
 	department = DEPARTMENT_ENGINEERING
 	department_flag = ENGINEERING
 	faction = MAP_FACTION
 	total_positions = 3
 	spawn_positions = 3
-	supervisors = "the Chief Engineer"
+	supervisors = "the Guild Master"
 	difficulty = "Medium."
 	selection_color = "#d5c88f"
 	wage = WAGE_PROFESSIONAL
-	hud_icon = "engineer"
-
 	outfit_type = /decl/hierarchy/outfit/job/engineering/engineer
-	alt_titles = list("Electrician", "Mechanical Engineer")
+	alt_titles = list("Guild Electrician", "Guild Mechanical Engineer")
 	access = list(
 		access_eva, access_engine, access_engine_equip, access_tech_storage, access_maint_tunnels,
 		access_external_airlocks, access_construction, access_atmospherics
@@ -106,10 +101,10 @@
 							 /datum/computer_file/program/camera_monitor,
 							 /datum/computer_file/program/shield_control)
 
-	description = "The Engineer is a member of one of the greatest engineering guilds in the galaxy, contracted to maintain this colony.<br>\
+	description = "The Guild Adept is a member of one of the greatest engineering guilds in the galaxy, contracted to maintain this colony.<br>\
 Your main priority is ensuring the setup and maintenance of the colonies power grid. Seek guidance on this complex task if untrained.<br>\
 Outside of this, you should devote time to learning and configuring various systems. Everything can be improved and new constructs can be made.<br>\
-This upgrade culture extends to your own arsenal - mod and upgrade your tools with parts from maintenance, purchased from Frontier Logistics or the Prospectors.<br>\
+This upgrade culture extends to your own arsenal - mod and upgrade your tools with parts from maintenance, purchased from Lonestar or the Prospectors.<br>\
 Do not let outsiders, even Command Staff, interfere with the duties of the Guild. And remember - be ready to respond to emergency calls at any time."
 
 	duties = "Start up the solars and generators.<br>\
@@ -120,7 +115,7 @@ Do not let outsiders, even Command Staff, interfere with the duties of the Guild
 	perks = list(PERK_INSPIRATION, PERK_HANDYMAN)
 
 /obj/landmark/join/start/technomancer
-	name = "Guild Engineer"
+	name = "Guild Adept"
 	icon_state = "player-orange"
 	join_tag = /datum/job/technomancer
 
@@ -132,7 +127,7 @@ Do not let outsiders, even Command Staff, interfere with the duties of the Guild
 	faction = MAP_FACTION
 	total_positions = 2
 	spawn_positions = 2
-	supervisors = "the Chief Engineer"
+	supervisors = "the Guild Master"
 	difficulty = "Medium."
 	selection_color = "#d5c88f"
 	wage = WAGE_LABOUR_INTERN
@@ -141,7 +136,7 @@ Do not let outsiders, even Command Staff, interfere with the duties of the Guild
 		access_eva, access_engine, access_engine_equip, access_tech_storage, access_maint_tunnels,
 		access_external_airlocks, access_construction, access_atmospherics
 	)
-	hud_icon = "apprentice"
+
 	disallow_species = list(FORM_SOTSYNTH, FORM_BSSYNTH, FORM_NASHEF)
 
 	stat_modifiers = list(
@@ -159,17 +154,17 @@ Do not let outsiders, even Command Staff, interfere with the duties of the Guild
 							 /datum/computer_file/program/camera_monitor,
 							 /datum/computer_file/program/shield_control)
 
-	description = "The Apprentice is a member of one of the greatest engineering guilds in the galaxy, contracted to maintain this colony.<br>\
-Your main priority is becoming just like a real Engineer. Seek guidance on this complex task if untrained.<br>\
+	description = "The Guild Adept is a member of one of the greatest engineering guilds in the galaxy, contracted to maintain this colony.<br>\
+Your main priority is becoming just like a real Guild Adept. Seek guidance on this complex task if untrained.<br>\
 Outside of this, you should devote time to learning and configuring various systems. Everything can be improved, and new constructs can be made.<br>\
-This upgrade culture extends to your own arsenal - mod and upgrade your tools with parts from maintenance, purchased from Frontier Logistics or the Prospectors.<br>\
+This upgrade culture extends to your own arsenal - mod and upgrade your tools with parts from maintenance, purchased from Lonestar or the Prospectors.<br>\
 Do not let outsiders, even Command Staff, interfere with the duties of the Guild. And remember - be ready to respond to emergency calls at any time."
 
 	duties = "Start up the solars and generators.<br>\
 	Repair anything and anyone that needs some maintenance.<br>\
 	Respond to distress calls and patch breaches in the walls.<br>\
 	Keep every part of the colony powered, oxygenated, and ready to use.<br>\
-	learn how to be an Engineer."
+	Learn how to be a Guild Adept."
 
 	perks = list(PERK_INSPIRATION, PERK_HANDYMAN)
 
@@ -178,46 +173,4 @@ Do not let outsiders, even Command Staff, interfere with the duties of the Guild
 	name = "Guild Apprentice"
 	icon_state = "player-orange-lower"
 	join_tag = /datum/job/apprentice
-
-/datum/job/janitor
-	title = "Disposals Technician"
-	flag = JANITOR
-	department = DEPARTMENT_ENGINEERING
-	department_flag = ENGINEERING
-	faction = MAP_FACTION
-	total_positions = 2
-	spawn_positions = 2
-	supervisors = "the Chief Engineer"
-	difficulty = "Easy."
-	selection_color = "#d5c88f"
-	alt_titles = list("Custodian","Sanitation Technician")
-	access = list(access_janitor, access_maint_tunnels, access_morgue, access_hydroponics, access_bar, access_kitchen, access_engine, access_engine_equip, access_tech_storage, access_eva, access_external_airlocks, access_construction, access_atmospherics)
-	wage = WAGE_LABOUR_HAZARD
-	health_modifier = 5
-	outfit_type = /decl/hierarchy/outfit/job/service/janitor
-	hud_icon = "janitor"
-	perks = list(PERK_MARKET_PROF, /datum/perk/job/jingle_jangle, /datum/perk/neat) //Union has revoked their chemistry privileges
-
-	stat_modifiers = list(
-		STAT_ROB = 10,
-		STAT_BIO = 10,
-		STAT_VIG = 20,
-		STAT_TGH = 20,
-	)
-
-	software_on_spawn = list(/datum/computer_file/program/camera_monitor)
-	description = "The Disposals Technician, well paid but rarely respected, nevertheless provides a valuable service.<br>\
-	You will trundle around the colony, armed with your trusty janicart full of cleaning supplies, disposing of trash and pests.<br>\
-	Some minor maintenance also falls within your duties. Fix lights, correct broken vendors, replace floor tiles - ease the guild burden.<br>\
-	Although your status is miserable, your knowledge of maintenance may lead you to some valuable salvage for some extra cash."
-
-	duties = "Clean blood, dirt, rubble and messes. Don't clean up crime scenes!<br>\
-		Conduct minor repairs and maintenance when engineers aren't available.<br>\
-		Restock Newscasters to at least 15 prints.<br>\
-		Deploy traps on burrows and do your best to handle the ongoing roach and spider problem."
-
-/obj/landmark/join/start/janitor
-	name = "Disposals Technician"
-	icon_state = "player-black"
-	join_tag = /datum/job/janitor
 

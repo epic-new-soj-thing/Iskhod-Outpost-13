@@ -47,7 +47,7 @@
 		return
 	if(owner.stat == DEAD)	//not a drain anymore
 		return
-	if(!is_usable() && is_broken())
+	if(!is_usable())
 		owner.Paralyse(3)
 		return
 	var/cost = get_servo_cost()
@@ -90,8 +90,6 @@
 
 /obj/item/organ/internal/cell/replaced_mob(mob/living/carbon/human/target)
 	..()
-	if(!owner || !owner.isSynthetic())
-		return
 	// This is very ghetto way of rebooting an IPC. TODO better way.
 	if(owner.stat == DEAD)
 		/* Code stolen from 'modules/mob/living/living.dm' after line 428. We can't directly call the revive() proc, because that heal everything, but we can take some parts of it.
@@ -135,15 +133,6 @@
 		BITSET(owner.hud_updateflag, HEALTH_HUD)
 		BITSET(owner.hud_updateflag, STATUS_HUD)
 		BITSET(owner.hud_updateflag, LIFE_HUD)
-
-		if(owner.stats)
-			if(owner.stats.getPerk(PERK_REZ_SICKNESS_MILD))
-				owner.stats.removePerk(PERK_REZ_SICKNESS_MILD)
-			if(owner.stats.getPerk(PERK_REZ_SICKNESS))
-				owner.stats.removePerk(PERK_REZ_SICKNESS)
-			if(owner.stats.getPerk(PERK_REZ_SICKNESS_SEVERE))
-				owner.stats.removePerk(PERK_REZ_SICKNESS_SEVERE)
-			owner.stats.addPerk(PERK_REZ_SICKNESS_FATAL)
 
 		owner.visible_message(SPAN_DANGER("\The [owner] twitches visibly!"))
 

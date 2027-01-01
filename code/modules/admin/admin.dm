@@ -27,9 +27,8 @@ var/global/floorIsLava = 0
 	for(var/client/C in admins)
 		if(check_rights(R_ADMIN | R_DEBUG, 0, C.mob))
 			if(C.get_preference_value(/datum/client_preference/staff/show_attack_logs) == GLOB.PREF_SHOW)
-				// Wrap attack messages so frontend can classify them as both admin logs and attack logs
-				var/msg = "<span class=\"attack_log\"><span class=\"prefix\">[create_text_tag(tag, "[tagtext]:", C)]</span> <span class=\"message\">[text]</span></span>"
-				to_chat(C, html = msg, type = MESSAGE_TYPE_ATTACKLOG)
+				var/msg = "<span class=\"log_message\"><span class=\"prefix\">[create_text_tag(tag, "[tagtext]:", C)]</span> <span class=\"message\">[text]</span></span>"
+				to_chat(C, msg)
 
 /**
  * Sends a message to the staff able to see admin tickets
@@ -153,7 +152,6 @@ ADMIN_VERB_ADD(/datum/admins/proc/show_player_panel, null, TRUE)
 		<A href='?src=\ref[src];newban=\ref[M]'>Ban</A> |
 		<A href='?src=\ref[src];jobban2=\ref[M]'>Jobban</A> |
 		<A href='?src=\ref[src];notes=show;mob=\ref[M]'>Notes</A> |
-		[(config.centcom_api_enabled && M.ckey) ? "<A href='?src=\ref[src];centcom_bans=\ref[M]'>CentCom</A> | " : ""]
 		<A href='?src=\ref[src];adminpmhistory=\ref[M]'>AdminPM History</A>
 
 	"}
@@ -391,7 +389,7 @@ ADMIN_VERB_ADD(/datum/admins/proc/access_news_network, R_ADMIN, FALSE)
 			dat+="<B>[src.admincaster_feed_channel.channel_name]: </B><FONT SIZE=1>\[created by: <FONT COLOR='maroon'>[src.admincaster_feed_channel.author]</FONT>\]</FONT><HR>"
 			if(src.admincaster_feed_channel.censored)
 				dat+={"
-					<FONT COLOR='red'><B>ATTENTION: </B></FONT>This channel has been deemed as threatening to the welfare of the Iskhod Outpost, and marked with a [company_name] D-Notice.<BR>
+					<FONT COLOR='red'><B>ATTENTION: </B></FONT>This channel has been deemed as threatening to the welfare of the Nadezhda colony, and marked with a [company_name] D-Notice.<BR>
 					No further feed story additions are allowed while the D-Notice is in effect.<BR><BR>
 				"}
 			else
@@ -458,7 +456,7 @@ ADMIN_VERB_ADD(/datum/admins/proc/access_news_network, R_ADMIN, FALSE)
 			"}
 			if(src.admincaster_feed_channel.censored)
 				dat+={"
-					<FONT COLOR='red'><B>ATTENTION: </B></FONT>This channel has been deemed as threatening to the welfare of the Iskhod Outpost, and marked with a [company_name] D-Notice.<BR>
+					<FONT COLOR='red'><B>ATTENTION: </B></FONT>This channel has been deemed as threatening to the welfare of the Nadezhda colony, and marked with a [company_name] D-Notice.<BR>
 					No further feed story additions are allowed while the D-Notice is in effect.<BR><BR>
 				"}
 			else
@@ -609,14 +607,12 @@ ADMIN_VERB_ADD(/datum/admins/proc/restart, R_SERVER, FALSE)
 	if(confirm == "Cancel")
 		return
 	if(confirm == "Yes")
-		var/run_update = (alert("Run server update before restart? (Linux: runs byond_update script)", "Restart", "Yes", "No - restart only") == "Yes")
 		to_chat(world, "<span class='danger'>Restarting world!</span> <span class='notice'>Initiated by [usr.client.holder.fakekey ? "Admin" : usr.key]!</span>")
-		log_admin("[key_name(usr)] initiated a reboot[run_update ? " (with update)" : " (no update)"].\n")
+		log_admin("[key_name(usr)] initiated a reboot.")
+
+
 		sleep(50)
-		if(run_update)
-			RunPendingUpdateAndReboot()
-		else
-			world.Reboot()
+		world.Reboot()
 
 
 ADMIN_VERB_ADD(/datum/admins/proc/announce, R_ADMIN, FALSE)
@@ -813,25 +809,6 @@ ADMIN_VERB_ADD(/datum/admins/proc/resume, R_SERVER, FALSE)
 	to_chat(world, "<b>The game will start soon.</b>")
 	log_admin("[key_name(usr)] removed the delay.")
 
-ADMIN_VERB_ADD(/datum/admins/proc/end_round, R_SERVER, FALSE)
-/datum/admins/proc/end_round()
-	set category = "Server"
-	set desc="End the round now without a vote (normal round end, no immediate restart)"
-	set name="End Round"
-
-	if(!check_rights(R_SERVER))
-		return
-	if(SSticker.current_state != GAME_STATE_PLAYING)
-		to_chat(usr, "<span class='warning'>The round is not in progress.</span>")
-		return
-	if(SSticker.scheduled_restart && SSticker.scheduled_restart < world.time)
-		to_chat(usr, "<span class='warning'>The round is already ending.</span>")
-		return
-	SSticker.scheduled_restart = world.time
-	log_admin("[key_name(usr)] has manually ended the round.")
-	message_admins("\blue [key_name(usr)] has manually ended the round.", 1)
-	to_chat(world, SPAN_NOTICE("<b>An admin has ended the round.</b>"))
-
 ADMIN_VERB_ADD(/datum/admins/proc/adjump, R_SERVER, FALSE)
 /datum/admins/proc/adjump()
 	set category = "Server"
@@ -862,14 +839,14 @@ ADMIN_VERB_ADD(/datum/admins/proc/adrev, R_SERVER, FALSE)
 ADMIN_VERB_ADD(/datum/admins/proc/immreboot, R_SERVER, FALSE)
 /datum/admins/proc/immreboot()
 	set category = "Server"
-	set desc="Reboots the server immediately with no update"
+	set desc="Reboots the server post haste"
 	set name="Immediate Reboot"
 	if(!usr.client.holder)
 		return
-	if(alert("Reboot server immediately? (No update will run.)", "Immediate Reboot", "Yes", "No") == "No")
+	if( alert("Reboot server?",,"Yes","No") == "No")
 		return
 	to_chat(world, "\red <b>Rebooting world!</b> \blue Initiated by [usr.client.holder.fakekey ? "Admin" : usr.key]!")
-	log_admin("[key_name(usr)] initiated an immediate reboot (no update).\n")
+	log_admin("[key_name(usr)] initiated an immediate reboot.")
 	world.Reboot()
 
 

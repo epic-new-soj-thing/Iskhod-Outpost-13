@@ -13,18 +13,18 @@
 /obj/item/stack/rods/random,
 /obj/item/stack/rods/random,
 /turf/simulated/floor/industrial/bricks_fixed,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "q" = (
 /obj/structure/reagent_dispensers/watertank/derelict,
 /turf/simulated/floor/industrial/bricks_fixed,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "u" = (
 /obj/machinery/light/small{
 	dir = 1
 	},
 /obj/random/pouch/hardcase,
 /turf/simulated/floor/industrial/bricks_fixed,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "v" = (
 /obj/structure/table/rack/shelf,
 /obj/item/cement_bag,
@@ -41,24 +41,24 @@
 /obj/item/clothing/shoes/workboots,
 /obj/item/clothing/head/hardhat/yellow,
 /turf/simulated/floor/industrial/bricks_fixed,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "H" = (
 /obj/structure/table/rack/shelf,
 /obj/item/tool/hammer,
 /obj/item/tool/crowbar,
 /obj/item/stack/rods/random,
 /turf/simulated/floor/industrial/bricks_fixed,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "O" = (
 /turf/simulated/floor/industrial/bricks_fixed,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "U" = (
 /obj/structure/table/rack/shelf,
 /obj/item/reagent_containers/glass/bucket,
 /obj/item/stack/rods/random,
 /obj/item/stack/rods/random,
 /turf/simulated/floor/industrial/bricks_fixed,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 
 (1,1,1) = {"
 q

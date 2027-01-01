@@ -1,5 +1,5 @@
 /datum/reagent/organic/blood
-	data = new/list("donor" = null, "species" = "Human", "blood_DNA" = null, "blood_type" = null, "blood_color" = "#A10808", "resistances" = null, "trace_chem" = null, "carrion" = null)
+	data = new/list("donor" = null, "species" = "Human", "blood_DNA" = null, "blood_type" = null, "blood_colour" = "#A10808", "resistances" = null, "trace_chem" = null, "carrion" = null)
 	name = "Blood"
 	id = "blood"
 	reagent_state = LIQUID
@@ -13,69 +13,12 @@
 	glass_desc = "Are you sure this is tomato juice?"
 	nerve_system_accumulations = 0
 	common = TRUE //Everyone knows what blood looks like
-	liver_dependent = FALSE // Blood doesn't require liver processing
 
 /datum/reagent/organic/blood/initialize_data(var/newdata)
 	..()
-	if(data && data["blood_color"])
-		color = data["blood_color"]
+	if(data && data["blood_colour"])
+		color = data["blood_colour"]
 	return
-
-/datum/reagent/organic/blood/synthetic
-	id = "synthetic_blood"
-	name = "Synthetic Blood"
-	description = "A blue, oxygen-carrying fluid used in full-body prosthetics."
-	color = "#365583ff"
-	data = new/list("donor" = null, "species" = "Synthetic", "blood_DNA" = null, "blood_type" = null, "blood_color" = "#247CFF", "resistances" = null, "trace_chem" = null, "carrion" = null)
-
-/datum/reagent/organic/blood/oil
-	id = "synth_oil"
-	name = "Synthetic Oil"
-	description = "A black, viscous lubricant used in synthetic lifeforms."
-	color = "#0C0C0C"
-	data = new/list("donor" = null, "species" = "Synthetic", "blood_DNA" = null, "blood_type" = null, "blood_color" = "#0C0C0C", "resistances" = null, "trace_chem" = null, "carrion" = null)
-
-/datum/reagent/organic/blood/aquatic
-	id = "aquatic_blood"
-	name = "Aquatic Blood"
-	description = "A specialized blood variant found in Mar'qua and Akula species."
-	color = "#8097dfff"
-	data = new/list("donor" = null, "species" = "Aquatic", "blood_DNA" = null, "blood_type" = null, "blood_color" = "#597DE8", "resistances" = null, "trace_chem" = null, "carrion" = null)
-
-/datum/reagent/organic/blood/opifex
-	id = "opifex_blood"
-	name = "Opifex Blood"
-	description = "A golden-hued blood variant found in Opifex and related nitrogen-breathing species."
-	color = "#d7910eff"
-	data = new/list("donor" = null, "species" = "Opifex", "blood_DNA" = null, "blood_type" = null, "blood_color" = "#D7AE0E", "resistances" = null, "trace_chem" = null, "carrion" = null)
-
-/datum/reagent/organic/blood/chtmant
-	id = "chtmant_blood"
-	name = "Cht'mant Blood"
-	description = "A thick, dark hemolymph found in Cht'mant species."
-	color = "#3c7240ff"
-	data = new/list("donor" = null, "species" = "Cht'mant", "blood_DNA" = null, "blood_type" = null, "blood_color" = "#3C7240", "resistances" = null, "trace_chem" = null, "carrion" = null)
-
-/datum/reagent/organic/blood/reptile
-	id = "reptile_blood"
-	name = "Reptile Blood"
-	description = "Cold-blooded reptile blood."
-	color = "#b0c01b"
-	data = new/list("donor" = null, "species" = "Reptile", "blood_DNA" = null, "blood_type" = null, "blood_color" = "#B0C01B", "resistances" = null, "trace_chem" = null, "carrion" = null)
-
-/datum/reagent/organic/blood/plant
-	id = "plant_blood"
-	name = "Plant Sap"
-	description = "A thick, greenish sap-like fluid found in plant-based species."
-	color = "#228B22"
-	data = new/list("donor" = null, "species" = "Plant", "blood_DNA" = null, "blood_type" = null, "blood_color" = "#228B22", "resistances" = null, "trace_chem" = null, "carrion" = null)
-
-/datum/reagent/organic/blood/slime
-	id = "aulvatic_fluid"
-	name = "Aulvatic Fluid"
-	description = "A viscous, neon-green fluid that serves as the lifeblood of Aulvae."
-	color = "#05FF9B"
-	data = new/list("donor" = null, "species" = "Slime", "blood_DNA" = null, "blood_type" = null, "blood_color" = "#05FF9B", "resistances" = null, "trace_chem" = null, "carrion" = null)
 
 /datum/reagent/organic/blood/get_data() // Just in case you have a reagent that handles data differently.
 	return data.Copy()
@@ -83,8 +26,18 @@
 /datum/reagent/organic/blood/touch_turf(turf/simulated/T)
 	if(!istype(T) || volume < 3)
 		return TRUE
-	// Always use reagent data (host's blood_DNA and blood_type) regardless of species or bloodtype
-	blood_splatter(T, src, 1)
+	var/datum/weakref/D = data["donor"]
+	if(!istype(D))
+		blood_splatter(T, src, 1)
+		return
+
+	var/mob/living/something = D.resolve()
+	if(istype(something, /mob/living/carbon/human))
+		blood_splatter(T, src, 1)
+	else if(istype(something, /mob/living/carbon/alien))
+		var/obj/effect/decal/cleanable/blood/B = blood_splatter(T, src, 1)
+		if(B)
+			B.blood_DNA["UNKNOWN DNA STRUCTURE"] = "X*"
 	return TRUE
 
 /datum/reagent/organic/blood/affect_ingest(mob/living/carbon/M, alien, effect_multiplier)
@@ -125,7 +78,6 @@
 	glass_name = "water"
 	glass_desc = "The father of all refreshments."
 	nerve_system_accumulations = 0
-	liver_dependent = FALSE // Water doesn't require liver processing
 	var/fire_suppression_effect = 1 //19000 times this.
 	reagent_type = "Water"
 	common = TRUE //You know what water is.
@@ -269,63 +221,3 @@
 /datum/reagent/toxin/fuel/touch_mob(mob/living/L, var/amount)
 	if(istype(L))
 		L.adjust_fire_stacks(amount / 10) // Splashing people with welding fuel to make them easy to ignite!
-
-// This is only really used to poison vox.
-/datum/reagent/oxygen
-	name = "Oxygen"
-	id = "oxygen"
-	description = "An ubiquitous oxidizing agent."
-	taste_description = "nothing"
-	reagent_state = LIQUID
-	color = COLOR_GRAY80
-	scannable = FALSE  // Don't show oxygen in medical scanners
-
-/datum/reagent/carbon_monoxide
-	name = "Carbon Monoxide"
-	id = "carbon_monoxide"
-	description = "A dangerous carbon comubstion byproduct."
-	taste_description = "stale air"
-	reagent_state = LIQUID
-	color = COLOR_GRAY80
-	metabolism = 0.05 // As with helium.
-
-/datum/reagent/carbon_monoxide/affect_blood(mob/living/carbon/human/M, removed)
-	if(!istype(M))
-		return
-	var/warning_message
-	var/warning_prob = 10
-	var/dosage = volume // Simplified dosage tracking
-	if(dosage >= 3)
-		warning_message = pick("extremely dizzy","short of breath","faint","confused")
-		warning_prob = 15
-		M.adjustOxyLoss(10,20)
-		M.co2_alert = 1
-	else if(dosage >= 1.5)
-		warning_message = pick("dizzy","short of breath","faint","momentarily confused")
-		M.co2_alert = 1
-		M.adjustOxyLoss(3,5)
-	else if(dosage >= 0.25)
-		warning_message = pick("a little dizzy","short of breath")
-		warning_prob = 10
-		M.co2_alert = 0
-	else
-		M.co2_alert = 0
-	if(warning_message && prob(warning_prob))
-		to_chat(M, SPAN_WARNING("You feel [warning_message]."))
-
-/datum/reagent/helium
-	name = "Helium"
-	id = "helium"
-	description = "A noble gas. It makes your voice squeaky."
-	taste_description = "nothing"
-	reagent_state = LIQUID
-	color = COLOR_GRAY80
-	metabolism = 0.05 // So that low dosages have a chance to build up in the body.
-
-/datum/reagent/ammonia
-	name = "Ammonia"
-	id = "ammonia"
-	description = "A caustic substance commonly used in cleaning products."
-	taste_description = "cleaning products"
-	reagent_state = LIQUID
-	color = COLOR_GRAY80

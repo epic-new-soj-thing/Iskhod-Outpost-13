@@ -5,10 +5,13 @@ import { Box, LabeledList, Section, Slider, Stack } from 'tgui-core/components';
 import { round } from 'tgui-core/math';
 import { BooleanLike } from 'tgui-core/react';
 
-import { ColoredSecurityLevel } from './common/ColoredSecurityLevel';
+import {
+  ColoredSecurityLevel,
+  SecurityLevelEnum,
+} from './common/ColoredSecurityLevel';
 
 type Data = {
-  seclevel: string;
+  seclevel: SecurityLevelEnum;
   time: number;
   timing: BooleanLike;
   active: BooleanLike;

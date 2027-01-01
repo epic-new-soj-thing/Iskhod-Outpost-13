@@ -6,7 +6,6 @@
 	gain_text = "You see the world thru sound."
 	exclusive_type = MUT_TYPE_EYES
 	instability = 40
-	gene_research_value = 2000
 	var/old_vision
 	var/old_flash
 

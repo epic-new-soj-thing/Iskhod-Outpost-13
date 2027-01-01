@@ -3,7 +3,7 @@
  */
 /obj/item/paper/court
 	name = "Judgement"
-	info = {"For crimes against the outpost, the offender is sentenced to:
+	info = {"For crimes against the colony, the offender is sentenced to:
 	<BR>\n
 	<BR>\n"}
 
@@ -41,12 +41,12 @@
 	<BR>\n\t\tWARNING: It is a crime to use this without authorization"}
 
 /obj/item/paper/courtroom
-	name = "A Crash Course in Legal SOP on the outpost."
+	name = "A Crash Course in Legal SOP on the colony."
 	info = {"<B>Roles:</B>
 	<BR>\nThe Ranger is basically the investigator and prosecutor.
 	<BR>\nThe Staff Assistant can perform these functions with written authority from the Ranger.
-	<BR>\nThe warrant officer/blackshield commander/governoris ct as the judicial authority.
-	<BR>\nThe Ranger Officers (or if none present blackshield troopers) are responsible for executing warrants, security during trial, and prisoner transport.
+	<BR>\nThe warrant officer/blackshield commander/premier is ct as the judicial authority.
+	<BR>\nThe Marshal Officers (or if none present blackshield troopers) are responsible for executing warrants, security during trial, and prisoner transport.
 	<BR>\n
 	<BR>\n<B>Investigative Phase:</B>
 	<BR>\nAfter the crime has been committed the Ranger's job is to gather evidence and try to ascertain not only who did it but what happened. He must take special care to catalogue everything and don't leave anything out. Write out all the evidence on paper. Make sure you take an appropriate number of fingerprints. If he must ask someone questions he has permission to confront them. If the person refuses he can ask a judicial authority to write a subpoena for questioning. If again he fails to respond then that person is to be jailed as insubordinate and obstructing justice. Said person will be released after he cooperates.
@@ -124,7 +124,7 @@
 
 /obj/item/paper/jobs
 	name = "Job Information"
-	info = {"Information on all formal jobs that can be assigned on the outpost can be found on this document.
+	info = {"Information on all formal jobs that can be assigned on the colony can be found on this document.
 	<BR>\nIt just contains a crudely drawn picture of a stick figure orgy and a bunch of animal abhumans."}
 
 /obj/item/paper/sop
@@ -273,12 +273,12 @@
 
 /obj/item/paper/laber_camp_notice
 	name = "Mining Rights and Conservation"
-	info = {"From Artificer Guild and Vesalius-Andra Xenoarch Division:
+	info = {"From Artificer Guild and Soteria Xenoarch Division:
 	<BR>\n\tArtificer Guild:
-	<BR>\n\t\tDue to FL mining operations and Vesalius-Andra Toxin testing the labor camp might have rock falls refilling the area from time to time.
+	<BR>\n\t\tDue to LSS mining operations and Soteria Toxin testing the labor camp might have rock falls refilling the area from time to time.
 	<BR>\n\t\tWith this issue ever present, we are unable to add any power networking down into the camp.
 	<BR>\n
-	<BR>\n\tVesalius-Andra Xenoarch Division:
+	<BR>\n\tSoteria Xenoarch Division:
 	<BR>\n\t\tXenoarch may ask to use the local camp for digging out artifacts .
 	<BR>\n\t\tDeep rock scans have shown that from time to time the labor camp may have hidden weapons and tools inside the rock walls.
 	<BR>\n
@@ -286,4 +286,4 @@
 
 /obj/item/paper/cro_pistol
 	name = "Classia Pistol"
-	info = {"This weapon is highly volatile and extremely dangerous if fired too many times to quickly, be sure to allow it to vent properly lest it over heats. This weapon is also explosive, so be aware of contraband laws and potential damage to the outpost. A screwdriver is required to remove the hydrogen tanks, do be careful even then, lest you scorch your hand."}
+	info = {"This weapon is highly volatile and extremely dangerous if fired too many times to quickly, be sure to allow it to vent properly lest it over heats. This weapon is also explosive, so be aware of contraband laws and potential damage to the colony. A screwdriver is required to remove the hydrogen tanks, do be careful even then, lest you scorch your hand."}

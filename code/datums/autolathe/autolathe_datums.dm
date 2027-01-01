@@ -142,7 +142,6 @@
 		"category" = category, "adjust_materials" = adjust_materials,
 		"ignore_object_materials" = ignore_object_materials
 	)
-	// 'icon' is set by design_icons spritesheet (set_design_nano_data) for both TGUI and R&D console
 
 	if(length(materials))
 		var/list/RS = list()

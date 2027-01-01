@@ -206,10 +206,9 @@
 			return ..()
 		if(isliving(AM))
 			if(excelsior)
-				if(AM.mind)
-					for(var/datum/antagonist/A in AM.mind.antagonist)
-						if(A.id == ROLE_EXCELSIOR_REV)
-							return
+				for(var/datum/antagonist/A in AM.mind.antagonist)
+					if(A.id == ROLE_EXCELSIOR_REV)
+						return
 			var/true_prob_explode = prob_explode - AM.skill_to_evade_traps()
 			if(prob(true_prob_explode))
 				explode()

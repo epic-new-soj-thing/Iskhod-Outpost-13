@@ -51,11 +51,11 @@
 /area/asteroid/rogue)
 "bn" = (
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "bz" = (
 /obj/structure/flora/small/busha1,
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "bA" = (
 /obj/structure/table/marble,
 /obj/item/reagent_containers/snacks/meat/pork,
@@ -125,7 +125,7 @@
 /area/asteroid/rogue)
 "eh" = (
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "eq" = (
 /obj/structure/table/marble,
 /obj/item/clothing/head/laurel/gold{
@@ -140,7 +140,7 @@
 "ey" = (
 /obj/structure/flora/big/bush2,
 /turf/simulated/mineral/planet,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "ez" = (
 /obj/structure/barricade,
 /turf/simulated/floor/asteroid/dirt/dark,
@@ -170,7 +170,7 @@
 "fp" = (
 /obj/random/traps/low_chance,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "fM" = (
 /obj/structure/table/marble,
 /obj/item/stack/ore/diamond,
@@ -193,7 +193,7 @@
 "hg" = (
 /obj/structure/flora/small/grassa5,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "hA" = (
 /obj/structure/table/marble,
 /obj/item/oddity/common/old_newspaper,
@@ -215,7 +215,7 @@
 /obj/structure/flora/ausbushes/grassybush,
 /obj/random/traps/low_chance,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "im" = (
 /obj/structure/multiz/ladder/up,
 /turf/simulated/floor/carpet/bcarpet,
@@ -223,7 +223,7 @@
 "iJ" = (
 /obj/structure/flora/small/busha1,
 /turf/simulated/mineral/planet,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "iK" = (
 /obj/effect/decal/cleanable/blood/splatter,
 /obj/item/reagent_containers/snacks/meat{
@@ -234,7 +234,7 @@
 "jk" = (
 /obj/random/cluster/roaches/low_chance,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "jo" = (
 /obj/structure/table/marble,
 /obj/item/paper,
@@ -252,7 +252,7 @@
 "kc" = (
 /obj/structure/flora/small/bushb2,
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "ky" = (
 /obj/structure/table/marble,
 /obj/item/stack/material/gold/random,
@@ -285,15 +285,15 @@
 "lm" = (
 /obj/structure/flora/small/grassa4,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "lv" = (
 /obj/structure/flora/small/bushb1,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "lw" = (
 /obj/structure/flora/big/bush2,
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "lH" = (
 /obj/structure/closet/crate/bin,
 /obj/item/trash/candle,
@@ -337,7 +337,7 @@
 "mT" = (
 /obj/structure/flora/big/bush3,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "mY" = (
 /turf/simulated/floor/asteroid/dirt/dark,
 /area/asteroid/rogue)
@@ -387,15 +387,15 @@
 /obj/structure/flora/big/bush3,
 /obj/structure/multiz/ladder,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "od" = (
 /obj/structure/flora/small/bushc1,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "ok" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "om" = (
 /obj/structure/table/rack/shelf,
 /obj/item/reagent_containers/glass/bottle/cyanide,
@@ -406,15 +406,15 @@
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/flora/big/bush3,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "oy" = (
 /obj/structure/flora/small/bushb1,
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "oA" = (
 /obj/random/flora/jungle_tree,
 /turf/simulated/mineral/planet,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "oC" = (
 /turf/simulated/wall/marble/dark,
 /area/asteroid/rogue)
@@ -499,7 +499,7 @@
 "rO" = (
 /obj/structure/flora/ausbushes/grassybush,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "rQ" = (
 /obj/structure/sink/basin,
 /turf/simulated/floor/rock/manmade/ruin3,
@@ -535,7 +535,7 @@
 /area/asteroid/rogue)
 "sh" = (
 /turf/simulated/mineral/planet,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "st" = (
 /obj/structure/table/rack/shelf,
 /obj/item/stack/material/wood/random,
@@ -549,7 +549,7 @@
 "sO" = (
 /obj/structure/flora/small/busha3,
 /turf/simulated/mineral/planet,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "sS" = (
 /obj/structure/closet/crate/bin,
 /obj/item/trash/candle,
@@ -567,7 +567,7 @@
 /obj/structure/flora/ausbushes/fullgrass,
 /obj/structure/flora/big/bush3,
 /turf/simulated/mineral/planet,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "tE" = (
 /obj/structure/bookcase{
 	desc = "A wooden shelving unit used for storing all sorts of literature. This one seems ligher then others around it and not even that well placed as it has scrape marks under it...";
@@ -584,7 +584,7 @@
 /obj/structure/flora/small/bushc1,
 /obj/structure/flora/small/busha3,
 /turf/simulated/mineral/planet,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "ua" = (
 /obj/item/clothing/under/rank/church,
 /turf/simulated/floor/rock/manmade/ruin3,
@@ -597,7 +597,7 @@
 /obj/structure/flora/small/grassa4,
 /obj/structure/flora/big/bush3,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "uS" = (
 /obj/structure/closet,
 /turf/simulated/floor/rock/manmade/ruin3,
@@ -605,7 +605,7 @@
 "vc" = (
 /obj/structure/flora/small/busha3,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "vr" = (
 /obj/structure/table/marble,
 /obj/item/soap/hunters,
@@ -620,7 +620,7 @@
 "wf" = (
 /obj/structure/flora/small/bushc1,
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "wi" = (
 /obj/structure/table/marble,
 /obj/item/clothing/gloves/dusters/gold,
@@ -641,7 +641,7 @@
 /obj/structure/flora/small/grassa4,
 /obj/structure/flora/ausbushes/fullgrass,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "wY" = (
 /obj/structure/closet/secure_closet/freezer/meat,
 /obj/item/reagent_containers/snacks/meat,
@@ -663,7 +663,7 @@
 /obj/structure/flora/big/bush3,
 /obj/structure/flora/big/bush3,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "yc" = (
 /obj/structure/largecrate/animal/cow,
 /turf/simulated/floor/rock/manmade/ruin3,
@@ -680,7 +680,7 @@
 /obj/structure/flora/small/bushc1,
 /obj/structure/flora/small/bushc1,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "yA" = (
 /obj/structure/railing/grey{
 	dir = 4;
@@ -703,7 +703,7 @@
 "yG" = (
 /obj/random/traps,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "yP" = (
 /obj/structure/bookcase,
 /obj/item/oddity/common/paper_bundle,
@@ -740,7 +740,7 @@
 /obj/structure/flora/small/busha2,
 /obj/random/flora/small_jungle_tree,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Ag" = (
 /obj/structure/table/marble,
 /obj/item/fossil/skull/horned,
@@ -750,7 +750,7 @@
 /obj/structure/flora/small/bushb2,
 /obj/structure/flora/big/bush3,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Az" = (
 /obj/structure/table/marble,
 /obj/item/reagent_containers/drinks/bottle/redcandywine,
@@ -811,7 +811,7 @@
 "Dn" = (
 /obj/structure/flora/big/bush3,
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "DL" = (
 /obj/structure/bookcase,
 /obj/item/oddity/common/book_omega/closed,
@@ -821,7 +821,7 @@
 "DS" = (
 /obj/structure/flora/small/busha1,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Ei" = (
 /obj/structure/table/marble,
 /obj/item/reagent_containers/snacks/bread,
@@ -869,7 +869,7 @@
 "FG" = (
 /obj/structure/invislightsmall,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "FI" = (
 /obj/effect/decal/cleanable/crayon,
 /obj/effect/decal/cleanable/blood/splatter,
@@ -889,7 +889,7 @@
 /obj/structure/flora/small/busha2,
 /obj/structure/invislightsmall,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Ge" = (
 /obj/structure/table/marble,
 /obj/item/reagent_containers/drinks/drinkingglass/wineglass,
@@ -900,7 +900,7 @@
 /obj/random/flora/jungle_tree,
 /obj/structure/flora/small/busha3,
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Gq" = (
 /obj/structure/table/marble,
 /obj/item/clothing/accessory/hunter_necklace,
@@ -936,7 +936,7 @@
 "Ha" = (
 /obj/structure/flora/small/busha2,
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Hb" = (
 /obj/structure/table/rack/shelf,
 /obj/item/reagent_containers/drinks/bottle/redcandywine,
@@ -973,7 +973,7 @@
 "HT" = (
 /obj/random/flora/small_jungle_tree,
 /turf/simulated/mineral/planet,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "HW" = (
 /obj/structure/table/rack/shelf,
 /obj/item/reagent_containers/drinks/bottle/wine,
@@ -1007,7 +1007,7 @@
 "JL" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Ki" = (
 /obj/structure/multiz/ladder,
 /turf/simulated/floor/carpet/bcarpet,
@@ -1025,11 +1025,11 @@
 /area/asteroid/rogue)
 "Ko" = (
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Kz" = (
 /obj/random/flora/jungle_tree,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "KF" = (
 /obj/structure/table/marble,
 /obj/item/stack/material/ameridian,
@@ -1114,7 +1114,7 @@
 /obj/structure/flora/small/busha1,
 /obj/structure/flora/small/busha1,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Nr" = (
 /obj/structure/table/bench/marble,
 /turf/simulated/floor/carpet/bcarpet,
@@ -1122,7 +1122,7 @@
 "NF" = (
 /obj/random/flora/small_jungle_tree,
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "NJ" = (
 /obj/structure/bookcase,
 /obj/item/oddity/common/book_eyes,
@@ -1174,7 +1174,7 @@
 "Pn" = (
 /obj/structure/flora/big/bush3,
 /turf/simulated/mineral/planet,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Pv" = (
 /obj/item/oddity/common/paper_bundle,
 /turf/simulated/floor/rock/manmade/ruin3,
@@ -1213,20 +1213,20 @@
 "PV" = (
 /obj/structure/flora/ausbushes/brflowers,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Qz" = (
 /obj/random/flora/jungle_tree,
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "QC" = (
 /obj/random/flora/jungle_tree,
 /obj/structure/flora/small/busha1,
 /turf/simulated/mineral/planet,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "QQ" = (
 /obj/structure/flora/small/busha2,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "QT" = (
 /obj/structure/bed/chair/custom/wood{
 	dir = 1
@@ -1240,7 +1240,7 @@
 /obj/random/cluster/roaches/low_chance,
 /obj/structure/flora/small/busha3,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "QV" = (
 /obj/effect/decal/cleanable/crayon,
 /obj/effect/decal/cleanable/blood/gibs,
@@ -1279,7 +1279,7 @@
 "Tc" = (
 /obj/random/flora/small_jungle_tree,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Tk" = (
 /obj/structure/table/rack/shelf,
 /obj/item/tool/hammer,
@@ -1361,7 +1361,7 @@
 /obj/structure/flora/small/busha3,
 /obj/structure/flora/big/bush3,
 /turf/simulated/mineral/planet,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "UM" = (
 /obj/structure/bed/padded,
 /obj/item/bedsheet,
@@ -1371,7 +1371,7 @@
 /obj/structure/flora/big/bush3,
 /obj/structure/flora/big/bush3,
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "UZ" = (
 /obj/structure/toilet,
 /turf/simulated/floor/rock/manmade/ruin3,
@@ -1391,7 +1391,7 @@
 "Vv" = (
 /obj/structure/flora/big/bush2,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "VD" = (
 /obj/structure/table/marble,
 /obj/item/reagent_containers/snacks/meat/pork,
@@ -1411,7 +1411,7 @@
 "VQ" = (
 /obj/structure/flora/small/bushb2,
 /turf/simulated/mineral/planet,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Wd" = (
 /obj/structure/closet/chefcloset,
 /obj/item/soap/hunters,
@@ -1442,7 +1442,7 @@
 "Ya" = (
 /obj/structure/flora/ausbushes/ywflowers,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "YO" = (
 /obj/structure/multiz/ladder/up,
 /obj/structure/invislightsmall,
@@ -1470,7 +1470,7 @@
 "Ze" = (
 /obj/structure/flora/small/bushc1,
 /turf/simulated/mineral/planet,
-/area/iskhod/outside/meadow)
+/area/nadezhda/outside/meadow)
 "Zk" = (
 /obj/structure/table/marble,
 /turf/simulated/floor/rock/manmade/ruin3,

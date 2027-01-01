@@ -1,5 +1,5 @@
 /obj/mecha/combat/greyson
-	desc = "One of Greyson's deadliest machines, converted into an exosuit by Vesalius-Andra."
+	desc = "One of Greyson's deadliest machines, converted into an exosuit by Soteria."
 	name = "Type"
 	icon = 'icons/mob/64x64.dmi'
 	icon_state = "greyson_mech"
@@ -10,7 +10,7 @@
 	dir_in = 1 //Facing North.
 	health = 1500
 	deflect_chance = 25
-	damage_absorption = list("brute"=50,"melee"=50,"fire"=0.7,"bullet"=50,"energy"=50,"bomb"=0.7)
+	damage_absorption = list("brute"=0.5,"fire"=0.7,"bullet"=0.45,"energy"=0.7,"bomb"=0.7)
 	max_temperature = 60000
 	infra_luminosity = 3
 	armor_level = MECHA_ARMOR_SUPERHEAVY

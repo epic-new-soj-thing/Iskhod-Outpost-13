@@ -6,12 +6,12 @@
 /obj/item/plastique,
 /obj/item/plastique,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "am" = (
 /obj/structure/janitorialcart,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "an" = (
 /obj/structure/sink/kitchen{
 	dir = 4;
@@ -21,44 +21,44 @@
 /obj/item/oddity/common/towel,
 /obj/structure/table/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "aq" = (
 /obj/random/junk,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ar" = (
 /obj/structure/salvageable/data_os,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "as" = (
 /mob/living/carbon/superior/robot/gp/custodian/chef,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "aw" = (
 /obj/structure/bed,
 /obj/item/bedsheet/hos,
 /obj/item/reagent_containers/drinks/bottle/vodka,
 /turf/simulated/floor/tiled/dark/techfloor_grid,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "aD" = (
 /obj/structure/table/standard,
 /obj/machinery/chemical_dispenser/soda,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "aN" = (
 /obj/structure/scrap/science/large,
 /obj/structure/scrap_cube,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "aT" = (
 /obj/structure/closet/crate,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "aW" = (
 /obj/item/modular_computer/console/preset,
 /obj/item/modular_computer/console/preset,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "bf" = (
 /obj/structure/table/standard,
 /obj/item/plastique,
@@ -67,7 +67,7 @@
 /obj/item/plastique,
 /obj/item/cell/small/moebius/omega,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "bs" = (
 /obj/structure/grille,
 /obj/structure/window/reinforced/crescent,
@@ -77,10 +77,10 @@
 /obj/structure/scrap,
 /mob/living/carbon/superior/robot/gp/roomba/gun_ba,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "bR" = (
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "bU" = (
 /obj/structure/window/reinforced/crescent,
 /turf/space,
@@ -88,7 +88,7 @@
 "bY" = (
 /mob/living/carbon/superior/robot/gp/roomba,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "cd" = (
 /obj/item/shield/buckler/energy/reaver,
 /obj/item/clothing/suit/space/void/SCAF/voidwolf,
@@ -97,7 +97,7 @@
 "ch" = (
 /obj/structure/scrap/science,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "cl" = (
 /obj/structure/table/rack/shelf,
 /obj/item/stack/material/plasteel/full,
@@ -108,11 +108,11 @@
 /obj/item/stack/material/mhydrogen/full,
 /obj/item/stack/material/platinum/full,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "cw" = (
 /obj/structure/salvageable/console_os,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "cx" = (
 /obj/effect/shuttle_landmark/space_trap/nav2,
 /turf/space,
@@ -121,103 +121,103 @@
 /obj/structure/scrap,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "cK" = (
 /obj/structure/table/onestar,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "cM" = (
 /mob/living/carbon/superior/human/voidwolf/fieldtech,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "cN" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/magnum_40,
 /obj/item/ammo_magazine/ammobox/pistol_35/large,
 /obj/item/ammo_magazine/highcap_pistol_35,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "cW" = (
 /obj/structure/sign/department/medbay{
 	name = "TRIAGE";
 	pixel_y = 32
 	},
 /turf/simulated/wall/untinted/onestar_reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "dr" = (
 /obj/structure/flora/tree/dead,
 /turf/simulated/floor/asteroid/grass/dry,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "dz" = (
 /mob/living/carbon/superior/human/voidwolf,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "dL" = (
 /obj/structure/urinal{
 	pixel_y = 32
 	},
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "dX" = (
 /obj/structure/salvageable/data_os,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "dY" = (
 /mob/living/carbon/superior/robot/gp/roomba/chemical/med,
 /mob/living/carbon/superior/robot/gp/roomba/chemical/med,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "dZ" = (
 /obj/machinery/vending/snack,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "eb" = (
 /obj/item/stack/rods/random,
 /turf/simulated/floor/plating,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ed" = (
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "eg" = (
 /obj/structure/table/onestar,
 /obj/item/beartrap/armed,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ej" = (
 /obj/structure/salvageable/autolathe_os,
 /obj/item/bot_part/roomba/roomba_plating/heavy,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "eo" = (
 /obj/item/tool_upgrade/augment/randomizer,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "es" = (
 /obj/structure/table/onestar,
 /obj/item/stack/rods/random,
 /obj/item/tool_upgrade/productivity/antistaining,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ey" = (
 /obj/structure/scrap,
 /mob/living/carbon/superior/robot/gp/roomba/gun_ba/armored,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "eL" = (
 /obj/machinery/door/airlock/medical,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "fd" = (
 /obj/structure/closet/emcloset,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "fe" = (
 /obj/structure/table/standard,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "fh" = (
 /mob/living/carbon/superior/human/voidwolf/elite/laserak,
 /obj/structure/catwalk,
@@ -227,12 +227,12 @@
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/snacks/openable/os_bun,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "fl" = (
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/snacks/openable/os_heart,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "fn" = (
 /mob/living/carbon/superior/human/voidwolf/fieldtech,
 /turf/space,
@@ -243,48 +243,48 @@
 /obj/structure/scrap,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "fF" = (
 /obj/structure/table/onestar,
 /obj/item/stack/os_cash/random,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "fM" = (
 /obj/structure/table/onestar,
 /obj/structure/table/onestar,
 /obj/structure/grille,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "fT" = (
 /obj/structure/scrap/science,
 /obj/structure/scrap_cube,
 /obj/structure/scrap_cube,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "fU" = (
 /obj/structure/bed,
 /obj/item/bedsheet/hos,
 /turf/simulated/floor/tiled/dark/techfloor_grid,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "fY" = (
 /mob/living/carbon/superior/human/voidwolf,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "fZ" = (
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/spray/acid,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "gb" = (
 /obj/machinery/autolathe/greyson,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "gi" = (
 /obj/structure/table/gamblingtable,
 /obj/item/oddity/common/old_money,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "gm" = (
 /turf/space,
 /area/space)
@@ -295,7 +295,7 @@
 /obj/item/ammo_magazine/rifle_75_short/highvelocity,
 /obj/item/ammo_magazine/rifle_75_short,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "gq" = (
 /obj/structure/shuttle/engine/propulsion{
 	icon_state = "propulsion_r"
@@ -316,32 +316,32 @@
 /obj/item/stack/material/platinum/full,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "gt" = (
 /obj/machinery/portable_atmospherics/canister/oxygen,
 /turf/simulated/floor/tiled/derelict/red_white_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "gA" = (
 /obj/structure/table/onestar,
 /obj/item/bot_part/roomba/roomba_knife,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "gS" = (
 /obj/structure/salvageable/autolathe_os,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "gZ" = (
 /obj/machinery/light/floor,
 /obj/random/booze/low_chance,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ht" = (
 /obj/structure/table/onestar,
 /obj/item/gun/projectile/rivet,
 /obj/item/ammo_magazine/magnum_40,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "hB" = (
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/spray/vvd40,
@@ -349,10 +349,10 @@
 /obj/structure/scrap,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "hC" = (
 /turf/unsimulated/beach/sand,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "hG" = (
 /obj/structure/table/glass,
 /obj/item/storage/firstaid/fire,
@@ -360,7 +360,7 @@
 	pixel_y = -10
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "hK" = (
 /obj/structure/window/basic{
 	dir = 8
@@ -370,83 +370,83 @@
 	},
 /obj/structure/curtain/open/shower,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "hL" = (
 /obj/structure/table/onestar,
 /obj/item/tool_upgrade/refinement/vibcompensator,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "hN" = (
 /mob/living/carbon/superior/robot/gp/stalker,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "hT" = (
 /obj/machinery/conveyor/east,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "hW" = (
 /obj/structure/janitorialcart,
 /obj/structure/scrap,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "hZ" = (
 /obj/structure/table/standard,
 /obj/item/gun/energy/captain,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ig" = (
 /mob/living/carbon/superior/human/voidwolf/elite/myrmidon,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ii" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/ore_box,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "io" = (
 /obj/structure/table/onestar,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "iq" = (
 /mob/living/carbon/superior/robot/gp/custodian/engineer,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "it" = (
 /obj/machinery/vending/cigarette,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "iA" = (
 /obj/item/mop,
 /obj/structure/mopbucket,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "iS" = (
 /obj/structure/table/gamblingtable,
 /obj/item/oddity/ls/collector_coin,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ja" = (
 /obj/random/techpart/low_chance,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "je" = (
 /obj/structure/table/standard,
 /obj/item/rig/merc,
 /obj/item/cell/small/moebius/omega,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "jp" = (
 /obj/machinery/portable_atmospherics/powered/pump,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "jq" = (
 /obj/structure/scrap/science,
 /obj/structure/scrap_cube,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "jv" = (
 /obj/effect/shuttle_landmark/space_trap/nav0,
 /turf/space,
@@ -454,100 +454,100 @@
 "jz" = (
 /obj/structure/air_blocker,
 /turf/simulated/floor/plating,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "jA" = (
 /obj/structure/table/gamblingtable,
 /obj/item/oddity/ls/pamphlet,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "jC" = (
 /mob/living/carbon/superior/human/voidwolf/elite/myrmidon,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "jK" = (
 /mob/living/carbon/superior/robot/gp/roomba/chemical,
 /turf/simulated/floor/asteroid/grass/dry,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "jM" = (
 /obj/structure/table/onestar,
 /obj/machinery/recharger,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "jR" = (
 /obj/structure/salvageable/implant_container_os,
 /obj/item/tool_upgrade/augment/ai_tool,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "jV" = (
 /mob/living/carbon/superior/robot/gp/custodian,
 /turf/simulated/floor/tiled/derelict/white_red_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "jZ" = (
 /obj/structure/salvageable/autolathe_os,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "kf" = (
 /obj/structure/table/onestar,
 /obj/random/lathe_disk/advanced/onestar,
 /obj/random/lathe_disk/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "kk" = (
 /obj/machinery/suit_storage_unit/merc,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "kn" = (
 /obj/machinery/vending/fitness,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "kv" = (
 /mob/living/carbon/superior/robot/gp/roomba/gun_ba,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "kz" = (
 /obj/structure/window/basic{
 	dir = 8
 	},
 /obj/structure/curtain/open/shower,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "kF" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/closet/crate/plastic,
 /obj/random/lathe_disk/grande,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "kH" = (
 /obj/structure/table/standard,
 /obj/random/booze/low_chance,
 /obj/random/booze/low_chance,
 /obj/random/booze/low_chance,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "kJ" = (
 /obj/structure/table/onestar,
 /obj/item/oddity/common/old_newspaper,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "kT" = (
 /mob/living/carbon/superior/robot/gp/synth/ripley,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "kX" = (
 /obj/structure/salvageable/autolathe_os,
 /obj/item/tool_upgrade/augment/ai_tool,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "kY" = (
 /obj/structure/salvageable/implant_container_os,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "le" = (
 /obj/structure/grille,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "lf" = (
 /obj/structure/catwalk,
 /obj/structure/catwalk,
@@ -556,50 +556,50 @@
 "lh" = (
 /obj/random/junkfood/rotten,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "lp" = (
 /obj/machinery/portable_atmospherics/powered/pump,
 /obj/item/tank/onestar_regenerator,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "lq" = (
 /obj/structure/closet/emcloset,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "lD" = (
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/snacks/os_paste,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "lH" = (
 /obj/structure/bed/chair{
 	dir = 1
 	},
 /mob/living/carbon/superior/human/voidwolf/captain,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "lJ" = (
 /obj/machinery/light,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "lK" = (
 /obj/machinery/constructable_frame/machine_frame,
 /obj/item/tool_upgrade/productivity/whetstone,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "lM" = (
 /mob/living/carbon/superior/robot/gp/synth/epistol/esmg,
 /turf/simulated/floor/plating,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "lS" = (
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "lW" = (
 /obj/structure/table/onestar,
 /obj/item/gun/projectile/rivet,
 /obj/item/tool_upgrade/augment/ai_tool,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "lX" = (
 /obj/item/clothing/suit/space/void/SCAF/voidwolf,
 /turf/simulated/floor/reinforced,
@@ -607,12 +607,12 @@
 "mi" = (
 /mob/living/carbon/superior/human/voidwolf/elite/myrmidon,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "mn" = (
 /mob/living/carbon/superior/human/voidwolf/fieldtech,
 /obj/item/material/shard,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "mr" = (
 /obj/structure/table/glass,
 /obj/item/storage/box/gloves{
@@ -623,45 +623,45 @@
 	pixel_y = -10
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "mx" = (
 /obj/structure/sink/kitchen{
 	pixel_y = 28
 	},
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "mB" = (
 /obj/structure/scrap,
 /mob/living/carbon/superior/robot/gp/synth/epistol/esmg,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "mD" = (
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "mE" = (
 /obj/structure/table/standard,
 /obj/random/dungeon_gun_mods/voidwolf,
 /obj/random/dungeon_gun_mods/voidwolf,
 /obj/random/dungeon_gun_mods/voidwolf,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "mH" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/closet/crate/plastic,
 /obj/random/lathe_disk/advanced/onestar,
 /obj/random/lathe_disk/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "mJ" = (
 /mob/living/carbon/superior/human/voidwolf/captain,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "mM" = (
 /obj/structure/table/standard,
 /obj/machinery/recharger,
 /obj/item/cell/small/moebius/omega,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "mN" = (
 /obj/structure/table/rack/shelf,
 /obj/item/stack/material/plasteel/full,
@@ -673,44 +673,44 @@
 /obj/item/stack/material/diamond/full,
 /obj/item/stack/material/platinum/full,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "mY" = (
 /obj/structure/table/onestar,
 /obj/item/stack/material/compressed_matter/random,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ng" = (
 /obj/structure/sign/departmentold/research,
 /turf/simulated/wall/untinted/onestar_reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "nm" = (
 /obj/item/material/shard,
 /turf/simulated/floor/plating,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "nr" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/ammobox/pistol_35/large,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "nx" = (
 /obj/structure/bed/chair{
 	dir = 8
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "nA" = (
 /obj/structure/table/onestar,
 /obj/item/oddity/common/old_id,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "nD" = (
 /obj/machinery/portable_atmospherics/powered/scrubber/huge,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "nG" = (
 /mob/living/carbon/superior/robot/gp/custodian,
 /turf/simulated/floor/asteroid/grass/dry,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "nV" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/closet/crate/plastic,
@@ -719,14 +719,14 @@
 /obj/random/lathe_disk/any_gun,
 /obj/random/lathe_disk/any_gun,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "nX" = (
 /obj/machinery/light/floor,
 /obj/structure/bed/chair/comfy{
 	dir = 1
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "nZ" = (
 /obj/structure/curtain/open/shower,
 /obj/machinery/shower{
@@ -734,11 +734,11 @@
 	},
 /obj/item/oddity/common/towel,
 /turf/simulated/floor/tiled/derelict/red_white_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "of" = (
 /obj/machinery/vending/one_star/food,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "oj" = (
 /obj/structure/grille,
 /obj/structure/grille,
@@ -749,51 +749,51 @@
 /obj/structure/table/standard,
 /obj/machinery/reagentgrinder/portable,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "oy" = (
 /mob/living/carbon/superior/robot/gp/custodian/engineer,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "oD" = (
 /obj/machinery/light/floor,
 /obj/structure/closet/crate,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "oE" = (
 /obj/machinery/constructable_frame/machine_frame/vertical,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "oJ" = (
 /turf/simulated/floor/asteroid/grass/dry,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "oP" = (
 /obj/structure/scrap/science/large,
 /obj/structure/scrap_cube,
 /obj/structure/scrap_cube,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "oR" = (
 /obj/structure/table/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "oX" = (
 /obj/machinery/computer/arcade/orion_trail,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "pg" = (
 /turf/simulated/floor/icewater,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "pn" = (
 /mob/living/carbon/superior/robot/gp/synth/ripley,
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/largecrate,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "pu" = (
 /mob/living/carbon/superior/robot/gp/custodian,
 /turf/unsimulated/beach/sand,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "pw" = (
 /obj/structure/catwalk,
 /obj/structure/closet/crate/secure,
@@ -806,63 +806,63 @@
 /obj/item/ammo_magazine/c10x24,
 /obj/item/tool_upgrade/refinement/vibcompensator,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "pC" = (
 /obj/machinery/constructable_frame/machine_frame,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "pE" = (
 /obj/structure/curtain/open/shower,
 /obj/machinery/shower{
 	dir = 1
 	},
 /turf/simulated/floor/tiled/derelict/red_white_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "pL" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/ammobox/pistol_35/large,
 /obj/item/ammo_magazine/highcap_pistol_35,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "pM" = (
 /turf/simulated/floor/tiled/derelict/white_small_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "pN" = (
 /obj/structure/scrap/science/large,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "pR" = (
 /obj/structure/salvageable/data_os,
 /obj/random/science,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "qr" = (
 /mob/living/carbon/superior/human/voidwolf/elite/c20r,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "qE" = (
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/spray/vvd40,
 /obj/structure/scrap,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "qG" = (
 /mob/living/carbon/superior/human/voidwolf/elite/laserak,
 /turf/space,
 /area/space)
 "qH" = (
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "qR" = (
 /obj/structure/table/onestar,
 /obj/item/gun/projectile/trouble_shooter,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "qX" = (
 /obj/machinery/door/airlock/maintenance_interior,
 /turf/simulated/floor/tiled/derelict/white_small_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ra" = (
 /obj/structure/shuttle/engine/propulsion{
 	icon_state = "propulsion_l"
@@ -872,39 +872,39 @@
 "rc" = (
 /obj/machinery/light/floor,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ri" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/largecrate,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "rj" = (
 /obj/structure/table/standard,
 /obj/item/melee/energy/spear,
 /obj/item/cell/small/moebius/omega,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "rl" = (
 /obj/item/stack/rods/random,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "rm" = (
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "rn" = (
 /mob/living/carbon/superior/human/voidwolf/fieldtech,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ru" = (
 /obj/machinery/door/airlock/maintenance_interior,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "rv" = (
 /obj/structure/table/onestar,
 /obj/structure/salvageable/console_os,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "rC" = (
 /obj/structure/lattice,
 /turf/space,
@@ -912,18 +912,18 @@
 "rK" = (
 /mob/living/carbon/superior/robot/gp/roomba/trip/armored,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "rL" = (
 /obj/machinery/door/airlock/maintenance_interior{
 	icon_state = "door_locked";
 	locked = 1
 	},
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "rT" = (
 /obj/structure/closet/secure_closet/rare_loot,
 /turf/simulated/floor/tiled/dark/monofloor,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "sa" = (
 /obj/structure/catwalk,
 /obj/structure/closet/crate/secure,
@@ -937,50 +937,50 @@
 /obj/item/gun/projectile/rivet,
 /obj/item/tool_upgrade/refinement/vibcompensator,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "so" = (
 /obj/structure/scrap,
 /obj/structure/scrap,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "sA" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/ammobox/light_rifle_257/lethal,
 /obj/item/ammo_magazine/ammobox/light_rifle_257/highvelocity,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "sK" = (
 /obj/machinery/conveyor/east,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "sM" = (
 /obj/structure/table/onestar,
 /obj/item/tool/screwdriver/combi_driver/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "sU" = (
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "tb" = (
 /obj/structure/toilet,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "th" = (
 /obj/structure/salvageable/implant_container_os,
 /obj/item/tool_upgrade/augment/randomizer,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "tz" = (
 /obj/structure/bed/chair{
 	dir = 1
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "tD" = (
 /obj/structure/salvageable/console_os,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "tI" = (
 /obj/structure/catwalk,
 /obj/structure/closet/crate/secure,
@@ -993,19 +993,19 @@
 /obj/structure/scrap/guns/large,
 /obj/structure/scrap_cube,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "tK" = (
 /obj/machinery/portable_atmospherics/canister/empty/sleeping_agent,
 /obj/item/tank/onestar_regenerator,
 /obj/item/tank/onestar_regenerator,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "tQ" = (
 /mob/living/carbon/superior/robot/gp/custodian/engineer,
 /obj/random/tool/advanced/onestar,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ui" = (
 /obj/structure/table/rack/shelf,
 /obj/item/stack/material/plasteel/full,
@@ -1013,12 +1013,12 @@
 /obj/item/stack/material/plasma/full,
 /obj/item/stack/material/platinum/full,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "uj" = (
 /mob/living/carbon/superior/human/voidwolf/elite/myrmidon,
 /obj/structure/air_blocker,
 /turf/simulated/floor/plating,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "um" = (
 /obj/item/shield/buckler/energy/reaver,
 /turf/simulated/floor/reinforced,
@@ -1027,34 +1027,34 @@
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/drinks/os_coffee,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "uG" = (
 /mob/living/carbon/superior/robot/gp/roomba/gun_ba/armored,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "uP" = (
 /mob/living/carbon/superior/robot/gp/roomba/chemical/med,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "uU" = (
 /obj/structure/closet/secure_closet/freezer/fridge,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "va" = (
 /obj/structure/air_blocker,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "vd" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/salvageable/os/power,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ve" = (
 /obj/structure/bed/chair/custom/onestar/red{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "vo" = (
 /obj/structure/catwalk,
 /obj/structure/closet/crate/secure,
@@ -1066,24 +1066,24 @@
 "vr" = (
 /obj/machinery/conveyor,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "vy" = (
 /obj/structure/shuttle/engine/propulsion{
 	icon_state = "propulsion_l"
 	},
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "vz" = (
 /obj/structure/scrap/guns/large,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "vA" = (
 /obj/structure/sink/kitchen{
 	pixel_y = 28
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "vB" = (
 /mob/living/carbon/superior/human/voidwolf/elite/c20r,
 /turf/simulated/floor/reinforced,
@@ -1092,12 +1092,12 @@
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/ammobox/rifle_75/hv,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "vZ" = (
 /obj/structure/table/glass,
 /obj/item/storage/firstaid/surgery,
 /turf/simulated/floor/tiled/white/monofloor,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "wg" = (
 /obj/structure/shuttle/engine/propulsion,
 /turf/space,
@@ -1105,51 +1105,51 @@
 "wi" = (
 /obj/item/material/shard,
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "wk" = (
 /obj/structure/table/onestar,
 /obj/structure/scrap,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "wq" = (
 /obj/structure/scrap/cloth,
 /obj/structure/scrap_cube,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "wA" = (
 /obj/machinery/light,
 /obj/structure/table/glass,
 /obj/item/storage/box/masks,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "wG" = (
 /obj/structure/table/rack/shelf,
 /obj/item/gun/projectile/spring,
 /obj/item/ammo_magazine/highcap_pistol_35/drum,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "wL" = (
 /obj/machinery/portable_atmospherics/canister/oxygen,
 /obj/machinery/portable_atmospherics/canister/oxygen,
 /obj/item/tank/air,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "wR" = (
 /obj/machinery/conveyor/north,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "xf" = (
 /obj/structure/shuttle/engine/propulsion{
 	icon_state = "propulsion_r"
 	},
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "xk" = (
 /obj/structure/table/onestar,
 /obj/item/gun/projectile/automatic/scaffold,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "xq" = (
 /mob/living/carbon/superior/human/voidwolf/captain,
 /turf/space,
@@ -1158,44 +1158,44 @@
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/snacks/openable/os_soypack,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "xt" = (
 /obj/machinery/portable_atmospherics/canister/oxygen,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "xw" = (
 /obj/machinery/recharger,
 /obj/structure/table/standard,
 /obj/item/cell/medium/moebius/omega,
 /obj/item/cell/medium/moebius/omega,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "xx" = (
 /turf/simulated/wall/untinted/onestar_reinforced,
 /area/space)
 "xA" = (
 /obj/item/stack/rods/random,
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "xB" = (
 /obj/structure/closet/secure_closet/freezer/fridge,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "xF" = (
 /obj/random/booze/low_chance,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "xL" = (
 /mob/living/carbon/superior/robot/gp/custodian,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "xQ" = (
 /turf/simulated/floor/tiled/derelict/white_red_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "xS" = (
 /obj/item/material/shard,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "xU" = (
 /obj/structure/catwalk,
 /obj/structure/closet/crate/secure,
@@ -1211,17 +1211,17 @@
 /obj/item/tool_upgrade/augment/randomizer,
 /obj/item/tool_upgrade/augment/randomizer,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ya" = (
 /turf/simulated/wall/r_wall,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "yc" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/closet/crate/plastic,
 /obj/random/lathe_disk/ammo,
 /obj/random/lathe_disk/ammo,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ym" = (
 /mob/living/carbon/superior/robot/gp/stalker/dual,
 /turf/simulated/floor/reinforced,
@@ -1231,22 +1231,22 @@
 /mob/living/carbon/superior/robot/gp/synth,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "yu" = (
 /obj/structure/table/standard,
 /obj/random/dungeon_gun_mods/voidwolf,
 /obj/random/dungeon_gun_mods/voidwolf,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "yN" = (
 /obj/structure/salvageable/server_os,
 /obj/item/pc_part/drive/disk/research_points/rare,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "yZ" = (
 /mob/living/carbon/superior/human/voidwolf/elite/laserak,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "za" = (
 /obj/structure/table/rack/shelf,
 /obj/item/stack/material/plasteel/full,
@@ -1255,15 +1255,15 @@
 /obj/item/stack/material/platinum/full,
 /obj/item/stack/material/platinum/full,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "zc" = (
 /obj/machinery/vending/coffee,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "zf" = (
 /mob/living/carbon/superior/robot/gp/synth/epistol/heavy,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "zm" = (
 /obj/effect/shuttle_landmark/space_trap/nav1,
 /turf/space,
@@ -1273,15 +1273,15 @@
 /obj/item/bedsheet/medical,
 /obj/structure/bed,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "zA" = (
 /turf/simulated/floor/tiled/dark/techfloor_grid,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "zD" = (
 /obj/structure/table/standard,
 /obj/item/melee/energy/spear,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "zE" = (
 /mob/living/carbon/superior/human/voidwolf/fieldtech,
 /obj/structure/lattice,
@@ -1292,7 +1292,7 @@
 /obj/structure/scrap,
 /mob/living/carbon/superior/robot/gp/synth/epistol/esmg,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "zI" = (
 /mob/living/carbon/superior/human/voidwolf,
 /obj/structure/lattice,
@@ -1304,78 +1304,78 @@
 	},
 /mob/living/carbon/superior/human/voidwolf/elite/c20r,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "zZ" = (
 /obj/structure/salvageable/implant_container_os,
 /obj/item/pc_part/drive/disk/research_points/rare,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Al" = (
 /obj/structure/table/rack/shelf,
 /obj/item/gun/projectile/spring,
 /obj/item/ammo_magazine/ammobox/pistol_35/large,
 /obj/item/ammo_magazine/highcap_pistol_35,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ar" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/ammobox/rifle_75/lethal,
 /obj/item/clothing/suit/space/void/greyson,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Az" = (
 /obj/machinery/light{
 	dir = 8
 	},
 /turf/simulated/floor/tiled/dark/monofloor,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "AI" = (
 /obj/machinery/atmospherics/unary/freezer,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "AJ" = (
 /obj/structure/salvageable/server_os,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "AP" = (
 /obj/structure/curtain/open/shower,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "AQ" = (
 /obj/structure/table/standard,
 /obj/machinery/reagentgrinder/portable,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Bg" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/ammobox/pistol_35/large,
 /obj/item/ammo_magazine/c10x24,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Bm" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/ammobox/rifle_75,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Bn" = (
 /mob/living/carbon/superior/robot/gp/custodian/engineer,
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Bu" = (
 /obj/structure/salvageable/implant_container_os,
 /obj/item/pc_part/drive/disk/research_points/rare,
 /obj/item/tool_upgrade/augment/randomizer,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Bv" = (
 /mob/living/carbon/superior/robot/gp/synth/epistol/esmg,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "By" = (
 /mob/living/carbon/superior/robot/gp/custodian/engineer,
 /obj/structure/grille,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "BP" = (
 /mob/living/carbon/superior/human/voidwolf,
 /turf/space,
@@ -1383,23 +1383,23 @@
 "BR" = (
 /obj/machinery/door/airlock/glass_research,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "BW" = (
 /obj/machinery/power/os_turret,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "BZ" = (
 /mob/living/carbon/superior/robot/gp/synth/ripley,
 /obj/structure/salvageable/autolathe_os,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Cf" = (
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/spray/chemsprayer/industrial,
 /obj/structure/scrap,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Cg" = (
 /obj/structure/catwalk,
 /obj/structure/closet/crate/secure,
@@ -1413,7 +1413,7 @@
 /obj/structure/scrap,
 /mob/living/carbon/superior/robot/gp/roomba/gun_ba/armored,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Cj" = (
 /obj/item/gun/projectile/automatic/c20r/reaver_modded,
 /turf/simulated/floor/reinforced,
@@ -1422,16 +1422,16 @@
 /obj/structure/table/onestar,
 /obj/item/tool/weldingtool/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Cr" = (
 /obj/machinery/portable_atmospherics/powered/scrubber,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Cu" = (
 /obj/structure/table/onestar,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "CB" = (
 /obj/structure/table/standard,
 /obj/machinery/recharger,
@@ -1439,27 +1439,27 @@
 /obj/item/cell/small/moebius/omega,
 /obj/item/cell/small/moebius/omega,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "CD" = (
 /mob/living/carbon/superior/robot/gp/custodian/chef,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "CR" = (
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/snacks/openable/os_soypack,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "CW" = (
 /obj/structure/closet/crate/plastic,
 /obj/random/tool/advanced/onestar,
 /obj/random/tool/advanced/onestar,
 /obj/item/hatton,
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "CX" = (
 /obj/structure/reagent_dispensers/water_cooler,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Db" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/closet/crate/plastic,
@@ -1468,28 +1468,28 @@
 /obj/random/lathe_disk/better_any_gun,
 /obj/random/lathe_disk/better_any_gun,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Dc" = (
 /obj/item/tool_upgrade/augment/repair_nano,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Dd" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/magnum_40,
 /obj/item/tool_upgrade/augment/ai_tool,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Dk" = (
 /obj/machinery/light{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/white/techfloor_grid,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Dp" = (
 /obj/item/oddity/ls/magazine,
 /turf/simulated/floor/tiled/derelict/white_small_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "DL" = (
 /obj/structure/grille,
 /turf/space,
@@ -1499,12 +1499,12 @@
 /obj/structure/scrap,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "DN" = (
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/snacks/openable/os_meat,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "DO" = (
 /obj/structure/table/standard,
 /obj/item/packageWrap,
@@ -1517,45 +1517,45 @@
 /obj/structure/cable/green,
 /obj/machinery/light,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "DQ" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/ammobox/pistol_35/large,
 /obj/item/ammo_magazine/highcap_pistol_35,
 /obj/item/clothing/suit/space/void/greyson,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "DS" = (
 /turf/simulated/floor/tiled/dark/monofloor,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ed" = (
 /obj/structure/bed/chair/custom/onestar/red,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ep" = (
 /obj/structure/table/onestar,
 /obj/item/oddity/rare/moon_fragment,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "EA" = (
 /obj/structure/table/standard,
 /obj/machinery/recharger,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "EI" = (
 /obj/structure/table/onestar,
 /obj/item/oddity/common/blueprint,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "EK" = (
 /obj/structure/table/bench/marble,
 /turf/simulated/floor/asteroid/grass/dry,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ES" = (
 /obj/machinery/portable_atmospherics/canister/empty/sleeping_agent,
 /obj/item/tank/onestar_regenerator,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "EV" = (
 /obj/structure/closet/crate/plastic,
 /obj/random/tool/advanced/onestar,
@@ -1564,7 +1564,7 @@
 /obj/item/hatton_magazine,
 /obj/item/hatton_magazine,
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "EZ" = (
 /mob/living/carbon/superior/human/voidwolf/fieldtech,
 /turf/simulated/floor/reinforced,
@@ -1572,93 +1572,93 @@
 "Fa" = (
 /obj/structure/grille,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Fe" = (
 /obj/machinery/portable_atmospherics/canister/plasma,
 /turf/simulated/floor/tiled/derelict/red_white_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Fh" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/closet/crate/plastic,
 /obj/random/lathe_disk/lmg,
 /obj/random/lathe_disk/lmg,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Fm" = (
 /obj/item/remains/human,
 /obj/item/clothing/shoes/magboots/merc,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Fo" = (
 /obj/machinery/vending/cola,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "FO" = (
 /mob/living/carbon/superior/human/voidwolf,
 /turf/simulated/floor/plating,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "FS" = (
 /mob/living/carbon/superior/human/voidwolf/captain,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "FV" = (
 /mob/living/carbon/superior/human/voidwolf/elite/laserak,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "FZ" = (
 /obj/structure/bed,
 /obj/item/bedsheet/hos,
 /obj/random/booze/low_chance,
 /turf/simulated/floor/tiled/dark/techfloor_grid,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ga" = (
 /obj/structure/table/rack/shelf,
 /obj/item/clothing/suit/space/void/greyson,
 /obj/item/clothing/suit/space/void/greyson,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Gs" = (
 /mob/living/carbon/superior/human/voidwolf/elite/myrmidon,
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "GA" = (
 /obj/machinery/r_n_d/destructive_analyzer,
 /obj/item/tool_upgrade/augment/randomizer,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "GE" = (
 /obj/structure/table/onestar,
 /obj/random/lathe_disk/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "GI" = (
 /obj/structure/salvageable/data_os,
 /obj/item/tool_upgrade/augment/randomizer,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "GK" = (
 /obj/machinery/portable_atmospherics/canister/oxygen,
 /obj/item/tank/onestar_regenerator,
 /turf/simulated/floor/tiled/derelict/red_white_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "GQ" = (
 /mob/living/carbon/superior/robot/gp/custodian/engineer,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "GR" = (
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/spray/cleaner,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "GW" = (
 /mob/living/carbon/superior/robot/gp/roomba/chemical,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "GY" = (
 /obj/machinery/atmospherics/unary/heater,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "GZ" = (
 /obj/structure/grille,
 /obj/structure/grille,
@@ -1669,28 +1669,28 @@
 /obj/item/ammo_magazine/magnum_40,
 /obj/item/ammo_magazine/highcap_pistol_35,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Hl" = (
 /obj/structure/table/bench/marble,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/asteroid/grass/dry,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "HC" = (
 /obj/machinery/light/floor,
 /obj/structure/bed/chair{
 	dir = 1
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "HD" = (
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/drinks/os_coffee,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "HK" = (
 /obj/effect/window_lwall_spawn/smartspawn/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "HS" = (
 /obj/structure/catwalk,
 /obj/structure/closet/crate/secure,
@@ -1707,51 +1707,51 @@
 /obj/structure/salvageable/autolathe_os,
 /obj/item/pc_part/drive/disk/research_points/rare,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "HY" = (
 /obj/machinery/computer/arcade/orion_trail,
 /obj/item/oddity/common/coin,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ih" = (
 /obj/machinery/computer/arcade/battle,
 /obj/item/oddity/common/coin,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Io" = (
 /obj/machinery/suit_storage_unit,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "IG" = (
 /obj/structure/medical_stand/anesthetic,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Jf" = (
 /turf/simulated/wall/untinted/onestar_reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Jh" = (
 /obj/machinery/vending/dinnerware/cost,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Jo" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/closet/crate/plastic,
 /obj/random/lathe_disk/laser_gun,
 /obj/random/lathe_disk/laser_gun,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Jq" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/ammobox/light_rifle_257/lethal,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Jz" = (
 /mob/living/carbon/superior/human/voidwolf,
 /obj/machinery/light{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark/monofloor,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "JH" = (
 /obj/structure/grille,
 /obj/structure/window/reinforced/crescent{
@@ -1765,23 +1765,23 @@
 	req_access = list(45)
 	},
 /turf/simulated/floor/tiled/white/monofloor,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "JY" = (
 /obj/random/booze/low_chance,
 /obj/random/booze/low_chance,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ka" = (
 /obj/structure/salvageable/implant_container_os,
 /obj/item/tool_upgrade/augment/hydraulic,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Kf" = (
 /obj/structure/toilet{
 	dir = 8
 	},
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Kg" = (
 /obj/structure/closet/secure_closet/freezer/blood{
 	name = "secure blood fridge";
@@ -1795,16 +1795,16 @@
 /obj/item/reagent_containers/hypospray/autoinjector/oxycodone,
 /obj/item/stack/medical/bruise_pack,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "KL" = (
 /obj/machinery/constructable_frame/machine_frame,
 /obj/random/circuitboard,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "KP" = (
 /obj/structure/medical_stand/anesthetic,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "KR" = (
 /obj/structure/table/standard,
 /obj/item/reagent_containers/snacks/mint,
@@ -1815,29 +1815,29 @@
 	pixel_x = 3
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "KT" = (
 /obj/structure/salvageable/server_os,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ld" = (
 /mob/living/carbon/superior/robot/gp/roomba,
 /turf/simulated/floor/asteroid/grass/dry,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Lr" = (
 /obj/structure/table/gamblingtable,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ls" = (
 /obj/machinery/power/os_turret/laser,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Lt" = (
 /obj/machinery/light/floor,
 /mob/living/carbon/superior/human/voidwolf/elite/myrmidon,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Lv" = (
 /obj/structure/grille,
 /obj/structure/window/reinforced/crescent{
@@ -1851,11 +1851,11 @@
 	pixel_y = 32
 	},
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "LG" = (
 /obj/machinery/door/airlock/maintenance_interior,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "LH" = (
 /obj/structure/bed,
 /obj/item/bedsheet/hos,
@@ -1863,25 +1863,25 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark/techfloor_grid,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "LK" = (
 /obj/structure/closet/l3closet/janitor,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "LO" = (
 /obj/structure/table/standard,
 /obj/random/booze/low_chance,
 /obj/random/booze/low_chance,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "LQ" = (
 /mob/living/carbon/superior/robot/gp/roomba/chemical/med/healer,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "LS" = (
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Mb" = (
 /turf/simulated/floor/plating/under,
 /area/space)
@@ -1889,7 +1889,7 @@
 /obj/structure/table/onestar,
 /obj/structure/grille,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Mj" = (
 /obj/structure/table/standard,
 /obj/item/reagent_containers/glass/beaker{
@@ -1900,11 +1900,11 @@
 	},
 /obj/item/material/kitchen/rollingpin,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Mw" = (
 /mob/living/carbon/superior/robot/gp/synth,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "MF" = (
 /turf/simulated/mineral,
 /area/space)
@@ -1913,7 +1913,7 @@
 /obj/structure/scrap,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "MJ" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/closet/crate/plastic,
@@ -1923,70 +1923,70 @@
 /obj/random/tool/advanced/onestar,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "MO" = (
 /obj/structure/table/onestar,
 /obj/item/bot_part/roomba/roomba_plating/heavy,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "MZ" = (
 /mob/living/carbon/superior/human/voidwolf/elite/myrmidon,
 /turf/simulated/floor/plating,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ng" = (
 /obj/structure/low_wall/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Nm" = (
 /mob/living/carbon/superior/human/voidwolf,
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Np" = (
 /obj/structure/table/standard,
 /obj/machinery/chemical_dispenser/soda,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ny" = (
 /obj/structure/salvageable/autolathe_os,
 /obj/structure/salvageable/autolathe_os,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Nz" = (
 /obj/structure/table/gamblingtable,
 /obj/item/oddity/ls/chess_set,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "NA" = (
 /obj/machinery/door/airlock/vault,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ND" = (
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/snacks/os_paste,
 /obj/item/reagent_containers/drinks/os_coffee,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "NG" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/ammobox/c10x24,
 /obj/item/gun/projectile/automatic/scaffold,
 /obj/item/ammo_magazine/c10x24,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "NO" = (
 /obj/structure/table/onestar,
 /obj/item/gun/energy/captain,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "NP" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/c10x24,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "NQ" = (
 /mob/living/carbon/superior/robot/gp/synth/epistol/sniper/lowestrange,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "NV" = (
 /obj/structure/table/onestar,
 /obj/item/tool/wirecutters/onestar_pliers,
@@ -1997,48 +1997,48 @@
 /obj/random/tool/advanced/onestar,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Of" = (
 /obj/structure/table/standard,
 /obj/structure/closet/crate/voidwolf/voidwolfdrugs,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Og" = (
 /obj/structure/closet/secure_closet/freezer/kitchen{
 	req_access = list(150)
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Oj" = (
 /obj/structure/table/rack/shelf,
 /obj/item/clothing/under/os_jumpsuit/bdu,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "On" = (
 /obj/machinery/light{
 	dir = 1
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Oq" = (
 /obj/effect/window_lwall_spawn/smartspawn/onestar,
 /turf/simulated/floor/tiled/derelict/red_white_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Or" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/ammobox/c10x24,
 /obj/item/ammo_magazine/smg_10x24,
 /obj/item/ammo_magazine/smg_10x24,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Oz" = (
 /obj/item/tool_upgrade/augment/repair_nano,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "OA" = (
 /obj/item/beartrap/armed,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "OB" = (
 /obj/structure/catwalk,
 /turf/space,
@@ -2049,55 +2049,55 @@
 	dir = 1
 	},
 /turf/simulated/floor/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "OR" = (
 /mob/living/carbon/superior/human/voidwolf,
 /turf/simulated/floor/tiled/dark/monofloor,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "OS" = (
 /obj/structure/table/glass,
 /obj/item/storage/firstaid/fire,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "OV" = (
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "OZ" = (
 /obj/machinery/suit_storage_unit,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Pb" = (
 /obj/machinery/constructable_frame/machine_frame/vertical,
 /obj/random/circuitboard,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Pd" = (
 /obj/machinery/optable,
 /obj/item/storage/firstaid/adv,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Pl" = (
 /obj/machinery/portable_atmospherics/canister/plasma,
 /obj/item/tool_upgrade/augment/holding_tank,
 /turf/simulated/floor/tiled/derelict/red_white_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Pn" = (
 /obj/structure/table/standard,
 /obj/item/melee/energy/spear,
 /obj/item/cell/medium/moebius/omega,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Pq" = (
 /obj/structure/closet/crate/plastic,
 /obj/random/tool/advanced/onestar,
 /obj/random/tool/advanced/onestar,
 /obj/item/tool_upgrade/refinement/vibcompensator,
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ps" = (
 /obj/random/toolbox,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "PC" = (
 /obj/structure/catwalk,
 /obj/structure/closet/crate/secure,
@@ -2109,13 +2109,13 @@
 /obj/structure/salvageable/implant_container_os,
 /obj/random/science,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Qd" = (
 /obj/machinery/light{
 	dir = 8
 	},
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Qe" = (
 /mob/living/carbon/superior/human/voidwolf,
 /obj/structure/sink/kitchen{
@@ -2124,7 +2124,7 @@
 	pixel_x = -20
 	},
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Qi" = (
 /obj/structure/table/rack/shelf,
 /obj/item/stack/material/plasteel/full,
@@ -2137,69 +2137,69 @@
 /obj/item/stack/material/platinum/full,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Qj" = (
 /obj/structure/scrap/guns/large,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Qy" = (
 /obj/structure/table/rack/shelf,
 /obj/item/gun/projectile/spring,
 /obj/item/gun/projectile/spring,
 /obj/item/ammo_magazine/highcap_pistol_35/drum,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Qz" = (
 /obj/structure/bed/chair/custom/onestar/red{
 	dir = 1
 	},
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "QA" = (
 /obj/machinery/portable_atmospherics/canister/plasma,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "QD" = (
 /obj/machinery/r_n_d/destructive_analyzer,
 /obj/item/pc_part/drive/disk/research_points/rare,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "QK" = (
 /mob/living/carbon/superior/robot/gp/roomba/chemical/med,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "QQ" = (
 /obj/structure/table/onestar,
 /obj/item/stack/os_cash/random,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "QU" = (
 /obj/item/soap/deluxe,
 /obj/structure/curtain/open/shower,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ra" = (
 /turf/simulated/floor/plating,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Rc" = (
 /turf/simulated/floor/tiled/white/techfloor_grid,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Rf" = (
 /obj/structure/table/rack/shelf,
 /obj/item/gun/projectile/spring,
 /obj/item/ammo_magazine/highcap_pistol_35,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Rj" = (
 /obj/effect/window_lwall_spawn/smartspawn,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Rp" = (
 /obj/item/bedsheet/medical,
 /obj/structure/bed,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Rr" = (
 /obj/structure/bed,
 /obj/item/bedsheet/yellow,
@@ -2207,16 +2207,16 @@
 	name = "tarnished curtain"
 	},
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Rs" = (
 /mob/living/carbon/superior/human/voidwolf/fieldtech,
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "RO" = (
 /mob/living/carbon/superior/robot/gp/roomba/chemical,
 /mob/living/carbon/superior/robot/gp/roomba/chemical,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "RT" = (
 /mob/living/carbon/superior/robot/gp/synth/ripley,
 /obj/effect/floor_decal/industrial/warningdust/full,
@@ -2226,18 +2226,18 @@
 /obj/random/tool/advanced/onestar,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "RV" = (
 /obj/machinery/light{
 	dir = 4
 	},
 /obj/random/booze/low_chance,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Sb" = (
 /obj/structure/salvageable/autolathe_os,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Se" = (
 /mob/living/carbon/superior/human/voidwolf,
 /obj/structure/catwalk,
@@ -2246,12 +2246,12 @@
 "Sh" = (
 /obj/machinery/door/airlock/maintenance_interior,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Sq" = (
 /obj/machinery/door/airlock/glass_research,
 /obj/machinery/door/airlock/glass_research,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ss" = (
 /obj/structure/catwalk,
 /obj/structure/closet/crate/secure,
@@ -2264,23 +2264,23 @@
 "SA" = (
 /obj/machinery/power/port_gen/os_generator,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "SF" = (
 /obj/structure/salvageable/data_os,
 /obj/item/pc_part/drive/disk/research_points/rare,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "SW" = (
 /obj/machinery/light{
 	dir = 1
 	},
 /obj/random/booze/low_chance,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Tc" = (
 /mob/living/carbon/superior/robot/gp/stalker/dual,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "To" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /mob/living/carbon/superior/robot/gp/synth,
@@ -2290,7 +2290,7 @@
 /obj/random/tool/advanced/onestar,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Tr" = (
 /obj/item/reagent_containers/drinks/bottle/vodka{
 	pixel_x = 3;
@@ -2302,35 +2302,35 @@
 	},
 /obj/structure/table/standard,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Tv" = (
 /obj/structure/table/glass,
 /obj/item/tool/medmultitool,
 /obj/item/reagent_containers/spray/cleaner,
 /obj/item/reagent_containers/spray/sterilizine,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ty" = (
 /obj/structure/table/onestar,
 /mob/living/carbon/superior/robot/gp/roomba/gun_ba,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "TF" = (
 /obj/structure/scrap,
 /obj/structure/scrap,
 /mob/living/carbon/superior/robot/gp/roomba/gun_ba,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "TJ" = (
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/snacks/os_paste,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "TL" = (
 /obj/structure/table/rack/shelf,
 /obj/item/gun/projectile/spring,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "TM" = (
 /mob/living/carbon/superior/robot/gp/synth/epistol/heavy,
 /turf/space,
@@ -2338,7 +2338,7 @@
 "TP" = (
 /obj/structure/table/bench/standard,
 /turf/simulated/floor/tiled/derelict/white_small_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "TV" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/closet/crate/plastic,
@@ -2347,29 +2347,29 @@
 /obj/random/tool/advanced/onestar,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "UE" = (
 /obj/structure/closet/crate/plastic,
 /obj/random/tool/advanced/onestar,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "UF" = (
 /obj/effect/floor_decal/industrial/warningdust/full,
 /obj/structure/closet/crate/plastic,
 /obj/item/gun/energy/cog,
 /obj/item/gun/energy/cog,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "UH" = (
 /obj/structure/salvageable/autolathe_os,
 /mob/living/carbon/superior/robot/gp/synth/epistol/esmg,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "UM" = (
 /obj/structure/reagent_dispensers/coolanttank,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "UU" = (
 /obj/item/ammo_magazine/smg_35,
 /turf/simulated/floor/reinforced,
@@ -2377,39 +2377,39 @@
 "UW" = (
 /obj/effect/window_lwall_spawn/smartspawn/onestar,
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Va" = (
 /mob/living/carbon/superior/robot/gp/roomba/trip/armored,
 /obj/structure/table/onestar,
 /obj/structure/grille,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ve" = (
 /obj/random/booze,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Vl" = (
 /obj/structure/bed/chair{
 	dir = 4
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Vp" = (
 /obj/machinery/shower{
 	dir = 1
 	},
 /obj/structure/curtain/open/shower,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Vu" = (
 /obj/machinery/portable_atmospherics/canister/oxygen,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Vv" = (
 /obj/structure/table/onestar,
 /obj/item/gun/energy/cog,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Vw" = (
 /obj/structure/catwalk,
 /obj/structure/closet/crate/secure,
@@ -2422,37 +2422,37 @@
 /obj/machinery/portable_atmospherics/canister/oxygen,
 /obj/item/tank/air,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "VB" = (
 /obj/structure/table/rack/shelf,
 /obj/item/clothing/head/os_cap,
 /obj/item/clothing/under/os_jumpsuit/bdu/nova,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "VO" = (
 /mob/living/carbon/superior/human/voidwolf,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Wb" = (
 /obj/machinery/vending/one_star/food,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Wp" = (
 /obj/machinery/recharger,
 /obj/structure/table/standard,
 /obj/item/plastique,
 /obj/item/plastique,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Wt" = (
 /obj/item/material/shard,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Ww" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/magnum_40,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Wz" = (
 /obj/machinery/light/floor,
 /obj/structure/bed/chair{
@@ -2460,7 +2460,7 @@
 	},
 /mob/living/carbon/superior/human/voidwolf/captain,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "WB" = (
 /mob/living/carbon/superior/human/voidwolf/elite/laserak,
 /turf/simulated/floor/reinforced,
@@ -2472,27 +2472,27 @@
 /obj/structure/table/onestar,
 /obj/item/reagent_containers/snacks/openable/os_liver,
 /turf/simulated/floor/tiled/derelict/white_big_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "WJ" = (
 /mob/living/carbon/superior/robot/gp/roomba,
 /turf/unsimulated/beach/sand,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "WO" = (
 /obj/structure/low_wall/onestar,
 /obj/structure/grille,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "WP" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/highcap_pistol_35,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Xa" = (
 /obj/structure/table/onestar,
 /obj/item/ammo_magazine/ammobox/magnum_40/large,
 /obj/item/ammo_magazine/magnum_40,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Xc" = (
 /obj/structure/table/standard,
 /obj/item/storage/box/drinkingglasses{
@@ -2500,40 +2500,40 @@
 	pixel_y = 4
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Xe" = (
 /obj/structure/scrap,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Xf" = (
 /obj/structure/table/onestar,
 /obj/item/tool_upgrade/productivity/antistaining,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Xk" = (
 /mob/living/carbon/superior/robot/gp/synth/epistol/sniper,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Xl" = (
 /mob/living/carbon/superior/robot/gp/synth/ripley/phazon,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Xx" = (
 /obj/machinery/portable_atmospherics/canister/oxygen,
 /obj/item/tool_upgrade/augment/holding_tank,
 /turf/simulated/floor/tiled/derelict/red_white_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Xz" = (
 /obj/item/storage/deferred/crate/alcohol,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "XC" = (
 /obj/structure/salvageable/server_os,
 /obj/structure/scrap,
 /obj/random/tool/advanced/onestar,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "XD" = (
 /obj/structure/sink/kitchen{
 	pixel_y = 26
@@ -2541,7 +2541,7 @@
 /obj/machinery/light,
 /obj/random/booze/low_chance,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "XI" = (
 /obj/machinery/microwave{
 	pixel_x = -1;
@@ -2552,107 +2552,107 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "XM" = (
 /obj/structure/salvageable/console_os{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Yc" = (
 /obj/structure/salvageable/server_os,
 /obj/structure/scrap,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Yg" = (
 /obj/structure/table/onestar,
 /obj/item/ammo_magazine/ammobox/magnum_40/large,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Yq" = (
 /obj/structure/table/onestar,
 /obj/structure/salvageable/console_os{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Yz" = (
 /obj/structure/table/onestar,
 /obj/structure/salvageable/console_os,
 /obj/item/oddity/common/disk,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "YF" = (
 /obj/item/stack/rods/random,
 /obj/item/material/shard,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "YP" = (
 /obj/structure/table/standard,
 /obj/item/cell/large/moebius/omega,
 /obj/item/cell/large/moebius/omega,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "YW" = (
 /obj/structure/lattice,
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "YZ" = (
 /obj/structure/bed,
 /obj/item/bedsheet/yellow,
 /turf/simulated/floor/tiled/derelict/white_small_edges/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Zb" = (
 /obj/structure/table/standard,
 /obj/random/credits/c100,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Zh" = (
 /obj/machinery/optable,
 /obj/item/storage/firstaid/adv,
 /turf/simulated/floor/tiled/white/monofloor,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Zo" = (
 /obj/structure/table/onestar,
 /obj/item/stack/rods/random,
 /obj/item/tool_upgrade/productivity/booster,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Zy" = (
 /obj/item/stack/rods/random,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "Zz" = (
 /obj/machinery/light/floor,
 /obj/structure/closet/crate/voidwolf/voidwolfdrugs,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ZB" = (
 /obj/structure/shuttle/engine/propulsion,
 /turf/space,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ZG" = (
 /obj/structure/table/bench/glass,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ZJ" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/ammobox/c10x24_small,
 /obj/item/gun/projectile/automatic/scaffold,
 /obj/item/ammo_magazine/c10x24,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ZP" = (
 /obj/structure/table/onestar,
 /obj/structure/salvageable/console_os{
 	dir = 8
 	},
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 "ZS" = (
 /obj/machinery/computer/arcade/battle,
 /turf/simulated/floor/tiled/derelict/airless,
-/area/iskhod/outside/one_star)
+/area/nadezhda/outside/one_star)
 
 (1,1,1) = {"
 DL

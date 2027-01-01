@@ -16,54 +16,22 @@
 /datum/gear/lunchbox
 	display_name = "lunch box"
 	path = /obj/item/storage/lunchbox
-	sort_category = "Utility"
-	cost = 2
+	cost = 0
 
-/datum/gear/lunchbox/New()
-	..()
-	// Build dynamic lists containing all matching food/drink types so the lunchbox
-	// selection includes every available snack, meal, and canned drink without
-	// hardcoding individual paths.
-	var/list/snacks = list()
-	var/list/meals = list()
-	var/list/canned_drinks = list()
-
-	// Collect types from the type tree and convert them into name->path
-	// assoc lists so the loadout UI displays human-friendly names instead
-	// of raw type paths.
-	snacks = init_lunchable_list(lunchables_lunches())
-	meals = init_lunchable_list(lunchables_snacks())
-	canned_drinks = init_lunchable_list(lunchables_drinks())
-
-	// Register tweaks
-	gear_tweaks += new /datum/gear_tweak/contents/snack(snacks)
-	gear_tweaks += new /datum/gear_tweak/contents/meal(meals)
-	gear_tweaks += new /datum/gear_tweak/contents/drink(canned_drinks)
-
-
-/datum/gear/lunchbox/cat
+/datum/gear/lunchbox_cat
 	display_name = "cat lunch box"
 	path = /obj/item/storage/lunchbox/cat
-	cost = 2
+	cost = 0
 
-/datum/gear/lunchbox/cat/New()
-	..()
-
-/datum/gear/lunchbox/rainbow
+/datum/gear/lunchbox_rainbow
 	display_name = "rainbow lunch box"
 	path = /obj/item/storage/lunchbox/rainbow
-	cost = 2
+	cost = 0
 
-/datum/gear/lunchbox/rainbow/New()
-	..()
-
-/datum/gear/lunchbox/church
+/datum/gear/lunchbox_church
 	display_name = "church lunch box"
 	path = /obj/item/storage/lunchbox/lemniscate
-	cost = 2
-
-/datum/gear/lunchbox/church/New()
-	..()
+	cost = 0
 
 /datum/gear/utility/cane
 	display_name = "cane"
@@ -106,30 +74,20 @@
 	path = /obj/item/book/manual/robotics_catalogue
 	cost = 0
 
-/datum/gear/utility/advancedlaptopgolden
-	display_name = "laptop, premium"
-	path = /obj/item/modular_computer/laptop/preset/custom_loadout/advanced/golden
-	cost = 5
-
 /datum/gear/utility/advancedlaptop
 	display_name = "laptop, advanced"
-	path = /obj/item/modular_computer/laptop/preset/custom_loadout/advanced
+	path = /obj/item/modular_computer/laptop/preset/custom_loadout/advanced/golden
 	cost = 4
+
+/datum/gear/utility/normallaptop
+	display_name = "laptop, consumer"
+	path = /obj/item/modular_computer/laptop/preset/custom_loadout/standard/xenoware
+	cost = 2
 
 /datum/gear/utility/cheaplaptop
 	display_name = "laptop, military"
-	path = /obj/item/modular_computer/laptop/preset/custom_loadout/standard/elbrus4kk
+	path = /obj/item/modular_computer/laptop/preset/custom_loadout/cheap/elbrus4kk
 	cost = 3
-
-/datum/gear/utility/normallaptop/xenoware
-	display_name = "laptop, gaming"
-	path = /obj/item/modular_computer/laptop/preset/custom_loadout/standard/xenoware
-	cost = 3
-
-/datum/gear/utility/normallaptop
-	display_name = "laptop, standard"
-	path = /obj/item/modular_computer/laptop/preset/custom_loadout/standard
-	cost = 2
 
 /datum/gear/utility/lighter
 	display_name = "lighter"
@@ -215,3 +173,4 @@
 	path = /obj/item/storage/box/costume
 	flags = GEAR_HAS_TYPE_SELECTION
 	cost = 1 //Style at a cost! - also cardboard
+

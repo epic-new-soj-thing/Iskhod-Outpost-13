@@ -1,7 +1,6 @@
 var/list/clients = list()							//list of all clients
 var/list/admins = list()							//list of all clients whom are admins
 var/list/directory = list()							//list of all ckeys with associated client
-GLOBAL_VAR_INIT(ert_authorized, FALSE)
 
 GLOBAL_DATUM_INIT(revdata, /datum/getrev, new)		//list of revdata
 //Since it didn't really belong in any other category, I'm putting this here
@@ -53,7 +52,7 @@ GLOBAL_LIST_EMPTY(atmos_machinery) //All things atmos
 GLOBAL_LIST_EMPTY(joblist)					//list of all jobstypes, minus borg and AI
 GLOBAL_LIST_EMPTY(all_departments)			//List of all department datums
 var/global/list/department_IDs = list(DEPARTMENT_COMMAND, DEPARTMENT_MEDICAL, DEPARTMENT_ENGINEERING, DEPARTMENT_SCIENCE,
-DEPARTMENT_SECURITY, DEPARTMENT_SECURITY, DEPARTMENT_SERVICE, DEPARTMENT_CHURCH, DEPARTMENT_CIVILIAN, DEPARTMENT_PROSPECTOR)
+DEPARTMENT_SECURITY, DEPARTMENT_BLACKSHIELD, DEPARTMENT_LSS, DEPARTMENT_CHURCH, DEPARTMENT_CIVILIAN, DEPARTMENT_PROSPECTOR)
 GLOBAL_LIST_EMPTY(global_corporations)
 
 

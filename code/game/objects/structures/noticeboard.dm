@@ -99,8 +99,8 @@
 // put actual, filled noticeboards here. These are for adding actual notices via code. Be careful! Anything written here will likely be taken as law by those that read them
 
 /obj/structure/noticeboard/marshal
-	name = "Ranger bulletin board"
-	desc = "A board containing vital notices and official memos for Ranger Officers."
+	name = "Marshal bulletin board"
+	desc = "A board containing vital notices and official memos for Marshal Officers."
 	icon_state = "nboard03"
 	notices = 3
 
@@ -123,9 +123,9 @@
 
 	P = new()
 	P.name = "Memo; Daily Routine"
-	P.info = "<hr><hr><b><center>Daily Routine check list</b><br><small>Ranger E.R.T. Officer Moore</small></center><hr> <ul><li>Record checks <small>{Every hour or when needed. Keeping our eyes on the past and those around us is key to stopping any issues that may fall on the outpost. As the old saying goes 'The devil hides in the details'.}</small> \
-<li> Clearing hallway maintenance tunnels and any potential dangers <small>{The main point is to avoid any local vermin from wandering into the hallways and to reduce any potential injuries. Take it slow if you must and bring back up when needed. You're the last line of defence for the outpost when others fail or are too weak to defend themselves. Stay alive and stay smart}</small><li> Scocial presence and patrols \
-<small>{Our job is not to sit around and hide in our box, get out there and keep the public trust with a simple 'Hello' and asking about their day. We're what they look to for support when times get tough. Keep your eyes open for possible infractions and always represent the marshals with the safety of the outpost in mind}</small> <li> Study and training\
+	P.info = "<hr><hr><b><center>Daily Routine check list</b><br><small>Marshal E.R.T. Officer Moore</small></center><hr> <ul><li>Record checks <small>{Every hour or when needed. Keeping our eyes on the past and those around us is key to stopping any issues that may fall on the colony. As the old saying goes 'The devil hides in the details'.}</small> \
+<li> Clearing hallway maintenance tunnels and any potential dangers <small>{The main point is to avoid any local vermin from wandering into the hallways and to reduce any potential injuries. Take it slow if you must and bring back up when needed. You're the last line of defence for the colony when others fail or are too weak to defend themselves. Stay alive and stay smart}</small><li> Scocial presence and patrols \
+<small>{Our job is not to sit around and hide in our box, get out there and keep the public trust with a simple 'Hello' and asking about their day. We're what they look to for support when times get tough. Keep your eyes open for possible infractions and always represent the marshals with the safety of the colony in mind}</small> <li> Study and training\
 <small>{It's not a shameful thing to look back on your knowledge for help, some days we all need a hand. Being able to keep an active mind like steel and the ability to accurately divine the law will be a well  used skill. Much like our local church they teach us to keep body spirit and mind in balance, so to must we learn to improve on these with mental drills, situational training with our team, and rest when we need it.}</small></ul> <hr><hr>"
 	P.add_overlay(list("paper_stamp-dots"))
 	P.stamped &= STAMP_FACTION
@@ -140,7 +140,7 @@
 
 	P = new()
 	P.name = "Memo:Smart Engagement"
-	P.info = "<h3>Dear Colleagues of the Ranger and Blackshield Departments,</h1><br>\
+	P.info = "<h3>Dear Colleagues of the Marshal and Blackshield Departments,</h1><br>\
 				<small>I would like to remind you of and re-emphasize the golden rule of extended combat (the three REs):<ol>\
 				<li> REtreat</li>\
 				<li>REgroup</li>\
@@ -155,7 +155,7 @@
 
 	P = new()
 	P.name = "Wanted:Jack Terran"
-	P.info = "<center><b><h1>Iskhod Colonial Security</h1></b> \
+	P.info = "<center><b><h1>Nadezhda Colonial Security</h1></b> \
 				<h2>Latest wanted issues</h2>\
 				</center>\
 				<hr>\
@@ -192,7 +192,7 @@
 
 	P = new()
 	P.name = "Memo:Smart Engagement"
-	P.info = "<h3>Dear Colleagues of the Ranger and Blackshield Departments,</h1><br>\
+	P.info = "<h3>Dear Colleagues of the Marshal and Blackshield Departments,</h1><br>\
 				<small>I would like to remind you of and re-emphasize the golden rule of extended combat (the three REs):<ol>\
 				<li> REtreat</li>\
 				<li>REgroup</li>\
@@ -207,7 +207,7 @@
 
 	P = new()
 	P.name = "Wanted:Jack Terran"
-	P.info = "<center><b><h1>Iskhod Colonial Security</h1></b> \
+	P.info = "<center><b><h1>Nadezhda Colonial Security</h1></b> \
 				<h2>Latest wanted issues</h2>\
 				</center>\
 				<hr>\
@@ -222,30 +222,15 @@
 
 /obj/structure/noticeboard/medical
 	name = "Medical bulletin board"
-	desc = "A board containing vital notices and official memos for Vesalius-Andra Medical"
+	desc = "A board containing vital notices and official memos for Soteria Medical"
 	icon_state = "nboard01"
 	notices = 1
 
 /obj/structure/noticeboard/medical/New()
 	var/obj/item/paper/P = new()
-	P.name = "Preparation Log"
-	P.info = "<center><h2><b>VA Biomechanics - Medical Department</b></h2><br>\
-	<i>Preparation log</i><br>\
-	<small>DATE: [time2text(world.realtime, "DD/MM/YYYY")] | SI-MED-051-A</small><br>\
-	<small><i>Working Copy 3</i></small></center><hr>\
-	<table border='1'>\
-	<tr><td><b><center>Task</center></b></td><td><b><center>Time of<br>Completion:</center></b></td><td><b><center>Performed<br>By:</center></b></td></tr>\
-	<tr><td><b>Cryogenics Setup</b><br><small>Set Temperature to 30K, Set Regulator to 250 kPa, Turn on Cooler.</small></td><td><center>__________</center></td><td><center>__________</center></td></tr>\
-	<tr><td><b>Operating Theatre Check</b><br><small>Surgical Kit Completeness, Anasthetic Tank Regulator Pressure, Clearing of Contaminants.</small></td><td><center>__________</center></td><td><center>__________</center></td></tr>\
-	<tr><td><b>Primary Cleaning</b><br><small>Emergency Treatment Center, Organ Lab, Cryogenics Lab, Operating Theatre.</small></td><td><center>__________</center></td><td><center>__________</center></td></tr>\
-	<tr><td><b>Basic Chems</b><br><small>Cronexidone, Dexalin Plus, Bicaridine, KeloDerm, Tramadol.</small></td><td><center>__________</center></td><td><center>__________</center></td></tr>\
-	<tr><td><b>Advanced Chems</b><br><small>Oxycodone, Peridaxon, Carthatoline, Sanguinum, Alkysine.</small></td><td><center>__________</center></td><td><center>__________</center></td></tr>\
-	<tr><td><b>Specialized Chems</b><br><small>Imidazoline, Ethylredoxrazine, HyroArith, Artithrazine, Ryetalin, Trypsin.</small></td><td><center>__________</center></td><td><center>__________</center></td></tr>\
-	<tr><td><b>Invoice Preparation</b><br><small>Use Carbon Copies, Preferably.</small></td><td><center>__________</center></td><td><center>__________</center></td></tr>\
-	<tr><td><b>Second Cleaning</b><br><small>Lower Level Medical, Psych Ward, Medical Prep, Additional Rooms.</small></td><td><center>__________</center></td><td><center>__________</center></td></tr>\
-	</table><br>\
-	Signature of on-shift Chief Biolab Overseer: __________<br>\
-	<small>If no CBO is on shift, leave field blank. Form must be stamped and signed by a CBO before the end of the shift to be fully valid.</small>"
+	P.name = "Memo RE: Initial setup"
+	P.info = "<br>Note to all biolab staff:<br> Please remember to set up the cryo cooler to 80K, attach anesthetic tanks to the surgery stands and make the following basic chems -<br><ul> <li> Bicaridine<br><li> Keloderm (1 part Kelotane, 1 part Dermaline)<br>\
+	<li> Carthatoline<br><li> Dexalin Plus (in 5u pills)<br> <li> Tramadol (in 5u pills)<br><li> Sanguinum<br><li> Peridaxon using the leftover Cronexadone<br><li> Cronexadone (to be mixed in two parts with the beakers next to the cryo tubes)</ul><br>Thank you Dears - Dr M. Bright"
 	P.add_overlay(list("paper_stamp-dots"))
 	P.stamped &= STAMP_FACTION
 	src.contents += P
@@ -254,7 +239,7 @@
 
 /obj/structure/noticeboard/research
 	name = "Research bulletin board"
-	desc = "A board containing vital notices and official memos for the Vesalius-Andra research"
+	desc = "A board containing vital notices and official memos for the Soteria research"
 	icon_state = "nboard00"
 	notices = 1
 
@@ -290,7 +275,7 @@
 
 /obj/structure/noticeboard/prospectors/New()
 	var/obj/item/paper/P = new()
-	P.name = "Memo RE: FL Bulk Selling"
+	P.name = "Memo RE: LSS Bulk Selling"
 	P.info = "<ul><h3><u>How to deal with Cargo with many sellable items!</u></h3><hr>\
 	<li>Step 0: Get the loot \
 	<li>Step 1: Sort the loot into crates or lockers you <b>WANT</b> to bulk sell.Do <b>NOT</b> store sellables inside pouches, bags or toolboxes. Export beacons do NOT like nested items. \
@@ -305,14 +290,14 @@
 	update_icon()
 
 /obj/structure/noticeboard/lonestar_service
-	name = "Frontier Logistics Shipping bulletin board"
-	desc = "A board containing vital notices and official memos for Frontier Logistics-Service Employees"
+	name = "Lonestar Shipping bulletin board"
+	desc = "A board containing vital notices and official memos for Lonestar-Service Employees"
 	icon_state = "nboard00"
 	notices = 0
 
 /obj/structure/noticeboard/lonestar_supply
-	name = "Frontier Logistics Shipping bulletin board"
-	desc = "A board containing vital notices and official memos for Frontier Logistics-Supply Employees"
+	name = "Lonestar Shipping bulletin board"
+	desc = "A board containing vital notices and official memos for Lonestar-Supply Employees"
 	icon_state = "nboard00"
 	notices = 3
 

@@ -7,28 +7,27 @@
 
 /proc/html_crew_manifest(var/monochrome, var/OOC)
 	var/list/dept_data = list(
-		list("names" = list(), "header" = DEPARTMENT_COMMAND,     "flag" = COMMAND),
-		list("names" = list(), "header" = DEPARTMENT_SECURITY,    "flag" = SECURITY),
-		list("names" = list(), "header" = DEPARTMENT_MEDICAL,     "flag" = MEDICAL),
-		list("names" = list(), "header" = DEPARTMENT_SCIENCE,     "flag" = SCIENCE),
-		list("names" = list(), "header" = DEPARTMENT_CHURCH,      "flag" = CHURCH),
-		list("names" = list(), "header" = DEPARTMENT_SUPPLY,      "flag" = FL),
-		list("names" = list(), "header" = DEPARTMENT_ENGINEERING, "flag" = ENGINEERING),
-		list("names" = list(), "header" = DEPARTMENT_PROSPECTOR,  "flag" = PROSPECTORS),
-		list("names" = list(), "header" = DEPARTMENT_CIVILIAN,    "flag" = CIVILIAN),
-		list("names" = list(), "header" = DEPARTMENT_SERVICE,     "flag" = SERVICE),
-		list("names" = list(), "header" = DEPARTMENT_INDEPENDENT, "flag" = INDEPENDENT),
-		list("names" = list(), "header" = DEPARTMENT_LODGE,       "flag" = LODGE),
-		list("names" = list(), "header" = "Silicon",              "flag" = SILICON),
-		list("names" = list(), "header" = "Miscellaneous",        "flag" = MISC)
-	)
 
+		list("names" = list(), "header" = "Command Staff", "flag" = COMMAND),
+		list("names" = list(), "header" = "Security - Marshals", "flag" = SECURITY),
+		list("names" = list(), "header" = "Security - Blackshield", "flag" = BLACKSHIELD),
+		list("names" = list(), "header" = "Soteria Medical", "flag" = MEDICAL),
+		list("names" = list(), "header" = "Soteria Research", "flag" = SCIENCE),
+		list("names" = list(), "header" = "Church of the Absolute", "flag" = CHURCH),
+		list("names" = list(), "header" = "Lonestar Shipping Solutions", "flag" = LSS),
+		list("names" = list(), "header" = "Artificers Guild", "flag" = ENGINEERING),
+		list("names" = list(), "header" = "Prospector", "flag" = PROSPECTORS),
+		list("names" = list(), "header" = "Civilian", "flag" = CIVILIAN),
+		list("names" = list(), "header" = "Miscellaneous", "flag" = MISC),
+		list("names" = list(), "header" = "Silicon"),
+		list("names" = list(), "header" = "Lodge", "flag" = LODGE)
+	)
 	var/list/misc //Special departments for easier access
 	var/list/bot
 	for(var/list/department in dept_data)
 		if(department["flag"] == MISC)
 			misc = department["names"]
-		if(department["flag"] == SILICON)
+		if(isnull(department["flag"]))
 			bot = department["names"]
 
 	var/list/isactive = new()
@@ -74,10 +73,9 @@
 		if(job)
 			for(var/list/department in dept_data)
 				var/list/names = department["names"]
-				if(department["flag"] && (job.department_flag & department["flag"]))
+				if(job.department_flag & department["flag"])
 					names[name] = rank
 					found_place = 1
-					break
 		if(!found_place)
 			misc[name] = rank
 
@@ -133,51 +131,21 @@
 		)))
 	return filtered_entries
 
-/proc/outsider_nano_crew_manifest()
-	var/list/filtered_entries = list()
-	for(var/datum/mind/M in SSticker.minds)
-		if(M.assigned_role in department_outsider && M.name)
-			var/status = "Unknown"
-			if(M.current)
-				if(M.current.stat == DEAD)
-					status = "Deceased"
-				else
-					var/inactive_time = world.time - M.last_activity
-					if(inactive_time >= 60 MINUTES)
-						status = "SSD"
-					else if(inactive_time >= 15 MINUTES)
-						status = "Inactive"
-					else
-						status = "Active"
-
-			filtered_entries.Add(list(list(
-				"name" = M.name,
-				"rank" = M.assigned_role,
-				"status" = status
-			)))
-	return filtered_entries
-
 /proc/nano_crew_manifest()
 	return list(\
 		"heads" = filtered_nano_crew_manifest(command_positions),\
-		"sec" = filtered_nano_crew_manifest(security_positions),\
-		"med" = filtered_nano_crew_manifest(medical_positions),\
 		"sci" = filtered_nano_crew_manifest(science_positions),\
-		"chr" = filtered_nano_crew_manifest(church_positions),\
-		"car" = filtered_nano_crew_manifest(cargo_positions),\
+		"sec" = filtered_nano_crew_manifest(security_positions),\
+		"bls" = filtered_nano_crew_manifest(blackshield_positions),\
 		"eng" = filtered_nano_crew_manifest(engineering_positions),\
+		"med" = filtered_nano_crew_manifest(medical_positions),\
+		"sup" = filtered_nano_crew_manifest(cargo_positions),\
+		"chr" = filtered_nano_crew_manifest(church_positions),\
 		"pro" = filtered_nano_crew_manifest(prospector_positions),\
+		"bot" = silicon_nano_crew_manifest(nonhuman_positions),\
 		"civ" = filtered_nano_crew_manifest(civilian_positions),\
-		"srv" = filtered_nano_crew_manifest(service_positions),\
-		"ind" = filtered_nano_crew_manifest(independent_positions),\
-		"gry" = list(),\
-		"ldg" = filtered_nano_crew_manifest(lodge_positions),\
-		"out" = outsider_nano_crew_manifest(),\
-		"misc" = filtered_nano_crew_manifest(null, TRUE),\
-		"bot" = silicon_nano_crew_manifest(nonhuman_positions)\
+		"ldg" = filtered_nano_crew_manifest(lodge_positions)\
 		)
-
-
 
 /proc/flat_nano_crew_manifest()
 	. = list()

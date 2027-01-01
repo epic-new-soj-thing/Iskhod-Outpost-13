@@ -154,7 +154,6 @@
 	layer = FLY_LAYER
 	anchored = 1
 	mouse_opacity = 0
-	opacity = 0
 
 /obj/machinery/shower
 	name = "shower"
@@ -279,11 +278,11 @@
 	if(iscarbon(O))
 		var/mob/living/carbon/M = O
 		if(M.r_hand)
-			M.r_hand.clean_blood_preserve_was()
+			M.r_hand.clean_blood()
 		if(M.l_hand)
-			M.l_hand.clean_blood_preserve_was()
+			M.l_hand.clean_blood()
 		if(M.back)
-			if(M.back.clean_blood_preserve_was())
+			if(M.back.clean_blood())
 				M.update_inv_back(0)
 
 
@@ -316,44 +315,44 @@
 					washglasses = !(H.wear_mask.flags_inv & HIDEEYES)
 
 			if(H.head)
-				if(H.head.clean_blood_preserve_was())
+				if(H.head.clean_blood())
 					H.update_inv_head(0)
 			if(H.wear_suit)
-				if(H.wear_suit.clean_blood_preserve_was())
+				if(H.wear_suit.clean_blood())
 					H.update_inv_wear_suit(0)
 			else if(H.w_uniform)
-				if(H.w_uniform.clean_blood_preserve_was())
+				if(H.w_uniform.clean_blood())
 					H.update_inv_w_uniform(0)
 			if(H.gloves && washgloves)
-				if(H.gloves.clean_blood_preserve_was())
+				if(H.gloves.clean_blood())
 					H.update_inv_gloves(0)
 			if(H.shoes && washshoes)
-				if(H.shoes.clean_blood_preserve_was())
+				if(H.shoes.clean_blood())
 					H.update_inv_shoes(0)
 			if(H.wear_mask && washmask)
-				if(H.wear_mask.clean_blood_preserve_was())
+				if(H.wear_mask.clean_blood())
 					H.update_inv_wear_mask(0)
 			if(H.glasses && washglasses)
-				if(H.glasses.clean_blood_preserve_was())
+				if(H.glasses.clean_blood())
 					H.update_inv_glasses(0)
 			if(H.l_ear && washears)
-				if(H.l_ear.clean_blood_preserve_was())
+				if(H.l_ear.clean_blood())
 					H.update_inv_ears(0)
 			if(H.r_ear && washears)
-				if(H.r_ear.clean_blood_preserve_was())
+				if(H.r_ear.clean_blood())
 					H.update_inv_ears(0)
 			if(H.belt)
-				if(H.belt.clean_blood_preserve_was())
+				if(H.belt.clean_blood())
 					H.update_inv_belt(0)
-			H.clean_blood_preserve_was(washshoes)
+			H.clean_blood(washshoes)
 			H.update_icons()
 		else
 			if(M.wear_mask)						//if the mob is not human, it cleans the mask without asking for bitflags
-				if(M.wear_mask.clean_blood_preserve_was())
+				if(M.wear_mask.clean_blood())
 					M.update_inv_wear_mask(0)
-			M.clean_blood_preserve_was()
+			M.clean_blood()
 	else
-		O.clean_blood_preserve_was()
+		O.clean_blood()
 
 	if(isturf(loc))
 		var/turf/tile = loc
@@ -491,32 +490,22 @@
 	busy = FALSE
 
 //	amount_of_reagents -= 40
-	var/needs_soap_warning = FALSE
+	user.clean_blood()
 	if(ishuman(user))
 		var/mob/living/carbon/human/H = user
-		needs_soap_warning = H.gloves ? H.gloves.was_bloodied : (H.bloody_hands || H.blood_writes_remaining || H.was_bloodied)
-		// Latex and nitrile gloves are washed completely clean of forensic traces.
-		if(H.gloves && istype(H.gloves, /obj/item/clothing/gloves/latex))
-			H.clean_blood()
-		else
-			H.clean_blood_preserve_was()
 		H.update_inv_gloves()
-	else
-		user.clean_blood_preserve_was()
 
 	user.visible_message(
 		SPAN_NOTICE("[user] washes their hands using [src]."),
 		SPAN_NOTICE("You wash your hands using [src].")
 	)
-	if(needs_soap_warning)
-		to_chat(user, SPAN_WARNING("The blood doesn't come off completely with water alone. You'll need soap to wash it off properly."))
 
 /obj/structure/sink/attackby(obj/item/O as obj, mob/living/user as mob)
 	if(busy)
 		to_chat(user, SPAN_WARNING("Someone's already washing here."))
 		return
 
-	if(istype(O, /obj/item/reagent_containers/cooking))
+	if(istype(O, /obj/item/reagent_containers/cwj))
 		to_chat(user, SPAN_WARNING("The [O] doesn‘t seem to accept water directly from the tap. Use a beaker or other proxy to add reagents."))
 		return
 
@@ -560,34 +549,6 @@
 	else if(istype(O, /obj/item/mop))
 		return
 
-	// Using soap in the sink: wash hands (and optionally held item) with soap for a full forensic clean.
-	else if(istype(O, /obj/item/soap))
-		if(!Adjacent(user))
-			return
-		user.visible_message(
-			SPAN_NOTICE("[user] starts washing their hands with [O] using [src]."),
-			SPAN_NOTICE("You start washing your hands with [O] using [src].")
-		)
-		playsound(loc, 'sound/effects/watersplash.ogg', 100, 1)
-		busy = TRUE
-		if(!do_after(user, 40, src))
-			busy = FALSE
-			return
-		busy = FALSE
-		if(ishuman(user))
-			var/mob/living/carbon/human/H = user
-			H.clean_blood(1)
-			H.update_inv_gloves()
-			H.update_inv_l_hand(0)
-			H.update_inv_r_hand(0)
-		else
-			user.clean_blood()
-		user.visible_message(
-			SPAN_NOTICE("[user] washes their hands with [O] using [src]."),
-			SPAN_NOTICE("You wash your hands with [O] using [src].")
-		)
-		return 1
-
 	var/turf/location = user.loc
 	if(!isturf(location)) return
 
@@ -619,29 +580,11 @@
 	if(user.get_active_hand() != I)
 		return		//Person has switched hands or the item in their hands
 
-	// Soap in the other hand or latex gloves: full forensic clean (removes was_bloodied). Otherwise preserve for luminol.
-	var/using_soap = istype(user.get_inactive_hand(), /obj/item/soap)
-	if(istype(O, /obj/item/clothing/gloves/latex) || using_soap)
-		O.clean_blood()
-	else
-		O.clean_blood_preserve_was()
-
-	// Refresh appearance (held item and, if re-equipped later, worn slots use blood_visually_cleaned).
-	if(ishuman(user))
-		var/mob/living/carbon/human/H = user
-		H.update_inv_l_hand(0)
-		H.update_inv_r_hand(0)
-
-	if(using_soap)
-		user.visible_message(
-			SPAN_NOTICE("[user] washes \a [I] with soap using \the [src]."),
-			SPAN_NOTICE("You wash \a [I] with soap using \the [src].")
-		)
-	else
-		user.visible_message(
-			SPAN_NOTICE("[user] washes \a [I] using \the [src]."),
-			SPAN_NOTICE("You wash \a [I] using \the [src].")
-		)
+	O.clean_blood()
+	user.visible_message(
+		SPAN_NOTICE("[user] washes \a [I] using \the [src]."),
+		SPAN_NOTICE("You wash \a [I] using \the [src].")
+	)
 
 /obj/structure/sink/AltClick(var/mob/living/user)
 	var/H = user.get_active_hand()

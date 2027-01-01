@@ -300,16 +300,6 @@
 		new /obj/item/ammo_magazine/kurz_50(src)
 		new /obj/item/clothing/accessory/holster/leg(src)
 
-/obj/item/storage/box/bs_kit/argos
-	name = "\"Argos\" Secondary Kit"
-	desc = "A kit containing a highly specialized .50 Kurz pistol with smart-linked optics and stabilizers."
-
-	populate_contents()
-		new /obj/item/gun/projectile/lamia/scoped(src)
-		new /obj/item/ammo_magazine/kurz_50(src)
-		new /obj/item/ammo_magazine/kurz_50(src)
-		new /obj/item/clothing/accessory/holster/leg(src)
-
 // Armor Kits
 /obj/item/storage/box/bs_kit/standard_armor
 	name = "\improper Standard Armor Kit"

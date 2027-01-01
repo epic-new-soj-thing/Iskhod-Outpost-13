@@ -1,5 +1,5 @@
 {
-	"file": "Iskhod-Outpost-13.dme",
+	"file": "sojourn-iskhod.dme",
 	"scannable_directory": "code/",
 	"subdirectories": true,
 	"excluded_files": [
@@ -88,9 +88,9 @@
 		"code/modules/client/preference_setup/general/05_records.dm",
 		"code/modules/client/preference_setup/global/04_ooc.dm",
 		"code/modules/client/preference_setup/occupation/skill_selection.dm",
-		"code/modules/cooking/recipes/example_recipes.dm",
-		"code/modules/cooking/recipes/recipes_to_covert.dm",
-		"code/modules/cooking/recipes/_read_me.dm",
+		"code/modules/cooking_with_jane/recipes/example_recipes.dm",
+		"code/modules/cooking_with_jane/recipes/recipes_to_covert.dm",
+		"code/modules/cooking_with_jane/recipes/_read_me.dm",
 		"code/modules/core_implant/cruciform/machinery/cloning.dm",
 		"code/modules/core_implant/cruciform/rituals/cloning.dm",
 		"code/modules/icon generation/Bluespaced.dm",

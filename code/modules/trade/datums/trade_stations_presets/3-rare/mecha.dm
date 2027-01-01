@@ -2,7 +2,6 @@
 	name_pool = list("UCCSJ 'Junker'" = "Urianth Construction Company Construction Shuttle 'Junker'. Seems that they construct and sell rare exosuit parts. Sensors showing that they have a roving vessel, maybe they have one last batch for sale.\
 		\"Hey, dudes, it seems you want some mechas? We currently got surplus and spare parts.\"")
 	icon_states = list("htu_frigate", "ship")
-	export_point_cost_mult = 1.75
 	tree_x = 0.78
 	tree_y = 0.8
 	base_income = 1600
@@ -81,7 +80,7 @@
 		/obj/item/mech_ammo_box/ultracannon = offer_data("30mm HEAD ammunition box", 350, 5),
 		/obj/item/tool_upgrade/reinforcement/plating = offer_data("reinforced plating", 120, 2),
 		/obj/item/gun_upgrade/mechanism/overdrive = offer_data("overdrive chip", 175, 2),
-		/obj/item/cell/large/moebius/nuclear = offer_data("Vesalius-Andra \"Atomcell 14000L\"", 700, 3),
+		/obj/item/cell/large/moebius/nuclear = offer_data("Soteria \"Atomcell 14000L\"", 700, 3),
 		/obj/item/cell/large/greyson = offer_data("GP_SI \"Posi-cell 16000L\"", 1250, 2),
 		/obj/item/tool/polytool = offer_data("Jolly Co-Operation polytool", 4500, 2)
 	)

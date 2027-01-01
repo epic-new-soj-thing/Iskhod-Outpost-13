@@ -34,17 +34,17 @@ var/global/defer_powernet_rebuild = 0      // True if net rebuild will be called
 
 // Camera networks
 #define NETWORK_CRESCENT "Crescent"
-#define NETWORK_COLONY_SURFACE "Iskhod Outpost Surface"
-#define NETWORK_COLONY_UNDERGROUND "Iskhod Outpost Underground"
-#define NETWORK_COLONY_TRANSITION "Iskhod Outpost Transition"
+#define NETWORK_COLONY_SURFACE "Colony Surface"
+#define NETWORK_COLONY_UNDERGROUND "Colony Underground"
+#define NETWORK_COLONY_TRANSITION "Colony Transition"
 #define NETWORK_CHURCH "Absolute Network"
 #define NETWORK_PROP "Prospector Network"
 #define NETWORK_GATE "Gate Network"
-#define NETWORK_CARGO "FL Network"
+#define NETWORK_CARGO "LSS Network"
 #define NETWORK_COMMAND "Command"
 #define NETWORK_ENGINE "Engine"
 #define NETWORK_ENGINEERING "Engineering"
-#define NETWORK_CEV_ERIS "Iskhod Outpost Fence"
+#define NETWORK_CEV_ERIS "Nadzedha Wall Colony"
 #define NETWORK_MEDICAL "Medical"
 #define NETWORK_MERCENARY "MercurialNet"
 #define NETWORK_MINE "Prospector Shuttle - The Rocinante"
@@ -183,7 +183,7 @@ var/list/restricted_camera_networks = list(NETWORK_MERCENARY, "Secret")
 #define RCON_YES	3
 
 #define MAX_TEMPERATURE 90
-#define MIN_TEMPERATURE -45
+#define MIN_TEMPERATURE -40
 
 ////////////////////////////////////////////
 

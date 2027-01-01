@@ -64,16 +64,8 @@
 	name = "Mark II energy armor plating"
 	build_path = /obj/item/robot_parts/robot_component/armor/mkii
 
-/datum/design/research/item/mechfab/robot/component/armor/mkiii
-	name = "Mark III reinforced armor plating"
-	build_path = /obj/item/robot_parts/robot_component/armor/mkiii
-
-/datum/design/research/item/mechfab/robot/component/armor/mkiv
-	name = "Mark IV heavy armor plating"
-	build_path = /obj/item/robot_parts/robot_component/armor/mkiv
-
 /datum/design/research/item/mechfab/robot/component/armor/mkv
-	name = "Mark V specialized armor plating"
+	name = "Mark V extra armor plating"
 	build_path = /obj/item/robot_parts/robot_component/armor/mkv
 
 
@@ -162,20 +154,3 @@
 	name = "Satchel of holding equipment upgrade"
 	desc = "Allows for the construction of lethal upgrades for sec-based bots."
 	build_path = /obj/item/borg/upgrade/satchel_of_holding_for_borgs
-
-//I'd shove these elsewhere, but it's probably good to keep them together incase it needs adjustment/disabling
-
-/datum/design/research/item/posibrain
-	name = "Positronic Brain"
-	desc = "Produces a single-use positronic intelligence holder. When activated, it will attempt to generate a personality; and if successful, permanently engraves it into the storage medium."
-	build_path = /obj/item/device/mmi/digital/posibrain
-
-/datum/design/research/item/robot_upgrade/borismodule
-	name = "ISHAEK Remote Control Chip"
-	desc = "Allows for remote AI control when inserted into an empty shell. Experimental."
-	build_path = /obj/item/borg/upgrade/boris
-
-/datum/design/research/item/robot_upgrade/customgun
-	name = "CWMF-04 'Jaeger' Frame"
-	desc = "A reinforced mounting frame with electronic firing pin inserts, a mag-well replacement, and heavy-duty power systems. Meant to add additional, custom weaponry to Synthetics"
-	build_path = /obj/item/borg/upgrade/customgun

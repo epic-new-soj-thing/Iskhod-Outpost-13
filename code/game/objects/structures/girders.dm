@@ -225,10 +225,7 @@
 		//wall_fake = 1
 
 	var/turf/Tsrc = get_turf(src)
-	if(reinf_material)
-		Tsrc.ChangeTurf(/turf/simulated/wall/r_wall/iskhod)
-	else
-		Tsrc.ChangeTurf(/turf/simulated/wall/iskhod)
+	Tsrc.ChangeTurf(/turf/simulated/wall)
 	var/turf/simulated/wall/T = get_turf(src)
 	T.set_material(M, reinf_material)
 	//if(wall_fake)

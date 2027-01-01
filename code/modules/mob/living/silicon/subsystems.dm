@@ -108,7 +108,7 @@
 
 /mob/living/silicon/verb/show_cook_catalog()
 	set name = "Show VIKA Catalog"
-	set desc = "Open Frontier Logistics (and Vesalius-Andra) Presents: Very Incredible Kitchen Assistant."
+	set desc = "Open Lonestar (and Soteria) Presents: Victoria's Incredible Kitchen Assistant."
 	set category = "Silicon Commands"
 
 	open_subsystem(/datum/tgui_module/catalog/cooking/silicon)

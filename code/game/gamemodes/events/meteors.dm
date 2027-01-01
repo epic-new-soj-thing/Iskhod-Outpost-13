@@ -525,7 +525,7 @@ disabled
 	name = "supermatter shard"
 	desc = "Oh god, what will be next..?"
 	icon = 'icons/obj/engine.dmi'
-	icon_state = "supermatter_shard"
+	icon_state = "darkmatter"
 
 /obj/effect/meteor/supermatter/meteor_effect()
 	..()

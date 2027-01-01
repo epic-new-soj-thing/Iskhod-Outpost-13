@@ -19,7 +19,6 @@
 	var/reagent_state = SOLID
 	var/list/data = null
 	var/volume = 0
-	var/mass = 1 // Relative mass for HPLC/mass spectrometry separation (used by chemical mass spectrometer)
 	var/metabolism = REM // This would be 0.2 normally
 	var/ingest_met = 0
 	var/touch_met = 0
@@ -37,7 +36,7 @@
 	var/glass_desc = null
 	var/glass_center_of_mass = null
 	var/common = FALSE //Whether or not a layman will be able to understand what a chemical is.
-	var/illegal = FALSE //Whether a substance is contraband or not. Ranger/BS should have training to ID these compounds.
+	var/illegal = FALSE //Whether a substance is contraband or not. Marshal/BS should have training to ID these compounds.
 	var/color = "#000000"
 	var/color_weight = 1
 	var/sanity_gain_ingest = 0
@@ -56,7 +55,6 @@
 	var/list/heating_products
 
 	var/constant_metabolism = FALSE	// if metabolism factor should not change with volume or blood circulation
-	var/liver_dependent = TRUE // if this chemical requires a functioning liver to be metabolized
 
 	var/nerve_system_accumulations = 5 // Nerve system accumulations
 
@@ -115,13 +113,6 @@
 	// also blood circulation affects chemical strength (meaining if target has low blood volume or has something that lowers blood circulation chemicals will be consumed less and effect will diminished)
 	if(location == CHEM_BLOOD)
 		var/calculated_buff = (consumer.get_organ_efficiency(OP_LIVER) + consumer.get_organ_efficiency(OP_HEART)) / 200
-
-		// Check if liver is completely dead and this chemical requires liver processing
-		if(liver_dependent && consumer.get_organ_efficiency(OP_LIVER) <= 0)
-			var/obj/item/organ/internal/liver/liver = consumer.random_organ_by_process(OP_LIVER)
-			if(!liver || (liver.status & ORGAN_DEAD))
-				return 0 // Cannot process this chemical without a functioning liver
-
 		if(!constant_metabolism)
 			if(overdose)
 				removed = CLAMP(metabolism * volume/(overdose/2) * consumer.get_blood_circulation()/100 * calculated_buff, metabolism * REAGENTS_MIN_EFFECT_MULTIPLIER, metabolism * REAGENTS_MAX_EFFECT_MULTIPLIER)

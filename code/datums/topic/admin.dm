@@ -390,8 +390,8 @@
 	body += source.formatJobGroup(M, "Prospector Positions", "8B4513", "prospectordept", prospector_positions)
 	//Civilian (Grey)
 	body += source.formatJobGroup(M, "Civilian Positions", "dddddd", "civiliandept", civilian_positions)
-	//Frontier Logistics (Grey)
-	body += source.formatJobGroup(M, "Frontier Logistics Positions", "dddddd", "lonestardept", cargo_positions)
+	//Lonestar (Grey)
+	body += source.formatJobGroup(M, "Lonestar Positions", "dddddd", "lonestardept", cargo_positions)
 	//Off-colony (Black)
 	body += source.formatJobGroup(M, "Independent Positions", "191919", "offcolonydept", offcolony_positions)
 	//Non-Human (Green)
@@ -810,8 +810,6 @@
 	require_perms = list(R_FUN)
 
 /datum/admin_topic/forcesanity/Run(list/input)
-	to_chat(usr, "Sanity and breakdowns have been disabled, attempting to force a sanity break will have no result.") // breakdowns disabled fully in breakdown code, no point letting admins try to force use them.
-	/*
 	var/mob/living/carbon/human/H = locate(input["forcesanity"])
 	if(!ishuman(H))
 		to_chat(usr, "This can only be used on instances of type /human.")
@@ -829,7 +827,6 @@
 		H.sanity.breakdowns += B
 		to_chat(usr, SPAN_NOTICE("[B] has occurred for [key_name(H)]."))
 		return
-	*/
 
 /datum/admin_topic/revive
 	keyword = "revive"
@@ -922,30 +919,6 @@
 	source.show_player_panel(M)
 
 
-/datum/admin_topic/centcom_bans
-	keyword = "centcom_bans"
-	require_perms = list(R_MOD|R_ADMIN)
-
-/datum/admin_topic/centcom_bans/Run(list/input)
-	var/mob/M = locate(input["centcom_bans"])
-	if(!ismob(M) || !M.ckey)
-		to_chat(usr, "Invalid mob or no ckey.")
-		return
-	source.show_centcom_bans(M)
-
-
-/datum/admin_topic/centcom_bans_all
-	keyword = "centcom_bans_all"
-	require_perms = list(R_MOD|R_ADMIN)
-
-/datum/admin_topic/centcom_bans_all/Run(list/input)
-	var/ckey_text = input["ckey"]
-	if(!ckey_text)
-		return
-	log_admin("[key_name(usr)] viewed CentCom bans (including inactive) for [ckey(ckey_text)]")
-	source.centcom_bans_browse(ckey_text, FALSE)
-
-
 /datum/admin_topic/adminobservejump
 	keyword = "adminobservejump"
 	require_perms = list(R_MENTOR|R_MOD|R_ADMIN)
@@ -962,7 +935,7 @@
 
 /datum/admin_topic/adminplayerobservecoodjump
 	keyword = "adminplayerobservecoodjump"
-	require_perms = list(R_ADMIN, R_MOD, R_DEBUG)
+	require_perms = list(R_ADMIN)
 
 /datum/admin_topic/adminplayerobservecoodjump/Run(list/input)
 	var/x = text2num(input["X"])

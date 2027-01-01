@@ -15,14 +15,6 @@ var/const/CHARACTER_PREFERENCE_INPUT_TITLE = "Character Preference"
 	update_preview_icon = TRUE
 	category_item_type = /datum/category_item/player_setup_item/augmentation
 
-/// Core implant UI is embedded in the modifications panel; skip the standalone implant row.
-/datum/category_group/player_setup_category/augmentation/content(var/mob/user)
-	. = ""
-	for(var/datum/category_item/player_setup_item/PI in items)
-		if(istype(PI, /datum/category_item/player_setup_item/augmentation/implant))
-			continue
-		. += "[PI.content(user)]<br>"
-
 /datum/category_group/player_setup_category/background_preferences
 	name = "Background"
 	sort_order = 3
@@ -44,11 +36,9 @@ var/const/CHARACTER_PREFERENCE_INPUT_TITLE = "Character Preference"
 	category_item_type = /datum/category_item/player_setup_item/antagonism
 
 /datum/category_group/player_setup_category/relations_preferences
-	// easier than commenting it out, and it doesn't really break anything to have an empty category
-	name = ""
+	name = "Matchmaking"
 	sort_order = 6
 	category_item_type = /datum/category_item/player_setup_item/relations
-	/// THIS WAS NOT USED, COMMENTED OUT TO REMOVE UNNECCESSARY SETUP FEATURE. REMOVING THIS ALONE BREAKS THE GAME LOL.
 
 /datum/category_group/player_setup_category/loadout_preferences
 	name = "Loadout"

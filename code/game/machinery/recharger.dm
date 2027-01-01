@@ -18,7 +18,7 @@
 		/obj/item/gun/energy, /obj/item/tool/baton, /obj/item/modular_computer,
 	)
 	var/portable = TRUE
-	tk_blocker = TRUE //Removes bugs with teleportion and shadow items
+	blue_ink_tk_blocker = TRUE //Removes bugs with teleportion and shadow items
 
 /obj/machinery/recharger/examine(user)
 	..()
@@ -183,5 +183,6 @@
 	name = "wall recharger"
 	desc = "A wall-mounted weapon charging dock."
 	icon_state = "wrecharger"
+	allowed_devices = list(/obj/item/gun/energy, /obj/item/tool/baton)
 	portable = FALSE
 	circuit = null

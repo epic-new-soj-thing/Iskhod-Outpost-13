@@ -102,19 +102,12 @@
 	if(sheath_arts)
 		to_chat(user, "This is a sheath that will relay the stored item as the attacking weapon.")
 
-
 /obj/item/clothing/accessory/holster/on_attached(obj/item/clothing/under/S, mob/user as mob)
 	..()
-	// Add the holster verb to the specific suit instance we were attached to,
-	// not the suit class, so that other suits/jumpsuits don't gain the verb.
-	if (S)
-		S.verbs += /obj/item/clothing/accessory/holster/verb/holster_verb
-
+	has_suit.verbs += /obj/item/clothing/accessory/holster/verb/holster_verb
 
 /obj/item/clothing/accessory/holster/on_removed(mob/user as mob)
-	// Remove the holster verb from the specific suit instance we were attached to.
-	if (has_suit)
-		has_suit.verbs -= /obj/item/clothing/accessory/holster/verb/holster_verb
+	has_suit.verbs -= /obj/item/clothing/accessory/holster/verb/holster_verb
 	..()
 
 //For the holster hotkey
@@ -134,8 +127,7 @@
 	else if (istype(src, /obj/item/clothing/under))
 		var/obj/item/clothing/under/S = src
 		if (S.accessories.len)
-			// Find the holster accessory instance attached to this suit (if any)
-			H = locate(/obj/item/clothing/accessory/holster) in S.accessories
+			H = locate() in S.accessories
 
 	if (!H)
 		to_chat(usr, SPAN_WARNING("Something is very wrong."))
@@ -189,32 +181,6 @@ Sword holsters
 	sound_out = 'sound/effects/sheathout.ogg'
 	sheath_arts = TRUE
 
-/obj/item/clothing/accessory/holster/saber/attack_hand(mob/user as mob)
-	if(has_suit)
-		if(holstered)
-			unholster(user)
-		return
-
-	if(loc == user)
-		if(holstered)
-			unholster(user)
-		return
-
-	..(user)
-
-/obj/item/clothing/accessory/holster/saber/facility_director
-	name = "Facility Director's scabbard"
-	desc = "A brown leather scabbard with golden lining, made for the Facility Director's ceremonial saber."
-	icon_state = "saber_holster"
-	overlay_state = "saber"
-
-/obj/item/clothing/accessory/holster/saber/facility_director/occupied
-	var/holstered_spawn = /obj/item/tool/sword/saber/militiacommander/facility_director
-
-/obj/item/clothing/accessory/holster/saber/facility_director/occupied/Initialize()
-	holstered = new holstered_spawn
-	update_icon()
-
 /obj/item/clothing/accessory/holster/saber/militiacommander
 	name = "blackshield Commander's scabbard"
 	desc = "A brown leather Scabbard with golden lining, on it the emblem of Blackshield, This one is designed for the Commander's Saber."
@@ -234,8 +200,8 @@ Sword holsters
 	update_icon()
 
 /obj/item/clothing/accessory/holster/saber/militiasergeant
-	name = "liuetenant's scabbard"
-	desc = "A brown leather Scabbard with silver lining, on it the emblem of the Iskhod Rangers, This one is designed for the Liuetenant's Saber."
+	name = "blackshield sergeant's scabbard"
+	desc = "A brown leather Scabbard with silver lining, on it the emblem of Blackshield, This one is designed for the Sergeant's Saber."
 	icon_state = "saber_holster"
 	overlay_state = "saber"
 	slot = "utility"
@@ -376,7 +342,7 @@ Sword holsters
 	update_icon()
 
 /obj/item/clothing/accessory/holster/saber/rapiermed
-	name = "Vesalius-Andra CBOs Multi-Scabbard"
+	name = "Soteria CBOs Multi-Scabbard"
 	desc = "A brilliantly wood carved gold gilded scabbard fit for royalty, it's design is surgically precise."
 	icon_state = "rapiermed_holster"
 	overlay_state = "rapiermed"
@@ -402,7 +368,7 @@ Sword holsters
 
 //
 /obj/item/clothing/accessory/holster/saber/rapiersci
-	name = "Vesalius-Andra CROs Multi-Saya"
+	name = "Soteria CROs Multi-Saya"
 	desc = "A sleek hardened ebony material covers the entire saya in multifaceted shapes, it's design probes your mind."
 	icon_state = "rapiersci_holster"
 	overlay_state = "rapiersci"

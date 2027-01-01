@@ -332,8 +332,6 @@
 	item_state = "santahat"
 	flags_inv = BLOCKHAIR
 	body_parts_covered = HEAD
-	cold_protection = HEAD
-	min_cold_protection_temperature = T0C - 35
 
 /obj/item/clothing/head/costume/misc/santa/elf
 	name = "elf hat"
@@ -368,8 +366,6 @@
 	item_state = "snowman"
 	flags_inv = BLOCKHAIR
 	body_parts_covered = HEAD
-	cold_protection = HEAD
-	min_cold_protection_temperature = T0C - 35
 
 /obj/item/clothing/head/costume/misc/cueball
 	name = "cueball helmet"

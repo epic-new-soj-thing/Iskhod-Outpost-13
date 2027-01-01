@@ -7,41 +7,40 @@
 	vessel = null
 
 /area/mine/prep
-	name = "Frontier Logistics Mining Prep"
+	name = "Lonestar Mining Prep"
 	ship_area = TRUE
 
 /area/mine/processing
-	name = "Frontier Logistics Ore Processing"
+	name = "Lonestar Ore Processing"
 	ship_area = TRUE
 
 /area/mine/hallway
-	name = "Frontier Logistics General"
+	name = "Lonestar General"
 	ship_area = TRUE
 
 /area/mine/medical
-	name = "Frontier Logistics Triage"
+	name = "Lonestar Triage"
 	ship_area = TRUE
 
 /area/mine/livingarea
-	name = "Frontier Logistics Quarters"
+	name = "Lonestar Quarters"
 	ship_area = TRUE
 
 /area/mine/atmos
-	name = "Frontier Logistics Atmos"
+	name = "Lonestar Atmos"
 	ship_area = TRUE
 
 /area/mine/power
-	name = "Frontier Logistics Machine Room"
+	name = "Lonestar Machine Room"
 	ship_area = TRUE
 
 /area/mine/lockers
-	name = "Frontier Logistics Locker Room"
+	name = "Lonestar Locker Room"
 	ship_area = TRUE
 
 /area/mine/explored
 	name = "Mine"
 	icon_state = "explored"
-	turf_initializer = new /datum/turf_initializer/mining()
 
 /area/mine/unexplored
 	name = "Mine"

@@ -3,7 +3,6 @@
 	siemens_coefficient = 0.9
 	item_flags = DRAG_AND_DROP_UNEQUIP
 	var/flash_protection = FLASH_PROTECTION_NONE	// Sets the item's level of flash protection.
-	var/ear_protection = EAR_PROTECTION_NONE		// Sets the item's level of ear protection.
 	var/psi_blocking = 0							// Sets the item's level of psionic protection.
 	var/tint = TINT_NONE							// Sets the item's level of visual impairment tint.
 	var/list/species_restricted						// Only these species can wear this kit.
@@ -18,7 +17,6 @@
 
 	//Used for hardsuits. If false, this piece cannot be retracted while the core module is engaged
 	var/retract_while_active = TRUE
-	var/transfer_fibers = TRUE
 	blacklist_upgrades = list(
 							/obj/item/tool_upgrade/augment = TRUE,
 							/obj/item/tool_upgrade/refinement = TRUE,
@@ -266,7 +264,6 @@
 	icon_state = "earmuffs"
 	item_state = "earmuffs"
 	slot_flags = SLOT_EARS | SLOT_TWOEARS
-	ear_protection = EAR_PROTECTION_MAJOR
 
 
 /obj/item/clothing/ears/earmuffs/mp3
@@ -651,7 +648,6 @@ BLIND     // can't see anything
 		/obj/item/handcuffs,
 		/obj/item/tank,
 		/obj/item/tool, //People are going to so abuse this
-		/obj/item/rpd,
 		/obj/item/device/suit_cooling_unit,
 		/obj/item/cell,
 		/obj/item/storage/fancy,

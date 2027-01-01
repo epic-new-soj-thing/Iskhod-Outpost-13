@@ -1,7 +1,7 @@
 var/datum/announcement/minor/captain_announcement = new(do_newscast = 1)
 
-/datum/job/facility_director
-	title = "Facility Director"
+/datum/job/premier
+	title = "Premier"
 	flag = PREMIER
 	department = DEPARTMENT_COMMAND
 	head_position = TRUE
@@ -16,22 +16,19 @@ var/datum/announcement/minor/captain_announcement = new(do_newscast = 1)
 	req_admin_notify = 1
 	playtimerequired = 2500
 	wage = WAGE_COMMAND
-	hud_icon = "director"
-
-
 
 	ideal_character_age = 50 // Old geezer captains ftw
-	minimum_character_age = 40
+	minimum_character_age = 30
 	outfit_type = /decl/hierarchy/outfit/job/captain
 
 	perks = list(PERK_SOMELLIER)
 
-	description = "The Facility Director is the prime mediator of the colony itself, acting as a trusted diplomat and arbitrator of conflicts amongst their peers.<br>\
-	You are trusted with control of the colony primary accounts and are also able to control access within and to the colony.<br>\
-	Your primary objective is to oversee council decisions, change access levels and act as both lawyer and consultant in various decisions.<br>\
-	You are not the supreme leader of the colony and your word is only advisory in nature. The only person you can give legal orders to is the Steward.<br>\
-	The heads of the factions which make up the council each have their own agendas. Their interests must be served to avoid issues.<br>\
-	Treat your command officers with respect and listen to their council. Try not to micromanage their departments or interfere in their affairs."
+	description = "The Premier is the prime mediator of the colony itself, acting as a trusted advisor amongst their peers.<br>\
+You are trusted with control of the colony primary accounts and are also able to control access within and to the colony.<br>\
+Your primary objective is to oversee council decisions, change access levels and act as both lawyer and consultant in various decisions.<br>\
+You are not the supreme leader of the colony and your word is only advisory in nature. The only person you can give legal orders to is the Steward.<br>\
+The heads of the factions which make up the council each have their own agendas. Their interests must be served to avoid issues.<br>\
+Treat your command officers with respect and listen to their council. Try not to micromanage their departments or interfere in their affairs."
 
 	duties = "Work between the varying interests of council members to achieve colony stability.<br>\
 	Offer advise and counsel when approached, particularly during important decisions.<br>\
@@ -64,13 +61,10 @@ var/datum/announcement/minor/captain_announcement = new(do_newscast = 1)
 	get_access()
 		return get_all_station_access()
 
-/obj/landmark/join/start/facility_director
-	name = "Facility Director"
-	icon_state = "player-gold-officer"
-	join_tag = /datum/job/facility_director
-
 /obj/landmark/join/start/premier
-	parent_type = /obj/landmark/join/start/facility_director
+	name = "Premier"
+	icon_state = "player-gold-officer"
+	join_tag = /datum/job/premier
 
 /datum/job/pg
 	title = "Steward"
@@ -82,26 +76,25 @@ var/datum/announcement/minor/captain_announcement = new(do_newscast = 1)
 	faction = MAP_FACTION
 	total_positions = 1
 	spawn_positions = 1
-	supervisors = "the Facility Director"
+	supervisors = "the Premier"
 	difficulty = "Hard."
 	selection_color = "#ddddff"
 	req_admin_notify = 1
-	playtimerequired = 1200 // 20 hours in Command before Steward
+	playtimerequired = 1200
 	wage = WAGE_COMMAND
-	hud_icon = "steward"
-
 	ideal_character_age = 35
-	minimum_character_age = 30
+	minimum_character_age = 25
 
 	health_modifier = 5
-	description = "The Steward is a command role for the colony administration and command staff. Serving as a glorified secretary, ensure the smooth running of the colony.<br>\
-	Your primary, and perhaps only, responsibility is to ensure the smooth running of the colony - even if it costs your reputation. A good steward is not often well liked.<br>\
-	However, you are an advisor to the Facility Director as well as a secretary. Discreetly inform your superiors of mistakes. Make sure they follow the law and remain proper.<br>\
-	You may be assigned special tasks by Command for whatever reason. Ensure these orders are fulfilled to the best of your abilities.<br>\
+	description = "The Steward is the loyal right-hand of the Premier. Serving as a personal guard, follow them wherever they go.<br>\
+	Your primary, and perhaps only, responsibility is to ensure the safety of the Premier at all costs - even with your own life if necessary.<br>\
+	However, you are an adviser as well as a bodyguard. Discreetly inform them of mistakes. Make sure they follow the law and remain popular.<br>\
+	You may be assigned special tasks by the Premier for whatever reason. Ensure these orders are fulfilled.<br>\
 	Do not embarass them, and especially do not harm their relations with faction leaders. You may not do much talking, but you have great impact."
 
-	duties = "Act as an advisor and confidant to the Facility Director.<br>\
-	Perform tasks as assigned by the Facility Director and other command staff - such as filling paperwork or reassigning roles.<br>\
+	duties = "Act as a bodyguard, adviser and confidant to the Premier.<br>\
+	Remain conscious of any potential threats to the safety of the Premier.<br>\
+	Perform tasks as assigned by the Premier - such as filling paperwork or reassigning roles.<br>\
 	Demonstrate true loyalty and do not let your superior down."
 
 	outfit_type = /decl/hierarchy/outfit/job/hop
@@ -132,4 +125,3 @@ var/datum/announcement/minor/captain_announcement = new(do_newscast = 1)
 	name = "Steward"
 	icon_state = "player-gold"
 	join_tag = /datum/job/pg
-

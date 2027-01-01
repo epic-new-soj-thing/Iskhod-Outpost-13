@@ -18,7 +18,7 @@ GLOBAL_DATUM_INIT(maps_data, /datum/maps_data, new)
 	return T && isPlayerLevel(T.z)
 
 /proc/isContactLevel(var/level)
-	return level in GLOB.maps_data.contact_levels
+	return level in GLOB.maps_data.player_levels
 
 /proc/isOnContactLevel(var/atom/A)
 	var/turf/T = get_turf(A)
@@ -107,19 +107,21 @@ ADMIN_VERB_ADD(/client/proc/test_MD, R_DEBUG, null)
 
 	var/default_spawn = "Cryogenic Storage"
 
-	var/allowed_jobs = list(/datum/job/facility_director, /datum/job/rd, /datum/job/pg, /datum/job/cmo, /datum/job/chief_engineer, /datum/job/swo, /datum/job/swo, /datum/job/foreman,
-						/datum/job/supsec, /datum/job/inspector, /datum/job/medspec, /datum/job/officer, /datum/job/officerjr,
-						/datum/job/doctor, /datum/job/chemist, /datum/job/paramedic, /datum/job/psychiatrist, /datum/job/medstudent, /datum/job/nurse,
+	var/allowed_jobs = list(/datum/job/premier, /datum/job/rd, /datum/job/pg, /datum/job/cmo, /datum/job/chief_engineer, /datum/job/swo, /datum/job/smc, /datum/job/foreman,
+						/datum/job/supsec, /datum/job/inspector, /datum/job/officer, /datum/job/officerjr,
+						/datum/job/serg, /datum/job/medspec, /datum/job/trooper, /datum/job/cadet,
+						/datum/job/doctor, /datum/job/recovery_team, /datum/job/psychiatrist, /datum/job/medstudent,
 						/datum/job/technomancer, /datum/job/apprentice,
 						/datum/job/cargo_tech, /datum/job/mining, /datum/job/merchant,
-						/datum/job/salvager, /datum/job/pro, /datum/job/pro_rookie,
-						/datum/job/clubworker, /datum/job/clubmanager, /datum/job/librarian,
+						/datum/job/salvager, /datum/job/pro, /datum/job/fence,
+						/datum/job/clubworker, /datum/job/clubmanager, /datum/job/artist,
 						/datum/job/chaplain, /datum/job/acolyte, /datum/job/janitor, /datum/job/hydro,
 						/datum/job/scientist, /datum/job/roboticist, /datum/job/scistudent, /datum/job/robostudent,
 						/datum/job/ai, /datum/job/cyborg,
 						/datum/job/assistant, /datum/job/foreigner,
-						/datum/job/outsider,
-						/datum/job/off_colony_hunt_master, /datum/job/off_colony_hunter, /datum/job/off_colony_herbalist)
+						/datum/job/outsider
+						)
+//						/datum/job/off_colony_hunt_master, /datum/job/off_colony_hunter, /datum/job/off_colony_herbalist // Disabled on request by MsRandylicious
 
 
 	var/overmap_z
@@ -136,19 +138,19 @@ ADMIN_VERB_ADD(/client/proc/test_MD, R_DEBUG, null)
 	var/shuttle_called_message = "The shift end will happen in %ETA%. Any unfinished work should be completed before final call."
 	var/shuttle_recall_message = "Shift end aborted, return to normal operating conditions."
 
-	var/list/usable_email_tlds = list("isk_outpost.org","iskhod.scg","iskhod.net")
+	var/list/usable_email_tlds = list("nad_col.org","nadezhda.scg","nadezhda.net")
 	var/path = "nadezhda"
 
-	var/list/access_modify_region = list(
-		"ACCESS_REGION_SECURITY" = list(access_hos, access_change_ids),
-		"ACCESS_REGION_MEDBAY" = list(access_cmo, access_change_ids),
-		"ACCESS_REGION_RESEARCH" = list(access_rd, access_change_ids),
-		"ACCESS_REGION_ENGINEERING" = list(access_ce, access_change_ids),
-		"ACCESS_REGION_COMMAND" = list(access_change_ids),
-		"ACCESS_REGION_GENERAL" = list(access_change_ids),
-		"ACCESS_REGION_SUPPLY" = list(access_change_ids),
-		"ACCESS_REGION_CHURCH" = list(access_nt_preacher, access_change_ids),
-		"ACCESS_REGION_PROSPECTOR" = list(access_foreman, access_change_ids)
+	var/access_modify_region = list(
+		ACCESS_REGION_SECURITY = list(access_hos, access_change_ids),
+		ACCESS_REGION_MEDBAY = list(access_cmo, access_change_ids),
+		ACCESS_REGION_RESEARCH = list(access_rd, access_change_ids),
+		ACCESS_REGION_ENGINEERING = list(access_ce, access_change_ids),
+		ACCESS_REGION_COMMAND = list(access_change_ids),
+		ACCESS_REGION_GENERAL = list(access_change_ids),
+		ACCESS_REGION_SUPPLY = list(access_change_ids),
+		ACCESS_REGION_CHURCH = list(access_nt_preacher, access_change_ids),
+		ACCESS_REGION_PROSPECTOR = list(access_foreman, access_change_ids)
 	)
 
 /datum/maps_data/proc/character_save_path(var/slot)
@@ -272,5 +274,3 @@ ADMIN_VERB_ADD(/client/proc/test_MD, R_DEBUG, null)
 		GLOB.maps_data.registrate(src)
 
 		add_z_level(z_level_r, original_level, height)
-
-

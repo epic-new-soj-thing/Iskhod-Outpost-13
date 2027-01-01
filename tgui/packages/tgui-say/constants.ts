@@ -17,16 +17,16 @@ export enum LINE_LENGTHS {
  * Displays the name in the left button, tags a css class.
 */
 export const RADIO_PREFIXES = {
-  ':b ': 'Sec',
+  ':b ': 'BlkShld',
   ':c ': 'Cmd',
   ':e ': 'Guild',
   ':h ': 'Dept',
-  ':j ': 'MedI',
+  ':j ': 'MedIcm',
   ':k ': 'Prosp',
   ':m ': 'Med',
   ':n ': 'Sci',
   ':p ': 'AI',
-  ':s ': 'SecI',
+  ':s ': 'Marsh',
   ':t ': 'Church',
   ':u ': 'Supp',
   ':v ': 'Svc',

@@ -2,14 +2,13 @@
 	icon_states = "nt_cruiser"
 	markup = COMMON_GOODS	// dept-specific stuff should be more expensive for guild
 	name_pool = list(
-		"CAV 'Faith'" = "Absolute vessel 'Faith': \"We are currently resupplying from Iskhod, but we can sell a few items from our stock.\"",
-		"CAV 'Hope'" = "Absolute vessel 'Hope': \"We're in the system for the next few hours before we make a round trip to the confederacy, we're certainly willing to sell our goods.\""
+		"CAV 'Faith'" = "Church of the Absolute Vessel 'Faith': \"We are currently resupplying from Nadezhda, but we can sell a few items from our stock.\"",
+		"CAV 'Hope'" = "Church of the Absolute Vessel 'Hope': \"We're in the system for the next few hours before we make a round trip to the confederacy, we're certainly willing to sell our goods.\""
 		)
 	icon_states = list("nt_frigate", "ship")
 	uid = "nt_basic"
 	tree_x = 0.34
 	tree_y = 0.9
-	export_point_cost_mult = 1
 	start_discovered = TRUE
 	spawn_always = TRUE
 	base_income = 1600

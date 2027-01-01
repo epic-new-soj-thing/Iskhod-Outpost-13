@@ -34,8 +34,8 @@ var/next_station_date_change = 1 DAYS
 		update_time = TRUE
 	if(!station_date || update_time)
 		var/extra_days = round(station_time_in_ticks / (1 DAYS)) DAYS
-		var/realtime = world.realtime + extra_days
-		station_date = num2text((text2num(time2text(realtime, "YYYY")) + 634)) + "-" + time2text(realtime, "MM-DD")
+		var/timeofday = world.timeofday + extra_days
+		station_date = num2text((text2num(time2text(timeofday, "YYYY")) + 629)) + "-" + time2text(timeofday, "MM-DD")
 	return station_date
 
 /proc/time_stamp()
@@ -74,7 +74,7 @@ var/next_station_date_change = 1 DAYS
 			midseconds = (sec%60)
 			output = midhours*1000+midminutes*100+midseconds //No need to option the rounding here, seconds are floored in line 1
 		else //Someone specified a precision outside the bounds? That's a paddlin
-			log_and_message_admins("time2nums was called by an idiot who gave it invalid precision. Yell at them in #development-misc.")
+			log_and_message_admins("time2nums was called by an idiot who gave it invalid precision. Yell at them in #code-dev.")
 			output = 0
 	return output
 
@@ -90,14 +90,14 @@ var/next_station_date_change = 1 DAYS
 	. = text2num(time2text(world.time + (roundstart_hour HOURS), "hh"))
 
 /proc/worlddate2text()
-	return num2text(game_year) + "-" + time2text(world.realtime, "MM-DD")
+	return num2text(game_year) + "-" + time2text(world.timeofday, "MM-DD")
 
 
 /* Returns 1 if it is the selected month and day */
 proc/isDay(var/month, var/day)
 	if(isnum(month) && isnum(day))
-		var/MM = text2num(time2text(world.realtime, "MM")) // get the current month
-		var/DD = text2num(time2text(world.realtime, "DD")) // get the current day
+		var/MM = text2num(time2text(world.timeofday, "MM")) // get the current month
+		var/DD = text2num(time2text(world.timeofday, "DD")) // get the current day
 		if(month == MM && day == DD)
 			return 1
 

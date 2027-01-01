@@ -1,127 +1,53 @@
 /turf/simulated/wall/r_wall
 	icon_state = "rgeneric"
+
 /turf/simulated/wall/r_wall/New(var/newloc)
 	..(newloc, MATERIAL_PLASTEEL, MATERIAL_PLASTEEL) //3strong
 
 /turf/simulated/wall/iskhod
-	name = "steel wall"
-	desc = "A wall in dark grey. It looks solid."
+	name = "reinforced wall"
+	desc = "A reinforced wall with a colored line painted on. It's shoddily done, however the wall itself looks solid."
 	icon = 'icons/turf/wall_masks.dmi'
 	icon_state = "iskwall"
+	icon_base = "iskwall"
 	icon_base_override = "iskwall"
-	icon_base_reinf = "empty_icon"
-	icon_base_reinf_override = "empty_icon"
+	icon_base_reinf = "iskwall"
 	base_color_override = "#FFFFFF"
+	reinf_color_override = "#bebebe"
 
 /turf/simulated/wall/iskhod_red //redmond mann
-	name = "steel wall"
-	desc = "A wall in dark grey with a red line painted on. It looks solid."
-	icon = 'icons/turf/wall_masks.dmi'
-	icon_state = "iskwall_r"
-	icon_base_override = "iskwall_r"
-	icon_base_reinf = "empty_icon"
-	icon_base_reinf_override = "empty_icon"
-	base_color_override = "#FFFFFF"
-
-/turf/simulated/wall/iskhod_green //greenmond mann
-	name = "steel wall"
-	desc = "A wall in dark grey with a green line painted on. It looks solid."
-	icon = 'icons/turf/wall_masks.dmi'
-	icon_state = "iskwall_g"
-	icon_base_override = "iskwall_g"
-	icon_base_reinf = "empty_icon"
-	icon_base_reinf_override = "empty_icon"
-	base_color_override = "#FFFFFF"
-
-/turf/simulated/wall/iskhod_blue //blutarch mann
-	name = "steel wall"
-	desc = "A wall in dark grey with a blue line painted on. It looks solid."
-	icon = 'icons/turf/wall_masks.dmi'
-	icon_state = "iskwall_b"
-	icon_base_override = "iskwall_b"
-	icon_base_reinf = "empty_icon"
-	icon_base_reinf_override = "empty_icon"
-	base_color_override = "#FFFFFF"
-
-/turf/simulated/wall/iskhod_purple
-	name = "steel wall"
-	desc = "A wall in dark grey with a purple line painted on. It looks solid."
-	icon = 'icons/turf/wall_masks.dmi'
-	icon_state = "iskwall_p"
-	icon_base_override = "iskwall_p"
-	icon_base_reinf = "empty_icon"
-	icon_base_reinf_override = "empty_icon"
-	base_color_override = "#FFFFFF"
-
-/turf/simulated/wall/iskhod_yellow
-	name = "steel wall"
-	desc = "A wall in dark grey with a yellow line painted on. It looks solid."
-	icon = 'icons/turf/wall_masks.dmi'
-	icon_state = "iskwall_y"
-	icon_base_override = "iskwall_y"
-	icon_base_reinf = "empty_icon"
-	icon_base_reinf_override = "empty_icon"
-	base_color_override = "#FFFFFF"
-
-/turf/simulated/wall/r_wall/iskhod
 	name = "reinforced wall"
-	desc = "A reinforced wall in dark grey. It looks solid."
+	desc = "A reinforced wall with a colored line painted on. It's shoddily done, however the wall itself looks solid."
 	icon = 'icons/turf/wall_masks.dmi'
 	icon_state = "iskwall"
+	icon_base = "iskwall"
 	icon_base_override = "iskwall"
-	icon_base_reinf = "empty_icon"
-	icon_base_reinf_override = "empty_icon"
+	icon_base_reinf = "iskwall"
 	base_color_override = "#FFFFFF"
+	reinf_color_override = "#bebebe"
 
-/turf/simulated/wall/r_wall/iskhod_red //redmond mann
-	name = "reinforced wall"
-	desc = "A reinforced wall in dark grey with a red line painted on. It looks solid."
-	icon = 'icons/turf/wall_masks.dmi'
-	icon_state = "iskwall_r"
-	icon_base_override = "iskwall_r"
-	icon_base_reinf = "empty_icon"
-	icon_base_reinf_override = "empty_icon"
-	base_color_override = "#FFFFFF"
 
-/turf/simulated/wall/r_wall/iskhod_green //greenmond mann
+/turf/simulated/wall/iskhod_green //greenmond mann
 	name = "reinforced wall"
-	desc = "A reinforced wall in dark grey with a green line painted on. It looks solid."
+	desc = "A reinforced wall with a colored line painted on. It's shoddily done, however the wall itself looks solid."
 	icon = 'icons/turf/wall_masks.dmi'
 	icon_state = "iskwall_g"
+	icon_base = "iskwall_g"
 	icon_base_override = "iskwall_g"
-	icon_base_reinf = "empty_icon"
-	icon_base_reinf_override = "empty_icon"
+	icon_base_reinf = "iskwall_g"
 	base_color_override = "#FFFFFF"
+	reinf_color_override = "#bebebe"
 
-/turf/simulated/wall/r_wall/iskhod_blue //blutarch mann
+/turf/simulated/wall/iskhod_blue //blutarch mann
 	name = "reinforced wall"
-	desc = "A reinforced wall in dark grey with a blue line painted on. It looks solid."
+	desc = "A reinforced wall with a colored line painted on. It's shoddily done, however the wall itself looks solid."
 	icon = 'icons/turf/wall_masks.dmi'
 	icon_state = "iskwall_b"
+	icon_base = "iskwall_b"
 	icon_base_override = "iskwall_b"
-	icon_base_reinf = "empty_icon"
-	icon_base_reinf_override = "empty_icon"
+	icon_base_reinf = "iskwall_b"
 	base_color_override = "#FFFFFF"
-
-/turf/simulated/wall/r_wall/iskhod_purple
-	name = "reinforced wall"
-	desc = "A reinforced wall in dark grey with a purple line painted on. It looks solid."
-	icon = 'icons/turf/wall_masks.dmi'
-	icon_state = "iskwall_p"
-	icon_base_override = "iskwall_p"
-	icon_base_reinf = "empty_icon"
-	icon_base_reinf_override = "empty_icon"
-	base_color_override = "#FFFFFF"
-
-/turf/simulated/wall/r_wall/iskhod_yellow
-	name = "reinforced wall"
-	desc = "A reinforced wall in dark grey with a yellow line painted on. It looks solid."
-	icon = 'icons/turf/wall_masks.dmi'
-	icon_state = "iskwall_y"
-	icon_base_override = "iskwall_y"
-	icon_base_reinf = "empty_icon"
-	icon_base_reinf_override = "empty_icon"
-	base_color_override = "#FFFFFF"
+	reinf_color_override = "#bebebe"
 
 /turf/simulated/wall/cult
 	icon_state = "cult"
@@ -179,27 +105,6 @@
 	desc = "A wall of rocks."
 	icon = 'icons/turf/wall_masks.dmi'
 	icon_state = "rockold"
-
-/turf/simulated/wall/rock/New(var/newloc)
-	..(newloc, MATERIAL_SANDSTONE)
-
-/turf/simulated/wall/rock/Initialize(var/mapload)
-	. = ..()
-	name = initial(name)
-	desc = initial(desc)
-
-/turf/simulated/wall/rock/update_material(var/update = TRUE)
-	..()
-	name = initial(name)
-	desc = initial(desc)
-
-/turf/simulated/wall/rock/attackby(obj/item/I, mob/user)
-	if(user.a_intent != I_HURT)
-		var/list/usable_qualities = list(QUALITY_BOLT_TURNING, QUALITY_WELDING, QUALITY_PRYING, QUALITY_WIRE_CUTTING, QUALITY_SCREW_DRIVING)
-		if(I.get_tool_type(user, usable_qualities, src))
-			to_chat(user, SPAN_WARNING("You can't deconstruct \the [src] with tools! It's solid rock."))
-			return
-	return ..()
 
 /turf/simulated/wall/rock/snow
 	name = "snowy rock face"
@@ -315,7 +220,7 @@
 	icon = 'icons/turf/shuttlemining.dmi'
 	icon_state = "11,23"
 
-/turf/simulated/shuttle/wall/science //I guess this got repurposed into the Ranger shuttle soooooo-
+/turf/simulated/shuttle/wall/science //I guess this got repurposed into the Marshal shuttle soooooo-
 	name = "The Vasiliy"
 	icon = 'icons/turf/shuttlescience.dmi'
 	icon_state = "6,18"

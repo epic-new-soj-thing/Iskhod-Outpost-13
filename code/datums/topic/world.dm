@@ -50,7 +50,6 @@
 	s["host"] = host ? host : null
 	s["revision"] = GLOB.revdata.commit
 	s["revision_date"] = GLOB.revdata.date
-	s["round_id"] = game_id
 
 	// This is dumb, but spacestation13.com's banners break if player count isn't the 8th field of the reply, so... this has to go here.
 	s["players"] = 0
@@ -92,29 +91,6 @@
 	return s
 
 
-/datum/world_topic/revision
-	keyword = "revision"
-	log = FALSE
-
-/datum/world_topic/revision/Run(list/input)
-	return GLOB.revdata.commit
-
-
-/datum/world_topic/roundid
-	keyword = "roundid"
-	log = FALSE
-
-/datum/world_topic/roundid/Run(list/input)
-	return game_id
-
-/datum/world_topic/round_id
-	keyword = "round_id"
-	log = FALSE
-
-/datum/world_topic/round_id/Run(list/input)
-	return game_id
-
-
 /datum/world_topic/manifest
 	keyword = "manifest"
 
@@ -150,19 +126,6 @@
 			if(!positions["misc"])
 				positions["misc"] = list()
 			positions["misc"][name] = rank
-
-	// Synthetics don't have crew records, add them manually
-	for(var/mob/living/silicon/ai/ai in SSmobs.mob_list)
-		if(!positions["bot"])
-			positions["bot"] = list()
-		positions["bot"][ai.name] = "Artificial Intelligence"
-
-	for(var/mob/living/silicon/robot/robot in SSmobs.mob_list)
-		if(robot.module && robot.module.hide_on_manifest)
-			continue
-		if(!positions["bot"])
-			positions["bot"] = list()
-		positions["bot"][robot.name] = "[robot.modtype] [robot.braintype]"
 
 	for(var/k in positions)
 		positions[k] = list2params(positions[k]) // converts positions["heads"] = list("Bob"="Captain", "Bill"="CMO") into positions["heads"] = "Bob=Captain&Bill=CMO"

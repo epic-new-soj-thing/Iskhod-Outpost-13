@@ -1,7 +1,7 @@
 /datum/antagonist/inquisitor
 	id = ROLE_INQUISITOR
-	role_text = "Warden"
-	role_text_plural = "Wardens"
+	role_text = "Crusader"
+	role_text_plural = "Crusaders"
 	bantype = ROLE_BANTYPE_INQUISITOR
 	welcome_text = ""
 	antaghud_indicator = "hudcyberchristian"
@@ -64,7 +64,7 @@
 	var/mob/player = owner.current
 
 	if (was_priest)
-		to_chat(player, "<span class='notice'>You've been called to defend...</span>")
+		to_chat(player, "<span class='notice'>You've been promoted...</span>")
 		sleep(30)
 	// Basic intro text.
 	to_chat(player, "<span class='danger'><font size=3>You are a [role_text]!</font></span>")
@@ -77,7 +77,7 @@
 	Remember that your goal is only to destroy the hivemind, once you've completed your task you should return to your regular \
 	duties but remain vigilant. Under special circumstances your crusader protocol may have activated to deal with a different threat. \
 	Do as befitting of the church and aid the colony in whatever way you can.")
-	
+
 	to_chat(player, "You will need a ritual book to utilise your abilities. They can be found or purchased in the chapel.")
 
 

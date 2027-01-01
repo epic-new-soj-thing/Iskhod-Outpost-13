@@ -46,7 +46,7 @@ Unused file of cryo pods that on click dont even work, these are not used and ar
 
 /obj/structure/cryopod_spawner/ironhammer
 	outfit_type = /decl/hierarchy/outfit/job/security/ihoper
-	spawn_faction = "Ranger"
+	spawn_faction = "Marshal"
 	spawn_role = "Warrant Officer"
 
 	stat_modifiers = list(
@@ -57,7 +57,7 @@ Unused file of cryo pods that on click dont even work, these are not used and ar
 
 /obj/structure/cryopod_spawner/medical
 	outfit_type = /decl/hierarchy/outfit/job/medical/doctor
-	spawn_faction = "Vesalius-Andra"
+	spawn_faction = "Soteria"
 	spawn_role = "Doctor"
 
 	stat_modifiers = list(

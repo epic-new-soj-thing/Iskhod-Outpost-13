@@ -12,7 +12,6 @@
 	uid = "asterstradecapital"
 	tree_x = 0.58
 	tree_y = 0.9
-	export_point_cost_mult = 1
 	start_discovered = TRUE
 	spawn_always = TRUE
 	markup = WHOLESALE_GOODS
@@ -30,7 +29,7 @@
 			/obj/item/device/lighting/toggleable/flashlight,
 			/obj/item/device/lighting/toggleable/flashlight/heavy,
 			/obj/item/device/lightreplacer,
-			/obj/item/tool/omnitool = good_data("Frontier Logistics \"Munchkin 5000\"", list(1, 3), 1000),
+			/obj/item/tool/omnitool = good_data("Lonestar \"Munchkin 5000\"", list(1, 3), 1000),
 			/obj/item/tool/crowbar,
 			/obj/item/tool/screwdriver,
 			/obj/item/tool/shovel,
@@ -50,7 +49,7 @@
 			/obj/item/storage/bag/sheetsnatcher,
 			/obj/item/storage/bag/chemistry
 		),
-		"Frontier Logistics Cells" = list(
+		"Lonestar Cells" = list(
 			/obj/item/cell/small,
 			/obj/item/cell/small/high,
 			/obj/item/cell/small/super,
@@ -61,7 +60,7 @@
 			/obj/item/cell/large/high,
 			/obj/item/cell/large/super
 		),
-		"Frontier Logistics Grenade" = list(
+		"Lonestar Grenade" = list(
 			/obj/item/grenade/chem_grenade/antiweed,
 			/obj/item/grenade/chem_grenade/cleaner,
 			/obj/item/grenade/chem_grenade/metalfoam
@@ -158,17 +157,17 @@
 			/obj/structure/reagent_dispensers/watertank,
 			/obj/structure/reagent_dispensers/watertank/huge
 		),
-		"FL Novelties" = list(
+		"LSS Novelties" = list(
 			/obj/item/gun/projectile/revolver/longboi,
 			/obj/item/gun_upgrade/trigger/honker,
 			/obj/item/clothing/glasses/sunglasses/big,
 			/obj/item/gun/projectile/basilisk,
 		),
-		"FL Toolmods" = list(
+		"LSS Toolmods" = list(
 			/obj/item/tool_upgrade/productivity/diamond_blade,
 			/obj/item/tool_upgrade/refinement/laserguide
 		),
-		"FL Music" = list(
+		"LSS Music" = list(
 			/obj/item/device/synthesized_instrument/guitar,
 			/obj/item/device/synthesized_instrument/guitar/multi,
 			/obj/item/device/synthesized_instrument/synthesizer,

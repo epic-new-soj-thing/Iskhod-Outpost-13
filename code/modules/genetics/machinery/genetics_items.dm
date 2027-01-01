@@ -1,10 +1,10 @@
 /*
-=================The Vesalius-Andra scanner=================
+=================The Soteria scanner=================
 This is a bugtesting item, please forgive the memes.
 */
 /obj/item/device/scanner/gene_debug_scanner
-	name = "Vesalius-Andra Debug Scanner"
-	desc = "A worryingly small device for extracting, analyzing and modifying genetic information. Never saw production in Vesalius-Andra, as it was deemed too humane and convenient for regular use."
+	name = "Soteria Debug Scanner"
+	desc = "A worryingly small device for extracting, analyzing and modifying genetic information. Never saw production in Soteria, as it was deemed too humane and convenient for regular use."
 	icon_state = "spectrometer"
 	item_state = "analyzer"
 	origin_tech = list(TECH_BLUESPACE = 5, TECH_BIO = 10, TECH_ILLEGAL = 10)
@@ -30,13 +30,10 @@ This is a bugtesting item, please forgive the memes.
 		else if (istype(target, /obj/item/reagent_containers/snacks/meat))
 			var/obj/item/reagent_containers/snacks/meat/meat_target = target
 			held_mutations.initializeFromMeat(meat_target)
-		scan_title = "Vesalius-Andra Scanner - [target]"
+		scan_title = "Soteria Scanner - [target]"
 		scan_data = soteria_scan(held_mutations)
 		user.show_message(scan_data)
 	else if(user.a_intent == I_HURT)
-		if(!held_mutations)
-			to_chat(user, SPAN_WARNING("No genetic data loaded. Scan a subject first (help intent)."))
-			return
 		to_chat(user, SPAN_NOTICE("\The [src] injects a sample into \the [target]"))
 		held_mutations.inject_mutations(target)
 
@@ -137,7 +134,7 @@ This is a bugtesting item, please forgive the memes.
 
 /*
 ================="Petite" Mutagenic Scanner=================
-A more player-friendly version of the Vesalius-Andra scanner, reports basic information that can tell someone what tf is up with a person's genes.
+A more player-friendly version of the Soteria scanner, reports basic information that can tell someone what tf is up with a person's genes.
 
 */
 /obj/item/device/scanner/petite_scanner
@@ -226,7 +223,7 @@ It also resets instability to 0 so bad things don't happen.
 */
 
 /obj/item/genetics/purger
-	name = "Vesalius-Andra Mutagenic Purger"
+	name = "Soteria Mutagenic Purger"
 	desc = "An economic gene-fixer specifically made to purge mutations from the body. It takes a very long time to print."
 	icon = 'icons/obj/genetics/dna_syringes.dmi'
 	icon_state = "dna_purger_b"
@@ -370,14 +367,12 @@ Can also be loaded into a (Syringe probably) and injected into people. But that 
 		var/obj/item/genetics/sample/incoming_sample = I
 
 		if(loaded_sample)
-			to_chat(user, SPAN_WARNING("The mutagenic injector is already loaded!"))
-			return
+			to_chat(user, SPAN_NOTICE("The mutagenic injector is already loaded!"))
 
-		if(user.unEquip(incoming_sample, src))
-			loaded_sample = incoming_sample
+		if(!loaded_sample && user.unEquip(incoming_sample, src))
 			to_chat(user, SPAN_NOTICE("You load the mutagenic injector with a sample plate."))
+			loaded_sample = incoming_sample
 			icon_state = "dna_injector_1"
-		return
 
 /obj/item/genetics/mut_injector/attack_self(var/mob/user)
 	if(!loaded_sample)
@@ -480,7 +475,7 @@ Circuit boards for different Genetics Machines.
 */
 
 /obj/item/circuitboard/genetics/cloner
-	build_name = "Vesalius-Andra Xenofauna Cloning Vat"
+	build_name = "Soteria Xenofauna Cloning Vat"
 	build_path = /obj/machinery/genetics/cloner
 	board_type = "machine"
 	origin_tech = list(TECH_BIO = 6)
@@ -501,7 +496,7 @@ Circuit boards for different Genetics Machines.
 	origin_tech = list(TECH_DATA = 2, TECH_BIO = 3)
 
 /obj/item/circuitboard/genetics/gene_analyzer
-	build_name = "Vesalius-Andra Genetic Analyzer"
+	build_name = "Soteria Genetic Analyzer"
 	build_path = /obj/machinery/genetics/gene_analyzer
 	board_type = "machine"
 	origin_tech = list(TECH_DATA = 2, TECH_BIO = 3)

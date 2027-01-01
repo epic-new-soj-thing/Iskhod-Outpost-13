@@ -227,8 +227,8 @@
 	..()
 
 /obj/item/card/id/syndicate/ert/aa/marshal_ert
-	name = "Ranger Agent's ID card"
-	desc = "A specialized all access ID issued to agents of the Provost Ranger and the Iskhod Rangers."
+	name = "Marshal Agent's ID card"
+	desc = "A specialized all access ID issued to agents of the Provost Marshal and the Nadezhda Marshals."
 	registered_name = "Special Agent"
 	assignment = "Special Agent"
 
@@ -257,10 +257,10 @@
 	..()
 
 /obj/item/card/id/syndicate/ert/aa/auditor_ert
-	name = "FL Auditor ID card"
+	name = "LSS Auditor ID card"
 	desc = "An ID card that is for top down, with access to check out and inspect anything anyware at a moments time."
-	registered_name = "FL Auditor"
-	assignment = "FL Auditor"
+	registered_name = "LSS Auditor"
+	assignment = "LSS Auditor"
 
 /obj/item/card/id/syndicate/ert/aa/auditor_ert/New()
 	access = get_all_station_access()

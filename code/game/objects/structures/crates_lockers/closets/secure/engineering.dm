@@ -1,5 +1,5 @@
 /obj/structure/closet/secure_closet/reinforced/engineering_chief
-	name = "chief engineer's locker"
+	name = "guild master's locker"
 	req_access = list(access_ce)
 	icon_state = "ce"
 
@@ -15,8 +15,6 @@
 	new /obj/item/clothing/under/rank/exultant(src)
 	new /obj/item/clothing/head/firefighter/chief(src)
 	new /obj/item/clothing/head/welding(src)
-	new /obj/item/clothing/suit/hooded/wintercoat/engineering(src)
-	new /obj/item/clothing/shoes/jackboots(src)
 	new /obj/item/clothing/gloves/insulated(src)
 	new /obj/item/clothing/shoes/color/brown(src)
 	new /obj/item/clothing/accessory/halfcape/gm(src)
@@ -67,7 +65,6 @@
 	new /obj/item/tool/multitool(src)
 	new /obj/item/tool/multitool(src)
 	new /obj/item/tool/multitool(src)
-	new /obj/item/clothing/suit/hooded/wintercoat/engineering(src)
 	new /obj/item/storage/hcases/parts(src)
 	new /obj/item/storage/hcases/engi(src)
 
@@ -90,7 +87,6 @@
 	new /obj/item/weldpack(src)
 	new /obj/item/weldpack(src)
 	new /obj/item/weldpack(src)
-	new /obj/item/clothing/suit/hooded/wintercoat/engineering(src)
 	new /obj/item/tool_upgrade/augment/fuel_tank(src)
 	new /obj/item/tool_upgrade/augment/fuel_tank(src)
 	new /obj/item/tool_upgrade/augment/fuel_tank(src)
@@ -98,7 +94,7 @@
 	new /obj/item/storage/hcases/engi(src)
 
 /obj/structure/closet/secure_closet/personal/engineering_personal
-	name = "engineer's locker"
+	name = "guild adept's locker"
 	req_access = list(access_ce)
 	access_occupy = list(access_engine_equip)
 	icon_state = "eng"
@@ -120,8 +116,6 @@
 	new /obj/item/device/radio/headset/headset_eng(src)
 	new /obj/item/clothing/suit/storage/hazardvest(src)
 	new /obj/item/clothing/mask/gas/artificer(src)
-	new /obj/item/clothing/suit/hooded/wintercoat/engineering(src)
-	new /obj/item/clothing/shoes/jackboots(src)
 	new /obj/item/clothing/glasses/powered/meson(src)
 	new /obj/item/device/t_scanner/advanced(src)
 	new /obj/item/storage/hcases/parts(src)

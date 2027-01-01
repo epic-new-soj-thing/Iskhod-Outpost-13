@@ -11,8 +11,8 @@
 	passivePerk = FALSE
 
 /datum/perk/laststand/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("Your nerves are shot, you'll need to recover before you can withstand greater pain again."))
@@ -48,10 +48,11 @@
 	icon_state = "suddenbrilliance"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/suddenbrilliance/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("You are mentally exhausted, you'll need more rest before you can attempt greater thought."))
@@ -66,11 +67,13 @@
 	name = "Inspired Intellect"
 	desc = "Even the most humble Mar'qua is capable of study and extrapolation, your natural intellect allows you to become gain inspiration more easily."
 	icon_state = "inspiredintellect"
+	copy_protected = TRUE
 
 /datum/perk/alien_nerves
 	name = "Adapted Nervous System"
 	desc = "A mar'qua's nervous system has long since adapted to the use of stimulants, chemicals, and different toxins. Unlike lesser races, you can handle a wide variety of chemicals before showing any side effects and you'll never become addicted."
 	icon_state = "adaptednervoussystem"
+	copy_protected = TRUE
 
 /datum/perk/alien_nerves/assign(mob/living/L)
 	..()
@@ -95,10 +98,11 @@
 	icon_state = "willtosurvive"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/iwillsurvive/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("The human body can only take so much, you'll need more time before you've recovered enough to use this again."))
@@ -109,37 +113,36 @@
 	user.reagents.add_reagent("adrenol", 5)
 	return ..()
 
-//Allows for you to boost *same faction* that way npcs can use this as well
 /datum/perk/battlecry
 	name = "Inspiring Battlecry"
 	desc = "Life has taught you that beyond sheer force of will, what made your kind conquer the stars was also a sense of camaraderie and cooperation among your battle brothers and sisters. Your heroic warcry can inspire yourself and others to better performance in combat."
 	icon_state = "inspiringbattlecry"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE //It would be extremely funny but I don't think we want the entire colony to be able to buff themselves infinitely
 
 /datum/perk/battlecry/activate()
-	var/mob/living/user = holder
+	var/mob/living/carbon/human/user = usr
 	var/list/people_around = list()
-	if(!isliving(user))
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("You cannot muster the willpower to have a heroic moment just yet."))
 		return FALSE
 	cooldown_time = world.time + 30 MINUTES
 	log_and_message_admins("used their [src] perk.")
-	for(var/mob/living/H in view(user))
-		if(H != user && !isdeaf(H) && H.faction == user.faction)
+	for(var/mob/living/carbon/human/H in view(user))
+		if(H != user && !isdeaf(H))
 			people_around.Add(H)
 	if(people_around.len > 0)
-		for(var/mob/living/participant in people_around)
+		for(var/mob/living/carbon/human/participant in people_around)
 			to_chat(participant, SPAN_NOTICE("You feel inspired by a heroic shout!"))
 			give_boost(participant)
-	give_boost(user)
-	if(ishuman(user))
-		user.emote("urah")
+	give_boost(usr)
+	usr.emote("urah")
 	return ..()
 
-/datum/perk/battlecry/proc/give_boost(mob/living/carbon/participant)
+/datum/perk/battlecry/proc/give_boost(mob/living/carbon/human/participant)
 	var/effect_time = 2 MINUTES
 	var/amount = 10
 	var/list/stats_to_boost = list(STAT_ROB = 10, STAT_TGH = 10, STAT_VIG = 10)
@@ -154,6 +157,7 @@
 	name = "Tenacity"
 	desc = "Humans were always resilient, not letting anything or anyone to get in way of their goals. Due to this your body is way more adapted to anything thrown it's way letting you push onward for just a little bit longer than others."
 	icon_state = "tenacity"
+	copy_protected = TRUE
 
 /datum/perk/linguist_for_humans
 	name = "Diverse Culture"
@@ -162,6 +166,7 @@
 	active = FALSE
 	passivePerk = FALSE
 	var/anti_cheat = FALSE
+	copy_protected = TRUE
 
 /datum/perk/linguist_for_humans/activate()
 	..()
@@ -179,10 +184,8 @@
 	options["Lingua Romana"] = LANGUAGE_ROMANA
 	options["Yassari"] = LANGUAGE_YASSARI
 	options["Latin"] = LANGUAGE_LATIN
-	options["Kriosan"] = LANGUAGE_KRIOSAN
 	options["Akula"] = LANGUAGE_AKULA
 	options["Narad Pidgin"] = LANGUAGE_MERP
-	options["Crinos"] = LANGUAGE_SABLEKYNE
 	var/choice = input(M,"Which language do you know?","Linguist Choice") as null|anything in options
 	if(src && choice)
 		M.add_language(choice)
@@ -193,16 +196,6 @@
 /datum/perk/linguist_for_humans/remove()
 	..()
 
-//////////////////////////////////////Exalt perks
-/*
-Exalts have these two perks, found in perks/wage.dm
-/datum/perk/nepotism
-/datum/perk/debtor
-
-Exalts have this perk, found in perks/genetic.dm
-/datum/perk/splicer
-*/
-
 //////////////////////////////////////Kriosan perks
 /datum/perk/enhancedsenses
 	name = "Enhance Senses"
@@ -210,10 +203,11 @@ Exalts have this perk, found in perks/genetic.dm
 	icon_state = "enhancesenses"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/enhancedsenses/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("You haven't quite recovered yet, your senses need more time before you may use this again."))
@@ -228,6 +222,7 @@ Exalts have this perk, found in perks/genetic.dm
 	name = "Instinctual Skill"
 	desc = "All kriosans understand the dynamics of shooting, to such a degree that guns are more extensions to one's hand than weapon. You take no penalty when firing any range weapon one handed."
 	icon_state = "instinctualskill"
+	copy_protected = TRUE
 
 ////////////////////////////////////////Akula perks
 /datum/perk/recklessfrenzy
@@ -237,10 +232,11 @@ Exalts have this perk, found in perks/genetic.dm
 	icon_state = "recklessfrenzy"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/recklessfrenzy/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("Your body has been taxed to its limits, you need more time to recover before using this ability again."))
@@ -256,7 +252,7 @@ Exalts have this perk, found in perks/genetic.dm
 	name = "Iron Flesh"
 	desc = "Akula scales are not only tough and resistant to damage but exceptionally skilled at naturally forcing out embedded objects that somehow punch through. You'll never get a bullet nor object stuck inside when hit."
 	icon_state = "ironflesh"
-
+	copy_protected = TRUE
 
 ////////////////////////////////////////Naramad perks
 /datum/perk/adrenalineburst
@@ -265,10 +261,11 @@ Exalts have this perk, found in perks/genetic.dm
 	icon_state = "adrenalineburst"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/adrenalineburst/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("Your legs ache, you'll need more time to recover before using this again."))
@@ -284,11 +281,13 @@ Exalts have this perk, found in perks/genetic.dm
 	name = "Hydration Reliance"
 	desc = "Naramad have adapted biology heavily reliant on the intake of fluids, in particular clean clear water. Drinking purified water, even tap water, heals your body slowly, as if you drank tricordizine!"
 	icon_state = "hydrationreliance"
+	copy_protected = TRUE
 
 /datum/perk/born_warrior
 	name = "Born Warrior"
 	desc = "No matter their background all naramadi are capable bringing any object to bear as a weapon, be it bladed or blunt. Unlike other races your grip is iron and you'll never lose your weapon through embedding it in an enemy."
 	icon_state = "bornwarrior"
+	copy_protected = TRUE
 
 /////////////////////////////////////////Cindarite perks
 /datum/perk/purgetoxins
@@ -297,10 +296,11 @@ Exalts have this perk, found in perks/genetic.dm
 	icon_state = "purgetoxins"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/purgetoxins/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("Your body aches with the pain of its recent purge, you'll need more rest before using this effect again."))
@@ -317,10 +317,11 @@ Exalts have this perk, found in perks/genetic.dm
 	icon_state = "uncannyresiliance"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/purgeinfections/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("Your chemical sacks have not refilled yet, you'll need more rest before using this effect again."))
@@ -335,6 +336,7 @@ Exalts have this perk, found in perks/genetic.dm
 	name = "Second Skin"
 	desc = "Cindarites, be they bunker born or spacers, are used to wearing bulky enviromental suits. This life time of being acclimated to heavy clothing has become a second skin for many, allowing you to remove clothing instantly and never suffer slowdown from heavy armor."
 	icon_state = "secondskin"
+	copy_protected = TRUE
 
 ///////////////////////////////////////////Opifex perks
 /datum/perk/opifex_backup
@@ -343,10 +345,11 @@ Exalts have this perk, found in perks/genetic.dm
 	icon_state = "smuggledtools"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/opifex_backup/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("You've already retrieved your set of back up tools. You didn't lose them, did you?"))
@@ -364,11 +367,11 @@ Exalts have this perk, found in perks/genetic.dm
 	icon_state = "smuggledmedicine"
 	active = FALSE
 	passivePerk = FALSE
-
+	copy_protected = TRUE
 
 /datum/perk/opifex_backup_medical/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("You've already retrieved your set of backup medicine. You didn't lose them, did you?"))
@@ -388,10 +391,11 @@ Exalts have this perk, found in perks/genetic.dm
 	icon_state = "smuggledarmaments"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/opifex_backup_combat/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("You've already retrieved your set of backup weapons. You didn't lose them, did you?"))
@@ -409,10 +413,11 @@ Exalts have this perk, found in perks/genetic.dm
 	icon_state = "smuggledcircuit"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/opifex_turret/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("You've already retrieved your scrap circuit. You didn't lose it, did you?"))
@@ -430,10 +435,11 @@ Exalts have this perk, found in perks/genetic.dm
 	icon_state = "smuggledpatchkit"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/opifex_patchkit/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("You've already retrieved your patch kit. You didn't lose it, did you?"))
@@ -451,6 +457,7 @@ Exalts have this perk, found in perks/genetic.dm
 	desc = "Through a combination of pheromones, appearance, and an innate understanding of spider behavior all spiders are friendly to you, they won't attack you even if you attack them. This change \
 	in your biology and pheromones however make you an enemy to roaches. As a side effect of dealing with spiders so often, you can't be slowed or stuck by webbing."
 	icon_state = "muscular" // https://game-icons.net
+	copy_protected = TRUE
 
 /datum/perk/spiderfriend/assign(mob/living/L)
 	..()
@@ -465,10 +472,11 @@ Exalts have this perk, found in perks/genetic.dm
 	desc = "You can spin webs, spreading them around a location as a form of snaring barricade."
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/webmaker/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("You need a bit more time to build up your web reserves!"))
@@ -484,10 +492,11 @@ Exalts have this perk, found in perks/genetic.dm
 	desc = "As a member of the Ru caste your ability to produce chemicals is well known, though it takes an hour to recover and much of your nutritional in-take you can produce clumped ichors that function as medical kits."
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/ichor/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("Your body hasn't finished recovering, you will need to wait a bit longer."))
@@ -509,6 +518,7 @@ Exalts have this perk, found in perks/genetic.dm
 	name = "Chitin Armor"
 	desc = "Unlike other caste in the cht'mant hive you are built for combat, while not as naturally tough as other species you can tank a few more blows than your softer insectile brethren."
 	icon_state = "paper"
+	copy_protected = TRUE
 
 /datum/perk/chitinarmor/assign(mob/living/L)
 	..()
@@ -526,6 +536,7 @@ Exalts have this perk, found in perks/genetic.dm
 	name = "Scuttlebug"
 	desc = "While your definitive purpose is not as clearly defined as other castes within the cht'mant hive your constant movement and labors have made you quite used to the hustle and bustle, letting you run faster than most races."
 	icon_state = "scuttlebug"
+	copy_protected = TRUE
 
 /datum/perk/repair_goo
 	name = "Produce Repair Goo"
@@ -533,10 +544,11 @@ Exalts have this perk, found in perks/genetic.dm
 	icon_state = "repairgoo"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/repair_goo/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("Your body hasn't finished recovering, you will need to wait a bit longer."))
@@ -560,11 +572,12 @@ Exalts have this perk, found in perks/genetic.dm
 	icon_state = "modifyoddity"
 	active = FALSE
 	passivePerk = FALSE
+	copy_protected = TRUE
 
 /datum/perk/oddity_reroll/activate()
-	var/mob/living/user = holder
+	var/mob/living/carbon/human/user = usr
 	var/obj/item/oddity/O = user.get_active_hand()
-	if(!isliving(user))
+	if(!istype(user))
 		return ..()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("The natural forces around you cannot be manipulated just yet."))
@@ -585,11 +598,13 @@ Exalts have this perk, found in perks/genetic.dm
 	desc = "As a Folken, you can use the light to heal wounds, standing in areas of bright light will increase your natural regeneration."
 	icon_state = "folkenphotohealing"
 	passivePerk = TRUE
+	copy_protected = TRUE
 
 /datum/perk/folken_healing/young
 	name = "Folken Photo-Healing"
 	desc = "As a Folken, you can use the light to heal wounds, standing in areas of bright light will increase your natural regeneration. Due to your comparitively young age, you heal much faster than older folken."
 	var/replaced = FALSE // Did it replace the normal folken healing?
+	copy_protected = TRUE
 
 /datum/perk/folken_healing/young/assign(mob/living/L)
 	..()
@@ -609,6 +624,7 @@ Exalts have this perk, found in perks/genetic.dm
 	desc = "As a mycus, you heal as long as you are in the darkness, increasing your natural regeneration."
 	icon_state = "mycusregeneration"
 	passivePerk = TRUE
+	copy_protected = TRUE
 
 /datum/perk/mushroom_follower
 	name = "Spawn Shroomling"
@@ -619,10 +635,11 @@ Exalts have this perk, found in perks/genetic.dm
 	passivePerk = FALSE
 	var/used = FALSE // Not deleting after use since the description is useful.
 	var/follower_type = /mob/living/carbon/superior/fungi/shroom
+	copy_protected = TRUE
 
 /datum/perk/mushroom_follower/activate()
-	var/mob/living/user = holder
-	if(!isliving(user))
+	var/mob/living/carbon/human/user = usr
+	if(!istype(user))
 		return ..()
 	if(used)
 		to_chat(user, SPAN_NOTICE("You've already created your companion, you didn't lose them did you?"))
@@ -644,11 +661,12 @@ Exalts have this perk, found in perks/genetic.dm
 	passivePerk = FALSE
 	var/used = FALSE // Not deleting after use since the description is useful.
 	var/follower_type = /mob/living/carbon/superior/fungi/slime
+	copy_protected = TRUE
 
 /datum/perk/slime_follower/activate()
-	var/mob/living/user = holder
+	var/mob/living/carbon/human/user = usr
 
-	if(!isliving(user))
+	if(!istype(user))
 		return ..()
 	if(used)
 		to_chat(user, SPAN_NOTICE("You've already created your companion, you didn't lose them did you?"))
@@ -668,6 +686,7 @@ Exalts have this perk, found in perks/genetic.dm
 	based products."
 	icon_state = "carnivore"
 	passivePerk = TRUE
+	copy_protected = TRUE
 
 /datum/perk/herbivore
 	name = "Herbivore"
@@ -675,7 +694,7 @@ Exalts have this perk, found in perks/genetic.dm
 	based products."
 	icon_state = "herbivore"
 	passivePerk = TRUE
-
+	copy_protected = TRUE
 ///////////////////////////////////// Slime perks
 /datum/perk/racial/limb_regen
 	name = "Hypermytosis"
@@ -684,17 +703,23 @@ Exalts have this perk, found in perks/genetic.dm
 	icon_state = "hypermytosis"
 	var/cooldown = 5 MINUTES
 	passivePerk = FALSE
-	var/nutrition_cost = 450
+	var/nutrition_cost = 300
+	//This is the ONLY racial perk I am going to allow to be copied.
 
 /datum/perk/racial/limb_regen/activate()
 	if(world.time < cooldown_time)
 		to_chat(usr, SPAN_NOTICE("You've already regenerated recently, wait some time before trying again."))
 		return FALSE
+
 	if(holder.nutrition > nutrition_cost)
 		cooldown_time = world.time + cooldown
 		holder.nutrition -= nutrition_cost
 		to_chat(usr, SPAN_NOTICE("You turn your attention inward, focusing on mending your form."))
-		holder.reagents.add_reagent("mstim", 10)
+		var/mob/living/carbon/human/H = holder
+		for(var/name in BP_ALL_LIMBS)
+			if(!H.has_appendage(name))
+				H.restore_organ(name)
+
 	else
 		to_chat(usr, SPAN_NOTICE("You lack the energy for such an expenditure."))
 
@@ -708,6 +733,7 @@ Exalts have this perk, found in perks/genetic.dm
 	var/amount_to_boost = 45 // How much the stats are boosted
 	var/duration = 1 MINUTES // How long the stats are boosted for
 	var/blorp = 0 //I'm so sorry.
+	copy_protected = TRUE
 
 /datum/perk/racial/slime_stat_boost/activate()
 	if(world.time < cooldown_time)
@@ -727,6 +753,7 @@ Exalts have this perk, found in perks/genetic.dm
 			holder.stats.addTempStat(STAT_TGH, amount_to_boost, duration, "Slime Biology")
 	else
 		to_chat(usr, SPAN_NOTICE("You lack the energy for such an expenditure."))
+
 /datum/perk/racial/slime_stat_boost/mental
 	name = "Malleable Mind"
 	desc = "Expend some of your spare calories to greatly improve your intellect."
@@ -745,6 +772,7 @@ Exalts have this perk, found in perks/genetic.dm
 	var/cooldown = 10 MINUTES
 	passivePerk = FALSE
 	var/nutrition_cost = 200
+	copy_protected = TRUE
 
 /datum/perk/racial/speed_boost/activate()
 	if(world.time < cooldown_time)
@@ -759,36 +787,14 @@ Exalts have this perk, found in perks/genetic.dm
 	holder.nutrition -= nutrition_cost
 	holder.reagents.add_reagent("slime_speed", 5)
 
-/* This is the old code for this perk, it does not work but it's left for postereity. Feel free to remove if you please - CDB
-/datum/perk/racial/limb_regen
-	name = "Gelatinous Regeneration"
-	desc = "Spend nutrition to regenerate lost limbs, albeit without fully fixing your injuries."
-	var/cooldown = 30 MINUTES
-	passivePerk = FALSE
-	var/nutrition_cost = 300
-
-/datum/perk/racial/limb_regen/activate()
-	if(world.time < cooldown_time)
-		to_chat(usr, SPAN_NOTICE("You can't regenerate again so soon!"))
-		return FALSE
-	cooldown_time = world.time + cooldown
-	holder.nutrition -= nutrition_cost
-	for(var/obj/item/organ/external/current_organ in holder.organs) //grab the current brute/burn of the limb, then re-apply half of it after rejuvenating OR subtract ten, whichever is lower
-		var/old_brute = current_organ.brute_dam
-		var/old_burn = current_organ.burn_dam
-		if(!(current_organ == BP_HEAD))
-			current_organ.replaced()
-		current_organ.rejuvenate()
-		current_organ.brute_dam = max(0, min((old_brute / 2), (old_brute - 10)))
-		current_organ.burn_dam = max(0, min((old_burn / 2), (old_burn - 10)))*/
-
 /datum/perk/racial/slime_metabolism
 	name = "Gelatinous Biology"
-	desc = "Your peculiar anatomy afford you a variety of benefits compared to most organics. Toxins will generally heal instead of hurt, whereas anti-toxins will hurt instead of heal.\
-	additionally you are somewhat resistant to NSA overload, and can slowly regenerate health so long as you have nutrition. "//This perk doesn't actually cause the slime-specific chem metabolism effects
+	desc = "Your peculiar anatomy afford you a variety of benefits compared to most organics. What causes toxin damage will heal it instead of causing it, and vice-versa.\
+	Additionally you are somewhat resistant to NSA overload, and can slowly regenerate health so long as you have nutrition."
 	icon_state = "gelatinousbiology"
 	passivePerk = TRUE
 	var/regen_rate = 0.3
+	copy_protected = TRUE
 
 /datum/perk/racial/slime_metabolism/on_process()
 	. = ..()
@@ -797,14 +803,12 @@ Exalts have this perk, found in perks/genetic.dm
 
 /datum/perk/racial/slime_metabolism/assign(mob/living/L)
 	..()
-	holder.toxin_mod_perk -= 0.5
 	if(ishuman(holder))
 		var/mob/living/carbon/human/H = holder
 		H.metabolism_effects.nsa_bonus += 100
 		H.metabolism_effects.calculate_nsa()
 
 /datum/perk/racial/slime_metabolism/remove()
-	holder.toxin_mod_perk += 0.5
 	if(ishuman(holder))
 		var/mob/living/carbon/human/H = holder
 		H.metabolism_effects.nsa_bonus -= 100

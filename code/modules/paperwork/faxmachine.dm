@@ -146,15 +146,15 @@ var/last_staff_request_time = 0
             to_chat(usr, span_warning("You must wait before sending another staff request."))
             return
         var/list/dept_options = list(
-            "Iskhod Council",
-            "Artificer Guild",
-            "Absolute",
+            "Low Council",
+            "Artificer's Guild",
+            "Church",
             "Prospectors",
-            "Iskhod Rangers",
-            "Vesalius-Andra Medical",
-            "Vesalius-Andra Research",
-            "Frontier Logistics",
-            "Independent Contractors"
+            "Security Roles",
+            "SI Medical",
+            "SI Research",
+            "LSS Cargo",
+            "LSS Service"
         )
         var/selected_dept = input(usr, "Select department to request staff from:", "Automated Staff Request") as null|anything in dept_options
         if(selected_dept)
@@ -169,21 +169,21 @@ var/last_staff_request_time = 0
     // Send the ping to the Discord relay (AphroditeBot.py expects TCP or webhook, here we use send2irc)
     var/ping_id = null
     switch(role_to_ping)
-        if("Iskhod Council")
+        if("Low Council")
             ping_id = "lowcouncil"
-        if("Artificer Guild")
+        if("Artificer's Guild")
             ping_id = "guild"
-        if("Iskhod Rangers")
+        if("Security Roles")
             ping_id = "security"
-        if("Vesalius-Andra Medical")
+        if("SI Medical")
             ping_id = "medical"
-        if("Vesalius-Andra Research")
+        if("SI Research")
             ping_id = "science"
-        if("Frontier Logistics")
+        if("LSS Cargo")
             ping_id = "cargo"
-        if("Independent Contractors")
+        if("LSS Service")
             ping_id = "service"
-        if("Absolute")
+        if("Church")
             ping_id = "church"
         if("Prospectors")
             ping_id = "prospectors"

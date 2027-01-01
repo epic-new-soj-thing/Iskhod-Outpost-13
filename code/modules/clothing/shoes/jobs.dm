@@ -15,8 +15,6 @@
 	item_state = "jackboots"
 	force = WEAPON_FORCE_HARMLESS
 	armor_list = list(melee = 3, bullet = 0, energy = 2, bomb = 0, bio = 25, rad = 0)
-	cold_protection = LEGS
-	min_cold_protection_temperature = T0C - 30
 	siemens_coefficient = 0.6
 	can_hold_knife = TRUE
 
@@ -75,7 +73,7 @@
 	siemens_coefficient = 0.5
 
 /obj/item/clothing/shoes/reinforced/medical
-	name = "vesalius-andra reinforced shoes"
+	name = "soteria reinforced shoes"
 	desc = "Slightly reinforced shoes for soteria medical personnel."
 	icon_state = "medshoes"
 	item_state = "medshoes"
@@ -88,8 +86,6 @@
 	armor_list = list(melee = 2, bullet = 0, energy = 2, bomb = 0, bio = 0, rad = 0) //Worse than jackboots and reinforced boots due to granting shock immunity to legs
 	siemens_coefficient = 0
 	can_hold_knife = 1
-	cold_protection = LEGS
-	min_cold_protection_temperature = T0C - 30
 
 /obj/item/clothing/shoes/jackboots/janitor
 	name = "custodian's jackboots"
@@ -106,16 +102,12 @@
 	desc = "A modified pair of jackboots, designed for species with clawed feet."
 	icon_state = "digiboots"
 	species_restricted = null
-	cold_protection = LEGS
-	min_cold_protection_temperature = T0C - 10
 
 /obj/item/clothing/shoes/workboots/toeless
 	name = "toeless workboots"
 	desc = "A modified pair of workboots, designed for species with clawed feet."
 	icon_state = "workbootstoeless"
 	species_restricted = null
-	cold_protection = LEGS
-	min_cold_protection_temperature = T0C - 10
 
 /obj/item/clothing/shoes/artist_shoes
 	name = "Pointy Shoes"
@@ -125,7 +117,7 @@
 
 /obj/item/clothing/shoes/hermes_shoes
 	name = "Hermes Boots"
-	desc = "Boots used by the faithful to spread the Word more effectively by having hidden small wheels under the heel. Sadly not all that good at protecting your feet as other more robust boots."
+	desc = "Boots used by the faithful to spread the word of the Absolute more effectively by having hidden small wheels under the heel. Sadly not all that good at protecting your feet as other more robust boots."
 	armor_list = list(melee = 0, bullet = 0, energy = 0, bomb = 0, bio = 0, rad = 0)
 	matter = list(MATERIAL_BIOMATTER = 10, MATERIAL_PLASTIC = 2, MATERIAL_SILVER = 2, MATERIAL_GOLD = 2)
 	icon_state = "hermes"
@@ -145,8 +137,6 @@
 	siemens_coefficient = 0.6
 	price_tag = 200
 	can_hold_knife = 1
-	cold_protection = LEGS
-	min_cold_protection_temperature = T0C - 40
 
 /obj/item/clothing/shoes/hunterboots/verb/toggle_style()
 	set name = "Adjust Style"

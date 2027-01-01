@@ -97,8 +97,7 @@
 
 	// Blood loss or liver damage make you lose nutriments
 	var/blood_volume = get_blood_volume()
-	var/liver_damaged = liver && (liver.damage >= liver.min_bruised_damage)
-	if(blood_volume * effective_blood_volume < total_blood_req + BLOOD_VOLUME_SAFE_MODIFIER || liver_damaged)
+	if(blood_volume * effective_blood_volume < total_blood_req + BLOOD_VOLUME_SAFE_MODIFIER || (liver_efficiency < BRUISED_2_EFFICIENCY))
 		if(nutrition >= 300)
 			adjustNutrition(-10)
 		else if(nutrition >= 200)
@@ -133,9 +132,6 @@
 
 /mob/living/carbon/human/proc/handle_heart_blood()
 	var/heart_efficiency = get_organ_efficiency(OP_HEART)
-	// Stopped heart (e.g. potassium chloride, CE_NOPULSE) = no circulation = rapid oxyloss. FAKEDEATH (zombie powder) is excluded so they don't die.
-	if(chem_effects[CE_NOPULSE])
-		heart_efficiency = 0
 	var/blood_oxygenation = 0.4 * chem_effects[CE_OXYGENATED]
 	var/blood_volume = get_blood_volume() // Percentage.
 

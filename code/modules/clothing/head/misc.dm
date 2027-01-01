@@ -412,8 +412,6 @@ obj/item/clothing/head/ribbon/red
 	icon_state = "bearpelt"
 	flags_inv = BLOCKHEADHAIR
 	siemens_coefficient = 0.7
-	cold_protection = HEAD|EARS
-	min_cold_protection_temperature = T0C - 35
 
 /obj/item/clothing/head/turban
 	name = "turban"
@@ -584,23 +582,9 @@ obj/item/clothing/head/sunhat/verb/toggle_style()
 /obj/item/clothing/head/ushanka
 	name = "ushanka"
 	desc = "A warm, black fur cap with a soviet design."
-	icon_state = "flushankadown"
-	item_state = "flushankadown"
+	icon_state = "ushanka"
+	item_state = "ushanka"
 	flags_inv = HIDEEARS
-	cold_protection = HEAD|EARS
-	min_cold_protection_temperature = T0C - 35
-
-/obj/item/clothing/head/ushanka/security
-	name = "ushanka"
-	desc = "A warm, fur cap. The flaps are currently secured downwards for maximum warmth."
-	armor_list = list(melee = 6, bullet = 5, energy = 3, bomb = 20, bio = 0, rad = 0) // Matching base wintercoat security armor
-
-/obj/item/clothing/head/ushanka/security/pink
-	name = "pink ushanka"
-	desc = "A warm, fur cap. The flaps are currently secured downwards for maximum warmth. This one has been dyed pink against department dress code."
-	icon_state = "pinkflushankadown"
-	item_state = "pinkflushankadown"
-	armor_list = list(melee = 6, bullet = 5, energy = 3, bomb = 20, bio = 0, rad = 0) // Matching base wintercoat security armor
 
 // No more bulky ushanka, no need for this.
 /*
@@ -622,8 +606,6 @@ obj/item/clothing/head/sunhat/verb/toggle_style()
 	item_state = "ragged_hood"
 	flags_inv = HIDEEARS|BLOCKHAIR
 	armor_list = list(melee = 1, bullet = 0, energy = 2, bomb = 0, bio = 5, rad = 5)
-	cold_protection = HEAD|EARS
-	min_cold_protection_temperature = T0C - 35
 
 // hoods for the tacticool ponchos.
 
@@ -633,8 +615,6 @@ obj/item/clothing/head/sunhat/verb/toggle_style()
 	icon_state = "tacponhood_brown"
 	item_state = "tacponhood_brown"
 	flags_inv = HIDEEARS|BLOCKHAIR
-	cold_protection = HEAD|EARS
-	min_cold_protection_temperature = T0C - 35
 
 /obj/item/clothing/head/tacticalhood/green
 	name = "green tactical hood"

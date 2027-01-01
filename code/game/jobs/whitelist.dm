@@ -8,26 +8,10 @@ var/list/whitelist = list()
 	return 1
 
 /proc/load_whitelist()
-	log_debug("Starting whitelist load process...")
-	log_debug("SQL enabled check: [config ? "config exists" : "config is null"]")
-	if(config && config.sql_enabled)
-		log_debug("SQL is enabled, loading database whitelist...")
-		load_database_whitelist()
-		return 1
-
-	// Fall back to file-based whitelist
-	log_debug("SQL not enabled, using file-based whitelist...")
 	whitelist = file2list(WHITELISTFILE)
-	if(!whitelist.len)
-		whitelist = null
-	return 1
+	if(!whitelist.len)	whitelist = null
 
 /proc/check_whitelist(mob/M /*, var/rank*/)
-	// First try database whitelist
-	if(config.sql_enabled)
-		return check_database_whitelist(M)
-
-	// Fall back to file-based whitelist
 	if(!whitelist)
 		return 0
 	return ("[M.ckey]" in whitelist)

@@ -47,12 +47,6 @@
 		return 0
 	return ..()
 
-//ISHKOD MODULAR EDIT: Fixes VERY specific edge cases of weapons with a cover being entirely unreloadable if you had only one hand.
-/obj/item/gun/projectile/automatic/lmg/verb/toggle_cover_onehand(mob/user)
-	set name = "Toggle Weapon Cover"
-	set category = "Object"
-	toggle_cover()
-
 /obj/item/gun/projectile/automatic/lmg/proc/toggle_cover(mob/user)
 	cover_open = !cover_open
 	to_chat(user, SPAN_NOTICE("You [cover_open ? "open" : "close"] \the [src]'s cover."))
@@ -164,7 +158,7 @@
 // I AM HEAVY WEAPONS GUY, AND THIS...IS MY WEAPON. - Seb
 /obj/item/gun/projectile/automatic/lmg/heroic
 	name = " \"Heroic\" General Purpose Machinegun"
-	desc = "The \"Heroic\" General Purpose Machinegun was created by Iskhod Rangers in response to Blackshield's lack of suppressing fire armaments. \
+	desc = "The \"Heroic\" General Purpose Machinegun was created by Nadezhda Marshals in response to Blackshield's lack of suppressing fire armaments. \
 			Inspired by Seinemetall's Takeshi LMG, this GPMG features decent recoil control for its bore, and the bizarre capability of being silenced. \
 			Chambered in 7.5x39mm and meant for entrenched defense, its high rate of fire can mow down wave after wave of armored hostiles with sheer brutality."
 	icon = 'icons/obj/guns/projectile/heroic.dmi'

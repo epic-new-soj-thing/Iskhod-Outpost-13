@@ -403,7 +403,7 @@ Technomancer RIG
 /obj/item/rig/recovery_suit
 	name = "recovery team suit control module"
 	suit_type = "Recovery Team hardsuit"
-	desc = "An upgraded hardsuit designed by the Vesalius-Andra for their Recovery Team division. While not as heavily armored as a proper hardsuit, the inbuilt medical systems make it highly prized. \
+	desc = "An upgraded hardsuit designed by the Soteria for their Recovery Team division. While not as heavily armored as a proper hardsuit, the inbuilt medical systems make it highly prized. \
 	It is best suited for surviving and combating wild life, but has reasonably decent kevlar plating and impact pads to absorb bullets and energy blasts."
 	icon_state = "response_team"
 	armor_list = list(
@@ -414,18 +414,14 @@ Technomancer RIG
 		bio = 100,
 		rad = 100
 	)
-
-	req_access = null
-	req_one_access = null
-
-	ablative_max = 10
+	req_one_access = list(access_medical)
+	seal_delay = 10 //quick deploy for quick recovery
+	ablative_max = 15
 	ablation = ABLATION_CERAMIC
-
-	seal_delay = 15 //quick deploy for quick recovery
-	slowdown = 0.25
-	stiffness = MEDIUM_STIFFNESS
-	helm_type = /obj/item/clothing/head/helmet/space/rig/medical
-
+	slowdown = 0
+	stiffness = LIGHT_STIFFNESS
+	helm_type = /obj/item/clothing/head/helmet/space/rig/tt
+	max_upgrades = 1
 	extra_allowed = list(
 		/obj/item/storage/firstaid,
 		/obj/item/device/scanner/health,
@@ -433,10 +429,9 @@ Technomancer RIG
 		/obj/item/roller
 	)
 
-/obj/item/rig/recovery_suit/equipped
-	req_access = list(access_paramedic)
-	req_one_access = list()
 
+/obj/item/rig/recovery_suit/equipped
+	req_access = list(access_medical)
 	initial_modules = list(
 		/obj/item/rig_module/modular_injector/medical/preloaded,
 		/obj/item/rig_module/maneuvering_jets,
@@ -446,10 +441,10 @@ Technomancer RIG
 		)
 
 /obj/item/rig/cmo
-	name = "SI 'Retainer' control module"
-	suit_type = "SI 'Retainer' hardsuit"
-	desc = "An upgraded and updated Vesalius-Andra 'Reclaimer' RIGsuit made for field surgery in dangerous locations, this suit has undergone a series of upgrades to improve its utility \
-	for Vesalius-Andra's resident overworked Chief Biolab Overseer.  Improved servos are paired with neural-mnemonic sensors allowing the user unmatched speed and dexterity- one can easily forget that they are even wearing the suit."
+	name = "SI 'Medtek' control module"
+	suit_type = "SI 'Medtek"
+	desc = "An upgraded and updated Soteria 'Retainer' RIGsuit made for field surgery in dangerous locations, this suit has undergone a series of upgrades to improve its utility \
+	for Soteria's resident overworked Chief Biolab Overseer.  Improved servos are paired with neural-mnemonic sensors allowing the user unmatched speed and dexterity- one can easily forget that they are even wearing the suit."
 	icon_state = "cmo_rig"
 	armor_list = list(
 		melee = 0,
@@ -512,11 +507,11 @@ Technomancer RIG
 		/obj/item/rig_module/grenade_launcher,
 		/obj/item/rig_module/mounted/taser
 		)
-/obj/item/rig/hazard/facility_director
-	name = "facility director's hardsuit control module"
-	desc = "A modification of the traditional combat rig built for equal parts utility and defense. Marked with the colony authority seal of the Facility Director."
+/obj/item/rig/hazard/steward
+	name = "stewards hardsuit control module"
+	desc = "A modification of the traditional combat rig built for equal parts utility and defense. Marked with a seal of two Armstrong rifles crossing each other in a X at the base of the neck."
 	icon_state = "security_rig"
-	suit_type = "facility director's hardsuit"
+	suit_type = "stewards hardsuit"
 	armor_list = list(
 		melee = 10,
 		bullet = 10,
@@ -532,7 +527,7 @@ Technomancer RIG
 
 	helm_type = /obj/item/clothing/head/helmet/space/rig/hazard
 	max_upgrades = 1
-	req_access = list(access_captain)
+	req_access = list(access_hop)
 	req_one_access = null
 
 

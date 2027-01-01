@@ -1,5 +1,5 @@
 /obj/item/tool/omnitool
-	name = "\improper Frontier Logistics \"Munchkin 5000\""
+	name = "\improper Lonestar \"Munchkin 5000\""
 	desc = "A fuel-powered monster of a tool. Its welder part is the most advanced one, capable of welding things without harmful glow and sparks, so no protection needed. The complexity of this tool means that regular maintenance is required."
 	icon_state = "omnitool"
 	max_health = 200
@@ -16,7 +16,7 @@
 
 /obj/item/tool/polytool
 	name = "Artificer's Guild \"Jolly Co-operation\" polytool"
-	desc = "One of the few jointly designed tools by both Frontier Logistics and the Artificer's Guild, a rather curious attempt at merging the munchkin 5000 of lonestar infamy and \
+	desc = "One of the few jointly designed tools by both Lonestar Shipping Solutions and the Artificer's Guild, a rather curious attempt at merging the munchkin 5000 of lonestar infamy and \
 	designs taken directly from the guild arc welder. What it produced was a munchkin and arc welder combo with much finer tuned properties, efficient fuel economy, comfortable hand grips, and plenty of slots for tool augments."
 	icon_state = "polytool"
 	item_state = "polytool"
@@ -38,7 +38,7 @@
 	icon_state = "engi_omni"
 	item_state = "engi_omni"
 	max_health = 300
-	w_class = ITEM_SIZE_SMALL
+	w_class = ITEM_SIZE_NORMAL
 	worksound = WORKSOUND_DRIVER_TOOL
 	switched_on_qualities = list(QUALITY_SCREW_DRIVING = 30, QUALITY_WELDING = 30, QUALITY_BOLT_TURNING = 30, QUALITY_DRILLING = 20, QUALITY_PRYING = 30, QUALITY_WIRE_CUTTING = 30, QUALITY_HAMMERING = 30, QUALITY_SHOVELING = 30, QUALITY_SAWING = 30, QUALITY_CUTTING = 30, QUALITY_PULSING = 30, QUALITY_CAUTERIZING = 10)
 	matter = list(MATERIAL_PLASTEEL = 5, MATERIAL_STEEL = 3)
@@ -67,8 +67,6 @@
 	max_upgrades = 0
 	agonyforce = 80
 	hitcost = 10
-	use_fuel_cost = 0
-	max_fuel = 0
 
 /obj/item/tool/medmultitool
 	name = "Greyson Positronic \"Autosurgeon\" medical omnitool"
@@ -87,7 +85,7 @@
 	allow_greyson_mods = TRUE
 
 /obj/item/tool/medmultitool/medimplant
-	name = "Vesalius-Andra medical omnitool implant"
+	name = "Soteria medical omnitool implant"
 	desc = "An all-in-one medical tool based on the legendary Greyson Positronic model. While convenient, it is less efficient than more advanced surgical tools, such as laser scalpels, and requires a medium power cell."
 	icon_state = "medmulti_sci"
 	matter = null
@@ -108,7 +106,7 @@
 	max_upgrades = 1
 
 /obj/item/tool/medmultitool/medimplant/sci
-	name = "Vesalius-Andra medical \"Minidoc\" omnitool"
+	name = "Soteria medical \"Minidoc\" omnitool"
 	desc = "An all-in-one medical tool based on the legendary Greyson Positronic model. While convenient, it is less efficient than more advanced surgical tools, such as laser scalpels, and requires a small power cell. This one is a cheap copy of better versions."
 	icon_state = "medimplant"
 	matter = null //Nope

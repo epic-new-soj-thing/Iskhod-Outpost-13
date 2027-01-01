@@ -8,7 +8,7 @@
 	pixel_y = 32
 	},
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "u" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/table/steel,
@@ -18,12 +18,12 @@
 	dir = 4
 	},
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "v" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/random/scrap,
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "x" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/light/small{
@@ -31,14 +31,14 @@
 	},
 /obj/random/scrap,
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "C" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/bed/chair/office/light{
 	dir = 1
 	},
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "E" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/table/steel,
@@ -49,19 +49,19 @@
 	pixel_y = 32
 	},
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "J" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/table/steel,
 /obj/item/contraband/poster,
 /obj/item/contraband/poster,
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "N" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/random/cluster/roaches/lower_chance,
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 "O" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/table/steel,
@@ -71,7 +71,7 @@
 	pixel_y = 32
 	},
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/maintenance/undergroundfloor2east)
+/area/nadezhda/maintenance/undergroundfloor2east)
 
 (1,1,1) = {"
 O

@@ -1,11 +1,11 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
 "aa" = (
 /turf/unsimulated/mineral,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ab" = (
 /obj/machinery/portable_atmospherics/hydroponics/soil,
 /turf/simulated/floor/asteroid/dirt/dark/plough,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ac" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26"
@@ -25,16 +25,16 @@
 	},
 /obj/structure/curtain/open,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "af" = (
 /obj/structure/bed/padded,
 /obj/landmark/join/late/dormitory,
 /obj/random/furniture/bedsheet,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ag" = (
 /turf/simulated/floor/beach/sand,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ah" = (
 /obj/structure/table/rack/shelf,
 /obj/item/storage/firstaid/toxin,
@@ -45,14 +45,14 @@
 /obj/random/firstaid,
 /obj/random/firstaid,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ai" = (
 /obj/structure/medical_stand,
 /obj/item/tank/anesthetic,
 /obj/item/tank/anesthetic,
 /obj/item/tool/wrench,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ak" = (
 /obj/structure/multiz/stairs/enter/bottom,
 /obj/structure/railing{
@@ -62,33 +62,33 @@
 	tag = "icon-railing0 (EAST)"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "an" = (
 /obj/structure/flora/pottedplant/overgrown,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ao" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#8f8f8f";
 	dir = 6
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "aq" = (
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/flora/ausbushes/ywflowers,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ar" = (
 /turf/simulated/open,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "at" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 8
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "au" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "6c3d26";
@@ -100,17 +100,17 @@
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "av" = (
 /obj/random/furniture/pottedplant,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ax" = (
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ay" = (
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "az" = (
 /obj/structure/table/marble,
 /obj/item/reagent_containers/condiment/flour,
@@ -118,13 +118,13 @@
 /obj/item/reagent_containers/condiment/flour,
 /obj/item/reagent_containers/condiment/flour,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "aB" = (
 /obj/effect/floor_decal/industrial/arrows/white{
 	dir = 8
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "aC" = (
 /obj/structure/multiz/stairs/active{
 	dir = 2
@@ -136,17 +136,17 @@
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "aD" = (
 /obj/structure/flora/ausbushes/reedbush,
 /obj/structure/flora/ausbushes/lavendergrass,
 /turf/simulated/floor/asteroid/dirt/mud,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "aG" = (
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/flora/ausbushes/lavendergrass,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "aK" = (
 /obj/structure/table/rack/shelf,
 /obj/item/stack/material/wood/random,
@@ -156,26 +156,26 @@
 /obj/item/tool/fireaxe/woodsman,
 /obj/item/tool/fireaxe/woodsman,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "aM" = (
 /obj/structure/table/marble,
-/obj/machinery/cooking/grill,
+/obj/machinery/cooking_with_jane/grill,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "aN" = (
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "aP" = (
 /obj/structure/flora/big/bush1,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "aR" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26"
 	},
 /obj/structure/sink/basin,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "aS" = (
 /obj/structure/railing{
 	anchored = 1;
@@ -183,11 +183,11 @@
 	icon_state = "railing0"
 	},
 /turf/simulated/open,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "aT" = (
 /obj/structure/bed/chair/custom/wood,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "aX" = (
 /obj/structure/extinguisher_cabinet{
 	pixel_y = -28
@@ -195,17 +195,17 @@
 /obj/machinery/light,
 /obj/effect/floor_decal/industrial/warningred,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "aY" = (
 /obj/structure/railing,
 /turf/simulated/open,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "aZ" = (
 /obj/machinery/light{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bb" = (
 /obj/structure/railing{
 	anchored = 1;
@@ -230,18 +230,18 @@
 /obj/item/plantspray/pests,
 /obj/item/plantspray/pests,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bc" = (
 /obj/structure/table/rack/shelf,
 /obj/item/storage/box/syringes,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bd" = (
 /obj/structure/table/woodentable,
 /obj/item/storage/fancy/cigar,
 /obj/item/flame/lighter/zippo/bullet,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "be" = (
 /obj/structure/railing{
 	dir = 1;
@@ -249,32 +249,32 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "bg" = (
 /obj/machinery/light{
 	dir = 8;
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bk" = (
 /obj/structure/multiz/stairs/enter,
 /obj/structure/railing{
 	dir = 4
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bn" = (
 /obj/structure/table/marble,
-/obj/item/reagent_containers/cooking/container/pan,
+/obj/item/reagent_containers/cwj/container/pan,
 /obj/item/spatula,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bo" = (
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/flora/ausbushes/ywflowers,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bp" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 4
@@ -283,10 +283,10 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark/cargo,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "bq" = (
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "br" = (
 /obj/machinery/light{
 	dir = 1
@@ -296,17 +296,17 @@
 	pixel_y = 28
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bs" = (
 /obj/structure/table/woodentable,
 /obj/effect/floor_decal/border/carpet/black,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bt" = (
 /obj/effect/window_lwall_spawn/reinforced,
 /obj/structure/curtain/open,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bu" = (
 /obj/machinery/button/remote/blast_door{
 	id = "huntercase";
@@ -314,55 +314,55 @@
 	pixel_x = -24
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bv" = (
 /obj/structure/table/marble,
 /obj/machinery/chemical_dispenser/beer,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "by" = (
 /obj/machinery/light,
 /obj/structure/closet/crate/trashcart{
 	pixel_x = 1
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bB" = (
 /obj/structure/table/woodentable,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bH" = (
 /obj/machinery/light{
 	dir = 8
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bJ" = (
 /obj/machinery/light{
 	dir = 1;
 	light_color = "#0892d0"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bK" = (
 /obj/machinery/washing_machine,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bN" = (
 /obj/machinery/cryopod/dormitory{
 	dir = 4
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bO" = (
 /obj/structure/sign/misc/toiletfemale{
 	pixel_y = 30
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bR" = (
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bS" = (
 /obj/structure/multiz/stairs/active/bottom{
 	dir = 8
@@ -371,7 +371,7 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bT" = (
 /obj/structure/sink{
 	dir = 4;
@@ -380,11 +380,11 @@
 	pixel_y = 0
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bV" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/wall/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "bX" = (
 /obj/structure/table/marble,
 /obj/item/reagent_containers/condiment/peppermill{
@@ -406,21 +406,21 @@
 	pixel_x = -4
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "bY" = (
 /obj/structure/table/woodentable,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ca" = (
 /obj/structure/table/woodentable,
 /obj/machinery/recharger,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cc" = (
 /obj/machinery/librarycomp,
 /obj/structure/table/woodentable,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cg" = (
 /obj/structure/table/rack/shelf,
 /obj/item/bee_pack,
@@ -430,7 +430,7 @@
 /obj/item/bee_smoker,
 /obj/item/bee_smoker,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cn" = (
 /obj/structure/multiz/stairs/active/bottom,
 /obj/structure/railing{
@@ -440,7 +440,7 @@
 	tag = "icon-railing0 (EAST)"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "co" = (
 /obj/structure/cable/yellow{
 	d1 = 2;
@@ -448,63 +448,63 @@
 	icon_state = "2-8"
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cp" = (
 /obj/structure/table/rack/shelf,
 /obj/item/gun/projectile/shotgun/pump/hunter_crossbow,
 /obj/item/gun/projectile/shotgun/pump/hunter_crossbow,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cr" = (
 /obj/structure/bookcase,
-/obj/item/book/manual/catalog_book/drinks,
+/obj/item/book/manual/barman_recipes,
 /obj/item/book/manual/security_space_law,
-/obj/item/book/manual/catalog_book/cooking,
+/obj/item/book/manual/wiki/chef_recipes,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ct" = (
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/drinks/teapot,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "cu" = (
 /obj/machinery/light{
 	dir = 4;
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cw" = (
 /obj/structure/table/woodentable,
 /obj/item/paper_bin,
 /obj/item/pen/blue,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cz" = (
 /obj/structure/multiz/stairs/enter/bottom,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "cB" = (
 /obj/machinery/light{
 	dir = 4;
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cD" = (
 /obj/structure/closet{
 	name = "coat closet"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cG" = (
 /obj/machinery/door/blast/shutters/glass{
 	id = "huntercase"
 	},
 /obj/structure/table/glass,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cJ" = (
 /obj/structure/railing{
 	dir = 1;
@@ -512,7 +512,7 @@
 	},
 /obj/structure/flora/big/bush3,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "cK" = (
 /obj/structure/cable/yellow{
 	d1 = 2;
@@ -523,7 +523,7 @@
 	icon_state = "4-8"
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cN" = (
 /obj/structure/multiz/stairs/enter/bottom,
 /obj/structure/railing{
@@ -531,14 +531,14 @@
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cP" = (
 /obj/machinery/light{
 	dir = 4;
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cR" = (
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/condiment/peppermill{
@@ -548,7 +548,7 @@
 	pixel_x = -4
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "cS" = (
 /obj/structure/table/bench/wooden,
 /obj/effect/floor_decal/border/carpet/black,
@@ -561,47 +561,47 @@
 /obj/landmark/join/start/lodge_hunter,
 /obj/landmark/join/start/lodge_herbalist,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cU" = (
 /obj/machinery/light{
 	dir = 1
 	},
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "cV" = (
 /obj/machinery/portable_atmospherics/hydroponics/soil,
 /obj/structure/railing,
 /turf/simulated/floor/asteroid/dirt/dark/plough,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "cZ" = (
 /turf/unsimulated/mineral{
 	name = "firepit wall"
 	},
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "db" = (
 /obj/machinery/door/unpowered/simple/wood,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "dc" = (
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "dd" = (
 /obj/machinery/atm{
 	pixel_y = 32
 	},
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "de" = (
 /obj/structure/closet/crate/bin{
 	name = "trash bin"
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dh" = (
 /obj/structure/invislight,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "dk" = (
 /obj/structure/multiz/stairs/enter{
 	dir = 8
@@ -612,32 +612,32 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dl" = (
 /obj/structure/table/marble,
 /obj/machinery/microwave,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dm" = (
 /obj/machinery/door/unpowered/simple/wood,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dn" = (
 /obj/machinery/light{
 	dir = 4;
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "do" = (
 /obj/structure/flora/big/bush3,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ds" = (
 /obj/structure/invislight,
 /turf/unsimulated/mineral,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "dt" = (
 /obj/structure/multiz/stairs/active{
 	dir = 2
@@ -647,11 +647,11 @@
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "du" = (
 /obj/structure/flora/ausbushes/reedbush,
 /turf/simulated/floor/asteroid/dirt/mud,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "dv" = (
 /obj/machinery/power/apc{
 	name = "South APC";
@@ -664,7 +664,7 @@
 	icon_state = "1-4"
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dw" = (
 /obj/effect/floor_decal/border/stoneborder{
 	dir = 8
@@ -674,11 +674,11 @@
 	icon_state = "grey_railing0"
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dx" = (
 /obj/structure/table/rack/shelf,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dz" = (
 /obj/structure/table/rack/shelf,
 /obj/random/lowkeyrandom/low_chance,
@@ -688,7 +688,7 @@
 /obj/random/lowkeyrandom/low_chance,
 /obj/item/stack/rods/random,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dA" = (
 /obj/structure/railing{
 	dir = 1;
@@ -696,22 +696,22 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dB" = (
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/flora/ausbushes/ppflowers,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dC" = (
 /obj/machinery/light{
 	dir = 4
 	},
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dE" = (
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dJ" = (
 /obj/structure/table/bench/wooden,
 /obj/effect/floor_decal/border/carpet/black{
@@ -720,26 +720,26 @@
 /obj/landmark/join/start/lodge_hunter,
 /obj/landmark/join/start/lodge_herbalist,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dM" = (
 /obj/structure/coatrack,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "dO" = (
 /obj/structure/flora/ausbushes/ywflowers,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "dP" = (
 /obj/machinery/power/solar/enhanced,
 /obj/structure/cable,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "dQ" = (
 /obj/structure/railing{
 	dir = 8
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "dT" = (
 /obj/structure/catwalk,
 /obj/structure/cable{
@@ -749,7 +749,7 @@
 	icon_state = "2-4"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "dU" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 6
@@ -759,7 +759,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark/cargo,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "dV" = (
 /obj/machinery/door/airlock/multi_tile/glass{
 	dir = 1;
@@ -769,7 +769,7 @@
 	req_one_access = list(81)
 	},
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "dY" = (
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/snacks/plumphelmetbiscuit{
@@ -777,7 +777,7 @@
 	pixel_y = 7
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "dZ" = (
 /obj/structure/railing{
 	dir = 4;
@@ -790,7 +790,7 @@
 	layer = 4.1
 	},
 /turf/simulated/open,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ea" = (
 /obj/structure/catwalk,
 /obj/structure/cable{
@@ -800,24 +800,24 @@
 	icon_state = "4-8"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ec" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#8f8f8f";
 	dir = 4
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ee" = (
 /obj/structure/table/marble,
-/obj/item/reagent_containers/cooking/container/oven,
+/obj/item/reagent_containers/cwj/container/oven,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "eg" = (
 /obj/machinery/door/airlock/external,
 /obj/structure/invislight,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ej" = (
 /obj/structure/railing{
 	dir = 1;
@@ -825,35 +825,35 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ek" = (
 /obj/structure/bed/chair/sofa/black/right,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "el" = (
 /obj/random/furniture/pottedplant,
 /obj/machinery/light{
 	dir = 4
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "eo" = (
 /obj/machinery/vending/hydroseeds/lodge,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "er" = (
 /obj/structure/table/rack/shelf,
 /obj/item/device/makeshift_electrolyser,
 /obj/item/device/makeshift_centrifuge,
 /obj/item/storage/makeshift_grinder,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "es" = (
 /obj/structure/bed/chair/custom/wood{
 	dir = 1
 	},
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "et" = (
 /obj/structure/railing{
 	dir = 8
@@ -863,12 +863,16 @@
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
+"eu" = (
+/obj/map_data/hunting_lodge,
+/turf/unsimulated/wall/jungle/variant,
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ev" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
 /turf/unsimulated/mineral,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ew" = (
 /obj/structure/closet/secure_closet/freezer,
 /obj/item/reagent_containers/snacks/meat,
@@ -880,7 +884,7 @@
 	light_color = "#0892d0"
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "eB" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
@@ -897,26 +901,26 @@
 	dir = 8
 	},
 /turf/simulated/floor/beach/water/shallow,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "eD" = (
 /obj/structure/bed/chair/custom/wood,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "eE" = (
 /obj/structure/sink/puddle,
 /turf/simulated/floor/asteroid/dirt/mud,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "eI" = (
 /obj/structure/catwalk,
 /obj/structure/cable{
 	icon_state = "1-4"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "eM" = (
 /obj/machinery/door/unpowered/simple/wood,
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "eN" = (
 /obj/structure/table/woodentable,
 /obj/effect/floor_decal/spline/fancy{
@@ -925,21 +929,21 @@
 	},
 /obj/item/towel/random,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "eP" = (
 /obj/structure/table/glass,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "eR" = (
 /obj/structure/bed/chair/sofa/brown/right{
 	dir = 4
 	},
 /turf/simulated/floor/carpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "eS" = (
 /obj/structure/invislight,
 /turf/unsimulated/wall/jungle/variant,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "eW" = (
 /obj/random/furniture/pottedplant,
 /obj/machinery/light{
@@ -948,33 +952,33 @@
 	},
 /obj/effect/floor_decal/border/carpet/black,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "eX" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
 /turf/simulated/floor/beach/water/shallow,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "eY" = (
 /obj/effect/overlay/water/top,
 /obj/effect/overlay/water,
 /turf/simulated/floor/beach/sand,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "eZ" = (
 /turf/simulated/open,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fd" = (
 /obj/structure/flora/ausbushes/leafybush,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "fe" = (
 /obj/machinery/door/unpowered/simple/wood,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fg" = (
 /obj/structure/bed/double/padded,
 /obj/item/bedsheet/browndouble,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fi" = (
 /obj/machinery/light,
 /obj/structure/table/woodentable,
@@ -983,7 +987,7 @@
 	pixel_x = 5
 	},
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fj" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 4
@@ -992,7 +996,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "fl" = (
 /obj/structure/sink/kitchen{
 	dir = 4;
@@ -1000,28 +1004,28 @@
 	pixel_x = -20
 	},
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fp" = (
 /obj/structure/table/woodentable,
 /obj/structure/reagent_dispensers/meadkeg,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fu" = (
 /obj/structure/flora/big/bush2,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "fv" = (
 /obj/structure/closet/crate/bin{
 	name = "trash bin"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fw" = (
 /obj/machinery/light/floor{
 	dir = 8
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fx" = (
 /obj/structure/closet/secure_closet/freezer,
 /obj/item/reagent_containers/snacks/meat,
@@ -1029,7 +1033,7 @@
 /obj/item/reagent_containers/snacks/meat,
 /obj/item/reagent_containers/snacks/meat/bearmeat,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fy" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
@@ -1039,7 +1043,7 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/beach/water/shallow,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "fA" = (
 /obj/structure/catwalk,
 /obj/structure/cable{
@@ -1049,24 +1053,24 @@
 	icon_state = "1-8"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "fB" = (
 /obj/structure/sink/kitchen{
 	pixel_y = 18
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fE" = (
 /obj/machinery/light{
 	dir = 8
 	},
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fF" = (
 /obj/machinery/optable,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fG" = (
 /obj/structure/table/rack/shelf,
 /obj/random/lowkeyrandom/low_chance,
@@ -1074,13 +1078,13 @@
 /obj/random/lowkeyrandom/low_chance,
 /obj/item/stack/rods/random,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fH" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
 /obj/structure/flora/ausbushes/stalkybush,
 /turf/simulated/floor/beach/sand,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "fJ" = (
 /obj/structure/railing{
 	anchored = 1;
@@ -1088,7 +1092,7 @@
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "fM" = (
 /obj/structure/railing{
 	anchored = 1;
@@ -1098,17 +1102,17 @@
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "fN" = (
 /obj/machinery/vending/hydronutrients,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fO" = (
 /obj/structure/table/woodentable,
 /obj/random/booze,
 /obj/random/junkfood,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fR" = (
 /obj/structure/railing{
 	dir = 8;
@@ -1116,12 +1120,12 @@
 	tag = "icon-railing0 (WEST)"
 	},
 /turf/unsimulated/mineral,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "fS" = (
 /obj/machinery/recharge_station,
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /turf/simulated/floor/wood/wild5,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "fT" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
@@ -1131,14 +1135,14 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/beach/sand,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "fX" = (
 /obj/machinery/power/solar/enhanced,
 /obj/structure/cable{
 	icon_state = "0-4"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ga" = (
 /obj/machinery/light,
 /obj/effect/floor_decal/spline/fancy{
@@ -1146,7 +1150,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "gc" = (
 /obj/machinery/power/solar/enhanced,
 /obj/structure/cable{
@@ -1154,24 +1158,24 @@
 	icon_state = "0-8"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "gg" = (
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "gh" = (
 /obj/structure/railing{
 	dir = 4
 	},
 /obj/structure/flora/pottedplant/grave_poppers,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "gj" = (
 /obj/structure/railing{
 	dir = 1;
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "gk" = (
 /obj/structure/table/rack/shelf,
 /obj/item/reagent_containers/glass/beaker/large,
@@ -1180,28 +1184,28 @@
 /obj/item/reagent_containers/glass/beaker/large,
 /obj/item/reagent_containers/glass/beaker/large,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "gm" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
 	dir = 8
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "gp" = (
 /obj/effect/floor_decal/border/stoneborder{
 	dir = 1
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "gr" = (
 /obj/machinery/beehive,
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26"
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "gs" = (
 /obj/effect/floor_decal/border/carpet/black{
 	dir = 1
@@ -1215,11 +1219,11 @@
 /obj/landmark/join/start/lodge_hunter,
 /obj/landmark/join/start/lodge_herbalist,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "gu" = (
 /obj/machinery/libraryscanner,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "gv" = (
 /obj/structure/table/bench/wooden,
 /obj/effect/floor_decal/border/carpet/black{
@@ -1232,29 +1236,29 @@
 /obj/landmark/join/start/lodge_hunter,
 /obj/landmark/join/start/lodge_herbalist,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "gw" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 4
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "gA" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
 	dir = 4
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "gE" = (
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "gG" = (
 /obj/machinery/light,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "gI" = (
 /obj/structure/railing{
 	dir = 8;
@@ -1265,33 +1269,33 @@
 	dir = 4
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "gK" = (
 /obj/effect/window_lwall_spawn/reinforced,
 /obj/structure/invislight,
 /turf/simulated/floor/tiled/dark/panels,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "gL" = (
 /obj/effect/step_trigger/riverforest_to_huntinglodge_1_B,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "gM" = (
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "gP" = (
 /obj/structure/flora/ausbushes/leafybush,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "gV" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "gZ" = (
 /obj/machinery/light,
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ha" = (
 /obj/machinery/shower,
 /obj/structure/window/reinforced{
@@ -1310,52 +1314,52 @@
 	pixel_x = 0
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hb" = (
 /obj/structure/bookcase,
 /obj/item/book/manual/fiction/dracula,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hd" = (
 /obj/machinery/light{
 	dir = 8;
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "he" = (
 /obj/structure/table/woodentable,
 /obj/structure/bedsheetbin,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hf" = (
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hg" = (
 /obj/effect/window_lwall_spawn/reinforced,
 /obj/structure/invislight,
 /turf/simulated/floor/tiled/dark/panels,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hi" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /obj/structure/flora/ausbushes/ppflowers,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "hj" = (
 /obj/effect/floor_decal/border/stoneborder{
 	dir = 4
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "hk" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 4
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hm" = (
 /obj/machinery/light{
 	dir = 4;
@@ -1365,18 +1369,18 @@
 	name = "trash bin"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hq" = (
 /obj/machinery/light/small,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hr" = (
 /obj/structure/table/rack/shelf,
 /obj/item/reagent_containers/glass/bucket,
 /obj/item/reagent_containers/glass/bucket,
 /obj/item/reagent_containers/glass/bucket,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hs" = (
 /obj/effect/floor_decal/border/stoneborder{
 	color = "8f8f8f";
@@ -1396,7 +1400,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hu" = (
 /obj/structure/grille,
 /obj/structure/barricade,
@@ -1404,14 +1408,14 @@
 	dir = 8
 	},
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hv" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#8f8f8f";
 	dir = 9
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hx" = (
 /obj/structure/table/woodentable,
 /obj/item/towel/random,
@@ -1422,7 +1426,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hy" = (
 /obj/structure/table/rack/shelf,
 /obj/random/booze,
@@ -1433,24 +1437,24 @@
 /obj/random/booze,
 /obj/item/reagent_containers/spray/cleaner,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hz" = (
 /obj/structure/bed/padded,
 /obj/structure/curtain/medical,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hA" = (
 /obj/structure/table/marble,
 /obj/machinery/chemical_dispenser/soda,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hD" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "6c3d26";
 	dir = 1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hK" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
@@ -1458,31 +1462,31 @@
 	layer = 4
 	},
 /turf/simulated/floor/beach/water/shallow,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "hL" = (
 /obj/structure/flora/ausbushes/ywflowers,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hM" = (
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hN" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "#8f8f8f";
 	dir = 4
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hT" = (
 /obj/structure/flora/ausbushes/pointybush,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "hU" = (
 /obj/structure/table/woodentable,
 /obj/machinery/recharger,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "hX" = (
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/drinks/mug/teacup{
@@ -1494,10 +1498,10 @@
 	pixel_y = 7
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ig" = (
 /turf/unsimulated/wall/jungle/variant,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ij" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "6c3d26";
@@ -1505,7 +1509,7 @@
 	},
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ik" = (
 /obj/structure/table/bench/wooden,
 /obj/machinery/light{
@@ -1517,18 +1521,18 @@
 /obj/landmark/join/start/lodge_hunter,
 /obj/landmark/join/start/lodge_herbalist,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "il" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "#8f8f8f";
 	dir = 8
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "iq" = (
 /obj/structure/invislight,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "it" = (
 /obj/structure/railing{
 	dir = 1;
@@ -1536,7 +1540,7 @@
 	layer = 4.1
 	},
 /turf/simulated/open,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "iu" = (
 /obj/structure/catwalk,
 /obj/structure/cable{
@@ -1548,17 +1552,17 @@
 	icon_state = "2-8"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "iv" = (
 /obj/machinery/light{
 	dir = 4
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "iy" = (
 /obj/machinery/smartfridge/kitchen,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "iB" = (
 /obj/machinery/power/solar/enhanced,
 /obj/structure/cable{
@@ -1566,7 +1570,7 @@
 	icon_state = "0-2"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "iE" = (
 /obj/structure/grille,
 /obj/structure/barricade,
@@ -1574,7 +1578,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "iI" = (
 /obj/effect/floor_decal/border/carpet/black{
 	dir = 1
@@ -1588,42 +1592,42 @@
 /obj/landmark/join/start/lodge_hunter,
 /obj/landmark/join/start/lodge_herbalist,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "iS" = (
 /obj/machinery/door/blast/shutters/glass{
 	name = "Fireplace  Cover"
 	},
 /obj/structure/bonfire/permanent,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "iT" = (
 /obj/structure/table/woodentable,
 /obj/machinery/recharger,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "iX" = (
 /obj/machinery/chem_master/condimaster,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ja" = (
 /obj/structure/closet/crate/bin{
 	name = "trash bin"
 	},
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "je" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
 /turf/simulated/floor/beach/sand,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "jj" = (
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "jl" = (
 /obj/structure/table/woodentable,
 /obj/random/junkfood,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "jn" = (
 /obj/structure/table/marble,
 /obj/machinery/microwave,
@@ -1632,19 +1636,19 @@
 	light_color = "#0892d0"
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "jq" = (
 /obj/effect/floor_decal/border/stoneborder,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "js" = (
 /obj/structure/railing{
 	anchored = 1;
 	dir = 4
 	},
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "jt" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#8f8f8f"
@@ -1656,19 +1660,19 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "jv" = (
 /obj/structure/table/marble,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "jw" = (
 /obj/structure/bed/chair/sofa/black,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "jx" = (
 /obj/random/flora/small_jungle_tree,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "jy" = (
 /obj/machinery/portable_atmospherics/hydroponics/soil,
 /obj/structure/railing{
@@ -1677,7 +1681,7 @@
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/asteroid/dirt/dark/plough,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "jC" = (
 /obj/structure/table/woodentable,
 /obj/effect/floor_decal/spline/fancy{
@@ -1686,15 +1690,15 @@
 	},
 /obj/item/towel/random,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "jF" = (
 /obj/structure/table/marble,
 /obj/item/storage/makeshift_grinder,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "jH" = (
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "jI" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
@@ -1702,11 +1706,11 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/beach/water/shallow,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "jM" = (
 /obj/structure/flora/big/bush3,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "jO" = (
 /obj/machinery/light{
 	dir = 8;
@@ -1724,7 +1728,7 @@
 /obj/item/device/lighting/toggleable/lantern,
 /obj/item/staff/broom,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "jR" = (
 /obj/structure/table/rack/shelf,
 /obj/item/roller,
@@ -1732,40 +1736,40 @@
 	pixel_y = 8
 	},
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "jU" = (
 /mob/living/carbon/superior/lodge/tatonka,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "jV" = (
 /mob/living/carbon/superior/lodge/cerberus,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "jX" = (
 /turf/simulated/floor/asteroid/dirt/mud,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "jY" = (
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ka" = (
 /obj/structure/bonfire/permanent,
 /turf/simulated/floor/rock/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ke" = (
 /turf/simulated/floor/tiled/dark/cargo,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "kf" = (
 /obj/structure/table/woodentable,
 /obj/item/towel/random,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ks" = (
 /obj/structure/railing/grey{
 	dir = 8
 	},
 /obj/structure/railing/grey,
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "kt" = (
 /obj/machinery/door/airlock/multi_tile/glass{
 	dir = 1;
@@ -1775,7 +1779,7 @@
 	req_one_access = list(81)
 	},
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "kv" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
@@ -1783,49 +1787,49 @@
 	layer = 4
 	},
 /turf/simulated/floor/beach/water/shallow,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "kw" = (
 /obj/structure/flora/big/rocks3,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "kz" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "#8f8f8f";
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "kF" = (
 /obj/structure/mirror{
 	pixel_x = 28
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "kG" = (
 /obj/machinery/door/unpowered/simple/wood,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "kZ" = (
 /obj/structure/filingcabinet/chestdrawer,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ld" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 8
 	},
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "lm" = (
 /obj/structure/table/woodentable,
 /obj/machinery/photocopier/faxmachine{
 	department = "Lodge Hunt Master's Office"
 	},
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "lr" = (
 /obj/effect/floor_decal/industrial/danger,
 /turf/simulated/floor/tiled/dark/cargo,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "lz" = (
 /obj/item/clothing/suit/armor/hunter,
 /obj/item/clothing/shoes/hunterboots,
@@ -1836,12 +1840,12 @@
 /obj/item/storage/belt/hunter,
 /obj/structure/table/rack/shelf,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "lC" = (
 /obj/structure/table/marble,
-/obj/item/reagent_containers/cooking/container/pot,
+/obj/item/reagent_containers/cwj/container/pot,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "lR" = (
 /obj/effect/floor_decal/border/stoneborder/corner{
 	dir = 1
@@ -1853,7 +1857,7 @@
 	pixel_y = 18
 	},
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "mc" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/flora/small/trailrocka3{
@@ -1861,18 +1865,18 @@
 	},
 /obj/structure/bonfire/permanent,
 /turf/simulated/floor/asteroid/dirt/burned,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "mf" = (
 /obj/structure/table/reinforced,
 /obj/item/stack/material/glass/random,
 /obj/item/stack/material/glass/random,
 /obj/item/stack/material/glass/random,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "mm" = (
 /obj/structure/flora/big/rocks1,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "mo" = (
 /obj/structure/table/marble,
 /obj/machinery/light{
@@ -1882,30 +1886,30 @@
 /obj/item/reagent_containers/condiment/enzyme,
 /obj/item/reagent_containers/condiment/cookingoil,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ms" = (
 /obj/effect/floor_decal/border/stoneborder{
 	dir = 8
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "mv" = (
 /obj/machinery/light{
 	dir = 4
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "mz" = (
 /obj/machinery/light{
 	dir = 1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "mF" = (
 /obj/structure/bed/chair/sofa/brown/left,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "mH" = (
 /obj/machinery/recycler,
 /obj/machinery/conveyor/east{
@@ -1916,11 +1920,11 @@
 	},
 /obj/structure/window/reinforced,
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "mI" = (
 /obj/structure/table/woodentable,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "mK" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 1
@@ -1929,18 +1933,18 @@
 	name = "curtain"
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "mO" = (
 /obj/machinery/honey_extractor,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "np" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 1;
 	icon_state = "danger"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "nt" = (
 /obj/effect/floor_decal/industrial/outline/red,
 /obj/structure/cable/yellow{
@@ -1949,24 +1953,24 @@
 	icon_state = "1-4"
 	},
 /turf/simulated/floor/tiled/dark/gray_perforated,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "nu" = (
 /obj/structure/bed/chair/comfy/black,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "nG" = (
 /obj/structure/multiz/ladder,
 /obj/effect/floor_decal/industrial/outline,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "nI" = (
 /obj/structure/closet/crate/bin,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "nJ" = (
 /obj/effect/shuttle_landmark/hunting_lodge,
 /turf/simulated/floor/tiled/dark/cargo,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "nM" = (
 /obj/machinery/conveyor/north{
 	id = "lodge_grinder"
@@ -1976,13 +1980,13 @@
 	icon_state = "grey_railing0"
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "nS" = (
 /obj/structure/table/woodentable,
 /obj/item/paper_bin,
 /obj/item/pen/multi,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "nV" = (
 /obj/structure/railing{
 	dir = 1;
@@ -1991,7 +1995,7 @@
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "oc" = (
 /obj/structure/catwalk,
 /obj/structure/catwalk,
@@ -2010,17 +2014,17 @@
 	icon_state = "1-4"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "oe" = (
 /obj/structure/bed/chair/office/dark{
 	dir = 4
 	},
 /obj/landmark/join/start/hunt_master,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "of" = (
 /turf/simulated/floor/wood/wild5,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "om" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
@@ -2028,14 +2032,14 @@
 	},
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "on" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
 	dir = 6
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "op" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
@@ -2044,11 +2048,11 @@
 	dir = 10
 	},
 /turf/simulated/floor/tiled/dark/cargo,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "or" = (
 /obj/structure/bed/chair/sofa/brown,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ov" = (
 /obj/machinery/power/smes/buildable{
 	desc = "A overly simplified high-capacity superconducting magnetic energy storage (SMES) unit. It goes as far as to have big red arrows pointing to the switches, and indentations on the controles to allow even the blind or unable to read to set this SMES.";
@@ -2060,7 +2064,7 @@
 	icon_state = "0-2"
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "oC" = (
 /obj/structure/table/bench/wooden,
 /obj/effect/floor_decal/spline/fancy{
@@ -2068,17 +2072,17 @@
 	dir = 6
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "oD" = (
 /obj/effect/floor_decal/industrial/danger,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "oH" = (
 /obj/structure/table/reinforced,
 /obj/item/tool/hammer,
 /obj/item/tool/hammer,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "oI" = (
 /obj/structure/table/woodentable,
 /obj/item/soap/hunters,
@@ -2088,7 +2092,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "oN" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "#6c3d26"
@@ -2098,25 +2102,25 @@
 	dir = 8
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "oP" = (
 /obj/structure/flora/big/bush3,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "oU" = (
 /obj/effect/floor_decal/border/stoneborder/corner,
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "oZ" = (
 /obj/structure/table/marble,
 /obj/item/storage/box/condimentbottles,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "pc" = (
 /obj/structure/table/woodentable,
 /obj/random/booze,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ph" = (
 /obj/structure/multiz/stairs/active/bottom,
 /obj/structure/railing{
@@ -2124,7 +2128,7 @@
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "pw" = (
 /obj/machinery/conveyor_switch{
 	id = "lodge_grinder"
@@ -2134,7 +2138,7 @@
 	dir = 9
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "px" = (
 /obj/machinery/light{
 	dir = 1
@@ -2143,21 +2147,21 @@
 	color = "#8f8f8f"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "py" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 1;
 	icon_state = "danger"
 	},
 /turf/simulated/floor/tiled/dark/cargo,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "pO" = (
 /obj/structure/table/bench/wooden,
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "pX" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 6
@@ -2167,7 +2171,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "pZ" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "#6c3d26";
@@ -2179,7 +2183,7 @@
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "qe" = (
 /obj/machinery/portable_atmospherics/hydroponics/soil,
 /obj/structure/railing{
@@ -2189,36 +2193,36 @@
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt/dark/plough,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "qg" = (
 /obj/random/mob/luna_solis,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "qs" = (
 /obj/structure/flora/big/bush2,
 /obj/random/flora/jungle_tree,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "qv" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
 	dir = 6
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "qP" = (
 /obj/machinery/door/blast/shutters/glass{
 	name = "Fireplace  Cover"
 	},
 /obj/structure/bonfire/permanent,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "qY" = (
 /obj/structure/bed/chair/sofa/brown/left{
 	dir = 8
 	},
 /turf/simulated/floor/carpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "rc" = (
 /obj/structure/railing{
 	dir = 1;
@@ -2226,20 +2230,20 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "rd" = (
 /obj/structure/sink/basin,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "rg" = (
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ro" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "#6c3d26"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "rx" = (
 /obj/structure/table/rack/shelf,
 /obj/random/booze,
@@ -2254,19 +2258,19 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "rA" = (
 /obj/machinery/light{
 	light_color = "#b9e8ea"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "rB" = (
 /obj/structure/railing{
 	dir = 4
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "rF" = (
 /obj/structure/flora/ausbushes/grassybush,
 /obj/item/clothing/accessory/hunter_necklace{
@@ -2274,11 +2278,11 @@
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "rQ" = (
 /obj/machinery/light,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "rW" = (
 /obj/machinery/light{
 	dir = 1
@@ -2288,7 +2292,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "sc" = (
 /obj/structure/railing{
 	anchored = 1;
@@ -2296,10 +2300,10 @@
 	},
 /obj/structure/flora/ausbushes/fullgrass,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "sp" = (
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ss" = (
 /obj/structure/extinguisher_cabinet{
 	pixel_x = 28
@@ -2308,14 +2312,14 @@
 	dir = 4
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "st" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
 	dir = 10
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "sz" = (
 /obj/structure/closet/wall_mounted{
 	pixel_x = 32
@@ -2324,17 +2328,17 @@
 	dir = 4
 	},
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "sF" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 5
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "sI" = (
 /obj/machinery/smartfridge/kitchen,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "sJ" = (
 /obj/structure/catwalk,
 /obj/structure/catwalk,
@@ -2352,18 +2356,18 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "sW" = (
 /obj/structure/flora/ausbushes/grassybush,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "sY" = (
 /obj/structure/railing{
 	anchored = 1;
 	dir = 4
 	},
 /turf/simulated/floor/asteroid/grass/jungle,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "tj" = (
 /obj/structure/catwalk,
 /obj/structure/cable{
@@ -2378,7 +2382,7 @@
 	icon_state = "4-8"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "tl" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "#6c3d26"
@@ -2389,16 +2393,16 @@
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "tm" = (
 /obj/structure/flora/big/rocks2,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "tn" = (
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/flora/ausbushes/brflowers,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ts" = (
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/snacks/chocolatecakeslice,
@@ -2407,10 +2411,10 @@
 	dir = 4
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "tz" = (
 /turf/unsimulated/mineral,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "tJ" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
@@ -2419,36 +2423,36 @@
 	dir = 10
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "tS" = (
 /obj/structure/closet/crate/bin{
 	name = "trash bin"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "tU" = (
 /obj/structure/catwalk,
 /obj/structure/cable{
 	icon_state = "1-8"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "tV" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark/cargo,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ub" = (
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ue" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 1
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "uh" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 8
@@ -2458,30 +2462,30 @@
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "uq" = (
 /obj/structure/railing{
 	dir = 8;
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ur" = (
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "us" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#8f8f8f"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "uv" = (
 /obj/structure/railing/grey{
 	dir = 8
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ux" = (
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/condiment/saltshaker{
@@ -2491,11 +2495,11 @@
 	pixel_x = 4
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "uy" = (
 /obj/machinery/hologram/holopad,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "uK" = (
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/drinks/mug/aster{
@@ -2506,7 +2510,7 @@
 	pixel_y = 9
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "uQ" = (
 /obj/structure/table/rack/shelf,
 /obj/random/ammo/shotgun,
@@ -2514,12 +2518,12 @@
 /obj/random/ammo/shotgun,
 /obj/random/ammo/shotgun,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "uX" = (
 /obj/structure/table/rack/shelf,
 /obj/item/storage/bag/chemistry,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "va" = (
 /obj/machinery/light{
 	dir = 8;
@@ -2532,14 +2536,14 @@
 /obj/item/honey_frame,
 /obj/item/honey_frame,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "vf" = (
 /obj/structure/multiz/ladder/up{
 	pixel_y = 10
 	},
 /obj/effect/floor_decal/industrial/outline,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "vp" = (
 /obj/structure/extinguisher_cabinet{
 	pixel_x = 28
@@ -2548,7 +2552,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "vv" = (
 /obj/structure/invislight,
 /obj/structure/cable/yellow,
@@ -2561,38 +2565,38 @@
 	pixel_y = 0
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "vA" = (
 /obj/structure/bed/chair{
 	dir = 8
 	},
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "vC" = (
 /obj/structure/sign/misc/anatomy{
 	pixel_x = 32
 	},
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "vH" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/flora/ausbushes/lavendergrass,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "vN" = (
 /obj/structure/multiz/stairs/active{
 	dir = 2
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "vU" = (
 /obj/machinery/light{
 	dir = 1
 	},
 /obj/structure/table/woodentable,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "vV" = (
 /obj/structure/railing{
 	anchored = 1;
@@ -2601,7 +2605,7 @@
 	},
 /obj/machinery/smartfridge/drying_rack,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "wd" = (
 /obj/structure/table/rack/shelf,
 /obj/item/ammo_magazine/ammobox/magnum_40{
@@ -2627,17 +2631,17 @@
 	pixel_y = -3
 	},
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "wg" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 8
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "wk" = (
 /mob/living/carbon/superior/lodge/clucker,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "wo" = (
 /obj/structure/table/rack/shelf,
 /obj/item/stack/cable_coil/random,
@@ -2645,21 +2649,21 @@
 /obj/item/stack/cable_coil/random,
 /obj/item/stack/cable_coil/random,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "wq" = (
 /obj/random/furniture/pottedplant,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "wC" = (
 /obj/effect/floor_decal/border/carpet/black,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "wD" = (
 /obj/structure/multiz/stairs/enter{
 	dir = 1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "wJ" = (
 /obj/structure/railing{
 	dir = 4;
@@ -2667,7 +2671,7 @@
 	tag = "icon-railing0 (EAST)"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "wM" = (
 /obj/structure/table/rack/shelf,
 /obj/item/gun/projectile/boltgun/light{
@@ -2677,7 +2681,7 @@
 	pixel_y = -2
 	},
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "wS" = (
 /obj/structure/multiz/stairs/enter{
 	dir = 8
@@ -2686,14 +2690,14 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "wT" = (
 /obj/structure/railing{
 	dir = 1;
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "wX" = (
 /obj/structure/multiz/stairs/active{
 	dir = 8
@@ -2702,49 +2706,49 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "wY" = (
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/machinery/cryopod/robot,
 /turf/simulated/floor/wood/wild5,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "xc" = (
 /obj/structure/table/marble,
 /obj/item/material/kitchen/rollingpin,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "xf" = (
 /obj/machinery/light{
 	dir = 8;
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "xo" = (
 /obj/machinery/light{
 	dir = 8;
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "xp" = (
 /obj/machinery/light_switch{
 	pixel_x = 24
 	},
 /obj/random/furniture/pottedplant,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "xr" = (
 /obj/structure/railing{
 	dir = 4
 	},
 /obj/structure/flora/pottedplant/grave_poppers_blue,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "xv" = (
 /obj/random/furniture/pottedplant,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "xz" = (
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/glass/bucket,
@@ -2752,10 +2756,10 @@
 /obj/item/reagent_containers/glass/bucket,
 /obj/item/reagent_containers/glass/bucket,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "xH" = (
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "xM" = (
 /obj/structure/catwalk,
 /obj/structure/railing{
@@ -2765,11 +2769,11 @@
 	tag = "icon-railing0 (EAST)"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "xS" = (
 /obj/structure/coatrack,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "yh" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
@@ -2781,22 +2785,22 @@
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "yo" = (
 /obj/structure/table/marble,
 /obj/machinery/chemical_dispenser/coffee_master,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "yq" = (
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "yx" = (
 /obj/machinery/door/blast/shutters/glass{
 	id = "huntercase"
 	},
 /obj/structure/table/glass,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "yA" = (
 /obj/structure/cable/yellow{
 	d1 = 1;
@@ -2804,7 +2808,7 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "yC" = (
 /obj/structure/table/rack/shelf,
 /obj/item/gun/projectile/bow/hunting,
@@ -2815,7 +2819,7 @@
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "yK" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#8f8f8f";
@@ -2826,7 +2830,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "yL" = (
 /obj/structure/invislight,
 /obj/structure/cable{
@@ -2836,13 +2840,13 @@
 	},
 /obj/structure/catwalk,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "yP" = (
 /obj/structure/bed/chair/custom/onestar/red{
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "yU" = (
 /obj/structure/railing{
 	dir = 8;
@@ -2850,14 +2854,14 @@
 	tag = "icon-railing0 (WEST)"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "yW" = (
 /obj/machinery/computer/shuttle_control/multi/surface_transport,
 /obj/machinery/light{
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "yY" = (
 /obj/structure/catwalk,
 /obj/structure/cable{
@@ -2867,38 +2871,38 @@
 	icon_state = "4-8"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "za" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
 	dir = 5
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "zo" = (
 /obj/structure/catwalk,
 /turf/simulated/floor/rock,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "zr" = (
 /obj/structure/sign/departmentold/medical1{
 	desc = "A sign labelling the medical wing of the Hunters Lodge. You'll probably get treatment here.";
 	pixel_x = 32
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "zs" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "#6c3d26";
 	dir = 8
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "zv" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "zy" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "#6c3d26";
@@ -2906,7 +2910,7 @@
 	},
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "zz" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 8
@@ -2915,21 +2919,21 @@
 	name = "curtain"
 	},
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "zF" = (
 /turf/simulated/wall/wood_barrel,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "zG" = (
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
 /obj/machinery/door/unpowered/simple/wood,
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "zK" = (
 /obj/structure/multiz/stairs/enter,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "zS" = (
 /obj/structure/catwalk,
 /obj/structure/cable{
@@ -2944,20 +2948,20 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "zU" = (
 /obj/structure/table/rack/shelf,
 /obj/random/junk/low_chance,
 /obj/random/gun_fancy/low_chance,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "zW" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
 	dir = 10
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "zY" = (
 /obj/machinery/power/solar/enhanced,
 /obj/structure/cable,
@@ -2967,48 +2971,48 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Ae" = (
 /obj/effect/floor_decal/border/carpet/black{
 	dir = 1
 	},
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Ai" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#8f8f8f";
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "An" = (
 /obj/structure/table/woodentable,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Aq" = (
 /obj/structure/table/woodentable,
 /obj/item/device/lighting/toggleable/lamp/green,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "As" = (
 /obj/effect/floor_decal/border/stoneborder/corner{
 	dir = 4
 	},
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Aw" = (
 /turf/unsimulated/wall/jungle/variant,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "AA" = (
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "AD" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/flora/ausbushes/ppflowers,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "AJ" = (
 /obj/machinery/light{
 	dir = 1
@@ -3017,11 +3021,11 @@
 	name = "trash bin"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "AK" = (
 /obj/structure/flora/ausbushes/lavendergrass,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "AL" = (
 /obj/machinery/power/terminal{
 	dir = 4;
@@ -3030,12 +3034,12 @@
 /obj/machinery/power/solar_control,
 /obj/structure/cable,
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Bq" = (
 /obj/effect/window_lwall_spawn/reinforced,
 /obj/structure/invislight,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Bv" = (
 /obj/structure/extinguisher_cabinet{
 	pixel_y = 32
@@ -3044,28 +3048,28 @@
 	dir = 1
 	},
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "BB" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#8f8f8f";
 	dir = 5
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "BO" = (
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "BQ" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
 	dir = 1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Cb" = (
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Cf" = (
 /obj/structure/multiz/stairs/active{
 	dir = 8
@@ -3076,7 +3080,7 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Ch" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "6c3d26";
@@ -3088,19 +3092,19 @@
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Cj" = (
 /obj/structure/table/reinforced,
 /obj/machinery/recharger,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Cm" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "#6c3d26"
 	},
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Cx" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
@@ -3111,7 +3115,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Cy" = (
 /obj/structure/table/woodentable,
 /obj/item/clothing/under/bathrobe,
@@ -3120,7 +3124,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "CA" = (
 /obj/structure/catwalk,
 /obj/structure/cable{
@@ -3133,10 +3137,10 @@
 	icon_state = "4-8"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "CB" = (
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "CC" = (
 /obj/structure/railing{
 	dir = 8;
@@ -3144,7 +3148,7 @@
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "CE" = (
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/condiment/saltshaker{
@@ -3155,7 +3159,7 @@
 	},
 /obj/machinery/light/floor,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "CG" = (
 /obj/structure/table/rack/shelf,
 /obj/item/beartrap,
@@ -3163,13 +3167,13 @@
 /obj/item/beartrap,
 /obj/item/beartrap,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "CO" = (
 /obj/machinery/door/unpowered/simple/wood{
 	name = "Trophy Room"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Db" = (
 /obj/machinery/button/remote/airlock{
 	id = "LG1";
@@ -3203,7 +3207,7 @@
 	},
 /obj/structure/table/steel_reinforced,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "De" = (
 /obj/structure/multiz/stairs/active/bottom{
 	dir = 8
@@ -3213,13 +3217,13 @@
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Di" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "#8f8f8f"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Dm" = (
 /obj/structure/railing/grey{
 	dir = 4;
@@ -3240,7 +3244,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Ds" = (
 /obj/effect/floor_decal/industrial/warningred{
 	dir = 8
@@ -3250,27 +3254,27 @@
 	pixel_y = 0
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Dw" = (
 /obj/structure/extinguisher_cabinet{
 	pixel_x = -27;
 	pixel_y = 0
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "DL" = (
 /obj/effect/floor_decal/border/stoneborder{
 	dir = 1
 	},
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "DN" = (
 /obj/structure/railing{
 	dir = 4
 	},
 /obj/structure/flora/pottedplant/grave_poppers_red,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "DP" = (
 /obj/structure/railing{
 	dir = 4
@@ -3281,24 +3285,24 @@
 	},
 /obj/structure/flora/pottedplant/grave_poppers_blue,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "DT" = (
 /obj/effect/floor_decal/border/stoneborder,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "DU" = (
 /obj/structure/table/reinforced,
 /obj/item/pc_part/drive/disk/design/misc,
 /obj/machinery/smartfridge/disk,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Ed" = (
 /obj/structure/multiz/stairs/enter/bottom,
 /obj/structure/curtain/open/bed{
 	name = "curtain"
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Ee" = (
 /obj/structure/railing{
 	anchored = 1;
@@ -3307,11 +3311,11 @@
 	tag = "icon-railing0 (EAST)"
 	},
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Ej" = (
 /obj/machinery/door/unpowered/simple/wood,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Em" = (
 /obj/structure/railing{
 	dir = 8;
@@ -3319,30 +3323,30 @@
 	tag = "icon-railing0 (WEST)"
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Eo" = (
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Eu" = (
 /mob/living/carbon/superior/lodge/clucker,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Ev" = (
 /obj/machinery/light,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Ez" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "EA" = (
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/flora/ausbushes/ppflowers,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "EG" = (
 /obj/machinery/conveyor/northeast{
 	id = "lodge_grinder"
@@ -3352,26 +3356,26 @@
 	},
 /obj/structure/plasticflaps,
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "EJ" = (
 /obj/structure/catwalk,
 /obj/machinery/suit_storage_unit/standard_unit,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "EM" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
 	dir = 9
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "EN" = (
 /obj/structure/table/woodentable,
 /obj/machinery/light{
 	dir = 1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ES" = (
 /obj/effect/overlay/water/top,
 /obj/effect/overlay/water,
@@ -3379,13 +3383,13 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/beach/sand,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "EU" = (
 /obj/machinery/light{
 	dir = 4
 	},
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Fe" = (
 /obj/structure/railing{
 	anchored = 1;
@@ -3393,7 +3397,7 @@
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Fr" = (
 /obj/structure/table/rack/shelf,
 /obj/item/device/defib_kit/loaded,
@@ -3403,7 +3407,7 @@
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Fy" = (
 /obj/machinery/light{
 	dir = 1;
@@ -3411,14 +3415,14 @@
 	},
 /obj/structure/undies_wardrobe,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "FF" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#8f8f8f";
 	dir = 8
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "FJ" = (
 /obj/effect/floor_decal/border/stoneborder{
 	color = "8f8f8f";
@@ -3426,24 +3430,24 @@
 	},
 /obj/structure/railing/grey,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "FU" = (
 /obj/machinery/light{
 	dir = 4
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "FW" = (
 /obj/structure/multiz/stairs/enter/bottom,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "FZ" = (
 /obj/structure/closet/wall_mounted{
 	pixel_x = 32
 	},
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Gc" = (
 /obj/structure/table/woodentable,
 /obj/item/stack/material/wood/random{
@@ -3463,22 +3467,22 @@
 	icon_state = "1-8"
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Gz" = (
 /obj/structure/flora/big/bush2,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "GB" = (
 /obj/effect/floor_decal/border/stoneborder{
 	dir = 4
 	},
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "GD" = (
 /obj/effect/floor_decal/industrial/danger,
 /obj/effect/floor_decal/industrial/stand_clear,
 /turf/simulated/floor/tiled/dark/cargo,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "GG" = (
 /obj/structure/sign/misc/clock{
 	pixel_y = 34
@@ -3487,7 +3491,7 @@
 	name = "trash bin"
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "GN" = (
 /obj/structure/railing{
 	anchored = 1;
@@ -3495,19 +3499,19 @@
 	},
 /obj/structure/flora/ausbushes/leafybush,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "GW" = (
 /obj/structure/sign/misc/pool{
 	pixel_x = 32
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "He" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Hh" = (
 /obj/machinery/light{
 	dir = 8;
@@ -3515,40 +3519,40 @@
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Hi" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Hz" = (
 /obj/structure/table/steel_reinforced,
 /obj/item/paper_bin,
 /obj/item/pen/blue,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "HA" = (
 /obj/structure/table/rack/shelf,
 /obj/item/storage/firstaid/surgery,
 /obj/item/oddity/common/old_radio,
 /obj/item/storage/firstaid/regular,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "HB" = (
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "HJ" = (
 /obj/structure/sign/misc/toiletmale{
 	pixel_y = 30
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "HM" = (
 /obj/structure/flora/ausbushes/ywflowers,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "HN" = (
 /obj/structure/table/rack/shelf,
 /obj/random/lowkeyrandom/low_chance,
@@ -3561,7 +3565,7 @@
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "HR" = (
 /obj/structure/railing{
 	dir = 1;
@@ -3569,116 +3573,116 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/beach/sand,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "HS" = (
 /obj/machinery/power/smes/dummysimple{
 	output_level = 15000
 	},
 /turf/unsimulated/mineral,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "IB" = (
 /obj/machinery/door/airlock/highsecurity{
 	name = "Master Armory";
 	req_access = list(80)
 	},
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "IC" = (
 /obj/structure/table/reinforced,
 /obj/item/gun/projectile/shotgun/pump/hunter_crossbow,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "IE" = (
 /obj/machinery/light{
 	light_color = "#b9e8ea"
 	},
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "IG" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26"
 	},
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "IN" = (
 /obj/structure/flora/small/lavarock2,
 /turf/simulated/floor/beach/sand,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "IO" = (
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "IZ" = (
 /obj/structure/multiz/stairs/active/bottom,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Jh" = (
 /obj/structure/bed/chair/sofa/brown/left{
 	dir = 4
 	},
 /turf/simulated/floor/carpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Jl" = (
 /obj/effect/floor_decal/border/stoneborder,
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Jm" = (
 /obj/machinery/computer/cryopod/dormitory{
 	pixel_y = 30
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Jp" = (
 /obj/structure/flora/ausbushes/sunnybush,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Jr" = (
 /obj/random/furniture/pottedplant,
 /obj/structure/invislight,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Ju" = (
 /obj/random/flora/jungle_tree,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Jx" = (
 /turf/unsimulated/mineral/transition,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "JI" = (
 /obj/structure/flora/ausbushes/brflowers,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "JW" = (
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "JX" = (
 /obj/machinery/vending/gamers/hunters,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Kf" = (
 /obj/machinery/reagentgrinder/industrial,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Kp" = (
 /obj/structure/bed/chair/sofa/brown/right,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Kq" = (
 /obj/structure/railing{
 	dir = 8;
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Ks" = (
 /obj/structure/flora/rock{
 	layer = 4
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Kt" = (
 /obj/structure/bed/double/padded{
 	dir = 4
@@ -3687,12 +3691,12 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Kv" = (
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Ky" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
@@ -3701,38 +3705,38 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/dark/cargo,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "KA" = (
 /obj/structure/railing{
 	dir = 4
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "KG" = (
 /obj/item/toy/plushie/carp,
 /obj/item/material/harpoon,
 /turf/simulated/floor/beach/sand,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "KR" = (
 /obj/machinery/light{
 	dir = 1
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Ld" = (
 /obj/structure/table/reinforced,
 /obj/item/device/lighting/toggleable/lantern,
 /obj/item/device/lighting/toggleable/lantern,
 /obj/item/stack/rods/random,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Lg" = (
 /obj/machinery/light{
 	dir = 4;
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Ls" = (
 /obj/structure/railing{
 	layer = 4.1
@@ -3741,7 +3745,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Lw" = (
 /obj/structure/catwalk,
 /obj/structure/cable{
@@ -3753,24 +3757,24 @@
 	icon_state = "2-4"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Lx" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
 	dir = 8
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "LE" = (
 /obj/structure/closet/crate/bin{
 	name = "trash bin"
 	},
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "LI" = (
 /obj/structure/flora/ausbushes/ppflowers,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "LK" = (
 /obj/effect/window_lwall_spawn/reinforced,
 /obj/structure/cable{
@@ -3779,7 +3783,7 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor/tiled/dark/panels,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "LN" = (
 /obj/structure/table/woodentable,
 /obj/item/honey_frame,
@@ -3787,11 +3791,11 @@
 /obj/item/honey_frame,
 /obj/item/honey_frame,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "LO" = (
 /obj/machinery/computer/operating,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "LX" = (
 /obj/effect/floor_decal/border/stoneborder{
 	color = "8f8f8f"
@@ -3800,60 +3804,60 @@
 	dir = 1
 	},
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Ma" = (
 /obj/structure/table/marble,
 /obj/structure/reagent_dispensers/meadkeg,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Mj" = (
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/flora/ausbushes/ppflowers,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Mk" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 5
 	},
 /turf/simulated/floor/tiled/dark/cargo,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Mp" = (
 /obj/structure/sign/warning/hazard_danger,
 /turf/simulated/wall/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Mr" = (
 /obj/machinery/light{
 	dir = 8
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "My" = (
 /obj/structure/flora/ausbushes/sunnybush,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "MB" = (
 /obj/machinery/door/unpowered/simple/wood,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "MD" = (
 /obj/structure/table/woodentable,
 /obj/random/card_carp,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "MG" = (
 /obj/structure/reagent_dispensers/fueltank/huge,
 /obj/effect/floor_decal/industrial/warning{
 	dir = 8
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "MK" = (
 /obj/structure/railing{
 	dir = 8
 	},
 /obj/random/furniture/pottedplant,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ML" = (
 /obj/structure/closet{
 	name = "coat closet"
@@ -3863,24 +3867,24 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "MO" = (
 /turf/simulated/floor/wood/wild4,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "MQ" = (
 /turf/simulated/floor/carpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "MV" = (
 /obj/structure/closet/wall_mounted{
 	pixel_x = 32
 	},
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Nc" = (
 /obj/structure/flora/big/bush2,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Nk" = (
 /obj/structure/railing{
 	dir = 4;
@@ -3890,39 +3894,39 @@
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/flora/ausbushes/lavendergrass,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Nu" = (
 /obj/structure/flora/ausbushes/ppflowers,
 /obj/random/flora/jungle_tree,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ND" = (
 /obj/structure/railing{
 	dir = 1;
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "NI" = (
 /obj/structure/table/marble,
-/obj/item/reagent_containers/cooking/container/bowl,
+/obj/item/reagent_containers/cwj/container/bowl,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "NO" = (
 /obj/machinery/portable_atmospherics/powered/scrubber/yggdrasil,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "NR" = (
 /obj/machinery/door/unpowered/simple/wood,
 /obj/structure/invislight,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "NS" = (
 /obj/effect/floor_decal/border/stoneborder/corner{
 	dir = 8
 	},
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "NV" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#8f8f8f";
@@ -3933,7 +3937,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "NY" = (
 /obj/machinery/light{
 	dir = 1
@@ -3941,7 +3945,7 @@
 /obj/structure/table/woodentable,
 /obj/item/storage/box/cups,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "NZ" = (
 /obj/structure/railing{
 	dir = 4;
@@ -3955,24 +3959,24 @@
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Oc" = (
 /obj/structure/railing{
 	anchored = 1;
 	dir = 4
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Oe" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Oj" = (
 /obj/structure/bed/chair/sofa/brown/right{
 	dir = 8
 	},
 /turf/simulated/floor/carpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Ol" = (
 /obj/structure/table/woodentable,
 /obj/item/storage/bag/produce,
@@ -3980,33 +3984,33 @@
 /obj/item/storage/bag/produce,
 /obj/item/soap/hunters,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "On" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Or" = (
 /obj/structure/table/woodentable,
 /obj/random/card_carp,
 /obj/random/card_carp,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "OA" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#8f8f8f";
 	dir = 10
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "OY" = (
 /obj/machinery/light{
 	dir = 8;
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Pa" = (
 /obj/structure/railing{
 	dir = 4;
@@ -4014,13 +4018,13 @@
 	tag = "icon-railing0 (EAST)"
 	},
 /turf/simulated/open,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Pg" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 4
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Ph" = (
 /obj/structure/railing{
 	dir = 4
@@ -4029,11 +4033,11 @@
 	dir = 8
 	},
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Pl" = (
 /obj/structure/table/rack/shelf,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Pm" = (
 /obj/structure/table/rack/shelf,
 /obj/random/gun_shotgun,
@@ -4043,33 +4047,33 @@
 	icon_state = "tube1"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Pn" = (
 /obj/structure/table/reinforced,
 /obj/item/stack/material/plasteel/random,
 /obj/item/stack/material/plasteel/random,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Ps" = (
 /obj/structure/reagent_dispensers/water_cooler,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Pu" = (
 /obj/machinery/smartfridge/chemistry,
 /turf/simulated/wall/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Px" = (
 /obj/machinery/power/smes/dummysimple{
 	output_level = 15000
 	},
 /turf/unsimulated/mineral,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Py" = (
 /obj/structure/table/woodentable,
 /obj/item/storage/pill_bottle/dice,
 /obj/item/deck/cards,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "PB" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
@@ -4078,41 +4082,41 @@
 	dir = 8
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "PD" = (
 /obj/structure/toilet{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "PF" = (
 /obj/structure/table/rack/shelf,
 /obj/item/tool/spear/hunter_halberd,
 /obj/item/tool/spear/hunter_halberd,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "PJ" = (
 /obj/structure/invislight,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "PK" = (
 /obj/machinery/vending/dinnerware,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "PO" = (
 /obj/structure/invislight,
 /turf/unsimulated/wall/jungle,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Qo" = (
 /obj/structure/table/marble,
-/obj/machinery/cooking/stove,
+/obj/machinery/cooking_with_jane/stove,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Qp" = (
 /obj/machinery/power/tracker,
 /obj/structure/cable,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Qv" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 8
@@ -4121,11 +4125,11 @@
 	layer = 4.1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Qy" = (
 /obj/machinery/autolathe/industrial,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Qz" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "6c3d26";
@@ -4133,32 +4137,32 @@
 	},
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "QF" = (
 /obj/structure/table/glass,
 /obj/item/storage/firstaid/surgery,
 /obj/item/stack/nanopaste,
 /turf/simulated/floor/tiled/white,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "QH" = (
 /obj/structure/flora/small/lavarock1,
 /obj/structure/railing{
 	layer = 4.1
 	},
 /turf/simulated/floor/beach/sand,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "QK" = (
 /obj/effect/window_lwall_spawn/reinforced,
 /obj/structure/invislight,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "QO" = (
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "QS" = (
 /obj/structure/invislight,
 /turf/unsimulated/mineral,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "QV" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
@@ -4171,7 +4175,7 @@
 	icon_state = "danger"
 	},
 /turf/simulated/floor/tiled/dark/cargo,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "QX" = (
 /obj/structure/extinguisher_cabinet{
 	pixel_y = 32
@@ -4180,18 +4184,18 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "QZ" = (
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Ra" = (
 /obj/structure/table/woodentable,
 /obj/item/towel/random,
 /obj/item/towel/random,
 /obj/item/towel/random,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Rl" = (
 /obj/structure/bookcase,
 /obj/item/book/manual/nonfiction/ageofreason,
@@ -4204,11 +4208,11 @@
 /obj/item/book/manual/nonfiction/thetranscendentalist,
 /obj/item/book/manual/nonfiction/suntzu,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Rn" = (
 /obj/random/furniture/pottedplant,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Rt" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
@@ -4216,18 +4220,18 @@
 	},
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Rz" = (
 /obj/structure/table/woodentable,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "RE" = (
 /turf/simulated/wall/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "RH" = (
 /obj/structure/invislight,
 /turf/simulated/wall/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "RK" = (
 /obj/machinery/light{
 	dir = 1
@@ -4236,17 +4240,17 @@
 	name = "coat closet"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "RL" = (
 /obj/structure/flora/ausbushes/sunnybush,
 /turf/simulated/floor/asteroid/dirt/mud,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "RR" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26"
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "RT" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
@@ -4256,23 +4260,23 @@
 	icon_state = "danger"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Sq" = (
 /obj/structure/railing{
 	dir = 1;
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "St" = (
 /obj/structure/flora/small/lavarock1,
 /turf/simulated/floor/beach/sand,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Sy" = (
 /obj/structure/table/rack/shelf,
 /obj/item/hand_labeler,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "SF" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
@@ -4280,24 +4284,24 @@
 	},
 /obj/structure/table/bench/wooden,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "SL" = (
 /obj/structure/bed/chair/office/dark{
 	dir = 4
 	},
 /obj/landmark/join/start/hunt_master,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "SM" = (
 /obj/machinery/light{
 	dir = 8
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "SW" = (
 /obj/structure/kitchenspike,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Tl" = (
 /obj/machinery/portable_atmospherics/hydroponics/soil,
 /obj/structure/railing{
@@ -4307,11 +4311,11 @@
 	},
 /obj/structure/railing,
 /turf/simulated/floor/asteroid/dirt/dark/plough,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "To" = (
-/obj/machinery/cooking/oven,
+/obj/machinery/cooking_with_jane/oven,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Tp" = (
 /obj/structure/railing/grey{
 	dir = 4;
@@ -4324,32 +4328,32 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Tv" = (
 /obj/machinery/seed_extractor,
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "TC" = (
 /obj/structure/table/reinforced,
 /obj/random/booze/low_chance,
 /obj/item/stack/rods/random,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "TE" = (
 /obj/structure/table/steel_reinforced,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "TS" = (
 /obj/effect/step_trigger/riverforest_to_huntinglodge_1_A,
 /turf/simulated/floor/asteroid/dirt,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "TX" = (
 /obj/effect/floor_decal/spline/fancy/corner{
 	color = "6c3d26";
 	dir = 4
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "TY" = (
 /obj/structure/cable/yellow{
 	d1 = 1;
@@ -4358,11 +4362,11 @@
 	},
 /obj/structure/catwalk,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Ui" = (
 /obj/structure/invislight,
 /turf/simulated/wall/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Un" = (
 /obj/machinery/light{
 	dir = 1
@@ -4370,18 +4374,18 @@
 /obj/structure/table/woodentable,
 /obj/machinery/recharger,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Up" = (
 /mob/living/carbon/superior/lodge/cerberus,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Uv" = (
 /obj/effect/floor_decal/spline/fancy{
 	color = "#6c3d26";
 	dir = 4
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Uy" = (
 /obj/structure/railing{
 	anchored = 1;
@@ -4389,20 +4393,20 @@
 	},
 /obj/machinery/biogenerator,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "UA" = (
 /obj/effect/floor_decal/border/stoneborder{
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "UD" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 8
 	},
 /obj/structure/invislight,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "UE" = (
 /obj/machinery/power/port_gen/pacman/camp{
 	anchored = 1
@@ -4413,7 +4417,7 @@
 	icon_state = "0-8"
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "UI" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
@@ -4430,7 +4434,7 @@
 	tag = "icon-railing0 (EAST)"
 	},
 /turf/simulated/floor/beach/water/shallow,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "UL" = (
 /obj/structure/table/rack/shelf,
 /obj/item/storage/box/bottles,
@@ -4438,23 +4442,23 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/dark/brown_platform,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "UR" = (
 /obj/structure/multiz/stairs/active{
 	dir = 1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "UY" = (
 /obj/structure/table/marble,
 /obj/item/reagent_containers/condiment/sugar,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Vd" = (
 /obj/effect/floor_decal/industrial/danger,
 /obj/effect/floor_decal/industrial/stand_clear,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Vf" = (
 /obj/structure/extinguisher_cabinet{
 	pixel_x = 28
@@ -4463,12 +4467,12 @@
 	dir = 4
 	},
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Vn" = (
 /obj/structure/table/woodentable,
 /obj/item/reagent_containers/drinks/cans/sodawater,
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Vq" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
@@ -4476,24 +4480,24 @@
 	layer = 4
 	},
 /turf/simulated/floor/beach/sand,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Vu" = (
 /obj/structure/table/rack/shelf,
 /obj/item/organ_module/active/simple/implant_bolt_lance,
 /turf/simulated/floor/wood/wild3,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "VA" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
 	},
 /turf/simulated/floor/tiled/dark/cargo,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "VF" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/flora/ausbushes/ywflowers,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "VK" = (
 /obj/structure/catwalk,
 /obj/structure/cable{
@@ -4502,26 +4506,26 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "VN" = (
 /obj/structure/catwalk,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Wy" = (
 /obj/structure/table/woodentable,
 /obj/item/paper_bin,
 /obj/item/pen/multi,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "WD" = (
 /obj/structure/multiz/stairs/enter/bottom{
 	dir = 8
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "WQ" = (
 /turf/simulated/wall/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "WS" = (
 /obj/structure/closet{
 	name = "coat closet"
@@ -4533,22 +4537,22 @@
 /obj/item/storage/belt/hunter,
 /obj/item/storage/belt/hunter,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Xq" = (
 /obj/structure/closet/crate/bin{
 	name = "trash bin"
 	},
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Xs" = (
 /obj/structure/catwalk,
 /obj/structure/catwalk,
 /turf/simulated/floor/plating/under,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Xt" = (
 /obj/machinery/door/unpowered/simple/wood,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Xz" = (
 /obj/structure/bookcase,
 /obj/item/book/ritual/cruciform,
@@ -4558,13 +4562,13 @@
 /obj/item/book/ritual/cruciform/priest,
 /obj/item/book/ritual/cruciform/priest,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "XA" = (
 /obj/structure/multiz/stairs/active/bottom{
 	dir = 1
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "XE" = (
 /obj/machinery/light{
 	dir = 1
@@ -4574,7 +4578,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "XF" = (
 /obj/structure/closet{
 	name = "coat closet"
@@ -4585,12 +4589,12 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "XI" = (
 /obj/structure/flora/ausbushes/grassybush,
 /obj/structure/flora/ausbushes/ppflowers,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "XK" = (
 /obj/structure/extinguisher_cabinet{
 	pixel_x = 28
@@ -4600,11 +4604,11 @@
 	},
 /obj/structure/churn,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "XL" = (
 /obj/effect/window_lwall_spawn/reinforced,
 /turf/simulated/floor/tiled/dark/panels,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "XN" = (
 /obj/structure/railing{
 	anchored = 1;
@@ -4612,20 +4616,20 @@
 	},
 /obj/structure/flora/big/bush2,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "XO" = (
 /obj/structure/bed/chair/sofa/black/left,
 /turf/simulated/floor/carpet/bcarpet,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "XS" = (
 /obj/structure/catwalk,
 /obj/machinery/computer/shuttle_control/multi/surface_transport,
 /turf/simulated/floor/rock,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Ye" = (
 /obj/structure/table/woodentable,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Yh" = (
 /obj/structure/table/woodentable,
 /obj/machinery/recharger,
@@ -4633,7 +4637,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Yo" = (
 /obj/structure/table/reinforced,
 /obj/random/claymore,
@@ -4643,17 +4647,17 @@
 	},
 /obj/item/stack/rods/random,
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Yq" = (
 /obj/structure/flora/ausbushes/palebush,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Yt" = (
 /obj/random/flora/jungle_tree,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "YG" = (
 /obj/structure/table/reinforced,
 /obj/item/storage/toolbox/mechanical,
@@ -4675,7 +4679,7 @@
 	pixel_y = 9
 	},
 /turf/simulated/floor/wood,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "YS" = (
 /obj/structure/multiz/stairs/enter,
 /obj/structure/railing{
@@ -4684,7 +4688,7 @@
 	icon_state = "railing0"
 	},
 /turf/simulated/floor/reinforced,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Zi" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
@@ -4692,28 +4696,28 @@
 	layer = 4
 	},
 /turf/simulated/floor/beach/water/shallow,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Zo" = (
 /obj/effect/floor_decal/border/stoneborder{
 	dir = 8
 	},
 /turf/simulated/floor/asteroid/dirt/dust,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Zp" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /obj/structure/flora/ausbushes/ywflowers,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "Zr" = (
 /obj/structure/table/marble,
-/obj/item/reagent_containers/cooking/container/board,
+/obj/item/reagent_containers/cwj/container/board,
 /obj/item/tool/knife/butch,
 /turf/simulated/floor/tiled/cafe,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "Zy" = (
 /obj/structure/flora/ausbushes/leafybush,
 /turf/simulated/floor/asteroid/grass,
-/area/iskhod/outside/forest/hunting_lodge)
+/area/nadezhda/outside/forest/hunting_lodge)
 "ZC" = (
 /obj/structure/bookcase,
 /obj/item/book/manual/fiction/littlewomen,
@@ -4726,17 +4730,17 @@
 /obj/item/book/manual/fiction/rimeoftheancientmariner,
 /obj/item/book/manual/fiction/dracula,
 /turf/simulated/floor/wood/wild1,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ZD" = (
 /obj/effect/overlay/water,
 /obj/effect/overlay/water/top,
 /turf/simulated/floor/beach/water/shallow,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ZR" = (
 /obj/structure/flora/ausbushes/brflowers,
 /obj/structure/invislight,
 /turf/simulated/floor/asteroid/dirt/dark,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ZU" = (
 /obj/machinery/light{
 	dir = 1
@@ -4746,14 +4750,14 @@
 	color = "#8f8f8f"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 "ZZ" = (
 /obj/structure/table/bench/wooden,
 /obj/effect/floor_decal/spline/fancy{
 	color = "#8f8f8f"
 	},
 /turf/simulated/floor/wood/wild2,
-/area/iskhod/outside/forest/hunting_lodge_dark)
+/area/nadezhda/outside/forest/hunting_lodge_dark)
 
 (1,1,1) = {"
 jY
@@ -4831,7 +4835,7 @@ gM
 ig
 ig
 ig
-ig
+eu
 "}
 (2,1,1) = {"
 jY

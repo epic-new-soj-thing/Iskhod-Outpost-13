@@ -7,9 +7,7 @@
 	thermal_conductivity = 0
 	plane = -2
 	original_plane = -2
-	layer = TURF_LAYER
-	oxygen = MOLES_O2STANDARD
-	nitrogen = MOLES_N2STANDARD
+	layer = SPACE_LAYER
 
 /turf/simulated/floor/holofloor/attackby(obj/item/W as obj, mob/user as mob)
 	return
@@ -316,7 +314,7 @@
 	power_channel = STATIC_ENVIRON
 
 /obj/machinery/readybutton/attack_ai(mob/user as mob)
-	to_chat(user, "The outpost's AI is not to interact with these devices!")
+	to_chat(user, "The colony's AI is not to interact with these devices!")
 	return
 
 /obj/machinery/readybutton/New()

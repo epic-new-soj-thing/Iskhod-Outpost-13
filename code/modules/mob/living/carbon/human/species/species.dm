@@ -24,9 +24,6 @@
 	var/max_age = 90
 
 	var/blood_color = "#A10808"                          // Red.
-	var/blood_reagent = "blood"
-	var/blood_group = "mammalian"
-                          // Reagent used for blood.
 	var/flesh_color = "#FFC896"                          // Pink.
 	var/gibbed_anim = "gibbed-h"
 
@@ -70,9 +67,9 @@
 	// Environment tolerance/life processes vars.
 	var/reagent_tag                                   //Used for metabolizing reagents.
 	var/breath_pressure = 16                          // Minimum partial pressure safe for breathing, kPa
-	var/breath_type = GAS_OXYGEN                       // Non-oxygen gas breathed, if any.
-	var/poison_type = GAS_PLASMA                       // Poisonous air.
-	var/exhale_type = GAS_CO2                           // Exhaled gas type.
+	var/breath_type = "oxygen"                        // Non-oxygen gas breathed, if any.
+	var/poison_type = "plasma"                        // Poisonous air.
+	var/exhale_type = "carbon_dioxide"                // Exhaled gas type.
 	var/cold_level_1 = 270                            // Cold damage level 1 below this point.
 	var/cold_level_2 = 230                            // Cold damage level 2 below this point.
 	var/cold_level_3 = 200                            // Cold damage level 3 below this point.
@@ -319,9 +316,6 @@
 		H.see_in_dark = (H.sight == SEE_TURFS|SEE_MOBS|SEE_OBJS) ? darksight : min(darksight + H.equipment_darkness_modifier, darksight)
 		H.see_in_dark += H.equipment_darkness_modifier
 		H.see_in_dark += H.additional_darksight //Done like this for sake of easier to read
-
-		if(CE_DARKSIGHT in H.chem_effects)
-			H.see_in_dark = max(H.see_in_dark, 8)
 
 		if(H.see_in_dark <= 0)
 			H.see_in_dark = 1

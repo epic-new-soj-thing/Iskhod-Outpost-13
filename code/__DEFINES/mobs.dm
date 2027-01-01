@@ -172,15 +172,8 @@
 #define FLASH_PROTECTION_MODERATE 2
 #define FLASH_PROTECTION_MAJOR 3
 
-#define EAR_PROTECTION_VULNERABLE -2
-#define EAR_PROTECTION_REDUCED -1
-#define EAR_PROTECTION_NONE 0
-#define EAR_PROTECTION_MINOR 1
-#define EAR_PROTECTION_MODERATE 2
-#define EAR_PROTECTION_MAJOR 3
-
 #define ANIMAL_SPAWN_DELAY 5 MINUTES
-#define DRONE_SPAWN_DELAY  5 MINUTES
+#define DRONE_SPAWN_DELAY  10 MINUTES
 
 // Incapacitation flags, used by the mob/proc/incapacitated() proc
 #define INCAPACITATION_NONE 0
@@ -303,11 +296,10 @@
 #define BP_R_ARM_EXTRA	list(BP_R_HAND)
 
 // Prosthetic helpers.
-#define BP_IS_ORGANIC(org)		(!QDELETED(org) && (org.nature == MODIFICATION_ORGANIC))
-#define BP_IS_SUPERIOR(org)		(!QDELETED(org) && (org.nature == MODIFICATION_SUPERIOR)) // prior to adding this check, exalts were inoperable for surgery due to a missing check in code/modules/surgery/organic.dm
-#define BP_IS_ROBOTIC(org)		(!QDELETED(org) && (org.nature == MODIFICATION_SILICON))
+#define BP_IS_ORGANIC(org)		(!QDELETED(org) && (org.nature == MODIFICATION_ORGANIC || org.nature == MODIFICATION_SUPERIOR))
+#define BP_IS_ROBOTIC(org)		(!QDELETED(org) && (org.nature == MODIFICATION_SILICON || org.nature == MODIFICATION_LIFELIKE))
 #define BP_IS_SLIME(org)		(!QDELETED(org) && (org.nature == MODIFICATION_SLIME))
-#define BP_IS_PROSTHETIC(org)	(!QDELETED(org) && ((org.nature == MODIFICATION_SILICON) || (org.nature == MODIFICATION_ASSISTED)))
+#define BP_IS_PROSTHETIC(org)	(!QDELETED(org) && (org.nature == MODIFICATION_SILICON))
 #define BP_IS_BRITTLE(org)		(!QDELETED(org) && (org.status	& ORGAN_BRITTLE))
 #define BP_IS_CRYSTAL(org)		(!QDELETED(org) && (org.nature	& ORGAN_PROP_CRYSTAL))
 #define BP_IS_ASSISTED(org)		(!QDELETED(org) && (org.nature == MODIFICATION_ASSISTED))
@@ -465,8 +457,8 @@
 #define ANIMAL	"animal"//Used for mice and any other simple animals
 #define MINISYNTH	"minisynth"//Used for drones and pAIs
 
-#define CRYOPOD_SPAWN_BONUS	15 //Going to sleep in a cryopod takes this much off your respawn time in minutes
-#define CRYOPOD_SPAWN_BONUS_DESC	"15 minutes"	//Tells players how long they have until respawn.
+#define CRYOPOD_SPAWN_BONUS	20 MINUTES//Going to sleep in a cryopod takes this much off your respawn time in minutes
+#define CRYOPOD_SPAWN_BONUS_DESC	"20 minutes"	//Tells players how long they have until respawn.
 
 #define MOVED_DROP 1
 
@@ -477,8 +469,8 @@
 
 #define ORGAN_HEALTH_MULTIPLIER 1
 #define ORGAN_REGENERATION_MULTIPLIER 0.2
-#define WOUND_BLEED_MULTIPLIER 0.05 //Bleeding wounds drip damage*this units of blood per process tick - increased from 0.015 to make bleeding more dangerous
-#define OPEN_ORGAN_BLEED_AMOUNT 0.5 //Wounds with open, unclamped incisions bleed this many units of blood per process tick - increased from 0.25
+#define WOUND_BLEED_MULTIPLIER 0.035 //Bleeding wounds drip damage*this units of blood per process tick, this also cheats by doble taking, so higher numbers byond 0.1 are insanely bleedy
+#define OPEN_ORGAN_BLEED_AMOUNT 0.5 //Wounds with open, unclamped incisions bleed this many units of blood per process tick
 
 #define HEAT_MOBIGNITE_THRESHOLD 530 //minimum amount of heat an object needs to ignite a mob when it hits the mob
 

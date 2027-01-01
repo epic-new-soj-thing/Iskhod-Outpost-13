@@ -3,7 +3,7 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/random/closet_maintloot/low_chance,
 /turf/simulated/floor/plating/under,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "f" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/light/small{
@@ -11,12 +11,12 @@
 	},
 /obj/random/mob/roaches,
 /turf/simulated/floor/plating/under,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "h" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/random/scrap/dense_even,
 /turf/simulated/floor/plating/under,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "o" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/light/small{
@@ -24,35 +24,35 @@
 	},
 /obj/random/junk,
 /turf/simulated/floor/plating/under,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "q" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/random/junkfood/rotten/low_chance,
 /turf/simulated/floor/plating/under,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "u" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/random/junkfood/rotten/low_chance,
 /obj/random/pack/junk_machine/low_chance,
 /turf/simulated/floor/plating/under,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "y" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/random/scrap/sparse_even/low_chance,
 /obj/random/mob/roaches,
 /turf/simulated/floor/plating/under,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "A" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/random/scrap/sparse_even/low_chance,
 /turf/simulated/floor/plating/under,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "T" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/random/junk,
 /obj/random/pack/junk_machine/low_chance,
 /turf/simulated/floor/plating/under,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 
 (1,1,1) = {"
 f

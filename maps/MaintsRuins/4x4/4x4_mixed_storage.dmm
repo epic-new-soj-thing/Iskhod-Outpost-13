@@ -3,37 +3,37 @@
 /obj/random/scrap/sparse_even/low_chance,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/grey_slates,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "m" = (
 /obj/random/closet_maintloot/low_chance,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/grey_slates,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "n" = (
 /obj/machinery/light/small,
 /obj/random/scrap/sparse_even/low_chance,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/grey_slates,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "y" = (
 /obj/random/junk/low_chance,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/grey_slates,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "D" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/grey_slates,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "O" = (
 /obj/random/closet_tech/low_chance,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/grey_slates,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 "U" = (
 /obj/random/structures/low_chance,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/grey_slates,
-/area/iskhod/maintenance/undergroundfloor2west)
+/area/nadezhda/maintenance/undergroundfloor2west)
 
 (1,1,1) = {"
 U

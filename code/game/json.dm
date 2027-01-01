@@ -79,7 +79,7 @@ proc/makejson()
 	message_admins("Compiling...")
 	shell("./recompile")
 	message_admins("Done")
-	RunPendingUpdateAndReboot("Switching to [newmap]")
+	world.Reboot("Switching to [newmap]")
 
 obj/mapinfo
 	invisibility = 101

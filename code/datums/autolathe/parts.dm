@@ -49,11 +49,11 @@
 	build_path = /obj/item/stock_parts/subspace/amplifier
 
 /datum/design/autolathe/part/laserguide
-	name = "Frontier Logistics \"Guiding Light\" laser guide"
+	name = "Lonestar \"Guiding Light\" laser guide"
 	build_path = /obj/item/tool_upgrade/refinement/laserguide
 
 /datum/design/autolathe/part/diamondblade
-	name = "Frontier Logistics \"Gleaming Edge\": Diamond blade"
+	name = "Lonestar \"Gleaming Edge\": Diamond blade"
 	build_path = /obj/item/tool_upgrade/productivity/diamond_blade
 
 /datum/design/autolathe/part/stick
@@ -225,7 +225,7 @@
 ///////////////////////////////////////
 
 // These realistically should not be in common rotation to encourage gun-part trading and specific factions building them per-order.
-// Though could be put onto rare disks loot-wise or sold via FL. Depends how balance is needed to allow players proper gun parts.
+// Though could be put onto rare disks loot-wise or sold via LSS. Depends how balance is needed to allow players proper gun parts.
 
 //Grips
 /datum/design/autolathe/part/grip/wood

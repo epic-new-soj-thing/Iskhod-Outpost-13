@@ -22,7 +22,7 @@
 		rad = 0
 	)
 	flags_inv = HIDEEARS
-	cold_protection = HEAD | EARS
+	cold_protection = HEAD
 	min_cold_protection_temperature = HELMET_MIN_COLD_PROTECTION_TEMPERATURE
 	heat_protection = HEAD
 	max_heat_protection_temperature = HELMET_MAX_HEAT_PROTECTION_TEMPERATURE
@@ -31,7 +31,6 @@
 	price_tag = 100
 	tool_qualities = list(QUALITY_ARMOR = 100)
 	max_upgrades = 1
-	ear_protection = EAR_PROTECTION_MINOR
 
 /obj/item/clothing/head/helmet/tanker
 	name = "tanker helmet"
@@ -396,7 +395,6 @@
 	item_state = "bs_fullhelm"
 	flags_inv = HIDEMASK|HIDEEARS|HIDEEYES|BLOCKHAIR
 	body_parts_covered = HEAD|FACE|EARS
-	cold_protection = HEAD|FACE|EARS
 	obscuration = LIGHT_OBSCURATION
 	action_button_name = "Toggle Headlamp"
 	brightness_on = 4
@@ -529,15 +527,14 @@
 		usr.update_action_buttons()
 		return 1
 
-//Rangers
+//Marshals
 /obj/item/clothing/head/helmet/marshal
 	name = "marshal helmet"
 	desc = "Standard operator gear. Protects the head from impacts. Painted in marshal colors."
-	icon_state = "helmet_marshal"
-	icon_state = "helmet_marshal"
+	icon_state = "helmet"
+	icon_state = "helmet"
 	armor_list = list(melee =7, bullet = 7, energy = 6, bomb = 25, bio = 70, rad = 0)
 	body_parts_covered = HEAD|EARS
-	cold_protection = HEAD|EARS
 
 /obj/item/clothing/head/helmet/marshal/verb/toggle_style()
 	set name = "Adjust Style"
@@ -570,11 +567,9 @@
 	desc = "A full helmet with a built in glow visor. While a weak light its better than nothing and the full cover design makes it ideal for general protection."
 	icon_state = "ironhammer_full"
 	item_state = "ironhammer_full"
-	var/base_state = "ironhammer_full" // ADDED TO AVOID BREAKING FLUFF ITEMS
 	armor_list = list(melee =7, bullet = 7,energy = 6, bomb = 25, bio = 70, rad = 0)
 	flags_inv = HIDEMASK|HIDEEARS|HIDEEYES|BLOCKHAIR
 	body_parts_covered = HEAD|FACE|EARS
-	cold_protection = HEAD|FACE|EARS
 	action_button_name = "Toggle Headlamp"
 	brightness_on = 5
 	light_overlay = "m_fullhelm"
@@ -592,7 +587,7 @@
 	options["Standard fullhelm"] = ""
 	options["xeno fullhelm"] = "_a"
 	options["xeno fullhelm extended"] = "_k"
-	var/choice = input(M,"What kind of style do you want? (will erase fluff)","Adjust Style") as null|anything in options
+	var/choice = input(M,"What kind of style do you want?","Adjust Style") as null|anything in options
 
 	if(src && choice && !M.incapacitated() && Adjacent(M))
 		var/base = initial(icon_state)
@@ -608,32 +603,14 @@
 
 
 /obj/item/clothing/head/helmet/marshal_full/update_icon()
-	if((findtext("[icon_state]","pink"))!=0)
-		base_state = "pinkironhammer_full" // ADDED TO AVOID BREAKING FLUFF ITEMS
-	else if(!base_state)
-		base_state = initial(icon_state)
-
 	if(on)
-		icon_state = "[base_state]_on"
+		icon_state = "ironhammer_full_on"
 		set_light(brightness_on, 1, COLOR_LIGHTING_ORANGE_MACHINERY)
 	else
-		icon_state = base_state
+		icon_state = "ironhammer_full"
 		set_light(0, 0)
 	update_wear_icon()
 	..()
-
-/obj/item/clothing/head/helmet/marshal_pink
-	name = "pink armoured helmet"
-	desc = "A full helmet with a built in glow visor. While a weak light its better than nothing and the full cover design makes it ideal for general protection. This one has been painted pink and had cat ears glued on despite department dress code and property violations."
-	icon_state = "pinkironhammer_full"
-	item_state = "pinkironhammer_full"
-	armor_list = list(melee =7, bullet = 7,energy = 6, bomb = 25, bio = 70, rad = 0)
-	flags_inv = HIDEMASK|HIDEEARS|HIDEEYES|BLOCKHAIR
-	body_parts_covered = HEAD|FACE|EARS
-	cold_protection = HEAD|FACE|EARS
-	action_button_name = "Toggle Headlamp"
-	brightness_on = 5
-	light_overlay = "m_fullhelm"
 
 /obj/item/clothing/head/helmet/warrant_officer
 	name = "warrant officer full helmet"
@@ -646,7 +623,6 @@
 	brightness_on = 6
 	light_overlay = "m_fullhelm"
 	armor_list = list(melee = 12, bullet = 12, energy = 7, bomb = 10, bio = 100, rad = 0)
-	cold_protection = HEAD|FACE|EARS
 
 /obj/item/clothing/head/helmet/warrant_officer/update_icon()
 	if(on)
@@ -697,8 +673,8 @@
 		return 1
 
 /obj/item/clothing/head/helmet/acolyte
-	name = "hand hood"
-	desc = "Helmet for every faithful of the sect. Even the most devout need protection."
+	name = "vector hood"
+	desc = "Helmet for every faithful of the Absolute. Even the most devout need protection."
 	icon_state = "acolyte"
 	action_button_name = "Toggle Helmet Light"
 	light_overlay = "helmet_light"
@@ -718,7 +694,7 @@
 
 	var/mob/M = usr
 	var/list/options = list()
-	options["hand default"] = "acolyte"
+	options["vector default"] = "acolyte"
 	options["tangent ridge helmet"] = "tangent_ridge_helmet_switched"
 	options["tangent ridge helmet open"] = "tangent_ridge_helmet"
 	options["greater heart helmet"] = "greater_heart"
@@ -895,7 +871,7 @@
 
 /obj/item/clothing/head/helmet/rosaria
 	name = "rosaria great helm"
-	desc = "The rosaria protects. The precepts guide the hand."
+	desc = "The rosaria protects. The Absolute wills it!"
 	icon_state = "rosaria_helm"
 	action_button_name = "Toggle Helmet Light"
 	light_overlay = "helmet_light"
@@ -929,8 +905,8 @@
 		return 1
 
 /obj/item/clothing/head/helmet/prime
-	name = "Prime hood"
-	desc = "A visored helmet with a cloth hood covering it. The craftsmanship and decorations are only fit for a Prime of the Absolute."
+	name = "prime hood"
+	desc = "A visored helmet with a cloth hood covering it. The craftsmanship and decorations are only fit for a Prime of the Absolute"
 	icon_state = "prime"
 	action_button_name = "Toggle Helmet Light"
 	light_overlay = "helmet_light"
@@ -950,17 +926,17 @@
 
 	var/mob/M = usr
 	var/list/options = list()
-	options["Prime dark"] = "prime"
-	options["Prime royal"] = "prime_alt"
-	options["Prime saint"] = "prime_saint"
-	options["Prime paladin"] = "prime_paladin"
-	options["Prime laurel"] = "laurel_g"
+	options["prime dark"] = "prime"
+	options["prime royal"] = "prime_alt"
+	options["prime saint"] = "prime_saint"
+	options["prime paladin"] = "prime_paladin"
+	options["prime laurel"] = "laurel_g"
 
 	var/choice = input(M,"What kind of style do you want?","Adjust Style") as null|anything in options
 
 	if(src && choice && !M.incapacitated() && Adjacent(M))
 		icon_state = options[choice]
-		if(choice == "Prime saint" || choice ==  "Prime laurel")
+		if(choice == "prime saint" || choice ==  "prime laurel")
 			flags_inv = HIDEEARS
 		else
 			flags_inv = HIDEMASK|HIDEEARS|HIDEEYES
@@ -1104,7 +1080,7 @@
 	armor_list = list(melee = 10, bullet = 10, energy = 10, bomb = 60, bio = 100, rad = 100)
 	flags_inv = HIDEMASK|HIDEEARS|HIDEEYES|BLOCKHAIR
 	body_parts_covered = HEAD|FACE|EARS
-	flash_protection = FLASH_PROTECTION_MAJOR
+	flash_protection = FLASH_PROTECTION_MODERATE
 	action_button_name = "Toggle Headlamp"
 	light_overlay = "technohelmet_light"
 	brightness_on = 4
@@ -1135,7 +1111,7 @@
 		usr.update_action_buttons()
 		return 1
 
-//Vesalius-Andra
+//Soteria
 /obj/item/clothing/head/helmet/soteriasuit
 	name = "'Mark II' environmental protection helmet"
 	desc = "You feel like this helmet is cheap, for some reason."
@@ -1920,11 +1896,7 @@
 	icon_state = "trauma_team"
 	item_state = "trauma_team"
 	flags_inv = HIDEEARS|BLOCKHAIR
-	flags_inv_up = HIDEEARS|BLOCKHAIR
 	item_flags = BLOCK_GAS_SMOKE_EFFECT|AIRTIGHT
-	body_parts_covered = HEAD|EARS|FACE|EYES
-	cold_protection = HEAD|EARS|FACE|EYES
-	min_cold_protection_temperature = SPACE_HELMET_MIN_COLD_PROTECTION_TEMPERATURE
 	tint_down = TINT_NONE
 	obscuration_down = LIGHT_OBSCURATION
 	matter = list(
@@ -1960,18 +1932,12 @@
 	. = ..()
 	schedule_scan()
 	START_PROCESSING(SSobj, src)
-	if(ishuman(M))
-		var/mob/living/carbon/human/H = M
-		H.regenerate_icons()
 
 /obj/item/clothing/head/helmet/faceshield/paramedic/dropped(mob/user)
 	. = ..()
 	remove_tracking_overlay()
 	remove_critical_overlay()
 	STOP_PROCESSING(SSobj, src)
-	if(ishuman(user))
-		var/mob/living/carbon/human/H = user
-		H.regenerate_icons()
 
 /obj/item/clothing/head/helmet/faceshield/paramedic/attack_self(mob/user)
 	if(!user.incapacitated())
@@ -2186,9 +2152,6 @@
 	remove_tracking_overlay()
 	remove_critical_overlay()
 	STOP_PROCESSING(SSobj, src)
-	if(ishuman(user))
-		var/mob/living/carbon/human/H = user
-		H.regenerate_icons()
 	if(medical_hud.loc != src)
 		if(ismob(medical_hud.loc))
 			var/mob/hud_loc = medical_hud.loc

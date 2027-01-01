@@ -8,7 +8,7 @@
 	use_power = NO_POWER_USE
 	density = TRUE
 	anchored = TRUE
-	tk_blocker = TRUE //Removes bugs with teleportion and shadow items
+	blue_ink_tk_blocker = TRUE //Removes bugs with teleportion and shadow items
 
 /obj/machinery/constructable_frame/machine_frame //Made into a seperate type to make future revisions easier.
 	name = "machine frame"

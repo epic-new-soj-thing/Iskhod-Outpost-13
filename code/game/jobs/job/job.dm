@@ -34,7 +34,6 @@
 
 	var/account_allowed = 1					// Does this job type come with a station account?
 	var/wage = WAGE_LABOUR					// How much base wage does this job recieve per payday
-	var/hud_icon = null
 	var/initial_balance	=	-1				// If set to a value other than -1, overrides the wage based initial balance calculation
 
 	var/outfit_type							// The outfit the employee will be dressed in, if any
@@ -105,7 +104,7 @@
 //////////////////////////////////////
 	for (var/counter in GLOB.all_departments)
 		var/datum/department/selectedDept = GLOB.all_departments[counter]
-		if ((SSjob.JobTimeCheck(target.ckey,selectedDept.jobs_in_department)) > 1200)	  ////// AMOUNT OF TIME UNTIL THE PLAYER BECOMES EXPERIENCED
+		if ((SSjob.JobTimeCheck(target.ckey,selectedDept.jobs_in_department)) > 1200)     ////// AMOUNT OF TIME UNTIL THE PLAYER BECOMES EXPERIENCED
 			if (!topDept)
 				topDept = selectedDept
 			else
@@ -120,16 +119,12 @@
 							secondDept = selectedDept
 			if (target.mind.assigned_job)
 				var/datum/job/checkedJob = target.mind.assigned_job
-				var/job_dept = checkedJob.department
-				var/matches_dept = (job_dept == selectedDept.id) || (selectedDept.id == DEPARTMENT_SERVICE && job_dept == DEPARTMENT_SUPPLY)
-				var/matches_top = (job_dept == topDept.id) || (topDept.id == DEPARTMENT_SERVICE && job_dept == DEPARTMENT_SUPPLY)
-				var/matches_second = secondDept && ((job_dept == secondDept.id) || (secondDept.id == DEPARTMENT_SERVICE && job_dept == DEPARTMENT_SUPPLY))
-				if (matches_dept && (matches_top || matches_second))
+				if ((checkedJob.department == selectedDept.id) && ((checkedJob.department == topDept.id) || (checkedJob.department == secondDept.id)))
 					to_chat(world, SPAN_DANGER("Huzzah."))
 					var/list/paths = subtypesof(/datum/perk/experienced)
 					for (var/T in paths)
 						var/datum/perk/experienced/pathCheck = new T
-						if ((!pathCheck.subPerk) && (target.mind.assigned_job.department == pathCheck.dept || (pathCheck.dept == DEPARTMENT_SERVICE && target.mind.assigned_job.department == DEPARTMENT_SUPPLY))) // Also, you can only have two of these Perks, so you can only have the Perks
+						if ((!pathCheck.subPerk) && (target.mind.assigned_job.department == pathCheck.dept))// Also, you can only have two of these Perks, so you can only have the Perks
 							perks += list(pathCheck.type)																		// for two highest played departments.
 
 /////////////////////////////////////////
@@ -247,14 +242,9 @@
 	if(prefs.species_form in disallow_species)
 		to_chat(feedback, "<span class='boldannounce'>[setup_restricted ? "You are playing a species that cannot take this job." : "The job conflicts with one of your setup options."]</span>")
 		return TRUE
-	var/age_requirement = minimum_character_age
-	// Check if the player selected the 'Product of Nepotism' background
-	if(prefs && istype(prefs, /datum/preferences) && islist(prefs.setup_options))
-		var/bg = prefs.setup_options["background"]
-		if(bg == /datum/category_item/setup_option/background/career/nepotism)
-			age_requirement = max(0, age_requirement - 5)
-	if(age_requirement && (prefs.age < age_requirement))
-		to_chat(feedback, "<span class='boldannounce'>Not old enough. Minimum character age is [age_requirement].</span>")
+
+	if(minimum_character_age && (prefs.age < minimum_character_age))
+		to_chat(feedback, "<span class='boldannounce'>Not old enough. Minimum character age is [minimum_character_age].</span>")
 		return TRUE
 
 	if(!is_experienced_enough(prefs.client))

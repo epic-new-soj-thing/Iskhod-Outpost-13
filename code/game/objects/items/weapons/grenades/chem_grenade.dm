@@ -197,8 +197,8 @@
 	matter = list(MATERIAL_STEEL = 5)
 
 /obj/item/grenade/chem_grenade/large/moebius
-	name = "large Vesalius-Andra chem grenade"
-	desc = "An oversized grenade that affects a larger area. Has Vesalius-Andra markings"
+	name = "large Soteria chem grenade"
+	desc = "An oversized grenade that affects a larger area. Has Soteria markings"
 	icon_state = "moebius_grenade"
 
 	//I tried to just put it in the allowed_containers list but
@@ -240,7 +240,7 @@
 
 
 /obj/item/grenade/chem_grenade/metalfoam
-	name = "Frontier Logistics \"Stop-Space\""
+	name = "Lonestar \"Stop-Space\""
 	icon_state = "foam"
 	desc = "Used for emergency sealing of air breaches."
 	can_be_modified = FALSE
@@ -286,7 +286,7 @@
 	beakers += B2
 
 /obj/item/grenade/chem_grenade/antiweed
-	name = "Frontier Logistics \"Flora Armageddon\""
+	name = "Lonestar \"Flora Armageddon\""
 	desc = "Used for purging large areas of invasive plant species. Contents under pressure. Do not directly inhale contents."
 	icon_state = "foam"
 	can_be_modified = FALSE
@@ -316,7 +316,7 @@
 	matter_reagents = list("water" = 30)
 
 /obj/item/grenade/chem_grenade/cleaner
-	name = "Frontier Logistics \"Shit-Be-Gone\""
+	name = "Lonestar \"Shit-Be-Gone\""
 	icon_state = "foam"
 	desc = "Dirt? Grime? Blood and criminal evidence? Say good-fucking-bye to all of those things with one simple throw!"
 	can_be_modified = FALSE

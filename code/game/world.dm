@@ -17,7 +17,6 @@ var/global/datum/global_init/init = new ()
 /datum/global_init/New()
 	generate_gameid()
 	load_configuration()
-	world.SetupLogs()
 	makeDatumRefLists()
 
 	initialize_chemical_reagents()
@@ -36,25 +35,6 @@ var/global/datum/global_init/init = new ()
 	return 1
 
 var/game_id
-var/temptime
-var/shiftedtime
-var/global/realtime
-
-///proc/realtime_bypass()
-//	// for some reason on the Iskhod Outpost 13 server box, world.realtime returns 0 instead of an actual number, this proc is designed to bypass using a system execution command to get the realtime.
-//	// all "world.realtime" procs were replaceall'd with "world.realtime_bypass" - MushyP / RpR-DeeJay
-//	//to_chat(world, span_boldannounce("inproc"))
-//	shell("date +%s > byondtime.txt")
-//	temptime = text2num(file2text("byondtime.txt"))
-//	//to_chat(world, span_boldannounce(num2text(temptime)))
-//	shiftedtime = temptime - 946708560
-//	//to_chat(world, span_boldannounce(num2text(shiftedtime)))
-//	realtime = shiftedtime * 10
-//	//to_chat(world, span_boldannounce(num2text(realtime)))
-//	//to_chat(world, span_boldannounce(time2text(realtime)))
-//	//to_chat(world, span_boldannounce("outproc"))
-//	return realtime
-
 /proc/generate_gameid()
 	if(game_id != null)
 		return
@@ -102,30 +82,17 @@ var/global/realtime
  */
 /world/New()
 	//logs
-	// SetupLogs() is now called in global_init/New() to be ready for config loading
-	start_time = world.realtime
-	href_logfile = file("[GLOB.log_directory]/[game_id]-hrefs.htm")
-	href_logfile_filename = "[GLOB.log_directory]/[game_id]-hrefs.htm"
-	diary = file("[GLOB.log_directory]/[game_id].log")
-	diary_filename = "[GLOB.log_directory]/[game_id].log"
+	var/date_string = time2text(world.realtime, "YYYY/MM-Month/DD-Day")
+	href_logfile = file("data/logs/[date_string] hrefs.htm")
+	diary = file("data/logs/[date_string].log")
 	diary << "[log_end]\n[log_end]\nStarting up. (ID: [game_id]) [time2text(world.timeofday, "hh:mm.ss")][log_end]\n---------------------[log_end]"
-	GLOB.tgui_log = file("[GLOB.log_directory]/[game_id]-tgui.log") // TODO: rustg logs
+	GLOB.tgui_log = file("data/logs/[date_string] tgui.log") // TODO: rustg logs
 
 	// TODO: globalize me
-	// Sojourn/Iskhod: use latest autochangelog for "unread" detection (in-game changelog shows autochangelog YAML files)
-	var/list/autochangelog_files = flist("html/changelogs/autochangelogs/")
-	var/latest_changelog
-	if(length(autochangelog_files))
-		sortList(autochangelog_files)
-		latest_changelog = file("html/changelogs/autochangelogs/" + autochangelog_files[length(autochangelog_files)])
-	changelog_hash = (latest_changelog && fexists(latest_changelog)) ? md5(latest_changelog) : 0
+	var/latest_changelog = file("html/changelogs/archive/" + time2text(world.timeofday, "YYYY-MM") + ".yml")
+	changelog_hash = fexists(latest_changelog) ? md5(latest_changelog) : 0 //for dtelling if the changelog has changed recently
 
-	world_qdel_log = file("[GLOB.log_directory]/[game_id]-qdel.log")	// GC Shutdown log
-
-	if(config.log_runtime)
-		runtime_diary_filename = "[GLOB.log_directory]/[game_id]-runtime.log"
-		runtime_diary = file(runtime_diary_filename)
-		world.log << "Now logging runtimes to [runtime_diary_filename]"
+	world_qdel_log = file("data/logs/[date_string] qdel.log")	// GC Shutdown log
 
 	if(byond_version < RECOMMENDED_VERSION)
 		log_world("Your server's byond version does not meet the recommended requirements for this server. Please update BYOND")
@@ -187,18 +154,17 @@ var/global/realtime
 
 /world/proc/SetupLogs()
 	var/override_dir = params[OVERRIDE_LOG_DIRECTORY_PARAMETER]
-	var/base_dir = config ? config.log_directory : "data/logs"
 	if(!override_dir)
 		var/realtime = world.realtime
 		var/texttime = time2text(realtime, "YYYY/MM/DD")
-		GLOB.log_directory = "[base_dir]/[texttime]/"
+		GLOB.log_directory = "data/logs/[texttime]/round-"
 		if(game_id)
 			GLOB.log_directory += "[game_id]"
 		else
 			var/timestamp = replacetext(time_stamp(), ":", ".")
 			GLOB.log_directory += "[timestamp]"
 	else
-		GLOB.log_directory = "[base_dir]/[override_dir]"
+		GLOB.log_directory = "data/logs/[override_dir]"
 
 var/world_topic_spam_protect_ip = "0.0.0.0"
 var/world_topic_spam_protect_time = world.timeofday
@@ -354,14 +320,14 @@ var/world_topic_spam_protect_time = world.timeofday
 
 //	s += "<b>[station_name()]</b>";
 	s += " ("
-	s += "<a href=\"https://discord.com/invite/yUhqK78x5P\">" //Change this to wherever you want the hub to link to.
+	s += "<a href=\"https://discord.com/invite/e9dGKqJQTz\">" //Change this to wherever you want the hub to link to.
 //	s += "[game_version]"
 	s += "Discord"  //Replace this with something else. Or ever better, delete it and uncomment the game version.
 	s += "</a>"
 	s += ")"
-	s += "18+ M/HRP, Sojourn offshoot, Evolving Storyline, RuneChat enabled."
+	s += "18+ M/HRP, Frequent Events, Evolving Storyline, RuneChat enabled."
 	s += "<br>"
-	s += "Map: Iskhod Outpost"
+	s += "Map: Nadezhda Colony"
 	s += "<br>"
 	s += "Storyteller"
 
@@ -411,17 +377,12 @@ var/failed_old_db_connections = 0
 
 /hook/startup/proc/connectDB()
 	if(!setup_database_connection())
-		log_debug("Your server failed to establish a connection with the feedback database.")
-		if(config && config.sql_enabled)
-			config.sql_enabled = 0
-			log_debug("SQL functions disabled for this run due to database connection failure.")
+		log_world("Your server failed to establish a connection with the feedback database.")
 	else
-		log_debug("Feedback database connection established.")
-		if(news_network)
-			news_network.LoadFromDatabase()
+		log_world("Feedback database connection established.")
 	return 1
 
-/proc/setup_database_connection()
+proc/setup_database_connection()
 
 	if(failed_db_connections > FAILED_DB_CONNECTION_CUTOFF)	//If it failed to establish a connection more than 5 times in a row, don't bother attempting to conenct anymore.
 		return 0
@@ -435,33 +396,25 @@ var/failed_old_db_connections = 0
 	var/address = sqladdress
 	var/port = sqlport
 
-	dbcon.Disconnect()
 	dbcon.Connect("dbi:mysql:[db]:[address]:[port]", "[user]", "[pass]")
 	. = dbcon.IsConnected()
 	if ( . )
 		failed_db_connections = 0	//If this connection succeeded, reset the failed connections counter.
 	else
 		failed_db_connections++		//If it failed, increase the failed connections counter.
-		log_debug(dbcon.ErrorMsg())
+		log_world(dbcon.ErrorMsg())
 
 	return .
 
 //This proc ensures that the connection to the feedback database (global variable dbcon) is established
-/proc/establish_db_connection()
+proc/establish_db_connection()
 	if(failed_db_connections > FAILED_DB_CONNECTION_CUTOFF)
-		if(config && config.sql_enabled)
-			config.sql_enabled = 0
-			log_debug("SQL functions disabled: database connection failed repeatedly.")
 		return 0
 
-	// Ensure dbcon exists before calling methods on it to avoid runtime errors
 	if(!dbcon || !dbcon.IsConnected())
-		. = setup_database_connection()
-		if(!. && config && config.sql_enabled && failed_db_connections >= FAILED_DB_CONNECTION_CUTOFF)
-			config.sql_enabled = 0
-			log_debug("SQL functions disabled: database connection failed repeatedly.")
-		return .
-	return 1
+		return setup_database_connection()
+	else
+		return 1
 
 /world/proc/incrementMaxZ()
 	maxz++

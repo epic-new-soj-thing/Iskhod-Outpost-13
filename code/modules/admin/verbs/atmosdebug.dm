@@ -29,18 +29,14 @@
 	next_turf:
 		for(var/turf/T in turfs)
 			for(var/dir in cardinal)
-				var/list/connect_types = list("1" = 0, "2" = 0, "3" = 0)
-				for(var/obj/machinery/atmospherics/pipe/P in T)
-					if(dir & P.initialize_directions)
-						if(P.connect_types & CONNECT_TYPE_REGULAR)
-							connect_types["1"]++
-						if(P.connect_types & CONNECT_TYPE_SUPPLY)
-							connect_types["2"]++
-						if(P.connect_types & CONNECT_TYPE_SCRUBBER)
-							connect_types["3"]++
-				if(connect_types["1"] > 1 || connect_types["2"] > 1 || connect_types["3"] > 1)
-					to_chat(usr, "Overlapping pipe located at [T.x],[T.y],[T.z] ([get_area(T)])")
-					continue next_turf
+				var/list/connect_types = list(1 = 0, 2 = 0, 3 = 0)
+				for(var/obj/machinery/atmospherics/pipe in T)
+					if(dir & pipe.initialize_directions)
+						for(var/connect_type in pipe.connect_types)
+							connect_types[connect_type] += 1
+						if(connect_types[1] > 1 || connect_types[2] > 1 || connect_types[3] > 1)
+							to_chat(usr, "Overlapping pipe ([pipe.name]) located at [T.x],[T.y],[T.z] ([get_area(T)])")
+							continue next_turf
 	to_chat(usr, "Done")
 
 /client/proc/powerdebug()

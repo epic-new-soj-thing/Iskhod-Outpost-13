@@ -302,7 +302,6 @@
 							/datum/design/research/item/mmi_radio,
 							/datum/design/research/item/intellicard,
 							/datum/design/research/item/paicard,
-							/datum/design/research/item/posibrain, //Trilby moment
 							/datum/design/research/circuit/robocontrol
 							)
 
@@ -321,8 +320,7 @@
 
 	unlocks_designs = list(
 							/datum/design/research/circuit/aicore,
-							/datum/design/research/circuit/aiupload,
-							/datum/design/research/item/robot_upgrade/borismodule
+							/datum/design/research/circuit/aiupload
 							)
 
 /datum/technology/artificial_intelligence_laws
@@ -368,7 +366,7 @@
 
 	required_technologies = list(/datum/technology/cyborg_robo)
 	required_tech_levels = list()
-	cost = 2500
+	cost = 1500
 
 	unlocks_designs = list(
 						/datum/design/research/item/mechfab/robot/component/jetpack,
@@ -378,10 +376,7 @@
 						/datum/design/research/item/robot_upgrade/arc_welder,
 						/datum/design/research/item/mechfab/robot/component/armor,
 						/datum/design/research/item/mechfab/robot/component/armor/mkii,
-						/datum/design/research/item/mechfab/robot/component/armor/mkiii,
-						/datum/design/research/item/mechfab/robot/component/armor/mkiv,
 						/datum/design/research/item/mechfab/robot/component/armor/mkv,
-						/datum/design/research/item/robot_upgrade/customgun,
 						/datum/design/research/circuit/repair_station
 						)
 

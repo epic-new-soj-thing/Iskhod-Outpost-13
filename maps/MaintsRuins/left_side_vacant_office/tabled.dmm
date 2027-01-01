@@ -3,26 +3,26 @@
 /obj/structure/disposalpipe/segment,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "b" = (
 /obj/structure/table/standard,
 /obj/random/lowkeyrandom/low_chance,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "d" = (
 /obj/structure/table,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "e" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "m" = (
 /obj/machinery/light,
 /obj/structure/table/standard,
 /obj/random/lowkeyrandom/low_chance,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "n" = (
 /obj/machinery/button/remote/airlock{
 	id = "FS1";
@@ -32,18 +32,18 @@
 	},
 /obj/structure/table/standard,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "t" = (
 /obj/machinery/camera/network/colony_underground{
 	dir = 1
 	},
 /obj/structure/table/standard,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "v" = (
 /obj/structure/table/standard,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "B" = (
 /obj/machinery/disposal,
 /obj/effect/floor_decal/industrial/box/red,
@@ -55,19 +55,19 @@
 	pixel_x = -22
 	},
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "E" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 5
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "G" = (
 /obj/structure/table/standard,
 /obj/item/device/lighting/toggleable/lamp,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "I" = (
 /obj/machinery/alarm{
 	dir = 1;
@@ -75,7 +75,7 @@
 	},
 /obj/structure/table/standard,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "M" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -85,7 +85,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "N" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/light{
@@ -100,17 +100,17 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "O" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/filth,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "P" = (
 /obj/machinery/atmospherics/unary/vent_pump,
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 "Q" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/firealarm{
@@ -120,7 +120,7 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/filth,
 /turf/simulated/floor/tiled/dark/violetcorener,
-/area/iskhod/crew_quarters/techshop)
+/area/nadezhda/crew_quarters/techshop)
 
 (1,1,1) = {"
 N

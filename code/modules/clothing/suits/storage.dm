@@ -189,9 +189,6 @@
 	desc = "A comfortable grey puffer jacket."
 	icon_state = "pufferjacket"
 	item_state = "pufferjacket"
-	body_parts_covered = UPPER_TORSO|ARMS|LOWER_TORSO
-	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO
-	min_cold_protection_temperature = T0C - 40
 
 /obj/item/clothing/suit/storage/puffer/vest
 	name = "puffer vest"
@@ -253,9 +250,6 @@
 	name = "field jacket"
 	icon_state = "fjacket"
 	item_state = "fjacket"
-	body_parts_covered = UPPER_TORSO|ARMS|LOWER_TORSO
-	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO
-	min_cold_protection_temperature = T0C - 25
 
 /obj/item/clothing/suit/storage/miljacket/black
 	name = "black military jacket"
@@ -308,8 +302,8 @@
 	icon_closed = "militaryjacket_soyfed"
 
 /obj/item/clothing/suit/storage/toggle/miljacket_marshal
-	name = "Ranger jacket"
-	desc = "A Resistant Ranger Coloured jacket with reflective yellow patches on it."
+	name = "Marshal jacket"
+	desc = "A Resistant Marshal Coloured jacket with reflective yellow patches on it."
 	armor_list = list(melee = 3, bullet = 3, energy = 3, bomb = 10, bio = 0, rad = 0)
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS
 	icon_state = "marshal_jacket"
@@ -333,13 +327,11 @@
 	name = "command snowsuit"
 	desc = "A special command coat designed for cold environments."
 	icon_state = "snowsuit_command"
-	armor_list = list(melee = 3, bullet = 3, energy = 3, bomb = 10, bio = 0, rad = 0)
 
 /obj/item/clothing/suit/storage/snowsuit/security
 	name = "security snowsuit"
 	desc = "A special security coat designed for cold environments."
 	icon_state = "snowsuit_security"
-	armor_list = list(melee = 3, bullet = 3, energy = 3, bomb = 10, bio = 0, rad = 0)
 
 /obj/item/clothing/suit/storage/snowsuit/medical
 	name = "medical snowsuit"
@@ -352,7 +344,7 @@
 	icon_state = "snowsuit_engineering"
 
 /obj/item/clothing/suit/storage/snowsuit/cargo
-	name = "frontier logistics snowsuit"
+	name = "lonestar snowsuit"
 	desc = "A special guild coat designed for cold environments."
 	icon_state = "snowsuit_cargo"
 
@@ -805,7 +797,7 @@ obj/item/clothing/suit/storage/toggle/peacoat
 	icon_closed = "engi_dep_jacket"
 	body_parts_covered = UPPER_TORSO|ARMS
 	cold_protection = UPPER_TORSO|ARMS
-	min_cold_protection_temperature = T0C - 30
+	min_cold_protection_temperature = T0C - 20
 	siemens_coefficient = 0.7
 
 /obj/item/clothing/suit/storage/aerostatic_bomber_jacket
@@ -868,7 +860,7 @@ obj/item/clothing/suit/storage/toggle/peacoat
 	siemens_coefficient = 0.9
 
 /obj/item/clothing/suit/storage/helltaker_apron // Get your Helltaker apron. - Seb
-	name = "frontier logistics black apron"
+	name = "lonestar black apron"
 	desc = "Make them chocolate pancakes. Demon girls love chocolate pancakes."
 	icon_state = "nalesnik" // Polish pancakes.
 	item_state = "nalesnik"
@@ -923,8 +915,6 @@ obj/item/clothing/suit/sweater/blue
 	icon_state = "turtleneck_winterred"
 	slot_flags = SLOT_OCLOTHING
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS
-	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO
-	min_cold_protection_temperature = T0C - 25
 	siemens_coefficient = 0.9
 
 //Makeshift chest rig.
@@ -1055,7 +1045,7 @@ obj/item/clothing/suit/sweater/blue
 
 /obj/item/clothing/suit/storage/suitjacket/skylight_coat
 	name = "skylight overcoat"
-	desc = "A sleek black coat worn by those of now known as Skylight Services, once a group with malicious dealings and business practices, now partially reformed under new management of Frontier Logistics. This overcoat seems like it could easily hide an old school submachine gun."
+	desc = "A sleek black coat worn by those of now known as Skylight Services, once a group with malicious dealings and business practices, now partially reformed under new management of Lonestar. This overcoat seems like it could easily hide an old school submachine gun."
 	icon_state = "skylight_coat_open"
 	item_state = "skylight_coat_open"
 	armor_list = list(
@@ -1216,8 +1206,6 @@ obj/item/clothing/suit/sweater/blue
 	item_state = "black_trench"
 	armor_list = list(melee = 1, bullet = 1, energy = 1, bomb = 0, bio = 0, rad = 0)
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS
-	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO
-	min_cold_protection_temperature = T0C - 30
 
 /obj/item/clothing/suit/storage/suitjacket/livesey // The word Rum and the word Death should mean the same to you. - Seb
 	name = "Naval Surgeon jacket"

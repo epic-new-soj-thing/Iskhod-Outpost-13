@@ -35,7 +35,7 @@
 	icon_drape = null
 
 /obj/item/clothing/suit/storage/toggle/labcoat/chemist
-	name = "Vesalius-Andra chemist labcoat"
+	name = "soteria chemist labcoat"
 	desc = "A suit that protects against minor chemical spills. Has an orange stripe on the shoulder."
 	icon_state = "labcoat_chem_open"
 	icon_open = "labcoat_chem_open"
@@ -44,10 +44,10 @@
 
 /obj/item/clothing/suit/storage/toggle/labcoat/virologist
 	name = "soteria virologist labcoat"
-	desc = "A suit that protects against minor chemical spills. Offers slightly more protection against biohazards than the standard model. Has a blue stripe on the shoulder."
-	icon_state = "labcoat_gen_open"
-	icon_open = "labcoat_gen_open"
-	icon_closed = "labcoat_gen"
+	desc = "A suit that protects against minor chemical spills. Offers slightly more protection against biohazards than the standard model. Has a green stripe on the shoulder."
+	icon_state = "labcoat_medspec_open"
+	icon_open = "labcoat_medspec_open"
+	icon_closed = "labcoat_medspec"
 	icon_drape = null
 	armor_list = list(
 		melee = 0,
@@ -58,7 +58,7 @@
 	)
 
 /obj/item/clothing/suit/storage/toggle/labcoat/science
-	name = "vesalius-andra scientist labcoat"
+	name = "soteria scientist labcoat"
 	desc = "A suit that protects against minor chemical spills. Has a purple stripe on the shoulder."
 	icon_state = "labcoat_tox_open"
 	icon_open = "labcoat_tox_open"
@@ -66,7 +66,7 @@
 	icon_drape = null
 
 /obj/item/clothing/suit/storage/toggle/labcoat/medspec
-	name = "vesalius-andra specialist's labcoat"
+	name = "soteria specialist's labcoat"
 	desc = "A suit that protects against minor chemical spills. This one has marks of security."
 	icon_state = "labcoat_medspec_open"
 	item_state = "labcoat_medspec"
@@ -111,8 +111,6 @@
 	permeability_coefficient = 0.50 //It's a plastic labcoat, it protects well against chemical spills
 	siemens_coefficient = 0.60 //Default for all armor
 	body_parts_covered = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
-	cold_protection = UPPER_TORSO|ARMS|LOWER_TORSO|LEGS
-	min_cold_protection_temperature = T0C - 40
 	tool_qualities = list(QUALITY_ARMOR = 100)
 	matter = list(MATERIAL_STEEL = 5, MATERIAL_GLASS = 5, MATERIAL_PLASTIC = 20)
 	max_upgrades = 1

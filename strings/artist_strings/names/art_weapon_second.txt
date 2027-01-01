@@ -75,7 +75,7 @@ Arbiter
 Judge
 Major
 Sheriff
-Ranger
+Marshal
 Worker
 Cop
 Lubricator

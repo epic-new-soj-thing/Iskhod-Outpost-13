@@ -1,5 +1,5 @@
 /decl/hierarchy/outfit/job/captain
-	name = OUTFIT_JOB_NAME("Command - Facility Director")
+	name = OUTFIT_JOB_NAME("Command - Premier")
 	head = /obj/item/clothing/head/rank/captain
 	glasses = /obj/item/clothing/glasses/sunglasses
 	uniform = /obj/item/clothing/under/rank/captain

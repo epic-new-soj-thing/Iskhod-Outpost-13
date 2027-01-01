@@ -1,4 +1,4 @@
-//Handles the control of airlocks - Baystation 12 style logic
+//Handles the control of airlocks
 
 #define STATE_IDLE			0
 #define STATE_PREPARE		1
@@ -9,23 +9,16 @@
 #define TARGET_INOPEN		-1
 #define TARGET_OUTOPEN		-2
 
-#define SENSOR_TOLERANCE 1
-// Exterior pressure above this (kPa) means we fill chamber from outside when cycling to exterior
-#define EXTERIOR_FILL_THRESHOLD 1
 
 /datum/computer/file/embedded_program/airlock
 	var/tag_exterior_door
 	var/tag_interior_door
-	var/tag_airpump       // Internal pump: chamber <-> station
-	var/tag_airpump_ext   // In chamber, vents to outside shuttle (siphon = chamber->exterior, release = exterior->chamber)
-	var/tag_scrubber
+	var/tag_airpump
 	var/tag_chamber_sensor
 	var/tag_exterior_sensor
 	var/tag_interior_sensor
 	var/tag_airlock_mech_sensor
 	var/tag_shuttle_mech_sensor
-	var/tag_purge
-	var/tag_secure
 
 	var/state = STATE_IDLE
 	var/target_state = TARGET_NONE
@@ -34,46 +27,30 @@
 	..(M)
 
 	memory["chamber_sensor_pressure"] = ONE_ATMOSPHERE
-	memory["external_sensor_pressure"] = 0
+	memory["external_sensor_pressure"] = 0					//assume vacuum for simple airlock controller
 	memory["internal_sensor_pressure"] = ONE_ATMOSPHERE
-	memory["exterior_status"] = list(state = "closed", lock = "locked")
+	memory["exterior_status"] = list(state = "closed", lock = "locked")		//assume closed and locked in case the doors dont report in
 	memory["interior_status"] = list(state = "closed", lock = "locked")
 	memory["pump_status"] = "unknown"
 	memory["target_pressure"] = ONE_ATMOSPHERE
 	memory["purge"] = 0
 	memory["secure"] = 0
-	memory["depressurize_pump_ext_only"] = 0
-	memory["pressurize_pump_ext_only"] = 0
-	memory["pressurize_with_pump_ext"] = 0
-	memory["fill_from_ext_after"] = 0
 
-	if (istype(M, /obj/machinery/embedded_controller/radio/airlock))
+	if (istype(M, /obj/machinery/embedded_controller/radio/airlock))	//if our controller is an airlock controller than we can auto-init our tags
 		var/obj/machinery/embedded_controller/radio/airlock/controller = M
-		tag_exterior_door = controller.tag_exterior_door ? controller.tag_exterior_door : "[id_tag]_outer"
-		tag_interior_door = controller.tag_interior_door ? controller.tag_interior_door : "[id_tag]_inner"
-		// Pump/scrubber tags: use controller's if set (e.g. map-set to match custom pump id), else default from id_tag
-		tag_airpump = controller.tag_airpump ? controller.tag_airpump : "[id_tag]_pump"
-		tag_airpump_ext = controller.tag_airpump_ext ? controller.tag_airpump_ext : "[id_tag]_pump_ext"
-		tag_scrubber = controller.tag_scrubber ? controller.tag_scrubber : "[id_tag]_scrubber"
-		tag_chamber_sensor = controller.tag_chamber_sensor ? controller.tag_chamber_sensor : "[id_tag]_sensor"
+		tag_exterior_door = controller.tag_exterior_door? controller.tag_exterior_door : "[id_tag]_outer"
+		tag_interior_door = controller.tag_interior_door? controller.tag_interior_door : "[id_tag]_inner"
+		tag_airpump = controller.tag_airpump? controller.tag_airpump : "[id_tag]_pump"
+		tag_chamber_sensor = controller.tag_chamber_sensor? controller.tag_chamber_sensor : "[id_tag]_sensor"
 		tag_exterior_sensor = controller.tag_exterior_sensor
 		tag_interior_sensor = controller.tag_interior_sensor
-		tag_airlock_mech_sensor = controller.tag_airlock_mech_sensor ? controller.tag_airlock_mech_sensor : "[id_tag]_airlock_mech"
-		tag_shuttle_mech_sensor = controller.tag_shuttle_mech_sensor ? controller.tag_shuttle_mech_sensor : "[id_tag]_shuttle_mech"
-		tag_purge = controller.tag_purge && istext(controller.tag_purge) ? controller.tag_purge : "[id_tag]_purge"
-		tag_secure = controller.tag_secure && istext(controller.tag_secure) ? controller.tag_secure : "[id_tag]_secure"
-		memory["secure"] = istext(controller.tag_secure) ? 0 : controller.tag_secure
-		memory["purge"] = istext(controller.tag_purge) ? 0 : controller.tag_purge
-
-		if(memory["purge"])
-			receive_user_command("purge")
+		tag_airlock_mech_sensor = controller.tag_airlock_mech_sensor? controller.tag_airlock_mech_sensor : "[id_tag]_airlock_mech"
+		tag_shuttle_mech_sensor = controller.tag_shuttle_mech_sensor? controller.tag_shuttle_mech_sensor : "[id_tag]_shuttle_mech"
+		memory["secure"] = controller.tag_secure
 
 		spawn(10)
-			signalDoor(tag_exterior_door, "update")
+			signalDoor(tag_exterior_door, "update")		//signals connected doors to update their status
 			signalDoor(tag_interior_door, "update")
-			signalPump(tag_airpump, 0)
-			if(tag_airpump_ext) signalPump(tag_airpump_ext, 0)
-			if(tag_scrubber) signalScrubber(tag_scrubber, 0)
 
 /datum/computer/file/embedded_program/airlock/receive_signal(datum/signal/signal, receive_method, receive_param)
 	var/receive_tag = signal.data["tag"]
@@ -103,12 +80,6 @@
 		else
 			memory["pump_status"] = "off"
 
-	else if(receive_tag==tag_purge)
-		receive_user_command("purge")
-
-	else if(receive_tag==tag_secure)
-		receive_user_command("secure")
-
 	else if(receive_tag==id_tag)
 		if(istype(master, /obj/machinery/embedded_controller/radio/airlock/access_controller))
 			switch(signal.data["command"])
@@ -117,39 +88,40 @@
 				if("cycle_interior")
 					receive_user_command("cycle_int_door")
 				if("cycle")
-					if(memory["interior_status"]["state"] == "open")
-						receive_user_command("cycle_ext_door")
+					if(memory["interior_status"]["state"] == "open")		//handle backwards compatibility
+						receive_user_command("cycle_ext")
 					else
-						receive_user_command("cycle_int_door")
+						receive_user_command("cycle_int")
 		else
 			switch(signal.data["command"])
 				if("cycle_exterior")
-					if(state == target_state)
-						begin_cycle_out()
+					receive_user_command("cycle_ext")
 				if("cycle_interior")
-					if(state == target_state)
-						begin_cycle_in()
+					receive_user_command("cycle_int")
 				if("cycle")
-					if(memory["interior_status"]["state"] == "open")
-						if(state == target_state)
-							begin_cycle_out()
+					if(memory["interior_status"]["state"] == "open")		//handle backwards compatibility
+						receive_user_command("cycle_ext")
 					else
-						if(state == target_state)
-							begin_cycle_in()
+						receive_user_command("cycle_int")
 
 
 /datum/computer/file/embedded_program/airlock/receive_user_command(command)
 	var/shutdown_pump = 0
 	switch(command)
 		if("cycle_ext")
-			if(!memory["purge"] && ISINRANGE(memory["external_sensor_pressure"], memory["chamber_sensor_pressure"] - SENSOR_TOLERANCE, memory["chamber_sensor_pressure"] + SENSOR_TOLERANCE))
+			//If airlock is already cycled in this direction, just toggle the doors.
+			if(!memory["purge"] && ISINRANGE(memory["external_sensor_pressure"], memory["chamber_sensor_pressure"] * 0.95, memory["chamber_sensor_pressure"] * 1.05))
+				//Cycling to exterior will close the inner door then open the outer door, if we're already in the pressure range
 				toggleDoor(memory["interior_status"], tag_interior_door, memory["secure"], "close")
 				toggleDoor(memory["exterior_status"], tag_exterior_door, memory["secure"], "open")
+			//only respond to these commands if the airlock isn't already doing something
+			//prevents the controller from getting confused and doing strange things
 			else if(state == target_state)
 				begin_cycle_out()
 
 		if("cycle_int")
-			if(!memory["purge"] && ISINRANGE(memory["internal_sensor_pressure"], memory["chamber_sensor_pressure"] - SENSOR_TOLERANCE, memory["chamber_sensor_pressure"] + SENSOR_TOLERANCE))
+			if(!memory["purge"] && ISINRANGE(memory["internal_sensor_pressure"], memory["chamber_sensor_pressure"] * 0.95, memory["chamber_sensor_pressure"] * 1.05))
+				//Cycling to interior will close the inner door then open the outer door, if we're already in the pressure range
 				toggleDoor(memory["exterior_status"], tag_exterior_door, memory["secure"], "close")
 				toggleDoor(memory["interior_status"], tag_interior_door, memory["secure"], "open")
 			else if(state == target_state)
@@ -187,33 +159,29 @@
 				signalDoor(tag_exterior_door, "unlock")
 
 	if(shutdown_pump)
-		signalPump(tag_airpump, 0)
-		if(tag_airpump_ext) signalPump(tag_airpump_ext, 0)
-		if(tag_scrubber) signalScrubber(tag_scrubber, 0)
+		signalPump(tag_airpump, 0)		//send a signal to stop pressurizing
 
 
 /datum/computer/file/embedded_program/airlock/Process()
-	if(!state)
+	if(!state) //Idle
 		if(target_state)
 			switch(target_state)
 				if(TARGET_INOPEN)
-					// Cycle in: depressurize (pump_ext siphon to exterior) then fill (internal pump from station)
-					memory["target_pressure"] = 0
-					memory["fill_from_ext_after"] = 0
+					memory["target_pressure"] = memory["internal_sensor_pressure"]
 				if(TARGET_OUTOPEN)
-					// Cycle out: depressurize (internal pump siphon to station) then optionally fill (pump_ext from exterior)
-					memory["target_pressure"] = 0
-					memory["fill_from_ext_after"] = (tag_airpump_ext && memory["external_sensor_pressure"] > EXTERIOR_FILL_THRESHOLD)
+					memory["target_pressure"] = memory["external_sensor_pressure"]
 
+			//lock down the airlock before activating pumps
 			close_doors()
+
 			state = STATE_PREPARE
 		else
-			if(memory["pump_status"] != "off")
+			//make sure to return to a sane idle state
+			if(memory["pump_status"] != "off")	//send a signal to stop pumping
 				signalPump(tag_airpump, 0)
-				if(tag_airpump_ext) signalPump(tag_airpump_ext, 0)
-				if(tag_scrubber) signalScrubber(tag_scrubber, 0)
 
 	if ((state == STATE_PRESSURIZE || state == STATE_DEPRESSURIZE) && !check_doors_secured())
+		//the airlock will not allow itself to continue to cycle when any of the doors are forced open.
 		stop_cycling()
 
 	switch(state)
@@ -223,120 +191,54 @@
 				var/target_pressure = memory["target_pressure"]
 
 				if(memory["purge"])
+					//purge apparently means clearing the airlock chamber to vacuum (then refilling, handled later)
 					target_pressure = 0
 					state = STATE_DEPRESSURIZE
-					signalPump(tag_airpump, 1, 0, target_pressure)
-					if(tag_airpump_ext) signalPump(tag_airpump_ext, 0)
-					if(tag_scrubber) signalScrubber(tag_scrubber, 1, 1)
-					memory["depressurize_pump_ext_only"] = 0
+					signalPump(tag_airpump, 1, 0, 0)	//send a signal to start depressurizing
 
-				else if(chamber_pressure <= target_pressure + SENSOR_TOLERANCE)
-					// At or below target: pressurize (fill chamber)
+				else if(chamber_pressure <= target_pressure)
 					state = STATE_PRESSURIZE
-					if(memory["pressurize_with_pump_ext"])
-						// Fill from exterior (cycle out, second phase)
-						signalPump(tag_airpump_ext, 1, 1, target_pressure)
-						signalPump(tag_airpump, 0)
-						memory["pressurize_pump_ext_only"] = 1
-						memory["pressurize_with_pump_ext"] = 0
-					else
-						// Fill from station (internal pump)
-						signalPump(tag_airpump, 1, 1, target_pressure)
-						if(tag_airpump_ext) signalPump(tag_airpump_ext, 0)
-						memory["pressurize_pump_ext_only"] = 0
-					if(tag_scrubber) signalScrubber(tag_scrubber, 0)
+					signalPump(tag_airpump, 1, 1, target_pressure)	//send a signal to start pressurizing
 
 				else if(chamber_pressure > target_pressure)
-					// Above target: depressurize (siphon chamber)
 					state = STATE_DEPRESSURIZE
-					// Cycle out: siphon chamber to station via internal pump. Cycle in: siphon chamber to exterior via pump_ext.
-					if(target_state == TARGET_OUTOPEN)
-						signalPump(tag_airpump, 1, 0, target_pressure)
-						if(tag_airpump_ext) signalPump(tag_airpump_ext, 0)
-						memory["depressurize_pump_ext_only"] = 0
-					else
-						// TARGET_INOPEN: vent chamber through pump_ext to exterior
-						if(tag_airpump_ext)
-							signalPump(tag_airpump_ext, 1, 0, target_pressure)
-							signalPump(tag_airpump, 0)
-							memory["depressurize_pump_ext_only"] = 1
-						else
-							signalPump(tag_airpump, 1, 0, target_pressure)
-							memory["depressurize_pump_ext_only"] = 0
-					if(tag_scrubber) signalScrubber(tag_scrubber, 1, 1)
+					signalPump(tag_airpump, 1, 0, target_pressure)	//send a signal to start depressurizing
 
-				memory["target_pressure"] = target_pressure
+				//Make sure the airlock isn't aiming for pure vacuum - an impossibility
+				memory["target_pressure"] = max(target_pressure, ONE_ATMOSPHERE * 0.05)
 
 		if(STATE_PRESSURIZE)
-			if(memory["chamber_sensor_pressure"] >= memory["target_pressure"] - SENSOR_TOLERANCE)
-				if(memory["pressurize_pump_ext_only"])
-					// Filling from exterior (pump_ext doesn't report status); turn off and open
-					signalPump(tag_airpump_ext, 0)
-					signalPump(tag_airpump, 0)
-					if(tag_scrubber) signalScrubber(tag_scrubber, 0)
-					cycleDoors(target_state)
-					state = STATE_IDLE
-					target_state = TARGET_NONE
-				else if(memory["pump_status"] != "off")
-					signalPump(tag_airpump, 0)
-					if(tag_airpump_ext) signalPump(tag_airpump_ext, 0)
-					if(tag_scrubber) signalScrubber(tag_scrubber, 0)
+			if(memory["chamber_sensor_pressure"] >= memory["target_pressure"] * 0.95)
+				//not done until the pump has reported that it's off
+				if(memory["pump_status"] != "off")
+					signalPump(tag_airpump, 0)		//send a signal to stop pumping
 				else
 					cycleDoors(target_state)
 					state = STATE_IDLE
 					target_state = TARGET_NONE
 
+
 		if(STATE_DEPRESSURIZE)
-			if(memory["chamber_sensor_pressure"] <= memory["target_pressure"] + SENSOR_TOLERANCE)
-				if(memory["depressurize_pump_ext_only"])
-					// Exterior pump was used (no status reported); turn it off
-					signalPump(tag_airpump_ext, 0)
-					signalPump(tag_airpump, 0)
-					if(tag_scrubber) signalScrubber(tag_scrubber, 0)
-					if(memory["purge"])
-						memory["purge"] = 0
-						memory["target_pressure"] = (target_state == TARGET_INOPEN ? memory["internal_sensor_pressure"] : memory["external_sensor_pressure"])
-						if (memory["target_pressure"] > SENSOR_TOLERANCE)
-							state = STATE_PREPARE
-						else
-							cycleDoors(target_state)
-							state = STATE_IDLE
-							target_state = TARGET_NONE
-					else if(target_state == TARGET_INOPEN)
-						// Cycle in: now fill from station with internal pump
-						memory["target_pressure"] = memory["internal_sensor_pressure"]
-						state = STATE_PREPARE
-					else
-						cycleDoors(target_state)
-						state = STATE_IDLE
-						target_state = TARGET_NONE
+			if(memory["chamber_sensor_pressure"] <= memory["target_pressure"] * 1.05)
+				if(memory["purge"])
+					memory["purge"] = 0
+					memory["target_pressure"] = memory["internal_sensor_pressure"]
+					state = STATE_PREPARE
+					target_state = TARGET_NONE
+
 				else if(memory["pump_status"] != "off")
 					signalPump(tag_airpump, 0)
-					if(tag_airpump_ext) signalPump(tag_airpump_ext, 0)
-					if(tag_scrubber) signalScrubber(tag_scrubber, 0)
 				else
-					if(memory["purge"])
-						memory["purge"] = 0
-						memory["target_pressure"] = (target_state == TARGET_INOPEN ? memory["internal_sensor_pressure"] : memory["external_sensor_pressure"])
-						if (memory["target_pressure"] > SENSOR_TOLERANCE)
-							state = STATE_PREPARE
-						else
-							cycleDoors(target_state)
-							state = STATE_IDLE
-							target_state = TARGET_NONE
-					else if(target_state == TARGET_OUTOPEN && memory["fill_from_ext_after"] && tag_airpump_ext)
-						// Cycle out: depressurize done; now fill from exterior if it has atmosphere
-						memory["target_pressure"] = memory["external_sensor_pressure"]
-						memory["pressurize_with_pump_ext"] = 1
-						state = STATE_PREPARE
-					else
-						cycleDoors(target_state)
-						state = STATE_IDLE
-						target_state = TARGET_NONE
+					cycleDoors(target_state)
+					state = STATE_IDLE
+					target_state = TARGET_NONE
+
 
 	memory["processing"] = (state != target_state)
 
 	return 1
+
+//these are here so that other types don't have to make so many assuptions about our implementation
 
 /datum/computer/file/embedded_program/airlock/proc/begin_cycle_in()
 	state = STATE_IDLE
@@ -357,11 +259,12 @@
 /datum/computer/file/embedded_program/airlock/proc/done_cycling()
 	return (state == STATE_IDLE && target_state == TARGET_NONE)
 
+//are the doors closed and locked?
 /datum/computer/file/embedded_program/airlock/proc/check_exterior_door_secured()
-	return (memory["exterior_status"]["state"] == "closed" && memory["exterior_status"]["lock"] == "locked")
+	return (memory["exterior_status"]["state"] == "closed" &&  memory["exterior_status"]["lock"] == "locked")
 
 /datum/computer/file/embedded_program/airlock/proc/check_interior_door_secured()
-	return (memory["interior_status"]["state"] == "closed" && memory["interior_status"]["lock"] == "locked")
+	return (memory["interior_status"]["state"] == "closed" &&  memory["interior_status"]["lock"] == "locked")
 
 /datum/computer/file/embedded_program/airlock/proc/check_doors_secured()
 	var/ext_closed = check_exterior_door_secured()
@@ -386,25 +289,13 @@
 	)
 	post_signal(signal)
 
-/datum/computer/file/embedded_program/airlock/proc/signalScrubber(var/tag, var/power, var/panic=0)
-	var/datum/signal/signal = new
-	signal.data = list(
-		"tag" = tag,
-		"sigtype" = "command",
-		"power" = power,
-		"panic_siphon" = panic,
-		"scrubbing" = !panic,
-		"co2_scrub" = 1,
-		"tox_scrub" = 1,
-		"n2o_scrub" = 1
-	)
-	post_signal(signal)
-
+//this is called to set the appropriate door state at the end of a cycling process, or for the exterior buttons
 /datum/computer/file/embedded_program/airlock/proc/cycleDoors(var/target)
 	switch(target)
 		if(TARGET_OUTOPEN)
 			toggleDoor(memory["interior_status"], tag_interior_door, memory["secure"], "close")
 			toggleDoor(memory["exterior_status"], tag_exterior_door, memory["secure"], "open")
+
 		if(TARGET_INOPEN)
 			toggleDoor(memory["exterior_status"], tag_exterior_door, memory["secure"], "close")
 			toggleDoor(memory["interior_status"], tag_interior_door, memory["secure"], "open")
@@ -415,7 +306,7 @@
 			signalDoor(tag_exterior_door, command)
 			signalDoor(tag_interior_door, command)
 
-/datum/computer/file/embedded_program/airlock/proc/signal_mech_sensor(var/command, var/sensor)
+datum/computer/file/embedded_program/airlock/proc/signal_mech_sensor(var/command, var/sensor)
 	var/datum/signal/signal = new
 	signal.data["tag"] = sensor
 	signal.data["command"] = command
@@ -429,6 +320,18 @@
 	signal_mech_sensor("disable", tag_shuttle_mech_sensor)
 	signal_mech_sensor("disable", tag_airlock_mech_sensor)
 
+/*----------------------------------------------------------
+toggleDoor()
+
+Sends a radio command to a door to either open or close. If
+the command is 'toggle' the door will be sent a command that
+reverses it's current state.
+Can also toggle whether the door bolts are locked or not,
+depending on the state of the 'secure' flag.
+Only sends a command if it is needed, i.e. if the door is
+already open, passing an open command to this proc will not
+send an additional command to open the door again.
+----------------------------------------------------------*/
 /datum/computer/file/embedded_program/airlock/proc/toggleDoor(var/list/doorStatus, var/doorTag, var/secure, var/command)
 	var/doorCommand = null
 
@@ -472,11 +375,9 @@
 
 
 #undef STATE_IDLE
-#undef STATE_PREPARE
 #undef STATE_DEPRESSURIZE
 #undef STATE_PRESSURIZE
+
 #undef TARGET_NONE
 #undef TARGET_INOPEN
 #undef TARGET_OUTOPEN
-#undef SENSOR_TOLERANCE
-#undef EXTERIOR_FILL_THRESHOLD

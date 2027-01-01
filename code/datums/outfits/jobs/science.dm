@@ -12,7 +12,7 @@
 	BACKPACK_OVERRIDE_RESEARCH
 
 /decl/hierarchy/outfit/job/science/rd
-	name = OUTFIT_JOB_NAME("Vesalius-Andra - Expedition Overseer")
+	name = OUTFIT_JOB_NAME("Soteria - Expedition Overseer")
 	l_ear = /obj/item/device/radio/headset/heads/rd
 	shoes = /obj/item/clothing/shoes/reinforced
 	uniform = /obj/item/clothing/under/rank/expedition_overseer
@@ -23,17 +23,16 @@
 	backpack_contents = list(/obj/item/oddity/secdocs = 1)
 
 /decl/hierarchy/outfit/job/science/scientist
-	name = OUTFIT_JOB_NAME("Vesalius-Andra - Scientist")
+	name = OUTFIT_JOB_NAME("Soteria - Scientist")
 
 /decl/hierarchy/outfit/job/science/scistudent
-	name = OUTFIT_JOB_NAME("Vesalius-Andra - Science Intern")
+	name = OUTFIT_JOB_NAME("Soteria - Science Intern")
 
 /decl/hierarchy/outfit/job/science/xenobiologist
-	name = OUTFIT_JOB_NAME("Vesalius-Andra - Xenobiologist")
+	name = OUTFIT_JOB_NAME("Soteria - Xenobiologist")
 
 /decl/hierarchy/outfit/job/science/roboticist
-	name = OUTFIT_JOB_NAME("Vesalius-Andra - Roboticist")
-	l_ear = /obj/item/device/radio/headset/headset_rob
+	name = OUTFIT_JOB_NAME("Soteria - Roboticist")
 	uniform = /obj/item/clothing/under/rank/roboticist
 	suit = /obj/item/clothing/suit/storage/rank/robotech_jacket
 	belt = /obj/item/storage/belt/utility/roboticist
@@ -46,8 +45,7 @@
 	backpack_overrides.Cut()
 
 /decl/hierarchy/outfit/job/science/robostudent
-	name = OUTFIT_JOB_NAME("Vesalius-Andra - Robotics Intern")
-	l_ear = /obj/item/device/radio/headset/headset_rob
+	name = OUTFIT_JOB_NAME("Soteria - Robotics Intern")
 	uniform = /obj/item/clothing/under/rank/roboticist
 	suit = /obj/item/clothing/suit/storage/rank/robotech_jacket
 	belt = /obj/item/storage/belt/utility/roboticist

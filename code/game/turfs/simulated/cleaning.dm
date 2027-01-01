@@ -27,54 +27,16 @@
 	Cleaning
 */
 
-// Thresholds for mop/cleaner contents: same behaviour as space cleaner and sterilizine
-#define STERILIZINE_FULL_CLEAN_RATIO 0.1   // At least 10% sterilizine → full forensic wipe (erase was_bloodied and DNA)
-#define CLEANER_ERASE_DNA_RATIO      0.1   // At least 10% space cleaner → erase DNA but leave was_bloodied (luminol still works)
-
-/// Returns "full", "cleaner_dna", or "preserve" based on source's reagent ratios. Returns "dry" if not cleanable.
-/turf/proc/get_clean_type_from_source(atom/source)
-	if(!source?.reagents || source.reagents.total_volume < 1)
-		return "dry"
-	var/total = source.reagents.total_volume
-	if(total <= 0)
-		return "dry"
-	var/sterilizine = source.reagents.get_reagent_amount("sterilizine")
-	var/cleaner = source.reagents.get_reagent_amount("cleaner")
-	if(sterilizine >= total * STERILIZINE_FULL_CLEAN_RATIO)
-		return "full"
-	if(cleaner >= total * CLEANER_ERASE_DNA_RATIO)
-		return "cleaner_dna"
-	return "preserve"
-
-/// Only water or holywater wets the tile (slippery). 100% space cleaner or 100% sterilizine does not wet.
-/turf/proc/source_has_water_or_holywater(atom/source)
-	return source?.reagents && (source.reagents.get_reagent_amount("water") >= 1 || source.reagents.get_reagent_amount("holywater") >= 1)
-
 /turf/simulated/clean_blood()
-	// Preserve the was_bloodied marker on the turf while removing visible
-	// blood decals/overlays. Individual decals will be removed below; call
-	// their clean_blood so they can null out their internals if needed.
 	for(var/obj/effect/decal/cleanable/blood/B in contents)
 		B.clean_blood()
 	..()
 
-//expects an atom containing the reagents used to clean the turf (e.g. mop). Uses same logic as space cleaner/sterilizine by content ratio.
+//expects an atom containing the reagents used to clean the turf
 /turf/proc/clean(atom/source, mob/user)
 	var/amt = 0  // Amount of filth collected (for holy vacuum cleaner)
-	if(!source?.reagents || source.reagents.total_volume < 1)
-		to_chat(user, SPAN_WARNING("\The [source] is too dry to wash that."))
-		return amt
 	if(source.reagents.has_reagent("water", 1) || source.reagents.has_reagent("cleaner", 1) || source.reagents.has_reagent("holywater", 1) || source.reagents.has_reagent("sterilizine", 1))
-		var/clean_type = get_clean_type_from_source(source)
-		// At least 10% sterilizine → full forensic wipe. At least 10% space cleaner → erase DNA but leave was_bloodied. Otherwise preserve both.
-		switch(clean_type)
-			if("full")
-				clean_blood()
-			if("cleaner_dna")
-				src.clean_blood_preserve_was(TRUE)  // Erase DNA, keep was_bloodied for luminol
-			if("preserve", "dry")
-				src.clean_blood_preserve_was()     // Remove only visible blood; keep was_bloodied and DNA
-
+		clean_blood()
 		for(var/obj/effect/O in src)
 			if(istype(O,/obj/effect/decal/cleanable) || istype(O,/obj/effect/overlay) && !istype(O,/obj/effect/overlay/water))
 				amt++
@@ -85,11 +47,9 @@
 					var/mob/living/carbon/human/H = user
 					if(H.sanity)
 						H.sanity.changeLevel(0.5)
-		// Only water/holywater wets the tile (slippery). 100% space cleaner or 100% sterilizine does not wet.
-		if(source_has_water_or_holywater(source))
-			source.reagents.trans_to_turf(src, 1, 10)	// wet the floor
 	else
 		to_chat(user, SPAN_WARNING("\The [source] is too dry to wash that."))
+	source.reagents.trans_to_turf(src, 1, 10)	//10 is the multiplier for the reaction effect. probably needed to wet the floor properly.
 	return amt
 
 /turf/proc/clean_ultimate(var/mob/user)
@@ -98,7 +58,7 @@
 		if(istype(O,/obj/effect/decal/cleanable))
 			qdel(O)
 
-//As above, but has limitations. Instead of cleaning the tile completely, it just cleans [count] number of things. Uses same sterilizine/cleaner thresholds as clean().
+//As above, but has limitations. Instead of cleaning the tile completely, it just cleans [count] number of things
 /turf/proc/clean_partial(atom/source, mob/user, var/count = 1)
 	if (!count)
 		return
@@ -108,26 +68,11 @@
 		clean(source, user)
 		return
 
-	if(!source?.reagents || source.reagents.total_volume < 1)
-		to_chat(user, SPAN_WARNING("\The [source] is too dry to wash that."))
-		return
-	if(source.reagents.has_reagent("water", 1) || source.reagents.has_reagent("cleaner", 1) || source.reagents.has_reagent("holywater", 1) || source.reagents.has_reagent("sterilizine", 1))
-		// Only water/holywater wets the tile; 100% cleaner or 100% sterilizine does not.
-		if(source_has_water_or_holywater(source))
-			source.reagents.trans_to_turf(src, 1, 10)
+	if(source.reagents.has_reagent("water", 1) || source.reagents.has_reagent("cleaner", 1))
+		source.reagents.trans_to_turf(src, 1, 10)
 	else
 		to_chat(user, SPAN_WARNING("\The [source] is too dry to wash that."))
 		return
-
-	// Apply same forensic logic as clean(): 10%+ sterilizine = full wipe, 10%+ cleaner = erase DNA only, else preserve
-	var/clean_type = get_clean_type_from_source(source)
-	switch(clean_type)
-		if("full")
-			clean_blood()
-		if("cleaner_dna")
-			src.clean_blood_preserve_was(TRUE)
-		if("preserve", "dry")
-			src.clean_blood_preserve_was()
 
 	for (count;count > 0;count--)
 		var/cleanedsomething = FALSE
@@ -161,28 +106,28 @@
 
 
 //returns 1 if made bloody, returns 0 otherwise
-/turf/simulated/add_blood(mob/living/L)
+/turf/simulated/add_blood(mob/living/carbon/human/M as mob)
 	if (!..())
 		return 0
 
-	if(isliving(L))
+	if(istype(M))
 		for(var/obj/effect/decal/cleanable/blood/B in contents)
-			B.add_blood(L)
+			if(!B.blood_DNA)
+				B.blood_DNA = list()
+			if(!B.blood_DNA[M.dna.unique_enzymes])
+				B.blood_DNA[M.dna.unique_enzymes] = M.dna.b_type
 			return 1 //we bloodied the floor
-		blood_splatter(src, L, 1)
+		blood_splatter(src,M.get_blood(),1)
 		return 1 //we bloodied the floor
 	return 0
 
 // Only adds blood on the floor -- Skie
-/turf/simulated/proc/add_blood_floor(mob/living/L)
-	if(!L) return
-	if(istype(L, /mob/living/carbon/alien))
+/turf/simulated/proc/add_blood_floor(mob/living/carbon/M as mob)
+	if( istype(M, /mob/living/carbon/alien ))
 		var/obj/effect/decal/cleanable/blood/xeno/this = new /obj/effect/decal/cleanable/blood/xeno(src)
-		this.add_blood(L)
-	else if(istype(L, /mob/living/silicon/robot))
+		this.blood_DNA["UNKNOWN BLOOD"] = "X*"
+	else if( istype(M, /mob/living/silicon/robot ))
 		new /obj/effect/decal/cleanable/blood/oil(src)
-	else
-		src.add_blood(L)
 
 // Reveal blood traces with luminol
 /turf/simulated/reveal_blood()
@@ -197,19 +142,5 @@
 		var/obj/effect/decal/cleanable/blood/luminol_trace = new /obj/effect/decal/cleanable/blood(src)
 		luminol_trace.basecolor = COLOR_LUMINOL
 		luminol_trace.fluorescent = TRUE
-		if(blood_DNA)
-			luminol_trace.blood_DNA = blood_DNA.Copy()
-		else
-			luminol_trace.blood_DNA = list("UNKNOWN" = "O+")  // Generic blood type for traces
+		luminol_trace.blood_DNA = list("UNKNOWN" = "O+")  // Generic blood type for traces
 		luminol_trace.update_icon()
-
-
-// Like clean_blood but preserves the turf's was_bloodied flag (luminol still works).
-// If clean_dna is TRUE, DNA is cleared (e.g. space cleaner). Do NOT set was_bloodied = FALSE here.
-/turf/simulated/clean_blood_preserve_was(var/clean_dna = FALSE)
-	if(!simulated)
-		return
-	. = ..(clean_dna)
-	fluorescent = 0
-	// was_bloodied is intentionally NOT cleared - only clean_blood() (e.g. 10%+ sterilizine) does that
-	return

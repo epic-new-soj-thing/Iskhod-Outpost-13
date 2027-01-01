@@ -37,7 +37,6 @@
 		M.update_inv_belt()
 
 /obj/item/storage/belt/sci
-	name = "science belt"
 	icon_state = "scibelt"
 	item_state = "scibelt"
 
@@ -101,7 +100,7 @@
 	new /obj/item/stack/cable_coil/random(src)
 
 /obj/item/storage/belt/utility/full/guild
-	name = "engineer tool belt"
+	name = "guild adept tool belt"
 	desc = "Can hold various tools."
 	icon_state = "guildbelt"
 	item_state = "guildbelt"
@@ -113,7 +112,6 @@
 		// Lighting and electrical systems
 		/obj/item/device/lightreplacer,
 		/obj/item/rcd,
-		/obj/item/rpd,
 		/obj/item/device/lighting/toggleable/flashlight,
 		/obj/item/stack/cable_coil,
 		/obj/item/device/t_scanner,
@@ -615,8 +613,6 @@
 	desc = "Can hold various military and security equipment. Even has some clamps to allow you to hold masks and hats."
 	icon_state = "security"
 	item_state = "security"
-	storage_slots = 8
-
 	can_hold = list(
 		// Personal protective equipment
 		/obj/item/clothing/head,
@@ -680,7 +676,6 @@
 		/obj/item/reagent_containers/snacks,
 		/obj/item/reagent_containers/drinks
 	)
-
 
 /obj/item/storage/belt/holding
 	name = "belt of holding"
