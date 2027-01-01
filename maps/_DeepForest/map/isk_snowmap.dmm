@@ -19,6 +19,10 @@
 	temperature = 273.15
 	},
 /area/iskhod/outside/snowvillage/underground)
+"ad" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/carpet,
+/area/iskhod/hallway/snowvillage/inside)
 "ae" = (
 /obj/machinery/light_switch{
 	dir = 2;
@@ -284,6 +288,13 @@
 	},
 /turf/simulated/floor/tiled/dark/cargo,
 /area/iskhod/hallway/snowvillage)
+"bo" = (
+/obj/structure/bed/chair{
+	dir = 1
+	},
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/carpet/sblucarpet,
+/area/iskhod/hallway/snowvillage/inside)
 "bq" = (
 /obj/structure/sign/departmentold/restroom{
 	pixel_x = -32
@@ -489,11 +500,22 @@
 	},
 /turf/simulated/floor/industrial/green_large_slates,
 /area/iskhod/outside/snowvillage/underground)
+"ck" = (
+/obj/structure/snowstorm,
+/obj/effect/step_trigger/hut_to_gulag_1_A,
+/turf/simulated/floor/snow{
+	temperature = 273.15
+	},
+/area/iskhod/hallway/snowvillage)
 "cl" = (
 /obj/structure/bed/chair/wood{
 	dir = 1
 	},
 /turf/simulated/floor/carpet/turcarpet,
+/area/iskhod/hallway/snowvillage/inside)
+"co" = (
+/obj/random/mob/vox,
+/turf/simulated/floor/carpet/bcarpet,
 /area/iskhod/hallway/snowvillage/inside)
 "cq" = (
 /obj/structure/coatrack,
@@ -517,6 +539,13 @@
 "cu" = (
 /obj/machinery/gym/cognition,
 /turf/simulated/floor/wood,
+/area/iskhod/hallway/snowvillage/inside)
+"cv" = (
+/obj/machinery/light{
+	dir = 4
+	},
+/obj/random/mob/vox,
+/turf/simulated/floor/tiled/dark,
 /area/iskhod/hallway/snowvillage/inside)
 "cw" = (
 /mob/living/simple/penguin,
@@ -655,6 +684,10 @@
 /obj/structure/flora/ausbushes/sparsegrass,
 /turf/simulated/floor/asteroid/grass/jungle,
 /area/iskhod/hallway/snowvillage/inside)
+"da" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/tiled/white,
+/area/iskhod/hallway/snowvillage/inside)
 "dc" = (
 /obj/effect/window_lwall_spawn/reinforced,
 /turf/simulated/floor/wood/wild3,
@@ -721,6 +754,9 @@
 	},
 /obj/machinery/light{
 	dir = 8
+	},
+/obj/random/furniture/bedsheetdouble{
+	dir = 4
 	},
 /turf/simulated/floor/wood,
 /area/iskhod/hallway/snowvillage/inside)
@@ -1282,6 +1318,11 @@
 /obj/item/device/scanner/gas,
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/hallway/snowvillage/inside)
+"ft" = (
+/obj/structure/table/bench/wooden,
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/wood,
+/area/iskhod/hallway/snowvillage/inside)
 "fu" = (
 /obj/structure/curtain/open/privacy,
 /obj/random/closet,
@@ -1328,6 +1369,18 @@
 /obj/random/material_resources,
 /turf/simulated/floor/industrial/concrete_bricks,
 /area/iskhod/outside/snowvillage/underground)
+"fK" = (
+/obj/structure/toilet,
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/tiled/white,
+/area/iskhod/hallway/snowvillage/inside)
+"fL" = (
+/obj/structure/bed/chair/office/light{
+	dir = 2
+	},
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/carpet/sblucarpet,
+/area/iskhod/hallway/snowvillage/inside)
 "fM" = (
 /obj/random/scrap,
 /turf/unsimulated/mineral,
@@ -1716,6 +1769,7 @@
 "hi" = (
 /obj/structure/table/woodentable,
 /obj/item/oddity/common/old_id,
+/obj/effect/spider/eggcluster,
 /turf/simulated/floor/carpet/bcarpet,
 /area/iskhod/hallway/snowvillage/inside)
 "hk" = (
@@ -2009,6 +2063,11 @@
 "it" = (
 /obj/machinery/vending/cola,
 /turf/simulated/floor/tiled/white,
+/area/iskhod/hallway/snowvillage/inside)
+"iu" = (
+/obj/structure/table/bench/steel,
+/obj/random/mob/vox,
+/turf/simulated/floor/tiled/dark,
 /area/iskhod/hallway/snowvillage/inside)
 "iw" = (
 /obj/random/closet_tech,
@@ -2316,6 +2375,10 @@
 	},
 /turf/simulated/floor/wood,
 /area/iskhod/hallway/snowvillage/inside)
+"jE" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/wood/wild2,
+/area/iskhod/hallway/snowvillage/inside)
 "jF" = (
 /obj/structure/bed/chair/sofa/black/left{
 	dir = 1
@@ -2337,6 +2400,7 @@
 "jI" = (
 /obj/item/reagent_containers/snacks/jellysandwich,
 /obj/structure/table/woodentable,
+/obj/effect/spider/eggcluster,
 /turf/simulated/floor/carpet/bcarpet,
 /area/iskhod/hallway/snowvillage/inside)
 "jJ" = (
@@ -2545,6 +2609,14 @@
 	temperature = 273.15
 	},
 /area/iskhod/hallway/snowvillage)
+"kA" = (
+/obj/structure/sink/kitchen{
+	name = "utility sink";
+	pixel_y = 28
+	},
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/tiled/white,
+/area/iskhod/hallway/snowvillage/inside)
 "kC" = (
 /obj/random/lowkeyrandom,
 /obj/random/lowkeyrandom,
@@ -2936,6 +3008,10 @@
 	},
 /turf/simulated/floor/industrial/green_large_slates,
 /area/iskhod/outside/snowvillage/underground)
+"mm" = (
+/obj/random/mob/vox,
+/turf/simulated/floor/tiled/dark,
+/area/iskhod/hallway/snowvillage/inside)
 "mn" = (
 /obj/structure/bed/chair/sofa/beige{
 	dir = 8
@@ -3156,6 +3232,11 @@
 	},
 /turf/simulated/floor/wood,
 /area/iskhod/hallway/snowvillage/inside)
+"ng" = (
+/obj/structure/showcase/television,
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/carpet/turcarpet,
+/area/iskhod/hallway/snowvillage/inside)
 "nh" = (
 /obj/structure/railing/grey{
 	dir = 8
@@ -3342,6 +3423,9 @@
 /obj/structure/bed/double/padded,
 /obj/machinery/light{
 	dir = 4
+	},
+/obj/random/furniture/bedsheetdouble{
+	dir = 8
 	},
 /turf/simulated/floor/wood,
 /area/iskhod/hallway/snowvillage/inside)
@@ -3545,6 +3629,10 @@
 /obj/structure/table/woodentable,
 /turf/simulated/floor/wood,
 /area/iskhod/hallway/snowvillage/inside)
+"oL" = (
+/obj/random/mob/vox,
+/turf/simulated/floor/tiled/white,
+/area/iskhod/hallway/snowvillage/inside)
 "oM" = (
 /obj/machinery/light_switch{
 	dir = 8;
@@ -3703,6 +3791,11 @@
 /turf/simulated/floor/rock/dark{
 	temperature = 308.15
 	},
+/area/iskhod/hallway/snowvillage/inside)
+"pu" = (
+/obj/structure/table/woodentable,
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/carpet/turcarpet,
 /area/iskhod/hallway/snowvillage/inside)
 "pv" = (
 /obj/structure/flora/ausbushes/fullgrass,
@@ -4174,12 +4267,6 @@
 /obj/structure/window/reinforced/iskhod,
 /turf/simulated/floor/asteroid/grass/jungle,
 /area/iskhod/hallway/snowvillage/inside)
-"rw" = (
-/obj/structure/bed/padded{
-	dir = 8
-	},
-/turf/simulated/floor/wood,
-/area/iskhod/hallway/snowvillage/inside)
 "ry" = (
 /obj/machinery/door/unpowered/simple/wood,
 /obj/structure/air_blocker,
@@ -4409,6 +4496,7 @@
 "sz" = (
 /obj/structure/table/woodentable,
 /obj/item/organ_module/active/simple/bible,
+/obj/effect/spider/eggcluster,
 /turf/simulated/floor/carpet/bcarpet,
 /area/iskhod/hallway/snowvillage/inside)
 "sA" = (
@@ -5092,6 +5180,12 @@
 	temperature = 273.15
 	},
 /area/iskhod/outside/snowvillage/underground)
+"vv" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/rock/dark{
+	temperature = 308.15
+	},
+/area/iskhod/hallway/snowvillage/inside)
 "vx" = (
 /obj/structure/flora/pottedplant/xmas,
 /turf/simulated/floor/wood/wild2,
@@ -5158,6 +5252,7 @@
 /obj/structure/bed/chair/sofa/green{
 	dir = 4
 	},
+/obj/effect/spider/eggcluster,
 /turf/simulated/floor/carpet/turcarpet,
 /area/iskhod/hallway/snowvillage/inside)
 "vP" = (
@@ -5260,10 +5355,21 @@
 /obj/structure/flora/ausbushes/brflowers,
 /turf/simulated/floor/asteroid/grass,
 /area/iskhod/hallway/snowvillage/inside)
+"wh" = (
+/obj/machinery/shower{
+	pixel_y = 16
+	},
+/obj/random/mob/vox,
+/turf/simulated/floor/tiled/white/techfloor_grid,
+/area/iskhod/hallway/snowvillage/inside)
 "wi" = (
 /obj/structure/table/marble,
 /obj/item/reagent_containers/snacks/cubancarp,
 /turf/simulated/floor/wood,
+/area/iskhod/hallway/snowvillage/inside)
+"wj" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/carpet/blucarpet,
 /area/iskhod/hallway/snowvillage/inside)
 "wk" = (
 /obj/machinery/door/airlock/glass_engineering{
@@ -5350,10 +5456,6 @@
 /mob/living/carbon/superior/human/voidwolf/elite/captain,
 /turf/simulated/floor/industrial/concrete_bricks,
 /area/iskhod/outside/snowvillage/underground)
-"wG" = (
-/obj/structure/bed/padded,
-/turf/simulated/floor/wood,
-/area/iskhod/hallway/snowvillage/inside)
 "wH" = (
 /obj/structure/window/reinforced/iskhod{
 	name = "stained glass";
@@ -5421,6 +5523,11 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/iskhod/hallway/snowvillage/inside)
+"wS" = (
+/obj/structure/bed/chair/wood,
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/wood/wild1,
+/area/iskhod/hallway/snowvillage/inside)
 "wT" = (
 /obj/random/closet_maintloot,
 /turf/simulated/floor/industrial/black_large_slates,
@@ -5486,6 +5593,11 @@
 /area/iskhod/hallway/snowvillage/inside)
 "xe" = (
 /obj/structure/closet/coffin/spawnercorpse,
+/turf/simulated/floor/tiled/white,
+/area/iskhod/hallway/snowvillage/inside)
+"xf" = (
+/obj/machinery/light,
+/obj/effect/spider/eggcluster,
 /turf/simulated/floor/tiled/white,
 /area/iskhod/hallway/snowvillage/inside)
 "xg" = (
@@ -6090,12 +6202,6 @@
 /mob/living/carbon/superior/robot/gp/roomba/chemical/med,
 /turf/simulated/floor/tiled/derelict/white_small_edges,
 /area/iskhod/outside/snowvillage/underground)
-"zE" = (
-/obj/structure/bed/padded{
-	dir = 4
-	},
-/turf/simulated/floor/wood,
-/area/iskhod/hallway/snowvillage/inside)
 "zF" = (
 /obj/structure/table/marble,
 /obj/machinery/cooking/grill,
@@ -6241,6 +6347,7 @@
 /area/iskhod/outside/snowvillage/underground)
 "Af" = (
 /obj/item/stool/custom/bar_special,
+/obj/effect/spider/eggcluster,
 /turf/simulated/floor/wood/wild3,
 /area/iskhod/hallway/snowvillage/inside)
 "Ag" = (
@@ -6307,6 +6414,10 @@
 /obj/item/material/harpoon,
 /obj/effect/decal/cleanable/filth,
 /turf/simulated/floor/wood/wild4,
+/area/iskhod/hallway/snowvillage/inside)
+"At" = (
+/obj/random/mob/vox,
+/turf/simulated/floor/tiled/cafe,
 /area/iskhod/hallway/snowvillage/inside)
 "Au" = (
 /obj/machinery/conveyor_switch/oneway{
@@ -6476,6 +6587,9 @@
 /obj/machinery/light{
 	dir = 4
 	},
+/obj/random/furniture/bedsheetdouble{
+	dir = 8
+	},
 /turf/simulated/floor/carpet/turcarpet,
 /area/iskhod/hallway/snowvillage/inside)
 "Bc" = (
@@ -6564,6 +6678,17 @@
 	temperature = 273.15
 	},
 /area/iskhod/outside/snowvillage/underground)
+"Bw" = (
+/obj/structure/snowstorm,
+/turf/unsimulated/mineral/transition,
+/area/iskhod/hallway/snowvillage)
+"Bz" = (
+/obj/machinery/shower{
+	pixel_y = 16
+	},
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/tiled/white/techfloor_grid,
+/area/iskhod/hallway/snowvillage/inside)
 "BA" = (
 /obj/machinery/door/unpowered/simple/wood,
 /turf/simulated/floor/industrial/sierra_fixed,
@@ -6879,6 +7004,11 @@
 	},
 /turf/simulated/wall/rock/snow,
 /area/iskhod/hallway/snowvillage/inside)
+"CU" = (
+/obj/structure/table/bench/padded,
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/carpet/bcarpet,
+/area/iskhod/hallway/snowvillage/inside)
 "CV" = (
 /obj/machinery/power/smes/dummysimple,
 /obj/structure/cable/cyan{
@@ -7052,6 +7182,11 @@
 /mob/living/carbon/superior/robot/gp/synth,
 /turf/simulated/floor/tiled/steel/gray_platform,
 /area/iskhod/outside/snowvillage/underground)
+"DK" = (
+/obj/machinery/light,
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/wood,
+/area/iskhod/hallway/snowvillage/inside)
 "DL" = (
 /obj/machinery/cryopod/dormitory,
 /obj/machinery/computer/cryopod/dormitory{
@@ -7664,6 +7799,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible{
 	dir = 4
 	},
+/obj/effect/spider/eggcluster,
 /turf/simulated/floor/tiled/white/danger,
 /area/iskhod/hallway/snowvillage/inside)
 "Gs" = (
@@ -7671,6 +7807,7 @@
 	dir = 4
 	},
 /obj/machinery/light,
+/obj/effect/spider/eggcluster,
 /turf/simulated/floor/tiled/white,
 /area/iskhod/hallway/snowvillage/inside)
 "Gt" = (
@@ -7806,6 +7943,10 @@
 /obj/item/reagent_containers/snacks/fishfingers,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/hallway/snowvillage/inside)
+"GX" = (
+/obj/structure/bed/chair/sofa/brown/corner,
+/turf/simulated/floor/carpet/turcarpet,
+/area/iskhod/hallway/snowvillage/inside)
 "GY" = (
 /obj/structure/table/steel,
 /obj/random/mat_katana,
@@ -7828,6 +7969,10 @@
 	dir = 4
 	},
 /turf/simulated/floor/carpet,
+/area/iskhod/hallway/snowvillage/inside)
+"Hc" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/industrial/ceramic_fixed,
 /area/iskhod/hallway/snowvillage/inside)
 "Hd" = (
 /obj/structure/table/rack/shelf,
@@ -7952,6 +8097,15 @@
 	temperature = 308.15
 	},
 /area/iskhod/hallway/snowvillage/inside)
+"HF" = (
+/obj/structure/snowfall{
+	color = "#FFFFFF"
+	},
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/snow{
+	temperature = 273.15
+	},
+/area/iskhod/hallway/snowvillage)
 "HG" = (
 /obj/machinery/papershredder,
 /obj/machinery/light{
@@ -8146,7 +8300,13 @@
 "IA" = (
 /obj/structure/table/marble,
 /obj/machinery/recharger,
+/obj/effect/spider/eggcluster,
 /turf/simulated/floor/wood/wild3,
+/area/iskhod/hallway/snowvillage/inside)
+"IB" = (
+/obj/item/trash/spitwad,
+/obj/random/mob/vox,
+/turf/simulated/floor/tiled/dark,
 /area/iskhod/hallway/snowvillage/inside)
 "IC" = (
 /obj/item/clothing/suit/costume/misc/snowman,
@@ -8534,6 +8694,11 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/iskhod/hallway/snowvillage/inside)
+"Ke" = (
+/obj/structure/table/woodentable,
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/carpet/bcarpet,
+/area/iskhod/hallway/snowvillage/inside)
 "Kf" = (
 /obj/structure/table/marble,
 /obj/item/reagent_containers/condiment/peppermill{
@@ -8617,6 +8782,16 @@
 /obj/structure/closet/onestar/tier3/mineral,
 /turf/simulated/floor/tiled/derelict/white_small_edges,
 /area/iskhod/outside/snowvillage/underground)
+"Kx" = (
+/obj/structure/snowfall{
+	color = "#FFFFFF"
+	},
+/obj/structure/flora/tree/snow/five,
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/snow{
+	temperature = 273.15
+	},
+/area/iskhod/hallway/snowvillage)
 "Kz" = (
 /obj/machinery/light{
 	dir = 1
@@ -8658,6 +8833,10 @@
 /obj/item/device/lighting/toggleable/lantern,
 /turf/simulated/floor/asteroid/dirt/flood,
 /area/iskhod/hallway/snowvillage)
+"KJ" = (
+/obj/random/mob/vox,
+/turf/simulated/floor/wood,
+/area/iskhod/hallway/snowvillage/inside)
 "KL" = (
 /mob/living/simple/hostile/carp/shark,
 /turf/simulated/floor/rock/alt{
@@ -8960,6 +9139,14 @@
 /obj/item/storage/belt/medical,
 /turf/simulated/floor/industrial/white_large_slates,
 /area/iskhod/outside/snowvillage/underground)
+"Mh" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/tiled/cafe,
+/area/iskhod/hallway/snowvillage/inside)
+"Mj" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/carpet/sblucarpet,
+/area/iskhod/hallway/snowvillage/inside)
 "Mk" = (
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/outside/snowvillage/underground)
@@ -9064,6 +9251,14 @@
 	},
 /turf/simulated/floor/carpet/bcarpet,
 /area/iskhod/hallway/snowvillage/inside)
+"MK" = (
+/obj/machinery/light_switch{
+	dir = 8;
+	pixel_x = 25
+	},
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/tiled/white,
+/area/iskhod/hallway/snowvillage/inside)
 "ML" = (
 /obj/random/mob/undergroundmob,
 /turf/simulated/floor/rock/alt{
@@ -9141,6 +9336,10 @@
 	},
 /turf/simulated/floor/carpet/gaycarpet,
 /area/iskhod/hallway/snowvillage/inside)
+"Nf" = (
+/obj/structure/bed/chair/sofa/brown/right,
+/turf/simulated/floor/carpet/turcarpet,
+/area/iskhod/hallway/snowvillage/inside)
 "Ni" = (
 /obj/structure/table/rack/shelf,
 /obj/item/contraband/poster/placed/eris/ambrosia{
@@ -9187,6 +9386,13 @@
 "Ns" = (
 /obj/structure/displaycase,
 /turf/simulated/floor/wood,
+/area/iskhod/hallway/snowvillage/inside)
+"Nt" = (
+/obj/machinery/light{
+	dir = 1
+	},
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/tiled/white,
 /area/iskhod/hallway/snowvillage/inside)
 "Nv" = (
 /obj/structure/closet/random_medsupply,
@@ -9350,6 +9556,10 @@
 /obj/random/scrap,
 /turf/simulated/floor/industrial/green_large_slates,
 /area/iskhod/outside/snowvillage/underground)
+"Og" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/tiled/white/cyancorner,
+/area/iskhod/hallway/snowvillage/inside)
 "Oh" = (
 /obj/effect/window_lwall_spawn/reinforced,
 /turf/simulated/floor/industrial,
@@ -9855,6 +10065,10 @@
 /obj/structure/snowstorm,
 /turf/simulated/open,
 /area/iskhod/hallway/snowvillage)
+"Qv" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/wood/wild1,
+/area/iskhod/hallway/snowvillage/inside)
 "Qw" = (
 /obj/structure/table/marble,
 /obj/item/reagent_containers/glass/beaker/cryoxadone,
@@ -9964,6 +10178,10 @@
 "Rf" = (
 /turf/simulated/wall/marble,
 /area/iskhod/hallway/snowvillage/inside)
+"Rg" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/wood/wild3,
+/area/iskhod/hallway/snowvillage/inside)
 "Rh" = (
 /obj/item/modular_computer/telescreen/preset/generic{
 	pixel_y = 26
@@ -10052,6 +10270,14 @@
 /obj/structure/table/rack,
 /turf/simulated/floor/tiled/derelict/white_small_edges,
 /area/iskhod/outside/snowvillage/underground)
+"Rv" = (
+/obj/structure/bed/chair/wood{
+	dir = 8;
+	tag = "icon-wooden_chair (WEST)"
+	},
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/carpet/turcarpet,
+/area/iskhod/hallway/snowvillage/inside)
 "Rw" = (
 /turf/simulated/floor/beach/water/ice,
 /area/iskhod/hallway/snowvillage)
@@ -10151,6 +10377,10 @@
 	temperature = 273.15
 	},
 /area/iskhod/hallway/snowvillage)
+"RP" = (
+/obj/random/mob/vox,
+/turf/simulated/floor/carpet/purcarpet,
+/area/iskhod/hallway/snowvillage/inside)
 "RT" = (
 /turf/simulated/floor/industrial/black_large_slates,
 /area/iskhod/outside/snowvillage/underground)
@@ -10196,6 +10426,10 @@
 /obj/structure/snowstorm,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/hallway/snowvillage)
+"Sd" = (
+/obj/random/turret/os,
+/turf/simulated/floor/tiled/derelict/white_red_edges,
+/area/iskhod/outside/snowvillage/underground)
 "Sg" = (
 /obj/effect/decal/cleanable/filth,
 /obj/structure/table/rack/shelf,
@@ -10293,6 +10527,10 @@
 	pixel_x = -25
 	},
 /turf/simulated/floor/wood,
+/area/iskhod/hallway/snowvillage/inside)
+"SD" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/industrial/checker_large_fixed,
 /area/iskhod/hallway/snowvillage/inside)
 "SE" = (
 /obj/structure/closet/secure_closet/freezer/fridge,
@@ -10427,6 +10665,13 @@
 	pixel_y = -25
 	},
 /turf/simulated/floor/wood,
+/area/iskhod/hallway/snowvillage/inside)
+"Ti" = (
+/obj/machinery/light{
+	dir = 4
+	},
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/tiled/white,
 /area/iskhod/hallway/snowvillage/inside)
 "Tj" = (
 /turf/simulated/floor/rock/dark{
@@ -10566,6 +10811,13 @@
 /obj/random/cloth/under,
 /turf/simulated/floor/industrial/navy_large_slates,
 /area/iskhod/outside/snowvillage/underground)
+"TG" = (
+/obj/structure/snowstorm,
+/obj/effect/step_trigger/hut_to_gulag_1_B,
+/turf/simulated/floor/snow{
+	temperature = 273.15
+	},
+/area/iskhod/hallway/snowvillage)
 "TH" = (
 /mob/living/carbon/superior/human/voidwolf/elite,
 /turf/simulated/floor/industrial/concrete_bricks,
@@ -10603,9 +10855,6 @@
 /area/iskhod/hallway/snowvillage/inside)
 "TQ" = (
 /obj/machinery/cryopod/dormitory,
-/obj/machinery/computer/cryopod/dormitory{
-	pixel_x = 32
-	},
 /turf/simulated/floor/tiled/derelict/red_white_edges,
 /area/iskhod/outside/snowvillage/underground)
 "TR" = (
@@ -10683,6 +10932,9 @@
 	},
 /obj/machinery/light{
 	dir = 8
+	},
+/obj/random/furniture/bedsheet{
+	dir = 4
 	},
 /turf/simulated/floor/wood,
 /area/iskhod/hallway/snowvillage/inside)
@@ -10955,6 +11207,11 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/hallway/snowvillage/inside)
+"UX" = (
+/obj/structure/closet/crate/bin,
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/tiled/white/cyancorner,
+/area/iskhod/hallway/snowvillage/inside)
 "UY" = (
 /turf/simulated/floor/carpet/sblucarpet,
 /area/iskhod/hallway/snowvillage/inside)
@@ -10994,6 +11251,14 @@
 /obj/random/mob/vox,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/hallway/snowvillage)
+"Vj" = (
+/obj/machinery/light_switch{
+	dir = 8;
+	pixel_x = 25
+	},
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/wood,
+/area/iskhod/hallway/snowvillage/inside)
 "Vl" = (
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
@@ -11159,6 +11424,9 @@
 /area/iskhod/hallway/snowvillage/inside)
 "VS" = (
 /obj/structure/bed/double/padded,
+/obj/random/furniture/bedsheetdouble{
+	dir = 8
+	},
 /turf/simulated/floor/wood,
 /area/iskhod/hallway/snowvillage/inside)
 "VT" = (
@@ -11271,6 +11539,13 @@
 	},
 /turf/simulated/floor/industrial/cafe_large,
 /area/iskhod/hallway/snowvillage/inside)
+"Wr" = (
+/obj/machinery/light{
+	dir = 1
+	},
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/wood,
+/area/iskhod/hallway/snowvillage/inside)
 "Ws" = (
 /obj/structure/bed/chair/sofa/brown/corner{
 	dir = 1
@@ -11286,6 +11561,11 @@
 /obj/item/trash/material/device,
 /obj/item/trash/broken_robot_part,
 /turf/simulated/floor/tiled/dark,
+/area/iskhod/hallway/snowvillage/inside)
+"Wu" = (
+/obj/machinery/floor_light/prebuilt,
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/wood,
 /area/iskhod/hallway/snowvillage/inside)
 "Wx" = (
 /obj/structure/bed/chair,
@@ -11324,6 +11604,14 @@
 /obj/machinery/door/airlock/hatch,
 /turf/simulated/floor/industrial/black_large_slates,
 /area/iskhod/outside/snowvillage/underground)
+"WI" = (
+/obj/machinery/light_switch{
+	dir = 1;
+	pixel_y = -25
+	},
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/tiled/white,
+/area/iskhod/hallway/snowvillage/inside)
 "WJ" = (
 /obj/item/stool/custom/bar_special,
 /turf/simulated/floor/industrial/checker_large_fixed,
@@ -11408,6 +11696,10 @@
 	},
 /turf/simulated/floor/asteroid/dirt/flood,
 /area/iskhod/hallway/snowvillage)
+"Xb" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/carpet/turcarpet,
+/area/iskhod/hallway/snowvillage/inside)
 "Xc" = (
 /obj/structure/table/marble,
 /turf/simulated/floor/industrial/cafe_large,
@@ -11598,10 +11890,19 @@
 /obj/effect/window_lwall_spawn/smartspawn/onestar,
 /turf/simulated/floor/tiled/derelict/red_white_edges,
 /area/iskhod/outside/snowvillage/underground)
+"XS" = (
+/obj/structure/closet/random_medsupply,
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/tiled/white/cyancorner,
+/area/iskhod/hallway/snowvillage/inside)
 "XT" = (
 /obj/machinery/holoposter,
 /turf/simulated/wall/r_wall/iskhod,
 /area/iskhod/outside/snowvillage/underground)
+"XU" = (
+/obj/effect/spider/eggcluster,
+/turf/simulated/floor/carpet/bcarpet,
+/area/iskhod/hallway/snowvillage/inside)
 "XV" = (
 /obj/structure/bed/double{
 	dir = 4;
@@ -11847,6 +12148,7 @@
 /area/iskhod/hallway/snowvillage/inside)
 "YW" = (
 /obj/structure/table/glass,
+/obj/effect/spider/eggcluster,
 /turf/simulated/floor/carpet/purcarpet,
 /area/iskhod/hallway/snowvillage/inside)
 "YX" = (
@@ -11942,6 +12244,14 @@
 "Zt" = (
 /obj/machinery/washing_machine,
 /turf/simulated/floor/tiled/cafe,
+/area/iskhod/hallway/snowvillage/inside)
+"Zu" = (
+/obj/effect/window_lwall_spawn/reinforced,
+/obj/structure/curtain/open/bed{
+	name = "Privacy curtain"
+	},
+/obj/random/mob/vox,
+/turf/simulated/floor/wood,
 /area/iskhod/hallway/snowvillage/inside)
 "Zw" = (
 /obj/structure/bed,
@@ -14679,7 +14989,7 @@ CK
 WC
 WC
 WD
-WC
+sJ
 WC
 WC
 WC
@@ -14876,8 +15186,8 @@ MG
 lg
 yb
 WD
-WC
-WC
+sJ
+sJ
 WC
 tm
 WD
@@ -16888,7 +17198,7 @@ Fy
 Fy
 Fy
 WD
-WC
+sJ
 WC
 sK
 WC
@@ -17093,7 +17403,7 @@ WD
 Lx
 WC
 sK
-WC
+sJ
 WD
 WC
 AN
@@ -17699,7 +18009,7 @@ WD
 tm
 WC
 WC
-WC
+sJ
 WD
 WC
 WC
@@ -18100,7 +18410,7 @@ Fy
 Fy
 Fy
 WD
-WC
+sJ
 CK
 WC
 WC
@@ -18302,7 +18612,7 @@ Fy
 Fy
 Fy
 WD
-WC
+Sd
 WC
 fw
 WC
@@ -18911,7 +19221,7 @@ WD
 tm
 WC
 WC
-WC
+sJ
 WD
 WC
 WC
@@ -19110,7 +19420,7 @@ Fy
 Fy
 Fy
 WD
-WC
+sJ
 WC
 CK
 WC
@@ -20175,7 +20485,7 @@ Fy
 Fy
 zZ
 yf
-fk
+da
 gM
 zZ
 Ba
@@ -20382,7 +20692,7 @@ zZ
 zZ
 VO
 Ba
-dJ
+Xb
 AM
 oV
 zZ
@@ -20984,7 +21294,7 @@ zZ
 zZ
 fV
 Ba
-Ba
+BF
 Ba
 Ba
 Ba
@@ -21391,7 +21701,7 @@ VS
 Ba
 Ba
 Ba
-rw
+aq
 SR
 zZ
 Ba
@@ -21798,7 +22108,7 @@ dJ
 zZ
 Vv
 Ba
-Ba
+BF
 Ba
 Ba
 mV
@@ -21988,7 +22298,7 @@ Fy
 zZ
 kW
 Ba
-Ba
+BF
 Ba
 Ba
 Ba
@@ -22194,7 +22504,7 @@ Ba
 Ba
 Ba
 Ba
-Ba
+BF
 Ba
 KT
 dJ
@@ -22202,13 +22512,13 @@ dJ
 KT
 Ba
 dJ
-dJ
+Xb
 dJ
 dJ
 Ba
 yY
 fk
-Io
+xf
 zZ
 Fy
 Fy
@@ -22801,7 +23111,7 @@ zZ
 Ba
 Ba
 SR
-zE
+ZL
 zZ
 dJ
 dJ
@@ -23000,7 +23310,7 @@ UO
 fk
 Io
 zZ
-jD
+Wr
 Ba
 Ba
 Ba
@@ -23202,7 +23512,7 @@ en
 fk
 gM
 zZ
-wG
+uJ
 SR
 mV
 Al
@@ -24211,7 +24521,7 @@ zZ
 zZ
 zZ
 Ba
-Ba
+BF
 Ba
 Ba
 Ba
@@ -24415,7 +24725,7 @@ zZ
 Ba
 Ba
 Ba
-Ba
+BF
 Ba
 zZ
 dJ
@@ -24625,7 +24935,7 @@ dJ
 zZ
 Ba
 dJ
-dJ
+Xb
 dJ
 dJ
 Ba
@@ -25232,7 +25542,7 @@ zZ
 Ba
 dJ
 dJ
-dJ
+Xb
 dJ
 Ba
 zZ
@@ -25425,7 +25735,7 @@ nP
 Ba
 Ba
 Ba
-Ba
+BF
 Ba
 zZ
 dJ
@@ -25827,7 +26137,7 @@ Tf
 dI
 zZ
 Ba
-Ba
+BF
 Ba
 Ba
 Ba
@@ -26241,11 +26551,11 @@ Ks
 dJ
 zZ
 Ba
-Ba
+BF
 dJ
 CO
 CO
-dJ
+Xb
 Ba
 Nr
 zZ
@@ -26629,8 +26939,8 @@ Fy
 Fy
 zZ
 Ba
-Ba
-Ba
+BF
+BF
 KT
 Ba
 Ba
@@ -26837,7 +27147,7 @@ zZ
 Ba
 Ba
 Ba
-Ba
+BF
 Ba
 Ba
 Ba
@@ -26847,10 +27157,10 @@ dJ
 dJ
 zZ
 jD
-Ba
-dJ
+BF
+Xb
 BO
-BO
+Rv
 dJ
 Ba
 Ba
@@ -27033,7 +27343,7 @@ Fy
 Fy
 zZ
 SR
-rw
+aq
 Al
 zZ
 Ba
@@ -27049,8 +27359,8 @@ dJ
 dJ
 zZ
 Ba
-Ba
-Ba
+BF
+BF
 Ba
 Ba
 Ba
@@ -27239,7 +27549,7 @@ zZ
 zZ
 zZ
 Zt
-qL
+Mh
 mG
 zZ
 zZ
@@ -27639,7 +27949,7 @@ Fy
 Fy
 Fy
 zZ
-GM
+fK
 fk
 zZ
 qL
@@ -27648,20 +27958,20 @@ qL
 zZ
 mV
 Ba
-Ba
+BF
 Ba
 zZ
 Ks
 dJ
 KT
 Ba
+BF
 Ba
 Ba
 Ba
-Ba
-Ba
-Ba
-Ba
+fY
+Kl
+SR
 zZ
 Fy
 Fy
@@ -27856,7 +28166,7 @@ zZ
 dJ
 dJ
 zZ
-Ba
+Vv
 Ba
 Ba
 Ba
@@ -28058,12 +28368,12 @@ zZ
 zZ
 KT
 zZ
+dJ
+dJ
+aA
+nP
 Ba
-Ba
-Ba
-Ba
-Ba
-Ba
+BF
 Ba
 Ba
 zZ
@@ -28260,14 +28570,14 @@ ui
 Ba
 Ba
 zZ
+Nf
+pu
+dJ
 Ba
 Ba
 Ba
 Ba
-Ba
-Ba
-Ba
-Ba
+mV
 zZ
 Fy
 Fy
@@ -28452,7 +28762,7 @@ Fy
 Fy
 zZ
 De
-fk
+da
 fk
 yY
 Ba
@@ -28462,14 +28772,14 @@ dJ
 dJ
 Ba
 zZ
+GX
+Pf
+dJ
+Al
 Ba
 Ba
 Ba
-Ba
-Ba
-Ba
-Ba
-Ba
+kW
 zZ
 Fy
 Fy
@@ -28659,7 +28969,7 @@ yk
 zZ
 Ba
 dJ
-aA
+ng
 dJ
 dJ
 Nr
@@ -28863,7 +29173,7 @@ Ba
 Ba
 dJ
 dJ
-dJ
+Xb
 Ba
 zZ
 uc
@@ -29069,11 +29379,11 @@ Ba
 Ba
 ND
 dJ
-dJ
+Xb
 Mo
 zZ
 UO
-qO
+Ti
 gM
 zZ
 Fy
@@ -29259,10 +29569,10 @@ Fy
 Fy
 Fy
 zZ
-zE
+ZL
 KQ
 Ba
-zE
+ZL
 zZ
 pl
 Ba
@@ -29463,12 +29773,12 @@ Fy
 zZ
 mV
 Ba
-Ba
+BF
 Ba
 KT
 Ba
-Ba
-Ba
+BF
+BF
 Ba
 Ba
 zZ
@@ -29868,7 +30178,7 @@ zZ
 BS
 BS
 Vz
-wG
+uJ
 zZ
 hd
 Zt
@@ -50359,7 +50669,7 @@ Gp
 Gp
 Gp
 Gp
-Gp
+Cu
 Gp
 Gp
 Gp
@@ -51276,7 +51586,7 @@ Gp
 Gp
 Gp
 Gp
-Gp
+Cu
 Gp
 Gp
 Gp
@@ -74801,7 +75111,7 @@ MF
 MF
 MF
 MF
-MF
+HF
 MF
 MF
 CG
@@ -75591,7 +75901,7 @@ MF
 MF
 MF
 MF
-MF
+HF
 MF
 MF
 MF
@@ -76176,7 +76486,7 @@ CG
 MF
 MF
 MF
-lD
+Kx
 MF
 MF
 MF
@@ -76631,7 +76941,7 @@ MF
 MF
 MF
 MF
-MF
+HF
 MF
 MF
 MF
@@ -76863,7 +77173,7 @@ MF
 MF
 dB
 MF
-MF
+HF
 MF
 MF
 MF
@@ -77194,7 +77504,7 @@ Cv
 Io
 zZ
 dM
-fk
+da
 yY
 fk
 Io
@@ -77202,7 +77512,7 @@ zZ
 dM
 UY
 UY
-UY
+Mj
 UY
 UY
 UY
@@ -77393,12 +77703,12 @@ MF
 MF
 zZ
 GM
-AW
+WI
 zZ
 eq
 ET
 zZ
-fk
+da
 fk
 yY
 fk
@@ -77406,25 +77716,25 @@ uV
 fk
 fk
 fk
+da
 fk
 fk
-fk
-fk
+da
 fk
 Sk
 fl
 UY
 zZ
 Wy
-fk
+da
 rB
 zZ
 Wy
-fk
+da
 rB
 zZ
 Wy
-fk
+da
 rB
 zZ
 MF
@@ -77820,7 +78130,7 @@ fk
 Io
 zZ
 jd
-fk
+da
 KD
 zZ
 ZP
@@ -77828,7 +78138,7 @@ fk
 KD
 zZ
 GC
-fk
+da
 cS
 zZ
 MF
@@ -78012,12 +78322,12 @@ aD
 aD
 zZ
 UD
-Nr
+DK
 zZ
 tq
 fk
 fk
-fk
+da
 fk
 md
 zZ
@@ -78026,7 +78336,7 @@ fk
 Yc
 zZ
 GC
-fk
+da
 Yc
 zZ
 ZP
@@ -78209,7 +78519,7 @@ Jk
 fk
 it
 zZ
-fk
+da
 fk
 rB
 zZ
@@ -78405,7 +78715,7 @@ zZ
 fk
 Jk
 UY
-Jk
+bo
 UY
 Jk
 fk
@@ -78426,7 +78736,7 @@ UY
 UY
 fk
 fk
-fk
+da
 fk
 Tf
 fk
@@ -78618,10 +78928,10 @@ Qb
 ot
 zZ
 ej
-Nr
+DK
 zZ
 ux
-fk
+da
 fk
 JL
 xm
@@ -78630,17 +78940,17 @@ zZ
 dM
 UY
 UY
+Mj
 UY
 UY
 UY
 UY
-UY
-UY
+Mj
 UY
 fk
 Xp
 fk
-fk
+da
 nh
 zZ
 MF
@@ -78791,7 +79101,7 @@ MF
 MF
 ky
 MF
-MF
+HF
 MF
 MF
 MF
@@ -78808,7 +79118,7 @@ MF
 SL
 fk
 fk
-fk
+da
 fk
 fk
 fk
@@ -78820,7 +79130,7 @@ OU
 aV
 zZ
 lS
-DR
+Vj
 zZ
 WT
 fk
@@ -78863,7 +79173,7 @@ MF
 MF
 MF
 MF
-MF
+HF
 MF
 MF
 MF
@@ -79027,7 +79337,7 @@ zZ
 tq
 fk
 fk
-fk
+da
 fk
 rB
 zZ
@@ -79215,7 +79525,7 @@ Jk
 UY
 Jk
 UY
-Jk
+bo
 fk
 ts
 zZ
@@ -79436,11 +79746,11 @@ zZ
 zZ
 zZ
 ZP
-fk
+da
 Dd
 zZ
 GC
-fk
+da
 cS
 zZ
 jd
@@ -79624,7 +79934,7 @@ fk
 AW
 zZ
 fk
-fk
+da
 rB
 zZ
 bg
@@ -79646,7 +79956,7 @@ fk
 KD
 zZ
 dM
-fk
+da
 Dd
 zZ
 MF
@@ -79821,7 +80131,7 @@ UY
 Sk
 fk
 fk
-fk
+da
 fk
 Io
 zZ
@@ -79844,7 +80154,7 @@ fk
 rB
 zZ
 Wy
-fk
+da
 rB
 zZ
 Wy
@@ -80019,7 +80329,7 @@ MF
 MF
 Xm
 kE
-JL
+fL
 Sk
 fk
 fk
@@ -80038,11 +80348,11 @@ Qw
 Gs
 zZ
 EZ
-fk
+da
 qt
 zZ
 UM
-fk
+da
 ez
 zZ
 UM
@@ -80050,7 +80360,7 @@ fk
 ez
 zZ
 UM
-fk
+da
 ez
 zZ
 MF
@@ -80269,7 +80579,7 @@ rr
 Ba
 zZ
 Ba
-PW
+ad
 PW
 PW
 Nr
@@ -80474,7 +80784,7 @@ Ba
 PW
 PW
 PW
-Ba
+BF
 zZ
 MF
 MF
@@ -81079,7 +81389,7 @@ Ba
 Ba
 yY
 fk
-fk
+da
 gM
 zZ
 MF
@@ -81599,7 +81909,7 @@ MF
 MF
 zZ
 PO
-fk
+da
 em
 zZ
 MF
@@ -81884,7 +82194,7 @@ qL
 Ll
 zZ
 NE
-Ba
+BF
 PW
 PW
 PW
@@ -82088,7 +82398,7 @@ zZ
 Qi
 Ba
 PW
-PW
+ad
 PW
 vI
 zZ
@@ -82200,7 +82510,7 @@ AF
 nU
 zf
 nU
-Ba
+BF
 Ba
 qm
 zZ
@@ -82336,9 +82646,9 @@ ff
 ZB
 Ba
 Ba
-Ba
-Ba
-Ba
+BF
+BF
+BF
 Ba
 Xm
 mh
@@ -82400,7 +82710,7 @@ MF
 MF
 AF
 Ba
-Ba
+BF
 Ba
 Ba
 Ba
@@ -82538,9 +82848,9 @@ Ah
 OW
 JV
 Ba
-Ba
-iW
-iW
+BF
+ft
+ft
 iW
 Xm
 mh
@@ -83210,11 +83520,11 @@ AF
 hw
 YW
 hw
-Ba
+BF
 Ba
 qm
 zZ
-Ba
+BF
 Ba
 zZ
 CT
@@ -84022,7 +84332,7 @@ Ba
 nw
 Kc
 zZ
-Ba
+BF
 Ba
 zZ
 CT
@@ -84422,7 +84732,7 @@ AF
 Ba
 Ba
 Ba
-Ba
+BF
 Ba
 Ba
 KT
@@ -84434,7 +84744,7 @@ LU
 Yj
 Ek
 Tj
-Tj
+vv
 xK
 Yj
 LU
@@ -84704,7 +85014,7 @@ MF
 Xm
 gI
 bV
-bV
+wj
 Ba
 hZ
 FW
@@ -84906,11 +85216,11 @@ zP
 Xm
 gI
 bV
-bV
+wj
 Ba
 hZ
 FW
-yl
+UX
 sQ
 Vd
 Xm
@@ -85240,9 +85550,9 @@ mr
 zZ
 xy
 fk
-fk
+da
 Ba
-Ba
+BF
 fk
 fk
 wR
@@ -85436,7 +85746,7 @@ xP
 cP
 Ba
 Ba
-Ba
+BF
 Ba
 Oc
 zZ
@@ -85515,7 +85825,7 @@ FW
 FW
 FW
 FW
-FW
+Og
 yy
 FW
 HK
@@ -85713,7 +86023,7 @@ MF
 MF
 Xm
 FW
-Nv
+XS
 dK
 AE
 dK
@@ -85914,12 +86224,12 @@ WY
 MF
 MF
 Xm
+Og
 FW
 FW
 FW
 FW
-FW
-FW
+Og
 yl
 FI
 LD
@@ -86122,7 +86432,7 @@ Nv
 dK
 AE
 FW
-FW
+Og
 FW
 cQ
 Xm
@@ -86339,8 +86649,8 @@ MF
 ye
 bX
 Lt
-Lt
-Lt
+Ke
+Ke
 Lt
 Lt
 HS
@@ -86441,7 +86751,7 @@ my
 QF
 zZ
 jy
-bw
+SD
 bw
 bw
 zZ
@@ -86541,15 +86851,15 @@ CG
 zZ
 bX
 bX
+Rg
+Rg
 bX
 bX
 bX
 bX
 bX
-bX
-bX
-bX
-bX
+Rg
+Rg
 bX
 bX
 bX
@@ -86649,12 +86959,12 @@ bw
 fC
 gO
 Ba
-Ba
+BF
 Ba
 Ba
 Ba
 Ok
-Ba
+BF
 rr
 Ba
 Ba
@@ -86743,15 +87053,15 @@ zP
 LJ
 bX
 Uq
-Uq
-Uq
+CU
+CU
 Uq
 Uq
 bX
 bX
 Uq
-Uq
-Uq
+CU
+CU
 Uq
 Uq
 bX
@@ -86851,7 +87161,7 @@ bw
 ii
 GK
 Ba
-Ba
+BF
 Ba
 rr
 Ba
@@ -86931,7 +87241,7 @@ OH
 PB
 He
 qL
-qL
+Mh
 yp
 zZ
 MF
@@ -86952,7 +87262,7 @@ Lt
 bX
 bX
 Lt
-Lt
+Ke
 sz
 Lt
 Lt
@@ -87041,7 +87351,7 @@ IY
 zZ
 Cc
 my
-my
+Hc
 my
 my
 Dm
@@ -87049,7 +87359,7 @@ Tu
 Zb
 bw
 Bh
-bw
+SD
 fa
 gO
 Ba
@@ -87128,9 +87438,9 @@ lD
 hk
 OH
 OH
+Qv
 OH
-OH
-PB
+wS
 Fu
 qL
 qL
@@ -87335,7 +87645,7 @@ OH
 OH
 He
 qL
-qL
+Mh
 VZ
 zZ
 MF
@@ -87451,7 +87761,7 @@ my
 TS
 zZ
 tw
-bw
+SD
 AX
 WJ
 fa
@@ -87780,7 +88090,7 @@ MF
 MF
 MF
 MF
-MF
+HF
 MF
 MF
 MF
@@ -87852,17 +88162,17 @@ zZ
 zZ
 qF
 my
-my
+Hc
 Uo
 bw
 bw
-bw
+SD
 aI
 zZ
 TK
 Ba
 Ba
-Ba
+BF
 Ba
 Ba
 xg
@@ -87870,7 +88180,7 @@ Ba
 Ba
 Ba
 Ba
-Ba
+BF
 Ba
 Xm
 MF
@@ -87934,11 +88244,11 @@ WY
 WY
 WY
 zZ
+Qv
 OH
 OH
 OH
-OH
-OH
+Qv
 OH
 OH
 OH
@@ -88063,7 +88373,7 @@ bw
 Uo
 Ba
 Ba
-Ba
+BF
 tP
 tP
 tP
@@ -88117,7 +88427,7 @@ zZ
 ik
 Ba
 jn
-jn
+XU
 Ba
 fc
 zZ
@@ -88324,9 +88634,9 @@ Ba
 Pz
 zZ
 Zn
-Ba
+BF
 hZ
-Ba
+BF
 Ba
 ry
 WY
@@ -88360,7 +88670,7 @@ Xm
 Uq
 Lt
 jI
-Uq
+CU
 Ba
 Ba
 KT
@@ -88526,7 +88836,7 @@ Ba
 jF
 zZ
 hB
-Ba
+BF
 hZ
 Ba
 Ba
@@ -88547,7 +88857,7 @@ WS
 OH
 oM
 yY
-uV
+MK
 gM
 zZ
 MF
@@ -88561,8 +88871,8 @@ MF
 Xm
 Uq
 YP
-Lt
-Uq
+Ke
+CU
 Ba
 Ba
 zZ
@@ -88728,7 +89038,7 @@ Ba
 Ba
 zZ
 ZK
-Ba
+BF
 Qp
 hZ
 mW
@@ -88763,8 +89073,8 @@ MF
 Xm
 Uq
 Uq
-Uq
-Uq
+CU
+CU
 Ba
 hV
 zZ
@@ -89063,7 +89373,7 @@ zZ
 ef
 my
 sR
-my
+Hc
 my
 zZ
 TN
@@ -89073,7 +89383,7 @@ Af
 ii
 GK
 Ba
-Ba
+BF
 tP
 tP
 tP
@@ -89082,7 +89392,7 @@ tP
 tP
 tP
 AC
-Ph
+jE
 Ph
 zZ
 MF
@@ -89133,8 +89443,8 @@ GN
 zZ
 XW
 Ba
-Ba
-Ba
+BF
+BF
 Ba
 zZ
 zP
@@ -89166,7 +89476,7 @@ WY
 WY
 zZ
 ae
-Ba
+BF
 Ba
 qL
 qL
@@ -89324,10 +89634,10 @@ zv
 BA
 Ba
 Ba
+BF
 Ba
 Ba
-Ba
-Ba
+BF
 Ba
 Ba
 Ba
@@ -89472,7 +89782,7 @@ my
 dc
 BX
 bX
-bX
+Rg
 bX
 ii
 GK
@@ -89531,7 +89841,7 @@ Ba
 Ba
 Ba
 Ba
-Ba
+BF
 Ba
 jF
 zZ
@@ -89668,7 +89978,7 @@ IY
 zZ
 my
 my
-my
+Hc
 my
 Bu
 zZ
@@ -89684,7 +89994,7 @@ tP
 tP
 tP
 tP
-tP
+Wu
 tP
 tP
 Ba
@@ -89985,7 +90295,7 @@ Ba
 Ba
 Rf
 Qj
-fk
+da
 fk
 Rf
 MF
@@ -90134,16 +90444,16 @@ Ba
 zZ
 mX
 Ba
+BF
 Ba
 Ba
-Ba
-Ba
+BF
 Ba
 Ba
 mp
 Ba
-jn
-jn
+XU
+XU
 jn
 bU
 zZ
@@ -90176,10 +90486,10 @@ MF
 MF
 AF
 QY
-Ba
-Nr
+BF
+DK
 zZ
-sj
+Bz
 fk
 zZ
 Ba
@@ -90344,8 +90654,8 @@ FV
 Ba
 UH
 UU
-jn
-jn
+XU
+XU
 KZ
 Xv
 zZ
@@ -90976,7 +91286,7 @@ Lm
 qm
 zZ
 nB
-bV
+wj
 Ui
 OM
 zZ
@@ -91380,7 +91690,7 @@ Ba
 Ba
 KQ
 Ba
-Ba
+BF
 Ba
 Lh
 zZ
@@ -91579,7 +91889,7 @@ Ba
 aO
 zZ
 Ba
-Ba
+BF
 Ba
 Ba
 Ba
@@ -91785,7 +92095,7 @@ Ag
 xa
 Ba
 Ba
-Ba
+BF
 Ba
 zZ
 MF
@@ -92718,7 +93028,7 @@ dB
 MF
 MF
 MF
-MF
+HF
 MF
 MF
 MF
@@ -92790,12 +93100,12 @@ Yi
 Yi
 Ba
 zZ
-RI
+Nt
 fk
 yY
 Ba
 bV
-bV
+wj
 Ba
 zZ
 MF
@@ -93583,7 +93893,7 @@ bX
 bX
 zZ
 Tq
-bX
+Rg
 bX
 Rx
 dc
@@ -93988,7 +94298,7 @@ Ba
 mr
 uz
 bX
-bX
+Rg
 qj
 dc
 MF
@@ -94933,7 +95243,7 @@ MF
 MF
 MF
 MF
-MF
+HF
 MF
 MF
 MF
@@ -95401,7 +95711,7 @@ yY
 zZ
 zZ
 LG
-Ba
+BF
 tn
 lP
 Xm
@@ -95557,7 +95867,7 @@ MF
 MF
 MF
 MF
-MF
+HF
 MF
 MF
 MF
@@ -95800,14 +96110,14 @@ rj
 Ba
 qf
 zZ
-dM
+kA
 fk
 yY
 AS
 zZ
 jD
 Ba
-Ba
+BF
 Xm
 MF
 MF
@@ -97094,7 +97404,7 @@ MF
 dB
 MF
 MF
-MF
+TX
 MF
 MF
 MF
@@ -97113,7 +97423,7 @@ Wp
 MF
 MF
 MF
-MF
+TX
 MF
 IY
 lr
@@ -98500,7 +98810,7 @@ dB
 MF
 MF
 MF
-MF
+TX
 MF
 MF
 MF
@@ -99737,7 +100047,7 @@ KP
 Wp
 Wp
 MF
-MF
+TX
 MF
 MF
 MF
@@ -99958,14 +100268,14 @@ MF
 zZ
 la
 Ba
-Ba
+KJ
 Ge
 zZ
 jD
 Ba
 qm
 zZ
-Ba
+KJ
 Ba
 qm
 zZ
@@ -100366,7 +100676,7 @@ Jm
 zZ
 ZV
 Ba
-Ba
+KJ
 Ba
 zZ
 zZ
@@ -100563,12 +100873,12 @@ zP
 MF
 zZ
 RI
-fk
+oL
 kg
 zZ
 EV
 Ba
-Ba
+KJ
 Ba
 Ba
 RW
@@ -101302,17 +101612,17 @@ XM
 XM
 Vt
 XM
-XM
+mm
 XM
 XM
 JZ
 MA
 XM
-XM
+mm
 XM
 SW
 MA
-XM
+mm
 qP
 MF
 MF
@@ -101381,8 +101691,8 @@ AD
 Ba
 Ba
 Ba
-Ba
-AF
+KJ
+Zu
 MF
 MF
 MF
@@ -101513,7 +101823,7 @@ XM
 bC
 XM
 XM
-XM
+mm
 NA
 qP
 MF
@@ -101578,7 +101888,7 @@ qL
 qL
 Cf
 iW
-Ba
+KJ
 Ba
 Ba
 dJ
@@ -101775,7 +102085,7 @@ MF
 MF
 zZ
 gP
-qL
+At
 ir
 qL
 Cf
@@ -102520,10 +102830,10 @@ XM
 qP
 Uj
 XM
-XM
+mm
 wk
 XM
-XM
+mm
 eC
 qP
 MF
@@ -102717,7 +103027,7 @@ XM
 XM
 XM
 XM
-XM
+mm
 KX
 qP
 Pd
@@ -102914,7 +103224,7 @@ MF
 qP
 Yl
 XM
-jA
+cv
 XM
 XM
 XM
@@ -103517,12 +103827,12 @@ MF
 qP
 Uj
 XM
-XM
+mm
 XM
 dA
 XM
 XM
-XM
+mm
 XM
 XM
 eb
@@ -103734,7 +104044,7 @@ XM
 XM
 XM
 XM
-XM
+mm
 XM
 lU
 qP
@@ -104133,7 +104443,7 @@ XM
 fn
 qP
 XM
-yw
+iu
 yw
 Do
 yw
@@ -104327,7 +104637,7 @@ XM
 jn
 jn
 jn
-jn
+co
 XM
 qP
 fn
@@ -104533,7 +104843,7 @@ jn
 nE
 qP
 qR
-SW
+IB
 DC
 qP
 ud
@@ -104741,7 +105051,7 @@ qP
 XM
 XM
 XM
-XM
+mm
 XM
 XM
 XM
@@ -105541,7 +105851,7 @@ MF
 MF
 MF
 qP
-sj
+wh
 jC
 Io
 qP
@@ -107106,7 +107416,7 @@ KT
 Ba
 Ba
 Ba
-Ba
+KJ
 AF
 MF
 MF
@@ -107508,8 +107818,8 @@ Ba
 aP
 zZ
 Ba
-Ba
-Ba
+KJ
+KJ
 Ba
 AF
 MF
@@ -108302,16 +108612,16 @@ MF
 MF
 zZ
 Ba
-hw
+RP
 Ba
 zZ
 Ba
-hw
+RP
 Ba
 zZ
-Ba
+KJ
 hw
-hw
+RP
 hw
 Nr
 zZ
@@ -130722,9 +131032,9 @@ vl
 vl
 vl
 vl
-vl
-vl
-vl
+Bw
+ck
+Gp
 Gp
 Gp
 Gp
@@ -130924,9 +131234,9 @@ vl
 vl
 vl
 vl
-vl
-vl
-vl
+Bw
+TG
+Gp
 Gp
 Gp
 Gp

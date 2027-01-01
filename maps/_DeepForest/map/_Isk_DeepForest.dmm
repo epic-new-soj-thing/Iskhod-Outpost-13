@@ -239,6 +239,15 @@
 /obj/effect/floor_decal/industrial/warningdust/corner,
 /turf/simulated/floor/tiled/dark/brown_perforated,
 /area/iskhod/dungeon/outside/caverns)
+"aS" = (
+/obj/effect/step_trigger/hut_to_gulag_2_A,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "aT" = (
 /turf/simulated/wall/wood,
 /area/iskhod/dungeon/outside/farm)
@@ -723,6 +732,16 @@
 /obj/effect/floor_decal/industrial/warning,
 /turf/simulated/floor/plating/under,
 /area/iskhod/dungeon/outside/caverns)
+"cJ" = (
+/obj/effect/floor_decal/industrial_plant/steel_grate_border{
+	dir = 1
+	},
+/obj/random/mob/excelsior,
+/turf/simulated/floor/tiled/steel/techfloor,
+/area/iskhod/outside/forest{
+	name = "Tu-68 Red Star";
+	dynamic_lighting = 1
+	})
 "cK" = (
 /obj/effect/floor_decal/border/techfloor/orange{
 	icon = 'icons/mob/blob.dmi';
@@ -3046,6 +3065,15 @@
 /obj/machinery/biogenerator,
 /turf/simulated/floor/wood/wild4,
 /area/iskhod/dungeon/outside/farm)
+"lk" = (
+/obj/random/mob/excelsior,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "ll" = (
 /obj/structure/bed/chair/custom/onestar/red{
 	dir = 1
@@ -4237,6 +4265,10 @@
 /obj/structure/invislight,
 /turf/simulated/floor/industrial/bricks,
 /area/iskhod/outside/forest)
+"pC" = (
+/obj/random/mob/excelsior,
+/turf/simulated/floor/reinforced,
+/area/iskhod/outside/forest)
 "pE" = (
 /obj/structure/flora/small/lavarock1,
 /obj/random/mob/xenomorphs,
@@ -4302,6 +4334,15 @@
 /area/derelict{
 	name = "Derelict submarine"
 	})
+"pR" = (
+/obj/random/mob/excelsior/low_chance,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "pS" = (
 /obj/random/scrap/sparse_even,
 /turf/simulated/floor/tiled/dark,
@@ -4540,6 +4581,15 @@
 /obj/structure/table/onestar,
 /obj/item/pc_part/drive/disk/design/surgery,
 /turf/simulated/floor/tiled/derelict,
+/area/iskhod/dungeon/outside/caverns)
+"qZ" = (
+/obj/landmark/corpse/excelsior,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
 /area/iskhod/dungeon/outside/caverns)
 "rb" = (
 /obj/structure/table/reinforced,
@@ -6997,6 +7047,15 @@
 /obj/random/toolbox,
 /turf/simulated/floor/industrial/navy_slates_fixed,
 /area/iskhod/dungeon/outside/caverns)
+"Ae" = (
+/obj/item/remains/robot,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "Ah" = (
 /obj/item/tool/spear/uranium,
 /obj/structure/table/marble,
@@ -7214,6 +7273,12 @@
 /obj/structure/flora/pumpkin,
 /turf/simulated/floor/asteroid/dirt,
 /area/iskhod/dungeon/outside/zoo)
+"Bj" = (
+/obj/random/mob/excelsior,
+/turf/simulated/floor/reinforced,
+/area/iskhod/outside/forest{
+	name = "Tu-68 Red Star"
+	})
 "Bk" = (
 /obj/structure/sign/warningnew/danger{
 	pixel_y = 32
@@ -7370,13 +7435,6 @@
 "BP" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/industrial/bricks,
-/area/iskhod/outside/forest)
-"BQ" = (
-/obj/structure/multiz/ladder/up{
-	pixel_y = -4;
-	layer = 5
-	},
-/turf/simulated/floor/reinforced,
 /area/iskhod/outside/forest)
 "BR" = (
 /obj/structure/flora/bush,
@@ -8408,6 +8466,14 @@
 /obj/structure/railing,
 /obj/effect/floor_decal/border/techfloor/orange,
 /turf/simulated/mineral/frostyrock,
+/area/iskhod/dungeon/outside/caverns)
+"FU" = (
+/obj/structure/multiz/ladder,
+/turf/simulated/floor/asteroid/shale{
+	nitrogen = 82.1472;
+	oxygen = 24.8937;
+	temperature = 240
+	},
 /area/iskhod/dungeon/outside/caverns)
 "FX" = (
 /obj/random/junk/low_chance,
@@ -10727,6 +10793,13 @@
 	temperature = 240
 	},
 /area/iskhod/dungeon/outside/caverns)
+"OJ" = (
+/obj/random/mob/excelsior,
+/turf/simulated/floor/holofloor/carpet,
+/area/iskhod/outside/forest{
+	name = "Tu-68 Red Star";
+	dynamic_lighting = 1
+	})
 "OL" = (
 /obj/machinery/repair_station,
 /turf/simulated/floor/tiled/white,
@@ -11395,6 +11468,15 @@
 /obj/item/device/radio,
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/outside/forest)
+"Rz" = (
+/obj/item/remains,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "RA" = (
 /obj/structure/table/rack/shelf,
 /obj/item/grenade/chem_grenade/cleaner,
@@ -11478,6 +11560,17 @@
 /obj/random/traps/low_chance,
 /turf/simulated/floor/tiled/dark,
 /area/iskhod/outside/forest)
+"RR" = (
+/obj/structure/multiz/ladder/up{
+	layer = 4
+	},
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "RS" = (
 /obj/structure/flora/rock/variant1,
 /obj/machinery/light{
@@ -11809,6 +11902,15 @@
 /obj/item/ammo_casing/heavy_rifle_408/spent,
 /turf/simulated/floor/tiled/dark/cargo,
 /area/iskhod/outside/forest)
+"Tl" = (
+/obj/effect/step_trigger/hut_to_gulag2_B,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/dungeon/outside/caverns)
 "Tm" = (
 /obj/effect/floor_decal/industrial/caution{
 	dir = 8
@@ -12223,6 +12325,15 @@
 /obj/structure/flora/rock,
 /turf/simulated/floor/rock/grey,
 /area/iskhod/dungeon/outside/caverns)
+"UE" = (
+/obj/item/flame/lighter/zippo/excelsior,
+/turf/simulated/floor/snow/smooth{
+	icon_state = "snow0";
+	oxygen = 21.8366;
+	nitrogen = 82.1472;
+	temperature = 240
+	},
+/area/iskhod/outside/forest)
 "UG" = (
 /turf/simulated/floor/asteroid/grass/colonialbeach/corner,
 /area/iskhod/dungeon/outside/zoo)
@@ -287079,10 +287190,10 @@ AN
 AN
 AN
 AN
-AN
-AN
-AN
-AN
+ei
+ei
+aS
+yk
 AN
 AN
 AN
@@ -287381,10 +287492,10 @@ AN
 AN
 AN
 AN
-AN
-AN
-AN
-AN
+ei
+ei
+Tl
+yk
 AN
 AN
 AN
@@ -287683,8 +287794,8 @@ AN
 AN
 AN
 AN
-AN
-AN
+ei
+ei
 AN
 AN
 AN
@@ -287985,8 +288096,8 @@ Ps
 Ps
 AN
 AN
-AN
-AN
+ei
+ei
 AN
 AN
 AN
@@ -319794,7 +319905,7 @@ AN
 AN
 "}
 (115,1,4) = {"
-Nj
+AN
 AN
 AN
 AN
@@ -320096,7 +320207,7 @@ AN
 AN
 "}
 (116,1,4) = {"
-Nj
+AN
 AN
 AN
 iw
@@ -320398,8 +320509,8 @@ AN
 AN
 "}
 (117,1,4) = {"
-Nj
 AN
+yk
 UO
 pO
 pO
@@ -320700,8 +320811,8 @@ AN
 AN
 "}
 (118,1,4) = {"
-Nj
 AN
+yk
 Fz
 pO
 mf
@@ -321002,7 +321113,7 @@ AN
 AN
 "}
 (119,1,4) = {"
-Nj
+AN
 AN
 AN
 pO
@@ -321304,7 +321415,7 @@ AN
 AN
 "}
 (120,1,4) = {"
-Nj
+AN
 AN
 AN
 gc
@@ -321606,7 +321717,7 @@ AN
 AN
 "}
 (121,1,4) = {"
-Nj
+AN
 AN
 AN
 lU
@@ -347513,7 +347624,7 @@ Ps
 Ps
 Ps
 Ps
-TW
+Ps
 AN
 AN
 cF
@@ -347814,8 +347925,8 @@ Ps
 Ps
 zP
 Ps
-TW
-TW
+Ps
+Ps
 AN
 AN
 cF
@@ -348116,8 +348227,8 @@ Ps
 Ps
 Ps
 Ps
-TW
-BQ
+Ps
+Ps
 AN
 AN
 Ej
@@ -348418,7 +348529,7 @@ Ps
 Ps
 Ps
 Ps
-TW
+Ps
 AN
 AN
 AN
@@ -356860,11 +356971,11 @@ Ps
 Ps
 Ps
 Ps
+Tg
 Ps
 Ps
 Ps
-Ps
-Ps
+LO
 Ps
 AN
 AN
@@ -358071,8 +358182,8 @@ Ps
 Ps
 Ps
 Ps
-Ps
-AN
+UE
+pR
 AN
 AN
 AN
@@ -358371,11 +358482,11 @@ Ps
 Ps
 Ps
 Ps
+LO
 Ps
 Ps
-Ps
-AN
-AN
+ei
+ei
 AN
 AN
 AN
@@ -358675,9 +358786,9 @@ Ps
 Ps
 Ps
 AN
-AN
-AN
-AN
+ei
+Ae
+ei
 AN
 AN
 AN
@@ -358978,8 +359089,8 @@ Ps
 Ps
 AN
 AN
-AN
-AN
+ei
+Rz
 AN
 AN
 AN
@@ -359280,8 +359391,8 @@ Ps
 AN
 AN
 AN
-AN
-AN
+qZ
+ei
 AN
 AN
 AN
@@ -359582,8 +359693,8 @@ Ps
 AN
 AN
 AN
-AN
-AN
+ei
+ei
 AN
 AN
 AN
@@ -359885,7 +359996,7 @@ AN
 AN
 AN
 AN
-AN
+RR
 AN
 AN
 jL
@@ -438718,7 +438829,7 @@ jW
 jW
 jW
 TW
-mD
+TW
 Ps
 AN
 AN
@@ -439322,7 +439433,7 @@ jW
 TW
 TW
 TW
-TW
+pC
 Ps
 AN
 AN
@@ -441743,7 +441854,7 @@ MN
 Ps
 Ps
 Ps
-Ps
+lk
 Ps
 Ps
 Ps
@@ -443247,7 +443358,7 @@ jW
 jW
 MN
 MN
-MN
+Bj
 MN
 MN
 MN
@@ -444743,7 +444854,7 @@ IJ
 kQ
 Rb
 Rb
-Rb
+OJ
 Rb
 Rb
 oY
@@ -444752,19 +444863,19 @@ Hd
 Hd
 dC
 Hd
+cJ
+Hd
+Fl
+Hd
+Hd
+cJ
 Hd
 Hd
 Fl
 Hd
 Hd
 Hd
-Hd
-Hd
-Fl
-Hd
-Hd
-Hd
-Hd
+cJ
 Hd
 Ic
 Ic
@@ -448075,7 +448186,7 @@ ei
 ei
 ei
 Ps
-Ps
+lk
 Ps
 TW
 MN
@@ -448390,7 +448501,7 @@ Ps
 Ps
 Ps
 Ps
-Ps
+lk
 Ps
 Ps
 Ps
@@ -449891,7 +450002,7 @@ Ps
 Ps
 TW
 TW
-TW
+pC
 TW
 Ps
 Ps
@@ -450486,7 +450597,7 @@ AN
 AN
 AN
 AN
-jL
+FU
 jL
 jL
 IT
@@ -451104,7 +451215,7 @@ TW
 Ps
 Ps
 Ps
-Ps
+lk
 Ps
 Ps
 Ps
@@ -451996,7 +452107,7 @@ AN
 jL
 jL
 jL
-jL
+Dw
 jL
 Ps
 Ps
@@ -452908,7 +453019,7 @@ Ps
 Ps
 Ps
 Ps
-Ps
+lk
 Ps
 Ps
 Ps
@@ -454715,7 +454826,7 @@ Ps
 Ps
 Ps
 Ps
-Ps
+lk
 Ps
 Ps
 Ps
